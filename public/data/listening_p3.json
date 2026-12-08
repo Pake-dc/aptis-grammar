@@ -698,5 +698,139 @@
   "source": "own",
   "status": "ready",
   "audio": "audio/l3_0012.m4a"
+ },
+ {
+  "t": "music",
+  "d": [
+   [
+    "M",
+    "Did you hear about the concert last night? A lot of young people attended."
+   ],
+   [
+    "W",
+    "Yes, I know about that concert; it was very popular. I don't understand why so many young people are so eager to attend. They're blindly idolizing young singers, and these idols don't really teach them anything good."
+   ],
+   [
+    "M",
+    "I see it differently. The young singers today are very talented, and they do a lot of charitable work for society. I think young people look up to them and follow their example."
+   ],
+   [
+    "W",
+    "Yes, they volunteer a lot, but they do it for the wrong reasons. They only want to boost their own fame."
+   ],
+   [
+    "M",
+    "Oh, I think you don't like young singers because you don't enjoy their music, right?"
+   ],
+   [
+    "W",
+    "Exactly, I only like listening to classical music from previous generations. I think music preferences are very personal and each generation has its own unique taste in music. But music is always a universal language that conveys emotions everyone can understand."
+   ],
+   [
+    "M",
+    "I didn't study music like you, so I don't really have any ideas about this."
+   ],
+   [
+    "W",
+    "You don't need to study music to understand it. Just think about why you cry during a sad movie scene when the music plays or why you feel energized when you hear a happy song. Isn't that right?"
+   ],
+   [
+    "M",
+    "Yes, I think that's why films always try to include at least one piece of music."
+   ]
+  ],
+  "q": [
+   {
+    "q": "Singers play a good role for young people",
+    "a": 0
+   },
+   {
+    "q": "Taste in music is a highly personal thing",
+    "a": 2
+   },
+   {
+    "q": "Music is a universal language",
+    "a": 1
+   },
+   {
+    "q": "Music can manipulate people's feelings",
+    "a": 2
+   }
+  ],
+  "id": "l3_0013",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l3_0013.m4a"
+ },
+ {
+  "t": "university and technology",
+  "d": [
+   [
+    "M",
+    "What course are you taking these days?"
+   ],
+   [
+    "W",
+    "I'm currently pursuing an online university degree. It's really suitable and convenient because I can study while working. Technology has truly made education much more accessible."
+   ],
+   [
+    "M",
+    "That's amazing. I still remember the old days when you had to stand in long lines to borrow a book from the library, which took a lot of time. And by the time it was your turn, the book was often already gone. Now, when we want to read a book, we just type the title online and have it immediately."
+   ],
+   [
+    "W",
+    "Exactly, study materials were really scarce back then, unlike now."
+   ],
+   [
+    "M",
+    "That's why I'm thinking, why not make all school classes online? It would save a lot of costs."
+   ],
+   [
+    "W",
+    "I think attending school in person is still very necessary because meeting friends and socializing helps us gain more soft skills."
+   ],
+   [
+    "M",
+    "Don't forget that young people do have a reputation for being less social. They often prefer talking on social media rather than meeting in person."
+   ],
+   [
+    "W",
+    "Additionally, I think the variety of courses available nowadays is also a good way to improve education."
+   ],
+   [
+    "M",
+    "I don't think so. Offering too many diverse courses can make traditional and core subjects seem less important and neglected."
+   ],
+   [
+    "W",
+    "We should also consider competition among universities. It's essential for universities to continuously improve their programs and attract more funding, especially with the current trend of universities seeking financial autonomy."
+   ],
+   [
+    "M",
+    "I don't think we should turn education into a race like competing businesses. If universities need funding, they can report it to the government and educational organizations."
+   ]
+  ],
+  "q": [
+   {
+    "q": "Technology helps make education more accessible",
+    "a": 2
+   },
+   {
+    "q": "Social interaction is important",
+    "a": 1
+   },
+   {
+    "q": "The diverse curriculum is not an advantage",
+    "a": 0
+   },
+   {
+    "q": "University competition should be encouraged",
+    "a": 1
+   }
+  ],
+  "id": "l3_0014",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l3_0014.m4a"
  }
 ]
