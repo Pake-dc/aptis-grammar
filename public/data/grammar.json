@@ -1,0 +1,8402 @@
+[
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "She ___ (go) to school every day.",
+    "o": [
+      "go",
+      "goes",
+      "went"
+    ],
+    "a": 1,
+    "e": "She là ngôi thứ ba số ít; go thêm -es.",
+    "id": "g_0001",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "They ___ (live) in London.",
+    "o": [
+      "live",
+      "lives",
+      "lived"
+    ],
+    "a": 0,
+    "e": "They đi với động từ nguyên mẫu.",
+    "id": "g_0002",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "My sister ___ (study) English every night.",
+    "o": [
+      "study",
+      "studies",
+      "studied"
+    ],
+    "a": 1,
+    "e": "Study đổi y thành i rồi thêm -es.",
+    "id": "g_0003",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "He always ___ (watch) TV in the evening.",
+    "o": [
+      "watch",
+      "watches",
+      "watched"
+    ],
+    "a": 1,
+    "e": "He đi với watches; always chỉ thói quen.",
+    "id": "g_0004",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "She ___ (have) a big house.",
+    "o": [
+      "have",
+      "has",
+      "had"
+    ],
+    "a": 1,
+    "e": "Have đổi thành has với she.",
+    "id": "g_0005",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "We ___ (not like) fast food.",
+    "o": [
+      "don't like",
+      "doesn't like",
+      "didn't like"
+    ],
+    "a": 0,
+    "e": "We + don't + V.",
+    "id": "g_0006",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "He ___ (not speak) French.",
+    "o": [
+      "don't speak",
+      "doesn't speak",
+      "didn't speak"
+    ],
+    "a": 1,
+    "e": "He + doesn't + V.",
+    "id": "g_0007",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "___ you ___ (like) coffee?",
+    "o": [
+      "Do / like",
+      "Does / like",
+      "Do / likes"
+    ],
+    "a": 0,
+    "e": "Do + you + V?",
+    "id": "g_0008",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "___ she ___ (work) on weekends?",
+    "o": [
+      "Do / work",
+      "Does / work",
+      "Does / works"
+    ],
+    "a": 1,
+    "e": "Does + she + V?",
+    "id": "g_0009",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "Where ___ they ___ (live)?",
+    "o": [
+      "do / live",
+      "does / live",
+      "do / lives"
+    ],
+    "a": 0,
+    "e": "Where + do + they + V?",
+    "id": "g_0010",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "They often ___ (visit) their grandparents.",
+    "o": [
+      "visit",
+      "visits",
+      "visiting"
+    ],
+    "a": 0,
+    "e": "They + V; often chỉ thói quen.",
+    "id": "g_0011",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "The sun ___ (rise) in the east.",
+    "o": [
+      "rise",
+      "rises",
+      "rose"
+    ],
+    "a": 1,
+    "e": "Sự thật hiển nhiên; chủ ngữ số ít.",
+    "id": "g_0012",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "Water ___ (boil) at 100 degrees Celsius.",
+    "o": [
+      "boil",
+      "boils",
+      "boiled"
+    ],
+    "a": 1,
+    "e": "Sự thật khoa học; water đi với boils.",
+    "id": "g_0013",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "The train ___ (leave) at 7 PM tomorrow.",
+    "o": [
+      "leave",
+      "leaves",
+      "will leave"
+    ],
+    "a": 1,
+    "e": "Hiện tại đơn dùng cho lịch trình cố định.",
+    "id": "g_0014",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "I ___ (wake up) at 6 AM every day.",
+    "o": [
+      "wake up",
+      "wakes up",
+      "woke up"
+    ],
+    "a": 0,
+    "e": "I + V; every day chỉ thói quen.",
+    "id": "g_0015",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "What time ___ the shop ___ (open)?",
+    "o": [
+      "do / open",
+      "does / open",
+      "do / opens"
+    ],
+    "a": 1,
+    "e": "Does + chủ ngữ số ít + V.",
+    "id": "g_0016",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "The sky ___ (not be) green.",
+    "o": [
+      "isn't",
+      "aren't",
+      "don't be"
+    ],
+    "a": 0,
+    "e": "The sky số ít, dùng isn't.",
+    "id": "g_0017",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "He ___ (be) a student.",
+    "o": [
+      "is",
+      "are",
+      "be"
+    ],
+    "a": 0,
+    "e": "He đi với is.",
+    "id": "g_0018",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "My mother ___ (teach) English at school.",
+    "o": [
+      "teach",
+      "teaches",
+      "taught"
+    ],
+    "a": 1,
+    "e": "Chủ ngữ số ít; teach thêm -es.",
+    "id": "g_0019",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại đơn",
+    "q": "My parents ___ (travel) a lot for work.",
+    "o": [
+      "travel",
+      "travels",
+      "traveled"
+    ],
+    "a": 0,
+    "e": "Chủ ngữ số nhiều + V.",
+    "id": "g_0020",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "I ___ (study) English right now.",
+    "o": [
+      "am studying",
+      "studies",
+      "study"
+    ],
+    "a": 0,
+    "e": "I + am + V-ing; right now.",
+    "id": "g_0021",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "She ___ (read) a book at the moment.",
+    "o": [
+      "reads",
+      "is reading",
+      "read"
+    ],
+    "a": 1,
+    "e": "She + is + V-ing; at the moment.",
+    "id": "g_0022",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "I ___ (not/watch) TV now.",
+    "o": [
+      "don't watch",
+      "am not watching",
+      "am watching not"
+    ],
+    "a": 1,
+    "e": "I + am not + V-ing.",
+    "id": "g_0023",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "He ___ (not/work) this week. He's on vacation.",
+    "o": [
+      "isn't working",
+      "doesn't work",
+      "not working"
+    ],
+    "a": 0,
+    "e": "Hành động tạm thời; he + isn't + V-ing.",
+    "id": "g_0024",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "We ___ (not/go) to the party tonight.",
+    "o": [
+      "don't go",
+      "aren't going",
+      "not going"
+    ],
+    "a": 1,
+    "e": "Kế hoạch tương lai; we + aren't + V-ing.",
+    "id": "g_0025",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "___ she ___ (sleep) right now?",
+    "o": [
+      "Does, sleep",
+      "Is, sleep",
+      "Is, sleeping"
+    ],
+    "a": 2,
+    "e": "Is + she + V-ing?",
+    "id": "g_0026",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "What ___ you ___ (do) at the moment?",
+    "o": [
+      "are, doing",
+      "do, do",
+      "are, do"
+    ],
+    "a": 0,
+    "e": "What + are + you + V-ing?",
+    "id": "g_0027",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "Look! The cat ___ (climb) up the tree.",
+    "o": [
+      "climbs",
+      "is climbing",
+      "climbed"
+    ],
+    "a": 1,
+    "e": "Look! báo hiệu hành động đang diễn ra.",
+    "id": "g_0028",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "My brother ___ (live) in London this year.",
+    "o": [
+      "lives",
+      "is living",
+      "lived"
+    ],
+    "a": 1,
+    "e": "This year chỉ giai đoạn tạm thời.",
+    "id": "g_0029",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "We ___ (have) dinner with friends tomorrow evening.",
+    "o": [
+      "have",
+      "are having",
+      "had"
+    ],
+    "a": 1,
+    "e": "Kế hoạch đã sắp xếp trước.",
+    "id": "g_0030",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "He ___ always ___ (complain) about something!",
+    "o": [
+      "is, complain",
+      "is, complaining",
+      "complains, always"
+    ],
+    "a": 1,
+    "e": "Always + hiện tại tiếp diễn diễn tả sự phàn nàn.",
+    "id": "g_0031",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "The sun ___ (shine) brightly right now.",
+    "o": [
+      "is shining",
+      "shines",
+      "shone"
+    ],
+    "a": 0,
+    "e": "Right now; shine bỏ e trước -ing.",
+    "id": "g_0032",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "The students ___ (prepare) for their exams these days.",
+    "o": [
+      "prepares",
+      "are preparing",
+      "prepare"
+    ],
+    "a": 1,
+    "e": "Chủ ngữ số nhiều; these days chỉ giai đoạn tạm thời.",
+    "id": "g_0033",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "They ___ (not/meet) their friends next weekend.",
+    "o": [
+      "don't meet",
+      "aren't meet",
+      "aren't meeting"
+    ],
+    "a": 2,
+    "e": "Kế hoạch tương lai phủ định; aren't + V-ing.",
+    "id": "g_0034",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "Please be quiet. I ___ (try) to concentrate.",
+    "o": [
+      "try",
+      "am trying",
+      "tried"
+    ],
+    "a": 1,
+    "e": "Hành động đang diễn ra; I + am + V-ing.",
+    "id": "g_0035",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "She ___ (make) a cake right now.",
+    "o": [
+      "is makeing",
+      "makes",
+      "is making"
+    ],
+    "a": 2,
+    "e": "Make bỏ e rồi thêm -ing.",
+    "id": "g_0036",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "The baby ___ (lie) in his crib.",
+    "o": [
+      "lies",
+      "is lieing",
+      "is lying"
+    ],
+    "a": 2,
+    "e": "Lie đổi ie thành y rồi thêm -ing.",
+    "id": "g_0037",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "He ___ (run) very fast.",
+    "o": [
+      "runs",
+      "is runing",
+      "is running"
+    ],
+    "a": 2,
+    "e": "Run gấp đôi n trước -ing.",
+    "id": "g_0038",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "Normally, I work from home, but this week I ___ (work) from the office.",
+    "o": [
+      "work",
+      "am working",
+      "worked"
+    ],
+    "a": 1,
+    "e": "This week chỉ sự thay đổi tạm thời so với thói quen.",
+    "id": "g_0039",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại tiếp diễn",
+    "q": "___ you ___ (come) to the party on Saturday?",
+    "o": [
+      "Do, come",
+      "Are, coming",
+      "Are, come"
+    ],
+    "a": 1,
+    "e": "Hỏi về kế hoạch đã sắp xếp.",
+    "id": "g_0040",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "I think it ___ (rain) tomorrow.",
+    "o": [
+      "rains",
+      "will rain",
+      "is raining"
+    ],
+    "a": 1,
+    "e": "Dự đoán với I think; will + V.",
+    "id": "g_0041",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "Don't worry, I ___ (help) you with your homework.",
+    "o": [
+      "will help",
+      "helped",
+      "am helping"
+    ],
+    "a": 0,
+    "e": "Lời hứa; will + V.",
+    "id": "g_0042",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "She ___ (not come) to the party next week.",
+    "o": [
+      "doesn't come",
+      "won't come",
+      "isn't coming"
+    ],
+    "a": 1,
+    "e": "Phủ định tương lai: won't + V.",
+    "id": "g_0043",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "___ you (visit) your grandparents this weekend?",
+    "o": [
+      "Do",
+      "Are",
+      "Will"
+    ],
+    "a": 2,
+    "e": "Will + S + V?",
+    "id": "g_0044",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "What ___ you (do) after graduation?",
+    "o": [
+      "do you do",
+      "will you do",
+      "are you doing"
+    ],
+    "a": 1,
+    "e": "What will you do after graduation?",
+    "id": "g_0045",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "I'm so tired. I think I ___ (go) to bed now.",
+    "o": [
+      "go",
+      "will go",
+      "am going"
+    ],
+    "a": 1,
+    "e": "Quyết định tại thời điểm nói.",
+    "id": "g_0046",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "They probably ___ (arrive) late due to the traffic.",
+    "o": [
+      "arrive",
+      "will arrive",
+      "are arriving"
+    ],
+    "a": 1,
+    "e": "Probably diễn tả dự đoán.",
+    "id": "g_0047",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "When he comes, I ___ (tell) him the news.",
+    "o": [
+      "tell",
+      "will tell",
+      "am telling"
+    ],
+    "a": 1,
+    "e": "Mệnh đề thời gian dùng hiện tại đơn; mệnh đề chính dùng will.",
+    "id": "g_0048",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "I'm sure she ___ (enjoy) the concert.",
+    "o": [
+      "enjoys",
+      "will enjoy",
+      "is enjoying"
+    ],
+    "a": 1,
+    "e": "I'm sure diễn tả dự đoán chắc chắn.",
+    "id": "g_0049",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "We ___ (not forget) your kindness.",
+    "o": [
+      "don't forget",
+      "won't forget",
+      "aren't forgetting"
+    ],
+    "a": 1,
+    "e": "Lời hứa phủ định; won't + V.",
+    "id": "g_0050",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "They ___ (build) a new hospital next year.",
+    "o": [
+      "build",
+      "will build",
+      "are building"
+    ],
+    "a": 1,
+    "e": "Sự kiện trong tương lai.",
+    "id": "g_0051",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "This box is heavy. I ___ (help) you carry it.",
+    "o": [
+      "will help",
+      "help",
+      "am helping"
+    ],
+    "a": 0,
+    "e": "Đề nghị giúp đỡ ngay lúc nói.",
+    "id": "g_0052",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "Perhaps she ___ (be) busy tomorrow.",
+    "o": [
+      "is",
+      "will be",
+      "has been"
+    ],
+    "a": 1,
+    "e": "Perhaps chỉ khả năng trong tương lai.",
+    "id": "g_0053",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "If it snows, we ___ (make) a snowman.",
+    "o": [
+      "make",
+      "will make",
+      "are making"
+    ],
+    "a": 1,
+    "e": "Câu điều kiện loại 1: If + hiện tại đơn, will + V.",
+    "id": "g_0054",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "Don't touch that! You ___ (burn) your hand!",
+    "o": [
+      "burn",
+      "will burn",
+      "are burning"
+    ],
+    "a": 1,
+    "e": "Cảnh báo về hậu quả tương lai.",
+    "id": "g_0055",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "If you don't hurry, you ___ (miss) the bus.",
+    "o": [
+      "miss",
+      "will miss",
+      "are missing"
+    ],
+    "a": 1,
+    "e": "Mệnh đề chính của câu điều kiện loại 1.",
+    "id": "g_0056",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "What time ___ the movie (start) tonight?",
+    "o": [
+      "does the movie start",
+      "will the movie start",
+      "is the movie starting"
+    ],
+    "a": 1,
+    "e": "What time will the movie start tonight?",
+    "id": "g_0057",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "It looks like the weather ___ (be) sunny tomorrow.",
+    "o": [
+      "is",
+      "will be",
+      "is being"
+    ],
+    "a": 1,
+    "e": "Dự đoán về thời tiết tương lai.",
+    "id": "g_0058",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "Who do you think ___ (win) the next election?",
+    "o": [
+      "wins",
+      "will win",
+      "is winning"
+    ],
+    "a": 1,
+    "e": "Hỏi về dự đoán tương lai.",
+    "id": "g_0059",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai đơn",
+    "q": "They ___ (not finish) the report by Friday.",
+    "o": [
+      "don't finish",
+      "won't finish",
+      "aren't finishing"
+    ],
+    "a": 1,
+    "e": "Phủ định tương lai; won't + V.",
+    "id": "g_0060",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "She ___ (visit) her grandparents next weekend.",
+    "o": [
+      "are going to visit",
+      "is going to visit",
+      "going to visit"
+    ],
+    "a": 1,
+    "e": "She + is going to + V.",
+    "id": "g_0061",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "They ___ (not play) soccer this afternoon. The field is wet.",
+    "o": [
+      "are not going to play",
+      "isn't going to play",
+      "not going to play"
+    ],
+    "a": 0,
+    "e": "They + are not going to + V.",
+    "id": "g_0062",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "___ you ___ (study) for the exam tonight?",
+    "o": [
+      "Are / going to study",
+      "Is / going to study",
+      "Do / going to study"
+    ],
+    "a": 0,
+    "e": "Are + you + going to + V?",
+    "id": "g_0063",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "I ___ going to call you later.",
+    "o": [
+      "am",
+      "is",
+      "are"
+    ],
+    "a": 0,
+    "e": "I đi với am.",
+    "id": "g_0064",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "He is going to ___ (start) a new job next month.",
+    "o": [
+      "start",
+      "starting",
+      "to start"
+    ],
+    "a": 0,
+    "e": "Sau going to dùng V nguyên mẫu.",
+    "id": "g_0065",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "Look at those dark clouds! It ___ (rain).",
+    "o": [
+      "is going to rain",
+      "are going to rain",
+      "will rain"
+    ],
+    "a": 0,
+    "e": "Dự đoán dựa trên mây đen; it + is.",
+    "id": "g_0066",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "My brother ___ (not buy) a new car because he doesn't have enough money.",
+    "o": [
+      "isn't going to buy",
+      "aren't going to buy",
+      "not going to buy"
+    ],
+    "a": 0,
+    "e": "Chủ ngữ số ít + isn't going to + V.",
+    "id": "g_0067",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "What ___ they ___ (do) for their vacation?",
+    "o": [
+      "are / going to do",
+      "is / going to do",
+      "do / going to do"
+    ],
+    "a": 0,
+    "e": "What + are + they + going to + V?",
+    "id": "g_0068",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "She looks sick. She ___ (faint).",
+    "o": [
+      "is going to faint",
+      "will faint",
+      "going to faint"
+    ],
+    "a": 0,
+    "e": "Dự đoán dựa trên dấu hiệu hiện tại.",
+    "id": "g_0069",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "___ he not ___ (finish) his homework tonight?",
+    "o": [
+      "Are / going to finish",
+      "Is / going to finish",
+      "Does / going to finish"
+    ],
+    "a": 1,
+    "e": "Is + he + not + going to + V?",
+    "id": "g_0070",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "Which sentence is correct?",
+    "o": [
+      "I going to study.",
+      "I am going to study.",
+      "I am going to studied."
+    ],
+    "a": 1,
+    "e": "I + am going to + V nguyên mẫu.",
+    "id": "g_0071",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "Next year, my family ___ (move) to a bigger house. We've already decided.",
+    "o": [
+      "are going to move",
+      "is going to move",
+      "will move"
+    ],
+    "a": 1,
+    "e": "Kế hoạch đã quyết định; family được xem là một đơn vị.",
+    "id": "g_0072",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "I'm busy tonight. I ___ (not watch) TV.",
+    "o": [
+      "isn't going to watch",
+      "am not going to watch",
+      "don't going to watch"
+    ],
+    "a": 1,
+    "e": "I + am not going to + V.",
+    "id": "g_0073",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "The ice is thin. You ___ (fall) if you walk on it.",
+    "o": [
+      "will fall",
+      "are going to fall",
+      "fall"
+    ],
+    "a": 1,
+    "e": "Dự đoán dựa trên dấu hiệu băng mỏng.",
+    "id": "g_0074",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "She is going ___ (buy) a new phone.",
+    "o": [
+      "buy",
+      "buying",
+      "to buy"
+    ],
+    "a": 2,
+    "e": "Cấu trúc be going to + V.",
+    "id": "g_0075",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "___ it ___ (snow) tomorrow according to the forecast?",
+    "o": [
+      "Are / going to snow",
+      "Does / going to snow",
+      "Is / going to snow"
+    ],
+    "a": 2,
+    "e": "Is + it + going to + V?",
+    "id": "g_0076",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "He looks very tired. He ___ (not finish) the race.",
+    "o": [
+      "aren't going to finish",
+      "won't finish",
+      "isn't going to finish"
+    ],
+    "a": 2,
+    "e": "Dự đoán dựa trên dấu hiệu hiện tại; he + isn't.",
+    "id": "g_0077",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "I've decided. I ___ (learn) to play the guitar.",
+    "o": [
+      "is going to learn",
+      "will learn",
+      "am going to learn"
+    ],
+    "a": 2,
+    "e": "Ý định đã quyết định; I + am.",
+    "id": "g_0078",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "When ___ the train ___ (arrive)?",
+    "o": [
+      "are / going to arrive",
+      "does / going to arrive",
+      "is / going to arrive"
+    ],
+    "a": 2,
+    "e": "The train số ít; dùng is trong câu hỏi.",
+    "id": "g_0079",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai gần",
+    "q": "You're driving too fast! You ___ (have) an accident.",
+    "o": [
+      "will have",
+      "have",
+      "are going to have"
+    ],
+    "a": 2,
+    "e": "Dự đoán dựa trên dấu hiệu lái xe quá nhanh.",
+    "id": "g_0080",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "She wants to buy ___ new dress.",
+    "o": [
+      "a",
+      "an",
+      "the"
+    ],
+    "a": 0,
+    "e": "Danh từ đếm được số ít chưa xác định; new bắt đầu bằng phụ âm.",
+    "id": "g_0081",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "It's ___ honor to meet you.",
+    "o": [
+      "a",
+      "an",
+      "the"
+    ],
+    "a": 1,
+    "e": "Honor có h câm, bắt đầu bằng âm nguyên âm.",
+    "id": "g_0082",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "I saw ___ cat. ___ cat was black.",
+    "o": [
+      "a / The",
+      "an / The",
+      "the / A"
+    ],
+    "a": 0,
+    "e": "Nhắc lần đầu dùng a; nhắc lại dùng the.",
+    "id": "g_0083",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "He is ___ tallest student in the class.",
+    "o": [
+      "a",
+      "an",
+      "the"
+    ],
+    "a": 2,
+    "e": "Dùng the với so sánh nhất trong câu này.",
+    "id": "g_0084",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "___ sun rises in the east.",
+    "o": [
+      "A",
+      "An",
+      "The"
+    ],
+    "a": 2,
+    "e": "The sun là vật thể duy nhất trong ngữ cảnh.",
+    "id": "g_0085",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "Can you play ___ guitar?",
+    "o": [
+      "a",
+      "an",
+      "the"
+    ],
+    "a": 2,
+    "e": "Cách dùng thông thường: play the + nhạc cụ.",
+    "id": "g_0086",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "___ birds can fly.",
+    "o": [
+      "A",
+      "The",
+      "Ø"
+    ],
+    "a": 2,
+    "e": "Danh từ số nhiều nói chung không cần mạo từ.",
+    "id": "g_0087",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "I like to drink ___ water.",
+    "o": [
+      "a",
+      "the",
+      "Ø"
+    ],
+    "a": 2,
+    "e": "Water không đếm được, nói chung.",
+    "id": "g_0088",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "Please pass me ___ water in the blue bottle.",
+    "o": [
+      "a",
+      "the",
+      "Ø"
+    ],
+    "a": 1,
+    "e": "Nước đã được xác định bởi in the blue bottle.",
+    "id": "g_0089",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "She lives in ___ United States.",
+    "o": [
+      "a",
+      "the",
+      "Ø"
+    ],
+    "a": 1,
+    "e": "Tên quốc gia này dùng the.",
+    "id": "g_0090",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "___ Mount Everest is the highest peak.",
+    "o": [
+      "A",
+      "The",
+      "Ø"
+    ],
+    "a": 2,
+    "e": "Tên ngọn núi riêng Mount Everest không dùng mạo từ.",
+    "id": "g_0091",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "___ happiness is important.",
+    "o": [
+      "A",
+      "The",
+      "Ø"
+    ],
+    "a": 2,
+    "e": "Danh từ trừu tượng nói chung không cần mạo từ.",
+    "id": "g_0092",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "I admire ___ courage of the soldiers.",
+    "o": [
+      "a",
+      "the",
+      "Ø"
+    ],
+    "a": 1,
+    "e": "Lòng dũng cảm được xác định bởi of the soldiers.",
+    "id": "g_0093",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "Do you speak ___ English?",
+    "o": [
+      "a",
+      "the",
+      "Ø"
+    ],
+    "a": 2,
+    "e": "Tên ngôn ngữ không cần mạo từ.",
+    "id": "g_0094",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "We usually have ___ breakfast at 7 AM.",
+    "o": [
+      "a",
+      "the",
+      "Ø"
+    ],
+    "a": 2,
+    "e": "Tên bữa ăn thông thường không cần mạo từ.",
+    "id": "g_0095",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "I go to ___ school every day.",
+    "o": [
+      "a",
+      "the",
+      "Ø"
+    ],
+    "a": 2,
+    "e": "Go to school chỉ việc đi học.",
+    "id": "g_0096",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "My mom went to ___ hospital to visit her friend.",
+    "o": [
+      "a",
+      "the",
+      "no article"
+    ],
+    "a": 1,
+    "e": "Đến bệnh viện để thăm bạn; dùng the theo ngữ cảnh đề.",
+    "id": "g_0097",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "I read ___ interesting book last night.",
+    "o": [
+      "a",
+      "an",
+      "the"
+    ],
+    "a": 1,
+    "e": "Interesting bắt đầu bằng âm nguyên âm.",
+    "id": "g_0098",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "I wake up early in ___ morning.",
+    "o": [
+      "a",
+      "an",
+      "the"
+    ],
+    "a": 2,
+    "e": "Cụm cố định in the morning.",
+    "id": "g_0099",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mạo từ",
+    "q": "He was ___ first person to arrive.",
+    "o": [
+      "a",
+      "an",
+      "the"
+    ],
+    "a": 2,
+    "e": "Dùng the trước first trong câu này.",
+    "id": "g_0100",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "She sings ___.",
+    "o": [
+      "beautiful",
+      "beautifully",
+      "beauty"
+    ],
+    "a": 1,
+    "e": "Beautifully là trạng từ chỉ cách thức, bổ nghĩa cho sings.",
+    "id": "g_0101",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "He runs very ___.",
+    "o": [
+      "fastly",
+      "fast",
+      "good"
+    ],
+    "a": 1,
+    "e": "Fast vừa là tính từ vừa là trạng từ; không dùng fastly trong ngữ cảnh này.",
+    "id": "g_0102",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "I ___ go to the gym on weekends.",
+    "o": [
+      "sometimes",
+      "some time",
+      "some times"
+    ],
+    "a": 0,
+    "e": "Sometimes = thỉnh thoảng; some time = một khoảng thời gian.",
+    "id": "g_0103",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "She is ___ late for work.",
+    "o": [
+      "never",
+      "never is",
+      "is never"
+    ],
+    "a": 0,
+    "e": "Trạng từ tần suất thường đứng sau động từ to be.",
+    "id": "g_0104",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "The movie was ___ boring.",
+    "o": [
+      "extreme",
+      "extremely",
+      "extremity"
+    ],
+    "a": 1,
+    "e": "Extremely là trạng từ chỉ mức độ, bổ nghĩa cho boring.",
+    "id": "g_0105",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "They live ___ from here.",
+    "o": [
+      "near",
+      "nearly",
+      "next"
+    ],
+    "a": 0,
+    "e": "Theo đáp án gốc: near = gần; nearly = gần như. Lưu ý: câu tự nhiên là They live near here hoặc They live nearby; đề gốc thừa from.",
+    "id": "g_0106",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "We will meet ___ to discuss the project.",
+    "o": [
+      "soon",
+      "soonest",
+      "soonly"
+    ],
+    "a": 0,
+    "e": "Soon = sớm. Soonest có tồn tại (dạng so sánh nhất), nhưng không phù hợp ở đây.",
+    "id": "g_0107",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "He works very ___ to achieve his goals.",
+    "o": [
+      "hard",
+      "hardly",
+      "harder"
+    ],
+    "a": 0,
+    "e": "Hard = chăm chỉ; hardly = hầu như không.",
+    "id": "g_0108",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "I ___ ever see him these days.",
+    "o": [
+      "hard",
+      "hardly",
+      "strong"
+    ],
+    "a": 1,
+    "e": "Hardly ever = hầu như không bao giờ.",
+    "id": "g_0109",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "___, I went to the park with my friends.",
+    "o": [
+      "Yesterday",
+      "I yesterday",
+      "Went yesterday"
+    ],
+    "a": 0,
+    "e": "Yesterday là trạng từ thời gian, có thể đứng đầu câu.",
+    "id": "g_0110",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "The cat is sleeping ___.",
+    "o": [
+      "upstairs",
+      "up stair",
+      "on stairs"
+    ],
+    "a": 0,
+    "e": "Upstairs là trạng từ chỉ nơi chốn: trên lầu.",
+    "id": "g_0111",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "It's ___ cold to go out without a jacket.",
+    "o": [
+      "enough",
+      "too",
+      "very"
+    ],
+    "a": 1,
+    "e": "Too + tính từ + to V: quá ... để làm gì.",
+    "id": "g_0112",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "He isn't tall ___ to reach the top shelf.",
+    "o": [
+      "too",
+      "enough",
+      "very"
+    ],
+    "a": 1,
+    "e": "Enough đứng sau tính từ: tall enough = đủ cao.",
+    "id": "g_0113",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "___, she managed to catch the last train.",
+    "o": [
+      "Fortunate",
+      "Fortunately",
+      "Fortune"
+    ],
+    "a": 1,
+    "e": "Fortunately là trạng từ bình luận cả câu: may mắn thay.",
+    "id": "g_0114",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "He arrived ___ for the meeting, missing the first part.",
+    "o": [
+      "late",
+      "lately",
+      "latest"
+    ],
+    "a": 0,
+    "e": "Late = muộn; lately = gần đây.",
+    "id": "g_0115",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "I haven't seen him ___.",
+    "o": [
+      "late",
+      "lately",
+      "last"
+    ],
+    "a": 1,
+    "e": "Lately = gần đây, thường dùng với hiện tại hoàn thành.",
+    "id": "g_0116",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "She has ___ completed the task.",
+    "o": [
+      "already",
+      "has already",
+      "already has"
+    ],
+    "a": 0,
+    "e": "Already thường đứng giữa has/have và V3; đề đã có has.",
+    "id": "g_0117",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "He was ___ tired to go out.",
+    "o": [
+      "very",
+      "too",
+      "much"
+    ],
+    "a": 1,
+    "e": "Too tired to go out = quá mệt để ra ngoài.",
+    "id": "g_0118",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "Go ___ and then turn left.",
+    "o": [
+      "straight",
+      "straightly",
+      "in straight"
+    ],
+    "a": 0,
+    "e": "Straight vừa là tính từ vừa là trạng từ; go straight = đi thẳng.",
+    "id": "g_0119",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Trạng từ",
+    "q": "The film was ___ interesting.",
+    "o": [
+      "quite",
+      "quiet",
+      "quites"
+    ],
+    "a": 0,
+    "e": "Quite = khá; quiet = yên tĩnh.",
+    "id": "g_0120",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "___ (Turn) off the lights when you leave.",
+    "o": [
+      "To turn",
+      "Turn",
+      "Turning"
+    ],
+    "a": 1,
+    "e": "Mệnh lệnh khẳng định dùng động từ nguyên mẫu không to.",
+    "id": "g_0121",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "___ (not run) in the corridors.",
+    "o": [
+      "Not running",
+      "Don't run",
+      "Don't to run"
+    ],
+    "a": 1,
+    "e": "Mệnh lệnh phủ định: Don't + động từ nguyên mẫu.",
+    "id": "g_0122",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "Please ___ (help) me with this heavy box.",
+    "o": [
+      "to help",
+      "helping",
+      "help"
+    ],
+    "a": 2,
+    "e": "Please + động từ nguyên mẫu tạo yêu cầu lịch sự.",
+    "id": "g_0123",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "___ (Be) careful when crossing the street.",
+    "o": [
+      "Being",
+      "Be",
+      "Are"
+    ],
+    "a": 1,
+    "e": "Mệnh lệnh với động từ to be dùng Be.",
+    "id": "g_0124",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "It's a beautiful day. ___ (go) for a walk.",
+    "o": [
+      "Let us to go",
+      "Let's going",
+      "Let's go"
+    ],
+    "a": 2,
+    "e": "Let's + động từ nguyên mẫu dùng để đề xuất hành động chung.",
+    "id": "g_0125",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "It's too late. ___ (not watch) another movie.",
+    "o": [
+      "Don't let's watch",
+      "Let's not watch",
+      "Let's don't watch"
+    ],
+    "a": 1,
+    "e": "Let's not + động từ nguyên mẫu: đề xuất không làm gì.",
+    "id": "g_0126",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "First, ___ (mix) the flour with the eggs.",
+    "o": [
+      "mixing",
+      "mix",
+      "to mix"
+    ],
+    "a": 1,
+    "e": "Hướng dẫn các bước dùng động từ nguyên mẫu.",
+    "id": "g_0127",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "___ (Watch) out! There's a car coming.",
+    "o": [
+      "Watching",
+      "Watch",
+      "To watch"
+    ],
+    "a": 1,
+    "e": "Watch out! là câu mệnh lệnh cảnh báo: Coi chừng!",
+    "id": "g_0128",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "___ (Always + be) kind to others.",
+    "o": [
+      "Always being",
+      "Always be",
+      "To always be"
+    ],
+    "a": 1,
+    "e": "Always + động từ nguyên mẫu để nhấn mạnh lời khuyên.",
+    "id": "g_0129",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "___ (Never + give) up on your dreams.",
+    "o": [
+      "Never giving",
+      "Never to give",
+      "Never give"
+    ],
+    "a": 2,
+    "e": "Never + động từ nguyên mẫu để đưa ra lời khuyên phủ định mạnh.",
+    "id": "g_0130",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "I know you're busy, but ___ (do + call) me later.",
+    "o": [
+      "Do calling",
+      "Do call",
+      "Calling"
+    ],
+    "a": 1,
+    "e": "Do + động từ nguyên mẫu để nhấn mạnh yêu cầu.",
+    "id": "g_0131",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "___ (not forget) your passport!",
+    "o": [
+      "Not forgetting",
+      "Don't to forget",
+      "Don't forget"
+    ],
+    "a": 2,
+    "e": "Don't + động từ nguyên mẫu: đừng quên.",
+    "id": "g_0132",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "___ (Pass) me the salt, please.",
+    "o": [
+      "To pass",
+      "Passing",
+      "Pass"
+    ],
+    "a": 2,
+    "e": "Yêu cầu lịch sự sử dụng động từ nguyên mẫu.",
+    "id": "g_0133",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "___ (Go) straight ahead for two blocks.",
+    "o": [
+      "Going",
+      "To go",
+      "Go"
+    ],
+    "a": 2,
+    "e": "Chỉ đường bằng động từ nguyên mẫu.",
+    "id": "g_0134",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "___ (Be) patient, your turn will come.",
+    "o": [
+      "Are",
+      "Being",
+      "Be"
+    ],
+    "a": 2,
+    "e": "Mệnh lệnh với to be dùng Be. Lưu ý dấu câu: Be patient; your turn will come.",
+    "id": "g_0135",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "It's warm inside. ___ (open) the window.",
+    "o": [
+      "Let's open",
+      "Let us to open",
+      "Let's opening"
+    ],
+    "a": 0,
+    "e": "Let's + động từ nguyên mẫu để đề xuất hành động.",
+    "id": "g_0136",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "___ (not touch) the wet paint!",
+    "o": [
+      "Not touching",
+      "Don't touch",
+      "To not touch"
+    ],
+    "a": 1,
+    "e": "Mệnh lệnh phủ định cảnh báo: Don't + động từ nguyên mẫu.",
+    "id": "g_0137",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "Please ___ (not make) so much noise.",
+    "o": [
+      "not making",
+      "don't to make",
+      "don't make"
+    ],
+    "a": 2,
+    "e": "Please don't + động từ nguyên mẫu tạo yêu cầu phủ định lịch sự.",
+    "id": "g_0138",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "___ (Always + remember) your manners.",
+    "o": [
+      "Always remembering",
+      "Always remember",
+      "To always remember"
+    ],
+    "a": 1,
+    "e": "Always + động từ nguyên mẫu để khuyên nhủ.",
+    "id": "g_0139",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu mệnh lệnh",
+    "q": "I'm tired. ___ (take) a break.",
+    "o": [
+      "Let's take",
+      "Let us taking",
+      "Let's to take"
+    ],
+    "a": 0,
+    "e": "Let's + động từ nguyên mẫu để đề xuất hành động chung.",
+    "id": "g_0140",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "Yesterday, I ___ (visit) my grandparents.",
+    "o": [
+      "visit",
+      "visited",
+      "visiting"
+    ],
+    "a": 1,
+    "e": "Yesterday chỉ thời gian quá khứ; visit → visited.",
+    "id": "g_0141",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "She ___ (go) to Paris last summer.",
+    "o": [
+      "goes",
+      "went",
+      "gone"
+    ],
+    "a": 1,
+    "e": "Last summer chỉ quá khứ; go → went.",
+    "id": "g_0142",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "They ___ (not play) chess yesterday evening.",
+    "o": [
+      "don't play",
+      "didn't play",
+      "aren't play"
+    ],
+    "a": 1,
+    "e": "Phủ định quá khứ đơn: did not + động từ nguyên mẫu.",
+    "id": "g_0143",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "He ___ very tired after the long journey.",
+    "o": [
+      "is",
+      "was",
+      "were"
+    ],
+    "a": 1,
+    "e": "He đi với was khi mô tả trạng thái trong quá khứ.",
+    "id": "g_0144",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "___ you (see) John at the party?",
+    "o": [
+      "Do",
+      "Did",
+      "Have"
+    ],
+    "a": 1,
+    "e": "Câu hỏi: Did + chủ ngữ + động từ nguyên mẫu.",
+    "id": "g_0145",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "My parents ___ (move) to a new house two years ago.",
+    "o": [
+      "move",
+      "moved",
+      "moves"
+    ],
+    "a": 1,
+    "e": "Two years ago chỉ quá khứ; move → moved.",
+    "id": "g_0146",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "I ___ (eat) pizza for dinner last night.",
+    "o": [
+      "eat",
+      "ate",
+      "eaten"
+    ],
+    "a": 1,
+    "e": "Last night chỉ quá khứ; eat → ate.",
+    "id": "g_0147",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "___ she (study) for the exam yesterday?",
+    "o": [
+      "Does",
+      "Did",
+      "Is"
+    ],
+    "a": 1,
+    "e": "Câu hỏi: Did + chủ ngữ + động từ nguyên mẫu.",
+    "id": "g_0148",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "The children ___ (sleep) well last night.",
+    "o": [
+      "sleep",
+      "slept",
+      "sleeps"
+    ],
+    "a": 1,
+    "e": "Last night chỉ quá khứ; sleep → slept.",
+    "id": "g_0149",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "There ___ many people at the concert yesterday.",
+    "o": [
+      "are",
+      "is",
+      "were"
+    ],
+    "a": 2,
+    "e": "Many people là số nhiều; dùng were trong quá khứ.",
+    "id": "g_0150",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "He ___ (not write) any letters last week.",
+    "o": [
+      "doesn't write",
+      "didn't write",
+      "haven't written"
+    ],
+    "a": 1,
+    "e": "Phủ định: did not + động từ nguyên mẫu write.",
+    "id": "g_0151",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "My brother ___ (break) his leg last month.",
+    "o": [
+      "break",
+      "broke",
+      "broken"
+    ],
+    "a": 1,
+    "e": "Last month chỉ quá khứ; break → broke.",
+    "id": "g_0152",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "___ she (be) happy with the results?",
+    "o": [
+      "Is",
+      "Was",
+      "Were"
+    ],
+    "a": 1,
+    "e": "Câu hỏi với she và to be ở quá khứ dùng Was.",
+    "id": "g_0153",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "I ___ (meet) my best friend five years ago.",
+    "o": [
+      "meet",
+      "met",
+      "meets"
+    ],
+    "a": 1,
+    "e": "Five years ago chỉ quá khứ; meet → met.",
+    "id": "g_0154",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "What ___ you (do) last night?",
+    "o": [
+      "do",
+      "did",
+      "are"
+    ],
+    "a": 1,
+    "e": "Wh-question: What did you do last night?",
+    "id": "g_0155",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "He ___ (become) a doctor in 2010.",
+    "o": [
+      "becomes",
+      "became",
+      "become"
+    ],
+    "a": 1,
+    "e": "In 2010 là mốc quá khứ; become → became.",
+    "id": "g_0156",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "I ___ (not be) ready for the test yesterday.",
+    "o": [
+      "am not",
+      "wasn't",
+      "weren't"
+    ],
+    "a": 1,
+    "e": "I đi với was; phủ định là wasn't.",
+    "id": "g_0157",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "When ___ they (arrive)?",
+    "o": [
+      "do",
+      "did",
+      "are"
+    ],
+    "a": 1,
+    "e": "Wh-question: When did they arrive?",
+    "id": "g_0158",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "She ___ (read) an interesting book last week.",
+    "o": [
+      "read",
+      "reads",
+      "reading"
+    ],
+    "a": 0,
+    "e": "Read ở quá khứ viết giống nguyên mẫu nhưng phát âm /red/.",
+    "id": "g_0159",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ đơn",
+    "q": "They ___ (drink) coffee every morning when they were in Italy.",
+    "o": [
+      "drink",
+      "drank",
+      "drunk"
+    ],
+    "a": 1,
+    "e": "Thói quen trong quá khứ; drink → drank.",
+    "id": "g_0160",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "At 8 PM last night, I ___ (watch) my favorite show.",
+    "o": [
+      "watched",
+      "was watching",
+      "am watching"
+    ],
+    "a": 1,
+    "e": "Hành động đang diễn ra tại một thời điểm cụ thể trong quá khứ.",
+    "id": "g_0161",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "They ___ (play) football when it started to rain.",
+    "o": [
+      "played",
+      "were playing",
+      "are playing"
+    ],
+    "a": 1,
+    "e": "Hành động đang diễn ra thì một hành động khác xen vào.",
+    "id": "g_0162",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "While she ___ (cook) dinner, he was reading a book.",
+    "o": [
+      "cooked",
+      "was cooking",
+      "is cooking"
+    ],
+    "a": 1,
+    "e": "Hai hành động đang diễn ra song song trong quá khứ.",
+    "id": "g_0163",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "He ___ (not study) for the exam last night when his friends visited.",
+    "o": [
+      "didn't study",
+      "wasn't studying",
+      "isn't studying"
+    ],
+    "a": 1,
+    "e": "Phủ định: was/were + not + V-ing.",
+    "id": "g_0164",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "What ___ you ___ (do) when I called you?",
+    "o": [
+      "were...doing",
+      "did...do",
+      "are...doing"
+    ],
+    "a": 0,
+    "e": "Câu hỏi về hành động đang diễn ra: Wh + was/were + S + V-ing?",
+    "id": "g_0165",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "The sun ___ (shine) brightly when we left the house.",
+    "o": [
+      "shone",
+      "was shining",
+      "is shining"
+    ],
+    "a": 1,
+    "e": "Miêu tả bối cảnh đang diễn ra khi hành động khác xảy ra.",
+    "id": "g_0166",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "At midnight, they ___ (still sleep).",
+    "o": [
+      "still slept",
+      "were still sleeping",
+      "are still sleeping"
+    ],
+    "a": 1,
+    "e": "Hành động đang tiếp diễn tại thời điểm nửa đêm trong quá khứ.",
+    "id": "g_0167",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "We ___ (have) dinner when the doorbell rang.",
+    "o": [
+      "had",
+      "were having",
+      "are having"
+    ],
+    "a": 1,
+    "e": "Hành động đang diễn ra thì chuông cửa reo.",
+    "id": "g_0168",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "Why ___ he ___ (not listen) to the teacher during the lesson?",
+    "o": [
+      "didn't...listen",
+      "wasn't...listening",
+      "isn't...listening"
+    ],
+    "a": 1,
+    "e": "Câu hỏi phủ định với he: Why wasn't he + V-ing?",
+    "id": "g_0169",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "While my mother ___ (clean) the house, my father ___ (wash) the car.",
+    "o": [
+      "cleaned/washed",
+      "was cleaning/was washing",
+      "is cleaning/is washing"
+    ],
+    "a": 1,
+    "e": "Hai hành động diễn ra song song trong quá khứ.",
+    "id": "g_0170",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "The children ___ (play) in the garden all afternoon yesterday.",
+    "o": [
+      "played",
+      "were playing",
+      "are playing"
+    ],
+    "a": 1,
+    "e": "Hành động tiếp diễn trong một khoảng thời gian quá khứ.",
+    "id": "g_0171",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "She ___ (not wear) her glasses when she met him.",
+    "o": [
+      "didn't wear",
+      "wasn't wearing",
+      "isn't wearing"
+    ],
+    "a": 1,
+    "e": "Trạng thái tạm thời tại thời điểm trong quá khứ; she đi với wasn't.",
+    "id": "g_0172",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "The students ___ (chat) quietly while the teacher ___ (write) on the board.",
+    "o": [
+      "chatted/wrote",
+      "were chatting/was writing",
+      "are chatting/is writing"
+    ],
+    "a": 1,
+    "e": "Hai hành động song song; students đi với were, teacher đi với was.",
+    "id": "g_0173",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "I ___ (not feel) well, so I left the party early.",
+    "o": [
+      "didn't feel",
+      "wasn't feeling",
+      "am not feeling"
+    ],
+    "a": 1,
+    "e": "Miêu tả trạng thái tạm thời trong quá khứ.",
+    "id": "g_0174",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "When I arrived, they ___ (already wait) for me.",
+    "o": [
+      "already waited",
+      "were already waiting",
+      "are already waiting"
+    ],
+    "a": 1,
+    "e": "Hành động đang diễn ra khi người nói đến; already đứng sau were.",
+    "id": "g_0175",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "___ it ___ (rain) when you went out this morning?",
+    "o": [
+      "Did...rain",
+      "Was...raining",
+      "Is...raining"
+    ],
+    "a": 1,
+    "e": "Câu hỏi với it: Was + S + V-ing?",
+    "id": "g_0176",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "At this time yesterday, I ___ (travel) to London.",
+    "o": [
+      "traveled",
+      "was traveling",
+      "am traveling"
+    ],
+    "a": 1,
+    "e": "At this time yesterday chỉ thời điểm cụ thể trong quá khứ.",
+    "id": "g_0177",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "We ___ (not wait) for a long time when the bus finally arrived.",
+    "o": [
+      "didn't wait",
+      "weren't waiting",
+      "aren't waiting"
+    ],
+    "a": 1,
+    "e": "Theo đáp án gốc: phủ định quá khứ tiếp diễn với we là weren't + V-ing.",
+    "id": "g_0178",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "What ___ you ___ (think) about when I interrupted you?",
+    "o": [
+      "did...think",
+      "were...thinking",
+      "are...thinking"
+    ],
+    "a": 1,
+    "e": "Hỏi về hành động đang diễn ra khi bị xen ngang.",
+    "id": "g_0179",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ tiếp diễn",
+    "q": "Sarah ___ (talk) on the phone for an hour when her mom came home.",
+    "o": [
+      "talked",
+      "was talking",
+      "is talking"
+    ],
+    "a": 1,
+    "e": "Theo đáp án gốc: hành động đang diễn ra khi mẹ về nhà.",
+    "id": "g_0180",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "I ___ speak three languages fluently.",
+    "o": [
+      "must",
+      "can",
+      "should"
+    ],
+    "a": 1,
+    "e": "Can diễn tả khả năng hiện tại.",
+    "id": "g_0181",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "___ I borrow your pen for a moment?",
+    "o": [
+      "Must",
+      "Should",
+      "May"
+    ],
+    "a": 2,
+    "e": "May I dùng để xin phép lịch sự.",
+    "id": "g_0182",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "It ___ rain later, so take an umbrella.",
+    "o": [
+      "must",
+      "might",
+      "will"
+    ],
+    "a": 1,
+    "e": "Might diễn tả khả năng chưa chắc chắn.",
+    "id": "g_0183",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "You ___ finish your homework before watching TV.",
+    "o": [
+      "shouldn't",
+      "must",
+      "might"
+    ],
+    "a": 1,
+    "e": "Must diễn tả sự bắt buộc.",
+    "id": "g_0184",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "You ___ see a doctor if you're still feeling ill tomorrow.",
+    "o": [
+      "can",
+      "should",
+      "mustn't"
+    ],
+    "a": 1,
+    "e": "Should dùng để đưa ra lời khuyên.",
+    "id": "g_0185",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "You ___ worry about it; everything will be fine.",
+    "o": [
+      "don't have to",
+      "must",
+      "should"
+    ],
+    "a": 0,
+    "e": "Don't have to: không cần thiết.",
+    "id": "g_0186",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "Students ___ use their phones during the exam.",
+    "o": [
+      "don't have to",
+      "mustn't",
+      "should"
+    ],
+    "a": 1,
+    "e": "Mustn't diễn tả sự cấm đoán.",
+    "id": "g_0187",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "When I was younger, I ___ run much faster.",
+    "o": [
+      "can",
+      "could",
+      "would"
+    ],
+    "a": 1,
+    "e": "Could diễn tả khả năng trong quá khứ.",
+    "id": "g_0188",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "___ you please help me with this box?",
+    "o": [
+      "Shall",
+      "Would",
+      "Must"
+    ],
+    "a": 1,
+    "e": "Would you please dùng để yêu cầu lịch sự.",
+    "id": "g_0189",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "He's late. He ___ have missed the bus.",
+    "o": [
+      "should",
+      "must",
+      "will"
+    ],
+    "a": 1,
+    "e": "Must have + V3 diễn tả suy luận mạnh về quá khứ.",
+    "id": "g_0190",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "___ we go to the park this afternoon?",
+    "o": [
+      "Would",
+      "Shall",
+      "Must"
+    ],
+    "a": 1,
+    "e": "Shall we dùng để đưa ra gợi ý.",
+    "id": "g_0191",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "I think it ___ snow tomorrow.",
+    "o": [
+      "must",
+      "will",
+      "ought to"
+    ],
+    "a": 1,
+    "e": "Will diễn tả dự đoán tương lai.",
+    "id": "g_0192",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "We ___ wear uniforms at school.",
+    "o": [
+      "must",
+      "should",
+      "have to"
+    ],
+    "a": 2,
+    "e": "Have to diễn tả nghĩa vụ do quy định; must cũng có thể đúng.",
+    "id": "g_0193",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "You ___ really try that new restaurant; the food is amazing.",
+    "o": [
+      "can",
+      "ought to",
+      "mustn't"
+    ],
+    "a": 1,
+    "e": "Ought to dùng để khuyên, tương tự should.",
+    "id": "g_0194",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "I ___ work late last night to finish the report.",
+    "o": [
+      "had to",
+      "must",
+      "should"
+    ],
+    "a": 0,
+    "e": "Had to diễn tả sự bắt buộc trong quá khứ.",
+    "id": "g_0195",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "The car ___ start this morning.",
+    "o": [
+      "wouldn't",
+      "couldn't",
+      "shouldn't"
+    ],
+    "a": 0,
+    "e": "Wouldn't start: xe không chịu khởi động; couldn't start cũng có thể đúng.",
+    "id": "g_0196",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "If I had more time, I ___ learn to play the guitar.",
+    "o": [
+      "will",
+      "can",
+      "would"
+    ],
+    "a": 2,
+    "e": "Điều kiện loại 2: if + quá khứ đơn, would + V.",
+    "id": "g_0197",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "I ___ help you with your project tomorrow, don't worry.",
+    "o": [
+      "should",
+      "will",
+      "must"
+    ],
+    "a": 1,
+    "e": "Will diễn tả lời hứa.",
+    "id": "g_0198",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "___ I get you something to drink?",
+    "o": [
+      "Will",
+      "Should",
+      "Shall"
+    ],
+    "a": 2,
+    "e": "Shall I dùng để đề nghị giúp đỡ; Should I cũng có thể phù hợp tùy ngữ cảnh.",
+    "id": "g_0199",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Động từ khuyết thiếu",
+    "q": "I'm sorry, I ___ help you right now, I'm too busy.",
+    "o": [
+      "can't",
+      "mustn't",
+      "won't"
+    ],
+    "a": 0,
+    "e": "Can't diễn tả không có khả năng ở hiện tại.",
+    "id": "g_0200",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "How ___ money do you need for the trip?",
+    "o": [
+      "much",
+      "many",
+      "a few"
+    ],
+    "a": 0,
+    "e": "Money là danh từ không đếm được, dùng much.",
+    "id": "g_0201",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "There aren't ___ students in the library today.",
+    "o": [
+      "much",
+      "many",
+      "a little"
+    ],
+    "a": 1,
+    "e": "Students là danh từ đếm được số nhiều, dùng many trong câu phủ định.",
+    "id": "g_0202",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "She has ___ friends at school.",
+    "o": [
+      "much",
+      "a lot of",
+      "little"
+    ],
+    "a": 1,
+    "e": "A lot of dùng với cả danh từ đếm được và không đếm được.",
+    "id": "g_0203",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "There is ___ water left in the bottle, we should buy some more.",
+    "o": [
+      "little",
+      "a little",
+      "many"
+    ],
+    "a": 0,
+    "e": "Little + danh từ không đếm được: rất ít, hàm ý không đủ.",
+    "id": "g_0204",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "Could I have ___ milk in my coffee, please?",
+    "o": [
+      "little",
+      "a little",
+      "few"
+    ],
+    "a": 1,
+    "e": "A little + danh từ không đếm được: một chút, dùng trong yêu cầu lịch sự.",
+    "id": "g_0205",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "He has ___ close friends, so he often feels lonely.",
+    "o": [
+      "few",
+      "a few",
+      "much"
+    ],
+    "a": 0,
+    "e": "Few + danh từ đếm được số nhiều: rất ít, hàm ý không đủ.",
+    "id": "g_0206",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "I bought ___ apples at the market this morning.",
+    "o": [
+      "few",
+      "a few",
+      "little"
+    ],
+    "a": 1,
+    "e": "A few + danh từ đếm được số nhiều: một vài.",
+    "id": "g_0207",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "Do you have ___ questions?",
+    "o": [
+      "some",
+      "any",
+      "much"
+    ],
+    "a": 1,
+    "e": "Any thường dùng trong câu hỏi và câu phủ định.",
+    "id": "g_0208",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "She doesn't have ___ experience in this field.",
+    "o": [
+      "some",
+      "any",
+      "a lot"
+    ],
+    "a": 1,
+    "e": "Any thường dùng trong câu phủ định.",
+    "id": "g_0209",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "There is ___ noise in the room. It's very quiet.",
+    "o": [
+      "no",
+      "any",
+      "some"
+    ],
+    "a": 0,
+    "e": "No diễn tả sự vắng mặt hoàn toàn.",
+    "id": "g_0210",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "We visited ___ cities during our trip.",
+    "o": [
+      "several",
+      "much",
+      "a little"
+    ],
+    "a": 0,
+    "e": "Several + danh từ đếm được số nhiều: vài, một số.",
+    "id": "g_0211",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "___ people enjoy listening to music.",
+    "o": [
+      "Most",
+      "Most of the",
+      "Many of"
+    ],
+    "a": 0,
+    "e": "Most + danh từ khi nói về một nhóm chung chung.",
+    "id": "g_0212",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "___ the students passed the exam.",
+    "o": [
+      "Most",
+      "Most of",
+      "Much"
+    ],
+    "a": 1,
+    "e": "Most of + the + danh từ: hầu hết trong một nhóm cụ thể.",
+    "id": "g_0213",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "___ children love playing.",
+    "o": [
+      "All",
+      "All of",
+      "Every"
+    ],
+    "a": 0,
+    "e": "All + danh từ số nhiều khi nói chung; every đi với danh từ số ít.",
+    "id": "g_0214",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "Do you have ___ money to buy this car?",
+    "o": [
+      "enough",
+      "too much",
+      "too many"
+    ],
+    "a": 0,
+    "e": "Enough + danh từ: đủ số lượng cần thiết.",
+    "id": "g_0215",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "She's not tall ___ to reach the top shelf.",
+    "o": [
+      "enough",
+      "too much",
+      "many"
+    ],
+    "a": 0,
+    "e": "Enough đứng sau tính từ hoặc trạng từ.",
+    "id": "g_0216",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "There's ___ sugar in this coffee. I can't drink it.",
+    "o": [
+      "too many",
+      "too much",
+      "enough"
+    ],
+    "a": 1,
+    "e": "Too much + danh từ không đếm được: quá nhiều.",
+    "id": "g_0217",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "He made ___ mistakes in his test.",
+    "o": [
+      "too much",
+      "too many",
+      "enough"
+    ],
+    "a": 1,
+    "e": "Too many + danh từ đếm được số nhiều: quá nhiều.",
+    "id": "g_0218",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "She gave me ___ good advice.",
+    "o": [
+      "an",
+      "some",
+      "many"
+    ],
+    "a": 1,
+    "e": "Advice là danh từ không đếm được; some chỉ một lượng không xác định.",
+    "id": "g_0219",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Lượng từ",
+    "q": "I have ___ patience with rude people.",
+    "o": [
+      "little",
+      "a little",
+      "many"
+    ],
+    "a": 0,
+    "e": "Little + danh từ không đếm được: rất ít, mang sắc thái tiêu cực.",
+    "id": "g_0220",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "The book is ___ the table.",
+    "o": [
+      "in",
+      "on",
+      "at"
+    ],
+    "a": 1,
+    "e": "On chỉ vị trí trên một bề mặt.",
+    "id": "g_0221",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "I usually wake up ___ 7 AM.",
+    "o": [
+      "in",
+      "on",
+      "at"
+    ],
+    "a": 2,
+    "e": "At dùng với giờ cụ thể.",
+    "id": "g_0222",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "She lives ___ New York.",
+    "o": [
+      "on",
+      "at",
+      "in"
+    ],
+    "a": 2,
+    "e": "In dùng với thành phố, quốc gia hoặc không gian rộng.",
+    "id": "g_0223",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "We are going ___ a trip next week.",
+    "o": [
+      "on",
+      "at",
+      "in"
+    ],
+    "a": 0,
+    "e": "Go on a trip: đi du lịch, đi một chuyến.",
+    "id": "g_0224",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "He is good ___ playing the piano.",
+    "o": [
+      "in",
+      "on",
+      "at"
+    ],
+    "a": 2,
+    "e": "Good at: giỏi về một việc gì đó.",
+    "id": "g_0225",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "They arrived ___ London last night.",
+    "o": [
+      "in",
+      "on",
+      "at"
+    ],
+    "a": 0,
+    "e": "Arrive in dùng với thành phố, quốc gia.",
+    "id": "g_0226",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "Please listen ___ me carefully.",
+    "o": [
+      "at",
+      "to",
+      "for"
+    ],
+    "a": 1,
+    "e": "Listen to: lắng nghe ai hoặc điều gì.",
+    "id": "g_0227",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "She is afraid ___ dogs.",
+    "o": [
+      "with",
+      "of",
+      "about"
+    ],
+    "a": 1,
+    "e": "Afraid of: sợ ai hoặc điều gì.",
+    "id": "g_0228",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "The cat jumped ___ the chair.",
+    "o": [
+      "into",
+      "onto",
+      "on"
+    ],
+    "a": 1,
+    "e": "Onto nhấn mạnh sự di chuyển lên một bề mặt.",
+    "id": "g_0229",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "What are you looking ___?",
+    "o": [
+      "at",
+      "for",
+      "on"
+    ],
+    "a": 1,
+    "e": "Look for: tìm kiếm.",
+    "id": "g_0230",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "He goes to work ___ bus.",
+    "o": [
+      "on",
+      "by",
+      "with"
+    ],
+    "a": 1,
+    "e": "By dùng để chỉ phương tiện giao thông.",
+    "id": "g_0231",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "We walked ___ the park.",
+    "o": [
+      "through",
+      "across",
+      "over"
+    ],
+    "a": 0,
+    "e": "Through chỉ sự di chuyển xuyên qua một không gian.",
+    "id": "g_0232",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "The bank is ___ the post office.",
+    "o": [
+      "opposite",
+      "behind",
+      "between"
+    ],
+    "a": 0,
+    "e": "Opposite chỉ vị trí đối diện.",
+    "id": "g_0233",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "She is interested ___ learning new languages.",
+    "o": [
+      "on",
+      "in",
+      "at"
+    ],
+    "a": 1,
+    "e": "Interested in: quan tâm đến điều gì.",
+    "id": "g_0234",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "The photo was taken ___ the bridge.",
+    "o": [
+      "under",
+      "below",
+      "down"
+    ],
+    "a": 0,
+    "e": "Under chỉ vị trí bên dưới một vật khác.",
+    "id": "g_0235",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "He has been living here ___ 2010.",
+    "o": [
+      "for",
+      "since",
+      "from"
+    ],
+    "a": 1,
+    "e": "Since chỉ mốc thời gian bắt đầu trong quá khứ.",
+    "id": "g_0236",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "I go to the gym ___ Sundays.",
+    "o": [
+      "in",
+      "on",
+      "at"
+    ],
+    "a": 1,
+    "e": "On dùng với các ngày trong tuần.",
+    "id": "g_0237",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "Can you tell me more ___ yourself?",
+    "o": [
+      "of",
+      "about",
+      "for"
+    ],
+    "a": 1,
+    "e": "About chỉ chủ đề hoặc đối tượng được nói đến.",
+    "id": "g_0238",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "The train arrived ___ the station late.",
+    "o": [
+      "in",
+      "at",
+      "on"
+    ],
+    "a": 1,
+    "e": "Arrive at dùng với địa điểm cụ thể như nhà ga, sân bay.",
+    "id": "g_0239",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Giới từ",
+    "q": "I cut the paper ___ scissors.",
+    "o": [
+      "by",
+      "with",
+      "from"
+    ],
+    "a": 1,
+    "e": "With chỉ dụng cụ hoặc công cụ được sử dụng.",
+    "id": "g_0240",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "My new house is ___ (big) than my old one.",
+    "o": [
+      "bigger",
+      "more big",
+      "biggest"
+    ],
+    "a": 0,
+    "e": "Gấp đôi phụ âm cuối của big rồi thêm -er.",
+    "id": "g_0241",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "This book is ___ (interesting) than the last one.",
+    "o": [
+      "more interesting",
+      "interestinger",
+      "most interesting"
+    ],
+    "a": 0,
+    "e": "Tính từ dài: more + tính từ.",
+    "id": "g_0242",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "He drives ___ (careful) than I do.",
+    "o": [
+      "more carefully",
+      "carefuller",
+      "most carefully"
+    ],
+    "a": 0,
+    "e": "Carefully bổ nghĩa cho drives; so sánh hơn dùng more carefully.",
+    "id": "g_0243",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "The weather today is ___ (good) than yesterday.",
+    "o": [
+      "better",
+      "gooder",
+      "more good"
+    ],
+    "a": 0,
+    "e": "Good → better (bất quy tắc).",
+    "id": "g_0244",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "Her performance was ___ (bad) than expected.",
+    "o": [
+      "worse",
+      "badder",
+      "more bad"
+    ],
+    "a": 0,
+    "e": "Bad → worse (bất quy tắc).",
+    "id": "g_0245",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "Learning English is getting ___ (easy) for me.",
+    "o": [
+      "easier",
+      "more easy",
+      "easiest"
+    ],
+    "a": 0,
+    "e": "Easy: đổi y thành i rồi thêm -er.",
+    "id": "g_0246",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "She finishes her work ___ (quickly) than anyone else.",
+    "o": [
+      "more quickly",
+      "quicklier",
+      "most quickly"
+    ],
+    "a": 0,
+    "e": "Trạng từ quickly dùng more để tạo so sánh hơn.",
+    "id": "g_0247",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "He has ___ (little) money than his brother.",
+    "o": [
+      "less",
+      "littler",
+      "more little"
+    ],
+    "a": 0,
+    "e": "Little → less khi chỉ lượng.",
+    "id": "g_0248",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "I feel ___ (happy) now than before.",
+    "o": [
+      "happier",
+      "more happy",
+      "happiest"
+    ],
+    "a": 0,
+    "e": "Happy: đổi y thành i rồi thêm -er.",
+    "id": "g_0249",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "The population of this city is ___ (large) than it was 10 years ago.",
+    "o": [
+      "larger",
+      "more large",
+      "largest"
+    ],
+    "a": 0,
+    "e": "Large kết thúc bằng e, chỉ thêm -r.",
+    "id": "g_0250",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "He arrived ___ (early) than expected.",
+    "o": [
+      "earlier",
+      "more early",
+      "earliest"
+    ],
+    "a": 0,
+    "e": "Early → earlier: đổi y thành i rồi thêm -er.",
+    "id": "g_0251",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "This puzzle is ___ (difficult) than the last one.",
+    "o": [
+      "more difficult",
+      "difficulter",
+      "most difficult"
+    ],
+    "a": 0,
+    "e": "Tính từ dài: more + difficult.",
+    "id": "g_0252",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "My car is much ___ (fast) than yours.",
+    "o": [
+      "faster",
+      "more fast",
+      "fastest"
+    ],
+    "a": 0,
+    "e": "Fast → faster; much nhấn mạnh mức độ so sánh hơn.",
+    "id": "g_0253",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "It's getting ___ (cold) and ___ (cold).",
+    "o": [
+      "colder and colder",
+      "more cold and more cold",
+      "coldest and coldest"
+    ],
+    "a": 0,
+    "e": "Comparative and comparative: ngày càng lạnh.",
+    "id": "g_0254",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "The ___ (soon), the ___ (good).",
+    "o": [
+      "sooner, better",
+      "more soon, more good",
+      "soonest, best"
+    ],
+    "a": 0,
+    "e": "The + comparative, the + comparative: càng sớm càng tốt.",
+    "id": "g_0255",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "He feels ___ (much) ___ (better) after taking the medicine.",
+    "o": [
+      "much better",
+      "many better",
+      "more better"
+    ],
+    "a": 0,
+    "e": "Much nhấn mạnh so sánh hơn; không dùng more better.",
+    "id": "g_0256",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "This route is ___ (far) than the one we usually take.",
+    "o": [
+      "farther",
+      "further",
+      "farther/further"
+    ],
+    "a": 2,
+    "e": "Cả farther và further đều dùng được khi chỉ khoảng cách; đề gốc chọn C.",
+    "id": "g_0257",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "I need a ___ (quiet) place to study.",
+    "o": [
+      "quieter",
+      "more quiet",
+      "quietest"
+    ],
+    "a": 0,
+    "e": "Quieter phổ biến hơn; more quiet cũng có thể dùng.",
+    "id": "g_0258",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "The problem is ___ (complex) than we initially thought.",
+    "o": [
+      "more complex",
+      "complexer",
+      "most complex"
+    ],
+    "a": 0,
+    "e": "Dạng so sánh hơn thông dụng là more complex.",
+    "id": "g_0259",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh hơn",
+    "q": "She feels ___ (comfortable) in casual clothes.",
+    "o": [
+      "more comfortable",
+      "comfortabler",
+      "most comfortable"
+    ],
+    "a": 0,
+    "e": "Tính từ dài: more + comfortable.",
+    "id": "g_0260",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "Mount Everest is ___ mountain in the world.",
+    "o": [
+      "the highest",
+      "higher",
+      "highest"
+    ],
+    "a": 0,
+    "e": "Tính từ ngắn: the + tính từ + -est.",
+    "id": "g_0261",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "She is ___ student in our class.",
+    "o": [
+      "the goodest",
+      "the best",
+      "better"
+    ],
+    "a": 1,
+    "e": "Good → the best (bất quy tắc).",
+    "id": "g_0262",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "This is ___ movie I've ever seen.",
+    "o": [
+      "the most boring",
+      "more boring",
+      "boringest"
+    ],
+    "a": 0,
+    "e": "So sánh nhất của boring: the most boring.",
+    "id": "g_0263",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "He runs ___ in the team.",
+    "o": [
+      "fastest",
+      "the fastest",
+      "more fast"
+    ],
+    "a": 1,
+    "e": "Fast → (the) fastest. Đề gốc chọn B; A cũng đúng vì the có thể lược bỏ với trạng từ so sánh nhất.",
+    "id": "g_0264",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "That was ___ day of my life!",
+    "o": [
+      "happiest",
+      "the happiest",
+      "more happy"
+    ],
+    "a": 1,
+    "e": "Happy: đổi y thành i rồi thêm -est.",
+    "id": "g_0265",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "What is ___ animal in the world?",
+    "o": [
+      "the bigest",
+      "the biggest",
+      "bigger"
+    ],
+    "a": 1,
+    "e": "Big: gấp đôi phụ âm cuối rồi thêm -est.",
+    "id": "g_0266",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "Learning a new language is ___ thing to do.",
+    "o": [
+      "difficultest",
+      "the most difficult",
+      "more difficult"
+    ],
+    "a": 1,
+    "e": "Tính từ dài: the most + difficult.",
+    "id": "g_0267",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "She drives ___ of all her friends.",
+    "o": [
+      "more carefully",
+      "the most carefully",
+      "carefullest"
+    ],
+    "a": 1,
+    "e": "Trạng từ carefully: the most carefully.",
+    "id": "g_0268",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "This is ___ restaurant in town.",
+    "o": [
+      "the worst",
+      "worser",
+      "badest"
+    ],
+    "a": 0,
+    "e": "Bad → the worst (bất quy tắc).",
+    "id": "g_0269",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "The Nile is ___ river in Africa.",
+    "o": [
+      "longer",
+      "the longest",
+      "longes"
+    ],
+    "a": 1,
+    "e": "Long → the longest.",
+    "id": "g_0270",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "She works ___ of all her colleagues.",
+    "o": [
+      "the hardest",
+      "harder",
+      "hardest"
+    ],
+    "a": 0,
+    "e": "Hard → (the) hardest. Đề gốc chọn A; C cũng đúng với trạng từ so sánh nhất.",
+    "id": "g_0271",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "This car is ___ in the showroom.",
+    "o": [
+      "the most expensive",
+      "more expensive",
+      "expensivest"
+    ],
+    "a": 0,
+    "e": "Tính từ dài: the most expensive.",
+    "id": "g_0272",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "She sang ___ at the concert.",
+    "o": [
+      "beautifully",
+      "the most beautifully",
+      "more beautifully"
+    ],
+    "a": 1,
+    "e": "Trạng từ beautifully: the most beautifully; theo yêu cầu so sánh nhất của đề.",
+    "id": "g_0273",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "This is ___ place on Earth.",
+    "o": [
+      "the remotest",
+      "remoter",
+      "remotest"
+    ],
+    "a": 0,
+    "e": "Remote → the remotest.",
+    "id": "g_0274",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "Among all the students, John arrived ___.",
+    "o": [
+      "earlier",
+      "the earliest",
+      "earliest"
+    ],
+    "a": 1,
+    "e": "Early → (the) earliest. Đề gốc chọn B; C cũng đúng với trạng từ so sánh nhất.",
+    "id": "g_0275",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "That was ___ lecture I've ever attended.",
+    "o": [
+      "the most informative",
+      "more informative",
+      "informativest"
+    ],
+    "a": 0,
+    "e": "Tính từ dài: the most informative.",
+    "id": "g_0276",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "Which is ___ planet from the sun?",
+    "o": [
+      "the furthest",
+      "farther",
+      "farthest"
+    ],
+    "a": 0,
+    "e": "Far → the furthest hoặc the farthest.",
+    "id": "g_0277",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "He handled the situation ___.",
+    "o": [
+      "the most calmly",
+      "calmest",
+      "calmer"
+    ],
+    "a": 0,
+    "e": "Trạng từ calmly: the most calmly.",
+    "id": "g_0278",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "Among all the cities, Tokyo is ___.",
+    "o": [
+      "the most populous",
+      "populousest",
+      "more populous"
+    ],
+    "a": 0,
+    "e": "Tính từ populous: the most populous.",
+    "id": "g_0279",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "So sánh nhất",
+    "q": "He has ___ patience of anyone I know.",
+    "o": [
+      "the least",
+      "less",
+      "littlest"
+    ],
+    "a": 0,
+    "e": "Little → the least khi chỉ lượng.",
+    "id": "g_0280",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "She ___ (go) to school every day.",
+    "o": [
+      "go",
+      "goes",
+      "went"
+    ],
+    "a": 1,
+    "e": "Hiện tại đơn: chủ ngữ She, go → goes.",
+    "id": "g_0281",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "They ___ (play) football every Sunday.",
+    "o": [
+      "plays",
+      "play",
+      "played"
+    ],
+    "a": 1,
+    "e": "Hiện tại đơn: chủ ngữ They dùng động từ nguyên mẫu.",
+    "id": "g_0282",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "Look! The children ___ (swim) in the pool.",
+    "o": [
+      "swim",
+      "are swimming",
+      "swam"
+    ],
+    "a": 1,
+    "e": "Hiện tại tiếp diễn, có Look!",
+    "id": "g_0283",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "Yesterday, I ___ (walk) to the park.",
+    "o": [
+      "walk",
+      "walking",
+      "walked"
+    ],
+    "a": 2,
+    "e": "Quá khứ đơn, có Yesterday.",
+    "id": "g_0284",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "He ___ (eat) dinner an hour ago.",
+    "o": [
+      "eat",
+      "eaten",
+      "ate"
+    ],
+    "a": 2,
+    "e": "Quá khứ đơn, có an hour ago; eat → ate.",
+    "id": "g_0285",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "I ___ (live) in this city since 2010.",
+    "o": [
+      "live",
+      "lived",
+      "have lived"
+    ],
+    "a": 2,
+    "e": "Hiện tại hoàn thành, có since.",
+    "id": "g_0286",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "Have you ___ (finish) your homework yet?",
+    "o": [
+      "finish",
+      "finished",
+      "finishing"
+    ],
+    "a": 1,
+    "e": "Hiện tại hoàn thành: have + V3/ed.",
+    "id": "g_0287",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "By the time we arrived, they ___ (already/leave).",
+    "o": [
+      "already left",
+      "had already left",
+      "have already left"
+    ],
+    "a": 1,
+    "e": "Quá khứ hoàn thành: hành động xảy ra trước một hành động khác trong quá khứ.",
+    "id": "g_0288",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "I think it ___ (rain) tomorrow.",
+    "o": [
+      "rains",
+      "will rain",
+      "is raining"
+    ],
+    "a": 1,
+    "e": "Tương lai đơn: dự đoán với I think.",
+    "id": "g_0289",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "She has bought some paint. She ___ (decorate) her room.",
+    "o": [
+      "will decorate",
+      "is going to decorate",
+      "decorates"
+    ],
+    "a": 1,
+    "e": "Be going to: có bằng chứng hoặc kế hoạch từ trước.",
+    "id": "g_0290",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "This time tomorrow, I ___ (fly) to London.",
+    "o": [
+      "fly",
+      "will fly",
+      "will be flying"
+    ],
+    "a": 2,
+    "e": "Tương lai tiếp diễn: hành động đang diễn ra tại thời điểm cụ thể trong tương lai.",
+    "id": "g_0291",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "English ___ (speak) in many countries.",
+    "o": [
+      "speaks",
+      "is spoken",
+      "spoke"
+    ],
+    "a": 1,
+    "e": "Bị động hiện tại đơn: am/is/are + V3/ed.",
+    "id": "g_0292",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "The report ___ (must/submit) by Friday.",
+    "o": [
+      "must submit",
+      "must be submitted",
+      "must submitting"
+    ],
+    "a": 1,
+    "e": "Bị động với động từ khuyết thiếu: must + be + V3/ed.",
+    "id": "g_0293",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "He is good at ___ (solve) puzzles.",
+    "o": [
+      "solve",
+      "to solve",
+      "solving"
+    ],
+    "a": 2,
+    "e": "Sau giới từ at dùng V-ing.",
+    "id": "g_0294",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "___ (read) books is my favorite hobby.",
+    "o": [
+      "Read",
+      "To read",
+      "Reading"
+    ],
+    "a": 2,
+    "e": "V-ing làm chủ ngữ. Đáp án theo đề gốc.",
+    "id": "g_0295",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "She decided ___ (study) abroad.",
+    "o": [
+      "study",
+      "studying",
+      "to study"
+    ],
+    "a": 2,
+    "e": "Sau decide dùng to-infinitive.",
+    "id": "g_0296",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "If it ___ (rain), we will stay at home.",
+    "o": [
+      "rain",
+      "rains",
+      "rained"
+    ],
+    "a": 1,
+    "e": "Câu điều kiện loại 1: If + hiện tại đơn, will + V.",
+    "id": "g_0297",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "If I ___ (have) more money, I would buy a new car.",
+    "o": [
+      "have",
+      "had",
+      "would have"
+    ],
+    "a": 1,
+    "e": "Câu điều kiện loại 2: giả định không có thật ở hiện tại.",
+    "id": "g_0298",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "She said she ___ (finish) her work.",
+    "o": [
+      "finished",
+      "has finished",
+      "had finished"
+    ],
+    "a": 2,
+    "e": "Câu tường thuật: lùi thì về quá khứ hoàn thành.",
+    "id": "g_0299",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các dạng động từ",
+    "q": "I need to ___ (have/my car/repair).",
+    "o": [
+      "have my car repair",
+      "have my car repaired",
+      "get my car repairing"
+    ],
+    "a": 1,
+    "e": "Bị động truyền khiến: have + object + V3/ed, nghĩa là nhờ người khác làm gì cho mình.",
+    "id": "g_0300",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "She ___ (live) in London for five years.",
+    "o": [
+      "have lived",
+      "has lived",
+      "lived"
+    ],
+    "a": 1,
+    "e": "She + has + V3; for five years chỉ khoảng thời gian kéo dài đến hiện tại.",
+    "id": "g_0301",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "They ___ (not finish) their homework yet.",
+    "o": [
+      "didn't finish",
+      "hasn't finished",
+      "haven't finished"
+    ],
+    "a": 2,
+    "e": "They + haven't + V3; yet trong câu phủ định.",
+    "id": "g_0302",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "___ you ever ___ (visit) Paris?",
+    "o": [
+      "Have...visited",
+      "Did...visit",
+      "Has...visited"
+    ],
+    "a": 0,
+    "e": "Have + you + V3; ever dùng để hỏi về kinh nghiệm.",
+    "id": "g_0303",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "I ___ (just eat) dinner.",
+    "o": [
+      "just ate",
+      "have just eaten",
+      "has just eaten"
+    ],
+    "a": 1,
+    "e": "I + have + just + V3; eat → eaten.",
+    "id": "g_0304",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "He ___ (already see) that movie.",
+    "o": [
+      "has already seen",
+      "already saw",
+      "have already seen"
+    ],
+    "a": 0,
+    "e": "He + has + already + V3; see → seen.",
+    "id": "g_0305",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "She ___ (never be) to a concert before.",
+    "o": [
+      "have never been",
+      "never was",
+      "has never been"
+    ],
+    "a": 2,
+    "e": "She + has + never + been; diễn tả kinh nghiệm chưa từng có.",
+    "id": "g_0306",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "They ___ (study) English since 2010.",
+    "o": [
+      "studied",
+      "has studied",
+      "have studied"
+    ],
+    "a": 2,
+    "e": "They + have + V3; since 2010 chỉ mốc bắt đầu.",
+    "id": "g_0307",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "Oh no! I ___ (lose) my keys.",
+    "o": [
+      "lost",
+      "has lost",
+      "have lost"
+    ],
+    "a": 2,
+    "e": "I + have + V3; hành động có kết quả ở hiện tại.",
+    "id": "g_0308",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "How long ___ you ___ (wait) for me?",
+    "o": [
+      "has...waited",
+      "have...waited",
+      "did...wait"
+    ],
+    "a": 1,
+    "e": "How long + have + you + V3: hỏi khoảng thời gian kéo dài đến hiện tại.",
+    "id": "g_0309",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "He ___ (grow) a lot since I last saw him.",
+    "o": [
+      "have grown",
+      "grew",
+      "has grown"
+    ],
+    "a": 2,
+    "e": "He + has + V3; grow → grown; thay đổi đến hiện tại.",
+    "id": "g_0310",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "___ they ___ (finish) the report yet?",
+    "o": [
+      "Has...finished",
+      "Did...finish",
+      "Have...finished"
+    ],
+    "a": 2,
+    "e": "Have + they + V3; yet trong câu hỏi.",
+    "id": "g_0311",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "She ___ (break) her leg, so she can't play football.",
+    "o": [
+      "has broken",
+      "have broken",
+      "broke"
+    ],
+    "a": 0,
+    "e": "She + has + V3; break → broken; kết quả còn ở hiện tại.",
+    "id": "g_0312",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "We ___ (travel) to many countries.",
+    "o": [
+      "traveled",
+      "have traveled",
+      "has traveled"
+    ],
+    "a": 1,
+    "e": "We + have + V3; diễn tả kinh nghiệm đã trải qua.",
+    "id": "g_0313",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "My sister ___ (work) here for ten years. She's still working.",
+    "o": [
+      "have worked",
+      "worked",
+      "has worked"
+    ],
+    "a": 2,
+    "e": "My sister + has + V3; hành động vẫn tiếp diễn đến hiện tại.",
+    "id": "g_0314",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "I ___ (recently buy) a new car.",
+    "o": [
+      "have recently bought",
+      "has recently bought",
+      "recently bought"
+    ],
+    "a": 0,
+    "e": "I + have + recently + V3; buy → bought.",
+    "id": "g_0315",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "We ___ (not hear) from him so far.",
+    "o": [
+      "hasn't heard",
+      "didn't hear",
+      "haven't heard"
+    ],
+    "a": 2,
+    "e": "We + haven't + V3; so far nghĩa là cho đến nay.",
+    "id": "g_0316",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "She ___ (write) three books this year.",
+    "o": [
+      "has written",
+      "have written",
+      "wrote"
+    ],
+    "a": 0,
+    "e": "She + has + V3; this year là khoảng thời gian chưa kết thúc; write → written.",
+    "id": "g_0317",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "The movie ___ (not start) yet.",
+    "o": [
+      "hasn't started",
+      "haven't started",
+      "didn't start"
+    ],
+    "a": 0,
+    "e": "The movie là chủ ngữ số ít nên dùng hasn't + V3; có yet.",
+    "id": "g_0318",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "How many times ___ you ___ (eat) sushi?",
+    "o": [
+      "has...eaten",
+      "did...eat",
+      "have...eaten"
+    ],
+    "a": 2,
+    "e": "How many times + have + you + V3: hỏi số lần trải nghiệm.",
+    "id": "g_0319",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì hiện tại hoàn thành",
+    "q": "This is the first time I ___ (see) such a beautiful view.",
+    "o": [
+      "has seen",
+      "saw",
+      "have seen"
+    ],
+    "a": 2,
+    "e": "This is the first time + hiện tại hoàn thành; I + have seen.",
+    "id": "g_0320",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "If you heat water to 100 degrees Celsius, it ___ (boil).",
+    "o": [
+      "boils",
+      "will boil",
+      "boiled"
+    ],
+    "a": 0,
+    "e": "Điều kiện loại 0: If + hiện tại đơn, hiện tại đơn; diễn tả quy luật tự nhiên.",
+    "id": "g_0321",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "If it rains tomorrow, we ___ (not go) to the beach.",
+    "o": [
+      "won't go",
+      "didn't go",
+      "wouldn't go"
+    ],
+    "a": 0,
+    "e": "Điều kiện loại 1: If + hiện tại đơn, will/won’t + V.",
+    "id": "g_0322",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "If I ___ (have) a million dollars, I would buy a big house.",
+    "o": [
+      "have",
+      "had",
+      "would have"
+    ],
+    "a": 1,
+    "e": "Điều kiện loại 2: If + quá khứ đơn, would + V; giả định ở hiện tại.",
+    "id": "g_0323",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "If she ___ (study) harder, she would have passed the exam.",
+    "o": [
+      "studied",
+      "had studied",
+      "would study"
+    ],
+    "a": 1,
+    "e": "Điều kiện loại 3: If + had + V3, would have + V3; giả định trong quá khứ.",
+    "id": "g_0324",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "If you see John, ___ (tell) him to call me.",
+    "o": [
+      "tell",
+      "told",
+      "would tell"
+    ],
+    "a": 0,
+    "e": "Điều kiện loại 1 có thể dùng câu mệnh lệnh ở mệnh đề chính.",
+    "id": "g_0325",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "If I ___ (be) you, I would apologize.",
+    "o": [
+      "am",
+      "was",
+      "were"
+    ],
+    "a": 2,
+    "e": "Điều kiện loại 2: If I were you là cấu trúc chuẩn để đưa lời khuyên.",
+    "id": "g_0326",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "You won't succeed ___ you work harder.",
+    "o": [
+      "if",
+      "unless",
+      "provided that"
+    ],
+    "a": 1,
+    "e": "Unless = if not (trừ khi/nếu không).",
+    "id": "g_0327",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "If you finish early, you ___ (can go) home.",
+    "o": [
+      "can go",
+      "could go",
+      "would go"
+    ],
+    "a": 0,
+    "e": "Điều kiện loại 1 có thể dùng can + V ở mệnh đề chính.",
+    "id": "g_0328",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "We ___ (travel) around the world if we won the lottery.",
+    "o": [
+      "will travel",
+      "would travel",
+      "travel"
+    ],
+    "a": 1,
+    "e": "Điều kiện loại 2: would + V khi mệnh đề if dùng quá khứ đơn.",
+    "id": "g_0329",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "If I ___ (not be) so busy yesterday, I would help you now.",
+    "o": [
+      "wasn't",
+      "hadn't been",
+      "wouldn't be"
+    ],
+    "a": 1,
+    "e": "Điều kiện hỗn hợp: If + had + V3 (quá khứ), would + V (hiện tại).",
+    "id": "g_0330",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "If she ___ (be) richer, she would have bought that car last week.",
+    "o": [
+      "were",
+      "had been",
+      "would be"
+    ],
+    "a": 0,
+    "e": "Theo đề: điều kiện hỗn hợp, trạng thái hiện tại dẫn đến kết quả giả định trong quá khứ.",
+    "id": "g_0331",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "___ you need any help, please ask.",
+    "o": [
+      "If",
+      "Should",
+      "Were"
+    ],
+    "a": 1,
+    "e": "Đảo ngữ điều kiện loại 1: Should + S + V; trang trọng hơn If.",
+    "id": "g_0332",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "___ I rich, I would travel the world.",
+    "o": [
+      "If",
+      "Should",
+      "Were"
+    ],
+    "a": 2,
+    "e": "Đảo ngữ điều kiện loại 2: Were + S + bổ ngữ.",
+    "id": "g_0333",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "___ I known, I would have told you.",
+    "o": [
+      "If",
+      "Had",
+      "Did"
+    ],
+    "a": 1,
+    "e": "Đảo ngữ điều kiện loại 3: Had + S + V3.",
+    "id": "g_0334",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "You can borrow my car ___ you promise to drive carefully.",
+    "o": [
+      "unless",
+      "provided that",
+      "in case"
+    ],
+    "a": 1,
+    "e": "Provided that = miễn là/với điều kiện là.",
+    "id": "g_0335",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "Take an umbrella ___ it rains.",
+    "o": [
+      "if",
+      "unless",
+      "in case"
+    ],
+    "a": 2,
+    "e": "In case = phòng khi; chuẩn bị trước cho tình huống có thể xảy ra.",
+    "id": "g_0336",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "If I ___ (be) taller, I could reach the top shelf.",
+    "o": [
+      "was",
+      "were",
+      "am"
+    ],
+    "a": 1,
+    "e": "Điều kiện loại 2: were là dạng chuẩn trong giả định trái thực tế.",
+    "id": "g_0337",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "You can stay here ___ you don't make any noise.",
+    "o": [
+      "if",
+      "unless",
+      "as long as"
+    ],
+    "a": 2,
+    "e": "As long as = miễn là; tương tự provided that.",
+    "id": "g_0338",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "If he ___ (take) that job offer, he would be living in Paris now.",
+    "o": [
+      "took",
+      "had taken",
+      "would take"
+    ],
+    "a": 1,
+    "e": "Điều kiện hỗn hợp: giả định quá khứ ảnh hưởng đến tình trạng hiện tại.",
+    "id": "g_0339",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu điều kiện",
+    "q": "If you finish your homework, you ___ (may watch) TV.",
+    "o": [
+      "may watch",
+      "might watch",
+      "would watch"
+    ],
+    "a": 0,
+    "e": "Điều kiện loại 1: may + V diễn tả sự cho phép hoặc khả năng.",
+    "id": "g_0340",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "English ___ in many countries.",
+    "o": [
+      "speaks",
+      "is spoken",
+      "is speaking"
+    ],
+    "a": 1,
+    "e": "Bị động hiện tại đơn: am/is/are + V3/ed.",
+    "id": "g_0341",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "The bridge ___ (destroy) by the storm last night.",
+    "o": [
+      "destroyed",
+      "was destroying",
+      "was destroyed"
+    ],
+    "a": 2,
+    "e": "Bị động quá khứ đơn: was/were + V3/ed.",
+    "id": "g_0342",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "The new bridge ___ (build) at the moment.",
+    "o": [
+      "builds",
+      "is built",
+      "is being built"
+    ],
+    "a": 2,
+    "e": "Bị động hiện tại tiếp diễn: am/is/are + being + V3/ed.",
+    "id": "g_0343",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "The old house ___ (renovate) when I visited them.",
+    "o": [
+      "was renovated",
+      "was being renovated",
+      "renovated"
+    ],
+    "a": 1,
+    "e": "Bị động quá khứ tiếp diễn: was/were + being + V3/ed.",
+    "id": "g_0344",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "All the tickets ___ (sell) out.",
+    "o": [
+      "have sold",
+      "have been sold",
+      "were sold"
+    ],
+    "a": 1,
+    "e": "Bị động hiện tại hoàn thành: has/have + been + V3/ed.",
+    "id": "g_0345",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "By the time the police arrived, the thief ___ (catch).",
+    "o": [
+      "had caught",
+      "had been caught",
+      "was caught"
+    ],
+    "a": 1,
+    "e": "Bị động quá khứ hoàn thành: had + been + V3/ed.",
+    "id": "g_0346",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "The new product ___ (launch) next month.",
+    "o": [
+      "will launch",
+      "will be launched",
+      "is launched"
+    ],
+    "a": 1,
+    "e": "Bị động tương lai đơn: will + be + V3/ed.",
+    "id": "g_0347",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "This problem ___ (can/solve) easily.",
+    "o": [
+      "can solve",
+      "can be solved",
+      "can be solving"
+    ],
+    "a": 1,
+    "e": "Bị động với động từ khuyết thiếu: can + be + V3/ed.",
+    "id": "g_0348",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "Children ___ (should/protect) from harmful content online.",
+    "o": [
+      "should protect",
+      "should be protected",
+      "should be protecting"
+    ],
+    "a": 1,
+    "e": "Bị động với should: should + be + V3/ed.",
+    "id": "g_0349",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "She expects ___ (to/give) a raise next year.",
+    "o": [
+      "to give",
+      "to be given",
+      "giving"
+    ],
+    "a": 1,
+    "e": "Động từ nguyên mẫu bị động: to be + V3/ed.",
+    "id": "g_0350",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "He ___ (get/fire) from his job yesterday.",
+    "o": [
+      "got fired",
+      "was firing",
+      "fired"
+    ],
+    "a": 0,
+    "e": "Get + V3/ed là dạng bị động thường gặp trong văn nói.",
+    "id": "g_0351",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "It ___ (believe) that the ancient city was buried under the sand.",
+    "o": [
+      "is believed",
+      "believed",
+      "believing"
+    ],
+    "a": 0,
+    "e": "Bị động tường thuật: It is believed that + mệnh đề.",
+    "id": "g_0352",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "She ___ (have/her car/repair) last week.",
+    "o": [
+      "had her car repaired",
+      "had her car repair",
+      "repaired her car"
+    ],
+    "a": 0,
+    "e": "Bị động sai khiến: have + object + V3/ed (nhờ người khác làm).",
+    "id": "g_0353",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "Can you ___ (get/this package/send) by express mail?",
+    "o": [
+      "get this package sent",
+      "get this package send",
+      "send this package"
+    ],
+    "a": 0,
+    "e": "Bị động sai khiến: get + object + V3/ed.",
+    "id": "g_0354",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "The cake was made ___ my grandmother.",
+    "o": [
+      "with",
+      "by",
+      "from"
+    ],
+    "a": 1,
+    "e": "By dùng để chỉ tác nhân thực hiện hành động.",
+    "id": "g_0355",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "The box was filled ___ old toys.",
+    "o": [
+      "by",
+      "with",
+      "from"
+    ],
+    "a": 1,
+    "e": "Cụm be filled with: chứa đầy vật gì.",
+    "id": "g_0356",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "The problem ___ (deal/with) quickly.",
+    "o": [
+      "was dealt with",
+      "dealt with",
+      "was dealing with"
+    ],
+    "a": 0,
+    "e": "Bị động với cụm động từ deal with: be + dealt with.",
+    "id": "g_0357",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "The news ___ (broadcast) live every evening.",
+    "o": [
+      "broadcasts",
+      "is broadcast",
+      "has broadcast"
+    ],
+    "a": 1,
+    "e": "News là danh từ không đếm được; bị động hiện tại đơn dùng is + V3.",
+    "id": "g_0358",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "They ___ (make/work) hard.",
+    "o": [
+      "were made work",
+      "were made to work",
+      "made to work"
+    ],
+    "a": 1,
+    "e": "Bị động của make: be made + to-infinitive.",
+    "id": "g_0359",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu bị động",
+    "q": "This shirt needs ___ (wash).",
+    "o": [
+      "washing",
+      "to wash",
+      "washed"
+    ],
+    "a": 0,
+    "e": "Need + V-ing mang nghĩa bị động, tương đương need + to be + V3/ed.",
+    "id": "g_0360",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "Could you please ___ my cat while I'm on holiday?",
+    "o": [
+      "look up",
+      "look after",
+      "look into"
+    ],
+    "a": 1,
+    "e": "Look after: chăm sóc.",
+    "id": "g_0361",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "Don't forget to turn ___ the lights when you leave the room.",
+    "o": [
+      "up",
+      "off",
+      "on"
+    ],
+    "a": 1,
+    "e": "Turn off: tắt thiết bị điện.",
+    "id": "g_0362",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "The plane will ___ in twenty minutes.",
+    "o": [
+      "take over",
+      "take off",
+      "take down"
+    ],
+    "a": 1,
+    "e": "Take off: máy bay cất cánh.",
+    "id": "g_0363",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "It's cold outside, you should put ___ a warm coat.",
+    "o": [
+      "away",
+      "on",
+      "out"
+    ],
+    "a": 1,
+    "e": "Put on: mặc quần áo hoặc đi giày dép.",
+    "id": "g_0364",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "He decided to ___ smoking for his health.",
+    "o": [
+      "give out",
+      "give up",
+      "give in"
+    ],
+    "a": 1,
+    "e": "Give up: từ bỏ một thói quen hoặc hoạt động.",
+    "id": "g_0365",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "My car ___ on the way to work this morning.",
+    "o": [
+      "broke in",
+      "broke down",
+      "broke up"
+    ],
+    "a": 1,
+    "e": "Break down: máy móc, xe cộ bị hỏng.",
+    "id": "g_0366",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "We've ___ milk, so I need to go to the shop.",
+    "o": [
+      "run into",
+      "run out of",
+      "run over"
+    ],
+    "a": 1,
+    "e": "Run out of: hết hoặc cạn kiệt thứ gì đó.",
+    "id": "g_0367",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "It took her a long time to ___ the flu.",
+    "o": [
+      "get up",
+      "get over",
+      "get away"
+    ],
+    "a": 1,
+    "e": "Get over: hồi phục sau bệnh hoặc vượt qua khó khăn.",
+    "id": "g_0368",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "I ___ an old friend from high school at the supermarket yesterday.",
+    "o": [
+      "came by",
+      "came across",
+      "came up"
+    ],
+    "a": 1,
+    "e": "Come across: tình cờ gặp hoặc tìm thấy.",
+    "id": "g_0369",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "If you don't know the word, you should look it ___ in a dictionary.",
+    "o": [
+      "for",
+      "up",
+      "over"
+    ],
+    "a": 1,
+    "e": "Look up: tra cứu thông tin trong từ điển, sách.",
+    "id": "g_0370",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "They had to ___ the football match due to heavy rain.",
+    "o": [
+      "call up",
+      "call off",
+      "call out"
+    ],
+    "a": 1,
+    "e": "Call off: hủy bỏ sự kiện hoặc kế hoạch.",
+    "id": "g_0371",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "She was ___ by her grandparents.",
+    "o": [
+      "brought in",
+      "brought up",
+      "brought out"
+    ],
+    "a": 1,
+    "e": "Bring up: nuôi dưỡng một đứa trẻ.",
+    "id": "g_0372",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "Could you pick me ___ from the airport?",
+    "o": [
+      "on",
+      "up",
+      "out"
+    ],
+    "a": 1,
+    "e": "Pick up: đón ai đó bằng xe.",
+    "id": "g_0373",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "I can't ___ how to solve this math problem.",
+    "o": [
+      "figure on",
+      "figure out",
+      "figure in"
+    ],
+    "a": 1,
+    "e": "Figure out: tìm ra hoặc hiểu được điều gì đó.",
+    "id": "g_0374",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "Don't ___ stories; tell me the truth.",
+    "o": [
+      "make out",
+      "make up",
+      "make off"
+    ],
+    "a": 1,
+    "e": "Make up: bịa chuyện, dựng chuyện.",
+    "id": "g_0375",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "It was so hot in the room that he almost ___.",
+    "o": [
+      "passed over",
+      "passed out",
+      "passed by"
+    ],
+    "a": 1,
+    "e": "Pass out: bất tỉnh.",
+    "id": "g_0376",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "They decided to ___ a new business.",
+    "o": [
+      "set in",
+      "set up",
+      "set off"
+    ],
+    "a": 1,
+    "e": "Set up: thành lập, thiết lập.",
+    "id": "g_0377",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "She decided to ___ painting as a hobby.",
+    "o": [
+      "take out",
+      "take up",
+      "take over"
+    ],
+    "a": 1,
+    "e": "Take up: bắt đầu một sở thích hoặc môn thể thao.",
+    "id": "g_0378",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "You should ___ sugar if you want to lose weight.",
+    "o": [
+      "cut in",
+      "cut down on",
+      "cut off"
+    ],
+    "a": 1,
+    "e": "Cut down on: cắt giảm mức tiêu thụ.",
+    "id": "g_0379",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cụm động từ",
+    "q": "I'm really ___ my vacation next month.",
+    "o": [
+      "looking into",
+      "looking forward to",
+      "looking after"
+    ],
+    "a": 1,
+    "e": "Look forward to: mong đợi hoặc háo hức chờ đợi điều gì đó.",
+    "id": "g_0380",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "The concert was absolutely ___ (wonder).",
+    "o": [
+      "wonderful",
+      "wonderfully",
+      "wonderment"
+    ],
+    "a": 0,
+    "e": "Wonderful là tính từ miêu tả buổi hòa nhạc.",
+    "id": "g_0381",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "Her ___ of the project was impressive. (organize)",
+    "o": [
+      "organization",
+      "organized",
+      "organizing"
+    ],
+    "a": 0,
+    "e": "Organization là danh từ chỉ hành động hoặc kết quả của việc tổ chức.",
+    "id": "g_0382",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "The new movie is quite ___ (excite).",
+    "o": [
+      "excited",
+      "exciting",
+      "excitement"
+    ],
+    "a": 1,
+    "e": "Exciting là tính từ dạng V-ing chỉ sự vật gây ra cảm xúc thú vị.",
+    "id": "g_0383",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "We need to ___ our knowledge of English. (broad)",
+    "o": [
+      "breadth",
+      "broaden",
+      "broadly"
+    ],
+    "a": 1,
+    "e": "Broaden là động từ, nghĩa là mở rộng.",
+    "id": "g_0384",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "The ___ of the climate is a major concern. (warm)",
+    "o": [
+      "warmly",
+      "warmth",
+      "warmer"
+    ],
+    "a": 1,
+    "e": "Warmth là danh từ chỉ sự ấm áp, trạng thái ấm.",
+    "id": "g_0385",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "They decided to ___ the old building. (demolition)",
+    "o": [
+      "demolish",
+      "demolishing",
+      "demolisher"
+    ],
+    "a": 0,
+    "e": "Demolish là động từ, nghĩa là phá hủy, dỡ bỏ.",
+    "id": "g_0386",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "She performed ___ on the test. (poor)",
+    "o": [
+      "poorly",
+      "poorer",
+      "poorness"
+    ],
+    "a": 0,
+    "e": "Poorly là trạng từ bổ nghĩa cho performed, nghĩa là không tốt.",
+    "id": "g_0387",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "The children's ___ brought joy to everyone. (innocent)",
+    "o": [
+      "innocently",
+      "innocence",
+      "innocentest"
+    ],
+    "a": 1,
+    "e": "Innocence là danh từ trừu tượng chỉ sự ngây thơ.",
+    "id": "g_0388",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "The desert is a ___ place. (life)",
+    "o": [
+      "lifeless",
+      "lively",
+      "living"
+    ],
+    "a": 0,
+    "e": "Lifeless là tính từ có nghĩa là không có sự sống.",
+    "id": "g_0389",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "I was very ___ by the news. (shock)",
+    "o": [
+      "shocking",
+      "shocked",
+      "shocker"
+    ],
+    "a": 1,
+    "e": "Shocked là tính từ dạng V-ed chỉ cảm xúc của người bị tác động.",
+    "id": "g_0390",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "The ___ of the new product will take time. (develop)",
+    "o": [
+      "developing",
+      "developed",
+      "development"
+    ],
+    "a": 2,
+    "e": "Development là danh từ chỉ quá trình phát triển.",
+    "id": "g_0391",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "The ___ problems need urgent attention. (economy)",
+    "o": [
+      "economic",
+      "economical",
+      "economically"
+    ],
+    "a": 0,
+    "e": "Economic là tính từ liên quan đến kinh tế.",
+    "id": "g_0392",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "The company aims to ___ its production. (modern)",
+    "o": [
+      "modernise",
+      "modernly",
+      "modernity"
+    ],
+    "a": 0,
+    "e": "Modernise (hoặc modernize) là động từ, nghĩa là hiện đại hóa.",
+    "id": "g_0393",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "Her ___ helped her overcome challenges. (strong)",
+    "o": [
+      "strongly",
+      "strength",
+      "strengthen"
+    ],
+    "a": 1,
+    "e": "Strength là danh từ chỉ sức mạnh, sự bền bỉ.",
+    "id": "g_0394",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "The water in the lake is not ___. (drink)",
+    "o": [
+      "drinkable",
+      "drunk",
+      "drinking"
+    ],
+    "a": 0,
+    "e": "Drinkable là tính từ, nghĩa là có thể uống được.",
+    "id": "g_0395",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "She wants to become a successful ___. (science)",
+    "o": [
+      "scientist",
+      "scientific",
+      "scientifically"
+    ],
+    "a": 0,
+    "e": "Scientist là danh từ chỉ nhà khoa học.",
+    "id": "g_0396",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "It was an ___ decision. (responsible)",
+    "o": [
+      "irresponsible",
+      "irresponsibly",
+      "responsibility"
+    ],
+    "a": 0,
+    "e": "Irresponsible là tính từ, nghĩa là vô trách nhiệm.",
+    "id": "g_0397",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "The ___ of the building was completed last month. (construct)",
+    "o": [
+      "constructive",
+      "construction",
+      "constructively"
+    ],
+    "a": 1,
+    "e": "Construction là danh từ chỉ việc xây dựng hoặc công trình xây dựng.",
+    "id": "g_0398",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "The government plans to ___ the economy. (stable)",
+    "o": [
+      "stabilize",
+      "stability",
+      "stably"
+    ],
+    "a": 0,
+    "e": "Stabilize là động từ, nghĩa là làm ổn định.",
+    "id": "g_0399",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Cấu tạo từ",
+    "q": "Her ___ is well-known in the community. (generous)",
+    "o": [
+      "generously",
+      "generosity",
+      "generousness"
+    ],
+    "a": 1,
+    "e": "Generosity là danh từ trừu tượng chỉ sự hào phóng.",
+    "id": "g_0400",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "The man ___ lives next door is a doctor.",
+    "o": [
+      "who",
+      "which",
+      "whose"
+    ],
+    "a": 0,
+    "e": "Who chỉ người làm chủ ngữ trong mệnh đề quan hệ.",
+    "id": "g_0401",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "I bought a car ___ is very economical.",
+    "o": [
+      "who",
+      "which",
+      "whom"
+    ],
+    "a": 1,
+    "e": "Which chỉ vật làm chủ ngữ trong mệnh đề quan hệ.",
+    "id": "g_0402",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "She introduced me to her friend, ___ brother is a famous artist.",
+    "o": [
+      "who",
+      "which",
+      "whose"
+    ],
+    "a": 2,
+    "e": "Whose chỉ sự sở hữu (anh trai của bạn cô ấy).",
+    "id": "g_0403",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "The girl ___ I met yesterday is very kind.",
+    "o": [
+      "who",
+      "whom",
+      "whose"
+    ],
+    "a": 1,
+    "e": "Whom chỉ người làm tân ngữ; who cũng đúng, đặc biệt trong văn nói.",
+    "id": "g_0404",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "This is the house ___ I grew up.",
+    "o": [
+      "when",
+      "where",
+      "which"
+    ],
+    "a": 1,
+    "e": "Where chỉ nơi chốn trong mệnh đề quan hệ.",
+    "id": "g_0405",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "Do you remember the day ___ we first met?",
+    "o": [
+      "where",
+      "when",
+      "which"
+    ],
+    "a": 1,
+    "e": "When chỉ thời gian trong mệnh đề quan hệ.",
+    "id": "g_0406",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "I don't know the reason ___ she left so early.",
+    "o": [
+      "why",
+      "when",
+      "where"
+    ],
+    "a": 0,
+    "e": "Why chỉ lý do trong mệnh đề quan hệ.",
+    "id": "g_0407",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "The book ___ you lent me was excellent.",
+    "o": [
+      "who",
+      "that",
+      "where"
+    ],
+    "a": 1,
+    "e": "That (hoặc which) chỉ vật làm tân ngữ và có thể được lược bỏ.",
+    "id": "g_0408",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "This is the friend to ___ I spoke earlier.",
+    "o": [
+      "who",
+      "whom",
+      "which"
+    ],
+    "a": 1,
+    "e": "Khi giới từ đứng trước đại từ quan hệ, dùng whom cho người.",
+    "id": "g_0409",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "The person ___ I was talking about just walked in.",
+    "o": [
+      "who",
+      "which",
+      "where"
+    ],
+    "a": 0,
+    "e": "Khi giới từ đứng cuối mệnh đề, who có thể chỉ người làm tân ngữ.",
+    "id": "g_0410",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "She got the job, ___ surprised everyone.",
+    "o": [
+      "which",
+      "who",
+      "what"
+    ],
+    "a": 0,
+    "e": "Which có thể thay thế toàn bộ mệnh đề trước đó.",
+    "id": "g_0411",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "My brother, ___ lives in New York, is visiting next week.",
+    "o": [
+      "who",
+      "which",
+      "that"
+    ],
+    "a": 0,
+    "e": "Mệnh đề quan hệ không xác định dùng who cho người, không dùng that.",
+    "id": "g_0412",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "I read a book about ancient Egypt, ___ I found fascinating.",
+    "o": [
+      "who",
+      "which",
+      "that"
+    ],
+    "a": 1,
+    "e": "Mệnh đề quan hệ không xác định dùng which cho vật, không dùng that.",
+    "id": "g_0413",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "The company ___ he works for is based in London.",
+    "o": [
+      "whose",
+      "which",
+      "whom"
+    ],
+    "a": 1,
+    "e": "Which chỉ vật (the company) khi giới từ for đứng cuối mệnh đề.",
+    "id": "g_0414",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "I saw a house ___ roof was red.",
+    "o": [
+      "whose",
+      "which",
+      "that"
+    ],
+    "a": 0,
+    "e": "Whose chỉ sự sở hữu cho cả người và vật.",
+    "id": "g_0415",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "My car, ___ I bought last year, is very reliable.",
+    "o": [
+      "what",
+      "which",
+      "that"
+    ],
+    "a": 1,
+    "e": "Mệnh đề quan hệ không xác định dùng which cho vật, không dùng that hay what.",
+    "id": "g_0416",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "The topic about ___ we are talking is complex.",
+    "o": [
+      "that",
+      "which",
+      "what"
+    ],
+    "a": 1,
+    "e": "Sau giới từ đứng trước đại từ quan hệ, dùng which cho vật hoặc whom cho người.",
+    "id": "g_0417",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "All ___ glitters is not gold.",
+    "o": [
+      "which",
+      "that",
+      "who"
+    ],
+    "a": 1,
+    "e": "Sau all, everything, nothing hoặc dạng so sánh nhất, thường dùng that.",
+    "id": "g_0418",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "He is the only person ___ I trust.",
+    "o": [
+      "who",
+      "which",
+      "that"
+    ],
+    "a": 2,
+    "e": "Sau the only, that thường được ưu tiên; who cũng đúng trong câu này.",
+    "id": "g_0419",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Mệnh đề quan hệ",
+    "q": "He has two sisters, ___ are both doctors.",
+    "o": [
+      "that",
+      "who",
+      "what"
+    ],
+    "a": 1,
+    "e": "Mệnh đề quan hệ không xác định dùng who cho người, không dùng that.",
+    "id": "g_0420",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "I wish I ___ (have) more money now.",
+    "o": [
+      "have",
+      "had",
+      "would have"
+    ],
+    "a": 1,
+    "e": "Wish + quá khứ đơn diễn tả ước muốn trái hiện tại.",
+    "id": "g_0421",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "She wishes she ___ (be) taller.",
+    "o": [
+      "is",
+      "was",
+      "were"
+    ],
+    "a": 2,
+    "e": "Were là dạng giả định trang trọng; was cũng được dùng trong văn nói.",
+    "id": "g_0422",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "We wish we ___ (live) in a bigger house.",
+    "o": [
+      "live",
+      "lived",
+      "will live"
+    ],
+    "a": 1,
+    "e": "Wish + quá khứ đơn diễn tả mong ước trái hiện tại.",
+    "id": "g_0423",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "They wish it ___ (not rain) tomorrow.",
+    "o": [
+      "doesn't rain",
+      "didn't rain",
+      "won't rain"
+    ],
+    "a": 1,
+    "e": "Đáp án gốc dùng quá khứ đơn; tự nhiên hơn: They wish it wouldn't rain tomorrow hoặc They hope it doesn't rain tomorrow.",
+    "id": "g_0424",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "I wish I ___ (not eat) so much last night.",
+    "o": [
+      "didn't eat",
+      "hadn't eaten",
+      "wouldn't eat"
+    ],
+    "a": 1,
+    "e": "Wish + quá khứ hoàn thành diễn tả hối tiếc về quá khứ.",
+    "id": "g_0425",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "She wishes she ___ (study) harder for the exam.",
+    "o": [
+      "studied",
+      "had studied",
+      "would study"
+    ],
+    "a": 1,
+    "e": "Had studied diễn tả hối tiếc về việc học trước kỳ thi.",
+    "id": "g_0426",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "He wishes he ___ (buy) that car when it was cheaper.",
+    "o": [
+      "bought",
+      "had bought",
+      "would buy"
+    ],
+    "a": 1,
+    "e": "Wish + had + V3 diễn tả hối tiếc về quyết định quá khứ.",
+    "id": "g_0427",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "I wish you ___ (stop) making so much noise.",
+    "o": [
+      "stop",
+      "stopped",
+      "would stop"
+    ],
+    "a": 2,
+    "e": "Wish + would diễn tả mong muốn người khác thay đổi hành vi.",
+    "id": "g_0428",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "I wish the bus ___ (arrive) on time.",
+    "o": [
+      "arrives",
+      "arrived",
+      "would arrive"
+    ],
+    "a": 2,
+    "e": "Would arrive nhấn mạnh mong muốn tình huống thay đổi; arrived cũng có thể diễn tả mong ước về thói quen.",
+    "id": "g_0429",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "He wishes he ___ (can fly).",
+    "o": [
+      "can fly",
+      "could fly",
+      "would fly"
+    ],
+    "a": 1,
+    "e": "Could diễn tả khả năng mong muốn nhưng không có.",
+    "id": "g_0430",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "We wish they ___ (tell) us the truth.",
+    "o": [
+      "tell",
+      "told",
+      "would tell"
+    ],
+    "a": 2,
+    "e": "Diễn tả mong muốn người khác làm một điều gì đó (thay đổi hành vi), dùng 'would'.",
+    "id": "g_0431",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "I wish I ___ (can speak) Japanese.",
+    "o": [
+      "can speak",
+      "could speak",
+      "will speak"
+    ],
+    "a": 1,
+    "e": "Dùng 'could' sau 'wish' để diễn tả mong muốn về một khả năng không có ở hiện tại.",
+    "id": "g_0432",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "If only I ___ (know) the answer now.",
+    "o": [
+      "know",
+      "knew",
+      "had known"
+    ],
+    "a": 1,
+    "e": "'If only' theo sau bởi quá khứ đơn diễn tả mong ước không có thật ở hiện tại.",
+    "id": "g_0433",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "If only it ___ (be) sunny tomorrow.",
+    "o": [
+      "is",
+      "was",
+      "were"
+    ],
+    "a": 2,
+    "e": "Dùng 'were' sau 'if only' cho mong ước không có thật ở hiện tại hoặc tương lai. Was cũng có thể dùng trong văn nói.",
+    "id": "g_0434",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "If only I ___ (live) closer to my work.",
+    "o": [
+      "live",
+      "lived",
+      "would live"
+    ],
+    "a": 1,
+    "e": "'If only' theo sau bởi quá khứ đơn diễn tả mong ước không có thật ở hiện tại.",
+    "id": "g_0435",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "If only she ___ (call) me back.",
+    "o": [
+      "calls",
+      "called",
+      "would call"
+    ],
+    "a": 2,
+    "e": "'If only' theo sau bởi 'would' diễn tả mong muốn người khác làm một điều gì đó.",
+    "id": "g_0436",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "If only I ___ (not forget) her birthday.",
+    "o": [
+      "didn't forget",
+      "hadn't forgotten",
+      "wouldn't forget"
+    ],
+    "a": 1,
+    "e": "'If only' theo sau bởi quá khứ hoàn thành diễn tả sự hối tiếc về một điều đã xảy ra trong quá khứ.",
+    "id": "g_0437",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "If only we ___ (take) your advice.",
+    "o": [
+      "took",
+      "had taken",
+      "would take"
+    ],
+    "a": 1,
+    "e": "'If only' theo sau bởi quá khứ hoàn thành diễn tả sự hối tiếc về một quyết định trong quá khứ.",
+    "id": "g_0438",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "I wish I ___ able to help you yesterday.",
+    "o": [
+      "am",
+      "was",
+      "had been"
+    ],
+    "a": 2,
+    "e": "Diễn tả sự hối tiếc về một khả năng không có trong quá khứ, dùng quá khứ hoàn thành.",
+    "id": "g_0439",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu ước",
+    "q": "If only I ___ (listen) to my parents' advice when I was young.",
+    "o": [
+      "listened",
+      "had listened",
+      "would listen"
+    ],
+    "a": 1,
+    "e": "'If only' theo sau bởi quá khứ hoàn thành diễn tả sự hối tiếc về một điều đã xảy ra trong quá khứ.",
+    "id": "g_0440",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "He said he ___ every day.",
+    "o": [
+      "works",
+      "worked",
+      "will work"
+    ],
+    "a": 1,
+    "e": "Câu trực tiếp ở thì hiện tại đơn ('I work'), khi chuyển sang câu gián tiếp, thì hiện tại đơn thường lùi về thì quá khứ đơn.",
+    "id": "g_0441",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "She told me she ___ a book.",
+    "o": [
+      "is reading",
+      "was reading",
+      "had read"
+    ],
+    "a": 1,
+    "e": "Câu trực tiếp ở thì hiện tại tiếp diễn ('I am reading'), khi chuyển sang câu gián tiếp, thì hiện tại tiếp diễn lùi về thì quá khứ tiếp diễn.",
+    "id": "g_0442",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "He said he ___ his homework.",
+    "o": [
+      "has finished",
+      "had finished",
+      "finished"
+    ],
+    "a": 1,
+    "e": "Câu trực tiếp ở thì hiện tại hoàn thành ('I have finished'), khi chuyển sang câu gián tiếp, thì hiện tại hoàn thành lùi về thì quá khứ hoàn thành.",
+    "id": "g_0443",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "She said she ___ to the cinema the day before.",
+    "o": [
+      "went",
+      "had gone",
+      "was going"
+    ],
+    "a": 1,
+    "e": "Câu trực tiếp ở thì quá khứ đơn ('I went yesterday'), khi chuyển sang câu gián tiếp, thì quá khứ đơn thường lùi về thì quá khứ hoàn thành và 'yesterday' thành 'the day before'.",
+    "id": "g_0444",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "He promised he ___ me the next day.",
+    "o": [
+      "will call",
+      "would call",
+      "called"
+    ],
+    "a": 1,
+    "e": "Câu trực tiếp ở thì tương lai đơn ('I will call tomorrow'), khi chuyển sang câu gián tiếp, 'will' chuyển thành 'would' và 'tomorrow' thành 'the next day'.",
+    "id": "g_0445",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "She asked if I ___.",
+    "o": [
+      "am coming",
+      "was coming",
+      "will come"
+    ],
+    "a": 1,
+    "e": "Câu hỏi Yes/No trực tiếp ('Are you coming?') khi chuyển sang gián tiếp sử dụng 'if' hoặc 'whether' và thì hiện tại tiếp diễn lùi về quá khứ tiếp diễn.",
+    "id": "g_0446",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "He asked me where I ___.",
+    "o": [
+      "live",
+      "lived",
+      "will live"
+    ],
+    "a": 1,
+    "e": "Câu hỏi Wh- trực tiếp ('Where do you live?') khi chuyển sang gián tiếp giữ nguyên từ để hỏi, sau đó là chủ ngữ + động từ (lùi thì), và không đảo ngữ.",
+    "id": "g_0447",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "He ordered me ___ the door.",
+    "o": [
+      "to close",
+      "closing",
+      "closed"
+    ],
+    "a": 0,
+    "e": "Câu mệnh lệnh trực tiếp ('Close the door!') khi chuyển sang gián tiếp thường dùng 'to + V' sau động từ tường thuật như 'order', 'tell'.",
+    "id": "g_0448",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "She warned me ___ that.",
+    "o": [
+      "not to touch",
+      "to not touch",
+      "don't touch"
+    ],
+    "a": 0,
+    "e": "Câu mệnh lệnh phủ định ('Don't touch that!') khi chuyển sang gián tiếp thường dùng 'not to + V' sau động từ tường thuật như 'warn'. To not touch cũng có thể dùng, nhưng not to touch là dạng thông dụng.",
+    "id": "g_0449",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "She said she was busy ___.",
+    "o": [
+      "now",
+      "then",
+      "at this moment"
+    ],
+    "a": 1,
+    "e": "Trạng từ chỉ thời gian 'now' (bây giờ) khi chuyển sang câu gián tiếp thường đổi thành 'then' (lúc đó).",
+    "id": "g_0450",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "She said she ___ swim.",
+    "o": [
+      "can",
+      "could",
+      "would"
+    ],
+    "a": 1,
+    "e": "Động từ khuyết thiếu 'can' khi chuyển sang câu gián tiếp thường đổi thành 'could'.",
+    "id": "g_0451",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "The teacher said we ___ be quiet.",
+    "o": [
+      "must",
+      "had to",
+      "should"
+    ],
+    "a": 1,
+    "e": "Động từ khuyết thiếu 'must' (chỉ sự bắt buộc) khi chuyển sang câu gián tiếp thường đổi thành 'had to'.",
+    "id": "g_0452",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "He said it ___ rain the next day.",
+    "o": [
+      "may",
+      "might",
+      "would"
+    ],
+    "a": 1,
+    "e": "Động từ khuyết thiếu 'may' khi chuyển sang câu gián tiếp thường đổi thành 'might'.",
+    "id": "g_0453",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "He suggested ___ to the beach.",
+    "o": [
+      "to go",
+      "going",
+      "we go"
+    ],
+    "a": 1,
+    "e": "Động từ 'suggest' (gợi ý) khi tường thuật một lời đề nghị thường theo sau bởi 'V-ing' hoặc 'that clause'. C (we go) cũng đúng với suggest + (that) + mệnh đề.",
+    "id": "g_0454",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "She agreed ___ him.",
+    "o": [
+      "to help",
+      "helping",
+      "she would help"
+    ],
+    "a": 0,
+    "e": "Động từ 'agree' (đồng ý) khi tường thuật một lời hứa hoặc sự chấp thuận thường theo sau bởi 'to + V'. C (she would help) cũng có thể dùng với agree + (that) + mệnh đề.",
+    "id": "g_0455",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "She asked me what ___.",
+    "o": [
+      "I was doing",
+      "you were doing",
+      "I am doing"
+    ],
+    "a": 0,
+    "e": "Trong câu hỏi gián tiếp, đại từ 'you' phải đổi thành 'I' (vì hỏi 'me'), và thì hiện tại tiếp diễn ('are doing') lùi về quá khứ tiếp diễn ('was doing'), đồng thời câu không đảo ngữ.",
+    "id": "g_0456",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "She said she had seen him ___.",
+    "o": [
+      "this morning",
+      "that morning",
+      "the morning before"
+    ],
+    "a": 1,
+    "e": "Cụm từ chỉ thời gian 'this morning' (sáng nay) khi chuyển sang câu gián tiếp thường đổi thành 'that morning'.",
+    "id": "g_0457",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "He said if he ___ time, he would visit me.",
+    "o": [
+      "had",
+      "have",
+      "will have"
+    ],
+    "a": 0,
+    "e": "Mệnh đề điều kiện loại 1 ('If I have time, I will visit you') khi chuyển sang gián tiếp thường lùi về cấu trúc của điều kiện loại 2, tức là hiện tại đơn thành quá khứ đơn.",
+    "id": "g_0458",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "He advised me ___ a doctor.",
+    "o": [
+      "to see",
+      "seeing",
+      "see"
+    ],
+    "a": 0,
+    "e": "Động từ 'advise' (khuyên) khi tường thuật một lời khuyên thường theo sau bởi 'to + V' (hoặc 'that clause').",
+    "id": "g_0459",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Câu gián tiếp",
+    "q": "He said that the Earth ___ round.",
+    "o": [
+      "was",
+      "is",
+      "had been"
+    ],
+    "a": 1,
+    "e": "Khi tường thuật một sự thật hiển nhiên, một chân lý, thì của động từ trong câu gián tiếp không thay đổi. Was cũng có thể dùng theo quy tắc lùi thì; is được ưu tiên khi sự thật vẫn đúng.",
+    "id": "g_0460",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "My sister enjoys classical music. So ___ I.",
+    "o": [
+      "am",
+      "do",
+      "will"
+    ],
+    "a": 1,
+    "e": "So + do + chủ ngữ: đồng tình với hiện tại đơn.",
+    "id": "g_0461",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "He hasn't finished his homework yet. Neither ___ I.",
+    "o": [
+      "do",
+      "have",
+      "am"
+    ],
+    "a": 1,
+    "e": "Neither + have + chủ ngữ: đồng tình phủ định ở hiện tại hoàn thành.",
+    "id": "g_0462",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "A: I'm not a big fan of spicy food. B: __________",
+    "o": [
+      "Neither am I.",
+      "Neither do I.",
+      "Neither have I."
+    ],
+    "a": 0,
+    "e": "Neither + be + chủ ngữ tương ứng với am not.",
+    "id": "g_0463",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "She went to Paris last year. So ___ he.",
+    "o": [
+      "do",
+      "did",
+      "was"
+    ],
+    "a": 1,
+    "e": "So + did cho quá khứ đơn.",
+    "id": "g_0464",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "They have finished their project. So ___ we.",
+    "o": [
+      "do",
+      "are",
+      "have"
+    ],
+    "a": 2,
+    "e": "So + have cho hiện tại hoàn thành.",
+    "id": "g_0465",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "He will go to the concert. So ___ I.",
+    "o": [
+      "do",
+      "will",
+      "am"
+    ],
+    "a": 1,
+    "e": "So + will cho tương lai đơn.",
+    "id": "g_0466",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "I can speak French. So ___ she.",
+    "o": [
+      "does",
+      "can",
+      "is"
+    ],
+    "a": 1,
+    "e": "Lặp lại động từ khuyết thiếu can.",
+    "id": "g_0467",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "She is very kind. So ___ I.",
+    "o": [
+      "do",
+      "am",
+      "have"
+    ],
+    "a": 1,
+    "e": "Dùng am tương ứng với chủ ngữ I.",
+    "id": "g_0468",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "He was tired after work. So ___ we.",
+    "o": [
+      "did",
+      "were",
+      "had"
+    ],
+    "a": 1,
+    "e": "Dùng were tương ứng với we trong quá khứ.",
+    "id": "g_0469",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "He plays tennis well. I do ___.",
+    "o": [
+      "neither",
+      "too",
+      "either"
+    ],
+    "a": 1,
+    "e": "Too ở cuối câu khẳng định.",
+    "id": "g_0470",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "She has seen that movie before. I have ___.",
+    "o": [
+      "too",
+      "either",
+      "so"
+    ],
+    "a": 0,
+    "e": "Too diễn tả đồng tình khẳng định.",
+    "id": "g_0471",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "You must be careful. He must ___.",
+    "o": [
+      "too",
+      "so",
+      "either"
+    ],
+    "a": 0,
+    "e": "Too ở cuối câu khẳng định có must.",
+    "id": "g_0472",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "I don't like spiders. Neither ___ I.",
+    "o": [
+      "do",
+      "am",
+      "have"
+    ],
+    "a": 0,
+    "e": "Neither + do + I; hiểu là hai người khác nhau đang đối thoại.",
+    "id": "g_0473",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "She didn't pass the exam. Nor ___ he.",
+    "o": [
+      "do",
+      "did",
+      "was"
+    ],
+    "a": 1,
+    "e": "Nor + did cho đồng tình phủ định ở quá khứ đơn.",
+    "id": "g_0474",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "He won't come to the party. Neither ___ I.",
+    "o": [
+      "do",
+      "will",
+      "am"
+    ],
+    "a": 1,
+    "e": "Neither + will cho tương lai đơn phủ định.",
+    "id": "g_0475",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "I can't sing very well. Neither ___ she.",
+    "o": [
+      "does",
+      "can",
+      "is"
+    ],
+    "a": 1,
+    "e": "Neither + can + chủ ngữ.",
+    "id": "g_0476",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "He wasn't happy about it. Neither ___ we.",
+    "o": [
+      "did",
+      "were",
+      "had"
+    ],
+    "a": 1,
+    "e": "Neither + were tương ứng với we.",
+    "id": "g_0477",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "He doesn't play soccer. I don't ___.",
+    "o": [
+      "neither",
+      "too",
+      "either"
+    ],
+    "a": 2,
+    "e": "Either ở cuối câu phủ định.",
+    "id": "g_0478",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "We won't go to the beach. They won't ___.",
+    "o": [
+      "too",
+      "so",
+      "either"
+    ],
+    "a": 2,
+    "e": "Either diễn tả đồng tình phủ định.",
+    "id": "g_0479",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Các cấu trúc đồng tình",
+    "q": "I would like some tea. So ___ I.",
+    "o": [
+      "do",
+      "would",
+      "am"
+    ],
+    "a": 1,
+    "e": "So + would + I; hiểu là hai người đang đối thoại.",
+    "id": "g_0480",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "By the time we arrived at the cinema, the movie ___ (start) already.",
+    "o": [
+      "started",
+      "had started",
+      "has started"
+    ],
+    "a": 1,
+    "e": "Phim bắt đầu trước khi chúng tôi đến rạp: had + V3.",
+    "id": "g_0481",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "She ___ (finish) her homework before she went out to play.",
+    "o": [
+      "finished",
+      "had finished",
+      "was finishing"
+    ],
+    "a": 1,
+    "e": "Hoàn thành bài tập trước khi đi chơi; finished cũng đúng khi before đã làm rõ trình tự.",
+    "id": "g_0482",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "After they ___ (eat) dinner, they went for a walk.",
+    "o": [
+      "ate",
+      "had eaten",
+      "have eaten"
+    ],
+    "a": 1,
+    "e": "Had eaten nhấn mạnh ăn xong trước khi đi dạo; ate cũng đúng.",
+    "id": "g_0483",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "When I called her, she ___ (already/go) to bed.",
+    "o": [
+      "already went",
+      "had already gone",
+      "has already gone"
+    ],
+    "a": 1,
+    "e": "Đi ngủ trước khi tôi gọi: had already + V3.",
+    "id": "g_0484",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "He said he ___ (never/see) such a beautiful sunset before.",
+    "o": [
+      "never saw",
+      "had never seen",
+      "has never seen"
+    ],
+    "a": 1,
+    "e": "Trải nghiệm trước thời điểm nói trong quá khứ.",
+    "id": "g_0485",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "They ___ (just/arrive) home when the storm started.",
+    "o": [
+      "just arrived",
+      "had just arrived",
+      "have just arrived"
+    ],
+    "a": 1,
+    "e": "Had just + V3: vừa hoàn tất trước một sự kiện quá khứ.",
+    "id": "g_0486",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "I couldn't get into the house because I ___ (not/bring) my keys.",
+    "o": [
+      "didn't bring",
+      "hadn't brought",
+      "haven't brought"
+    ],
+    "a": 1,
+    "e": "Không mang chìa khóa xảy ra trước; didn't bring cũng có thể dùng.",
+    "id": "g_0487",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "___ you ___ (ever/visit) London before you moved there?",
+    "o": [
+      "Did you ever visit",
+      "Had you ever visited",
+      "Have you ever visited"
+    ],
+    "a": 1,
+    "e": "Had + S + ever + V3 hỏi về trải nghiệm trước một mốc quá khứ; lựa chọn là cả cụm câu hỏi.",
+    "id": "g_0488",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "He told me he ___ (read) the book.",
+    "o": [
+      "read",
+      "had read",
+      "has read"
+    ],
+    "a": 1,
+    "e": "Lùi thì trong câu tường thuật; had read chỉ việc đọc trước thời điểm nói.",
+    "id": "g_0489",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "If I ___ (know) about the party, I would have come.",
+    "o": [
+      "knew",
+      "had known",
+      "have known"
+    ],
+    "a": 1,
+    "e": "Điều kiện loại 3: if + had + V3.",
+    "id": "g_0490",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "When we met, I realized I ___ (see) her somewhere before.",
+    "o": [
+      "saw",
+      "had seen",
+      "have seen"
+    ],
+    "a": 1,
+    "e": "Đã từng gặp trước thời điểm nhận ra.",
+    "id": "g_0491",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "She was tired because she ___ (study) for hours.",
+    "o": [
+      "studied",
+      "had studied",
+      "has studied"
+    ],
+    "a": 1,
+    "e": "Việc học nhiều giờ trước thời điểm mệt.",
+    "id": "g_0492",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "The train ___ (just/leave) when I arrived at the station.",
+    "o": [
+      "just left",
+      "had just left",
+      "has just left"
+    ],
+    "a": 1,
+    "e": "Tàu vừa rời trước khi tôi đến ga.",
+    "id": "g_0493",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "By the time she was 25, she ___ (travel) to ten different countries.",
+    "o": [
+      "travelled",
+      "had travelled",
+      "has travelled"
+    ],
+    "a": 1,
+    "e": "Trải nghiệm hoàn tất trước mốc 25 tuổi.",
+    "id": "g_0494",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "My car broke down because I ___ (not/check) the oil.",
+    "o": [
+      "didn't check",
+      "hadn't checked",
+      "haven't checked"
+    ],
+    "a": 1,
+    "e": "Không kiểm tra dầu trước khi xe hỏng; quá khứ đơn cũng có thể dùng.",
+    "id": "g_0495",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "When she got home, she realized she ___ (leave) her phone at work.",
+    "o": [
+      "left",
+      "had left",
+      "has left"
+    ],
+    "a": 1,
+    "e": "Để quên điện thoại trước khi về nhà.",
+    "id": "g_0496",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "They ___ (live) in that house for five years before they moved to another city.",
+    "o": [
+      "lived",
+      "had lived",
+      "have lived"
+    ],
+    "a": 1,
+    "e": "Had lived nhấn mạnh thời gian trước mốc chuyển nhà; lived cũng đúng.",
+    "id": "g_0497",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "I couldn't believe my eyes; I ___ (never/see) such a mess before.",
+    "o": [
+      "never saw",
+      "had never seen",
+      "have never seen"
+    ],
+    "a": 1,
+    "e": "Had never + V3 diễn tả trải nghiệm trước một thời điểm quá khứ.",
+    "id": "g_0498",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "The patient ___ (die) before the doctor arrived.",
+    "o": [
+      "died",
+      "had died",
+      "has died"
+    ],
+    "a": 1,
+    "e": "Had died nhấn mạnh xảy ra trước; died cũng đúng với before.",
+    "id": "g_0499",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành",
+    "q": "If they ___ (train) harder, they would have won the match.",
+    "o": [
+      "trained",
+      "had trained",
+      "have trained"
+    ],
+    "a": 1,
+    "e": "Điều kiện loại 3: if + quá khứ hoàn thành.",
+    "id": "g_0500",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "When I finally found him, he ___ (walk) for two hours.",
+    "o": [
+      "had walked",
+      "had been walking",
+      "was walking"
+    ],
+    "a": 1,
+    "e": "Had been + V-ing nhấn mạnh quá trình kéo dài hai giờ trước mốc quá khứ.",
+    "id": "g_0501",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "She was exhausted because she ___ (work) on the project all night.",
+    "o": [
+      "had worked",
+      "had been working",
+      "has been working"
+    ],
+    "a": 1,
+    "e": "Quá trình làm việc cả đêm dẫn đến kiệt sức.",
+    "id": "g_0502",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "They ___ (not / practice) enough, so they lost the game.",
+    "o": [
+      "hadn't practiced",
+      "hadn't been practicing",
+      "weren't practicing"
+    ],
+    "a": 1,
+    "e": "Nhấn mạnh quá trình luyện tập không đủ trước trận đấu.",
+    "id": "g_0503",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "How long ___ (you / study) before the exam started?",
+    "o": [
+      "had you studied",
+      "had you been studying",
+      "were you studying"
+    ],
+    "a": 1,
+    "e": "How long + had + S + been + V-ing hỏi về thời lượng trước mốc quá khứ.",
+    "id": "g_0504",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "By the time we arrived, they ___ (wait) for us for over an hour.",
+    "o": [
+      "had waited",
+      "had been waiting",
+      "were waiting"
+    ],
+    "a": 1,
+    "e": "Quá trình chờ hơn một giờ trước khi chúng tôi đến.",
+    "id": "g_0505",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "She finally got the job after she ___ (apply) for months.",
+    "o": [
+      "had applied",
+      "had been applying",
+      "was applying"
+    ],
+    "a": 1,
+    "e": "Quá trình nộp đơn kéo dài nhiều tháng.",
+    "id": "g_0506",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "He ___ (learn) French since he was a child before he moved to Paris.",
+    "o": [
+      "had learned",
+      "had been learning",
+      "has been learning"
+    ],
+    "a": 1,
+    "e": "Quá trình học từ nhỏ đến trước khi chuyển đến Paris.",
+    "id": "g_0507",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "When the police arrived, the suspect ___ (run) away for ten minutes.",
+    "o": [
+      "had run",
+      "had been running",
+      "was running"
+    ],
+    "a": 1,
+    "e": "Quá trình chạy trốn kéo dài mười phút trước khi cảnh sát đến.",
+    "id": "g_0508",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "I found his keys, which he ___ (look) for all morning.",
+    "o": [
+      "had looked",
+      "had been looking",
+      "was looking"
+    ],
+    "a": 1,
+    "e": "Quá trình tìm kiếm kéo dài cả buổi sáng.",
+    "id": "g_0509",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "The project wasn't finished because they ___ (not / work) hard enough.",
+    "o": [
+      "hadn't worked",
+      "hadn't been working",
+      "weren't working"
+    ],
+    "a": 1,
+    "e": "Nhấn mạnh quá trình làm việc không đủ chăm chỉ trước đó.",
+    "id": "g_0510",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "How long ___ (they / live) in that house before it burned down?",
+    "o": [
+      "had they lived",
+      "had they been living",
+      "were they living"
+    ],
+    "a": 1,
+    "e": "Hỏi thời lượng sống trước khi nhà cháy; had they lived cũng đúng.",
+    "id": "g_0511",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "By 5 PM, she ___ (prepare) dinner for three hours.",
+    "o": [
+      "had prepared",
+      "had been preparing",
+      "was preparing"
+    ],
+    "a": 1,
+    "e": "Đến 5 giờ, quá trình chuẩn bị kéo dài ba giờ.",
+    "id": "g_0512",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "Before she got sick, she ___ (exercise) regularly for months.",
+    "o": [
+      "had exercised",
+      "had been exercising",
+      "was exercising"
+    ],
+    "a": 1,
+    "e": "Nhấn mạnh quá trình tập luyện nhiều tháng.",
+    "id": "g_0513",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "The road was wet because it ___ (rain) since midnight.",
+    "o": [
+      "had rained",
+      "had been raining",
+      "was raining"
+    ],
+    "a": 1,
+    "e": "Mưa kéo dài từ nửa đêm dẫn đến đường ướt.",
+    "id": "g_0514",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "Her hands were dirty because she ___ (garden) all morning.",
+    "o": [
+      "had gardened",
+      "had been gardening",
+      "was gardening"
+    ],
+    "a": 1,
+    "e": "Làm vườn cả sáng dẫn đến tay bẩn.",
+    "id": "g_0515",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "Why ___ (you / not / listen) to me when I told you?",
+    "o": [
+      "hadn't you listened",
+      "hadn't you been listening",
+      "weren't you listening"
+    ],
+    "a": 1,
+    "e": "Đáp án gốc nhấn mạnh quá trình trước mốc quá khứ; C tự nhiên hơn nếu hỏi về hành động đang diễn ra khi nói.",
+    "id": "g_0516",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "They ___ (discuss) the plan for hours before they reached an agreement.",
+    "o": [
+      "had discussed",
+      "had been discussing",
+      "were discussing"
+    ],
+    "a": 1,
+    "e": "Thảo luận kéo dài trước khi đạt thỏa thuận.",
+    "id": "g_0517",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "She ___ (teach) English for ten years before she decided to retire.",
+    "o": [
+      "had taught",
+      "had been teaching",
+      "has been teaching"
+    ],
+    "a": 1,
+    "e": "Nhấn mạnh thời lượng dạy trước khi nghỉ hưu; had taught cũng đúng.",
+    "id": "g_0518",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "By midnight, the band ___ (perform) for four hours straight.",
+    "o": [
+      "had performed",
+      "had been performing",
+      "was performing"
+    ],
+    "a": 1,
+    "e": "Biểu diễn liên tục bốn giờ tính đến nửa đêm.",
+    "id": "g_0519",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì quá khứ hoàn thành tiếp diễn",
+    "q": "___ (you / not / wait) long when I called you?",
+    "o": [
+      "Had you not waited",
+      "Had you not been waiting",
+      "Were you not waiting"
+    ],
+    "a": 1,
+    "e": "Had + S + not + been + V-ing: câu hỏi phủ định về thời lượng trước mốc quá khứ.",
+    "id": "g_0520",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "At 8 PM tonight, I ___ (watch) my favorite show.",
+    "o": [
+      "will watch",
+      "will be watching",
+      "am watching"
+    ],
+    "a": 1,
+    "e": "Hành động 'watch' sẽ đang diễn ra tại một thời điểm cụ thể trong tương lai (8 PM tonight), nên dùng thì tương lai tiếp diễn (will be + V-ing).",
+    "id": "g_0521",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "This time next year, she ___ (study) at university.",
+    "o": [
+      "will study",
+      "will be studying",
+      "is studying"
+    ],
+    "a": 1,
+    "e": "Hành động 'study' sẽ đang diễn ra tại một thời điểm xác định trong tương lai ('This time next year'), nên dùng thì tương lai tiếp diễn.",
+    "id": "g_0522",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "Don't call me between 6 and 7 PM. I ___ (drive) home.",
+    "o": [
+      "will not drive",
+      "won't be driving",
+      "am not driving"
+    ],
+    "a": 1,
+    "e": "Hành động 'drive' sẽ đang diễn ra trong khoảng thời gian được nhắc đến, do đó dùng thì tương lai tiếp diễn dạng phủ định (won't be + V-ing). Lưu ý: đáp án B mâu thuẫn ngữ cảnh; tự nhiên hơn là I will be driving home (không có trong lựa chọn).",
+    "id": "g_0523",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "When you arrive, we ___ (have) dinner.",
+    "o": [
+      "will have",
+      "will be having",
+      "are having"
+    ],
+    "a": 1,
+    "e": "Hành động 'have dinner' sẽ đang diễn ra khi một hành động khác (you arrive) xảy ra trong tương lai.",
+    "id": "g_0524",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "___ you ___ (wait) for me at the station tomorrow?",
+    "o": [
+      "Will be you waiting",
+      "Will you be waiting",
+      "Are you waiting"
+    ],
+    "a": 1,
+    "e": "Đây là câu hỏi Yes/No ở thì tương lai tiếp diễn, cấu trúc đúng là 'Will + S + be + V-ing'.",
+    "id": "g_0525",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "What ___ he ___ (do) at this exact moment next week?",
+    "o": [
+      "will he be doing",
+      "will he do",
+      "is he doing"
+    ],
+    "a": 0,
+    "e": "Hành động 'do' sẽ đang xảy ra tại một thời điểm cụ thể trong tương lai ('at this exact moment next week'), nên dùng thì tương lai tiếp diễn.",
+    "id": "g_0526",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "They ___ (build) a new bridge here for the next five years.",
+    "o": [
+      "will build",
+      "will be building",
+      "are building"
+    ],
+    "a": 1,
+    "e": "Hành động 'build' sẽ diễn ra liên tục trong một khoảng thời gian dài trong tương lai ('for the next five years'), dùng thì tương lai tiếp diễn để nhấn mạnh tính liên tục.",
+    "id": "g_0527",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "She ___ (not work) on her project tonight because she's sick.",
+    "o": [
+      "will not work",
+      "won't be working",
+      "isn't working"
+    ],
+    "a": 1,
+    "e": "Hành động 'work' sẽ không diễn ra trong một khoảng thời gian cụ thể trong tương lai, dùng thì tương lai tiếp diễn dạng phủ định.",
+    "id": "g_0528",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "By the time he graduates, he ___ (live) in this city for ten years.",
+    "o": [
+      "will live",
+      "will be living",
+      "has lived"
+    ],
+    "a": 1,
+    "e": "Hành động 'live' sẽ đang diễn ra và kéo dài cho đến một thời điểm cụ thể trong tương lai ('By the time he graduates'), dùng thì tương lai tiếp diễn. Lưu ý: tự nhiên và chuẩn hơn là will have lived hoặc will have been living; không có trong lựa chọn.",
+    "id": "g_0529",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "While I ___ (clean) the house, my husband ___ (cook) dinner.",
+    "o": [
+      "will be cleaning / will be cooking",
+      "will clean / will cook",
+      "am cleaning / am cooking"
+    ],
+    "a": 0,
+    "e": "Hai hành động 'clean' và 'cook' đều sẽ đang diễn ra song song trong tương lai, nên dùng thì tương lai tiếp diễn cho cả hai. Lưu ý: mệnh đề thời gian với while thường dùng hiện tại tiếp diễn: While I am cleaning the house, my husband will be cooking dinner.",
+    "id": "g_0530",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "This evening, they ___ (not play) video games, they have homework.",
+    "o": [
+      "will not play",
+      "won't be playing",
+      "aren't playing"
+    ],
+    "a": 1,
+    "e": "Hành động 'play video games' sẽ không diễn ra trong một khoảng thời gian cụ thể trong tương lai, dùng thì tương lai tiếp diễn dạng phủ định.",
+    "id": "g_0531",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "___ it ___ (rain) when we leave tomorrow morning?",
+    "o": [
+      "Will it be raining",
+      "Will be it raining",
+      "Is it raining"
+    ],
+    "a": 0,
+    "e": "Đây là câu hỏi Yes/No ở thì tương lai tiếp diễn, cấu trúc đúng là 'Will + S + be + V-ing'.",
+    "id": "g_0532",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "Where ___ you ___ (stay) during your vacation next month?",
+    "o": [
+      "will you be staying",
+      "will you stay",
+      "are you staying"
+    ],
+    "a": 0,
+    "e": "Hành động 'stay' sẽ đang diễn ra trong một khoảng thời gian trong tương lai ('during your vacation next month'), nên dùng thì tương lai tiếp diễn.",
+    "id": "g_0533",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "He ___ (travel) around the world for a year starting next month.",
+    "o": [
+      "will travel",
+      "will be traveling",
+      "is traveling"
+    ],
+    "a": 1,
+    "e": "Hành động 'travel' sẽ diễn ra liên tục trong một khoảng thời gian dài trong tương lai ('for a year'), dùng thì tương lai tiếp diễn để nhấn mạnh tính liên tục.",
+    "id": "g_0534",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "Don't interrupt them. They ___ (discuss) an important matter.",
+    "o": [
+      "will discuss",
+      "will be discussing",
+      "are discussing"
+    ],
+    "a": 1,
+    "e": "Hành động 'discuss' sẽ đang diễn ra khi có sự gián đoạn trong tương lai, nên dùng thì tương lai tiếp diễn. Lưu ý: nếu đang nói về việc diễn ra hiện tại, C (are discussing) tự nhiên hơn.",
+    "id": "g_0535",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "At midnight tonight, many people ___ (sleep) soundly.",
+    "o": [
+      "will sleep",
+      "will be sleeping",
+      "are sleeping"
+    ],
+    "a": 1,
+    "e": "Hành động 'sleep' sẽ đang diễn ra tại một thời điểm cụ thể trong tương lai ('At midnight tonight'), nên dùng thì tương lai tiếp diễn.",
+    "id": "g_0536",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "I ___ (not use) the car tomorrow, so you can borrow it.",
+    "o": [
+      "will not use",
+      "won't be using",
+      "am not using"
+    ],
+    "a": 1,
+    "e": "Hành động 'use' sẽ không diễn ra trong một khoảng thời gian cụ thể trong tương lai, dùng thì tương lai tiếp diễn dạng phủ định.",
+    "id": "g_0537",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "___ she ___ (learn) to play the guitar all summer?",
+    "o": [
+      "Will she be learning",
+      "Will be she learning",
+      "Is she learning"
+    ],
+    "a": 0,
+    "e": "Đây là câu hỏi Yes/No ở thì tương lai tiếp diễn, cấu trúc đúng là 'Will + S + be + V-ing' để hỏi về một hành động sẽ diễn ra liên tục trong mùa hè.",
+    "id": "g_0538",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "This time tomorrow, we ___ (fly) over the Atlantic Ocean.",
+    "o": [
+      "will fly",
+      "will be flying",
+      "are flying"
+    ],
+    "a": 1,
+    "e": "Hành động 'fly' sẽ đang diễn ra tại một thời điểm cụ thể trong tương lai ('This time tomorrow'), nên dùng thì tương lai tiếp diễn.",
+    "id": "g_0539",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai tiếp diễn",
+    "q": "What time ___ you ___ (have) lunch tomorrow?",
+    "o": [
+      "will you be having",
+      "will you have",
+      "are you having"
+    ],
+    "a": 0,
+    "e": "Hành động 'have lunch' sẽ đang diễn ra tại một thời điểm cụ thể trong tương lai, nên dùng thì tương lai tiếp diễn.",
+    "id": "g_0540",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "By 2025, she ___ (graduate) from university.",
+    "o": [
+      "will graduate",
+      "will have graduated",
+      "graduated"
+    ],
+    "a": 1,
+    "e": "Will have + V3 diễn tả hoàn tất trước mốc tương lai xét từ thời điểm của đề gốc.",
+    "id": "g_0541",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "By the time you arrive, we ___ (finish) dinner.",
+    "o": [
+      "will finish",
+      "will have finished",
+      "finish"
+    ],
+    "a": 1,
+    "e": "Ăn tối xong trước khi bạn đến.",
+    "id": "g_0542",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "I ___ (not/complete) the report by tomorrow morning.",
+    "o": [
+      "won't complete",
+      "won't have completed",
+      "haven't completed"
+    ],
+    "a": 1,
+    "e": "Won't have + V3 diễn tả chưa hoàn tất vào mốc tương lai.",
+    "id": "g_0543",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "___ you ___ (read) the entire book by next week?",
+    "o": [
+      "Will have / read",
+      "Will / have read",
+      "Have / read"
+    ],
+    "a": 1,
+    "e": "Will + S + have + V3 là cấu trúc nghi vấn.",
+    "id": "g_0544",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "By the end of this month, John ___ (work) here for 5 years.",
+    "o": [
+      "will work",
+      "will have worked",
+      "has worked"
+    ],
+    "a": 1,
+    "e": "Thời lượng làm việc đạt 5 năm tính đến cuối tháng; không nhất thiết ngừng làm việc.",
+    "id": "g_0545",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "She ___ (already / leave) before you call her.",
+    "o": [
+      "will already leave",
+      "will have already left",
+      "has already left"
+    ],
+    "a": 1,
+    "e": "Rời đi trước khi bạn gọi.",
+    "id": "g_0546",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "By midnight, the show ___ (end).",
+    "o": [
+      "will end",
+      "will have ended",
+      "ends"
+    ],
+    "a": 1,
+    "e": "Nhấn mạnh chương trình đã kết thúc vào mốc nửa đêm.",
+    "id": "g_0547",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "By Friday, all the assignments ___ (submit).",
+    "o": [
+      "will submit",
+      "will have submitted",
+      "will have been submitted"
+    ],
+    "a": 2,
+    "e": "Bị động tương lai hoàn thành: will have been + V3.",
+    "id": "g_0548",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "Next year, I ___ (live) in Paris for 10 years.",
+    "o": [
+      "will live",
+      "will have lived",
+      "am living"
+    ],
+    "a": 1,
+    "e": "Thời lượng sinh sống đạt 10 năm vào năm sau.",
+    "id": "g_0549",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "How long ___ you ___ (study) English by the end of this course?",
+    "o": [
+      "will you have studied",
+      "will have you studied",
+      "have you studied"
+    ],
+    "a": 0,
+    "e": "How long + will + S + have + V3; lựa chọn là cả cụm nghi vấn.",
+    "id": "g_0550",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "I think they ___ (build) a new stadium by 2030.",
+    "o": [
+      "will build",
+      "will have built",
+      "are building"
+    ],
+    "a": 1,
+    "e": "Dự đoán hoàn tất sân vận động trước mốc 2030.",
+    "id": "g_0551",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "When you arrive, I ___ (already / prepare) everything.",
+    "o": [
+      "will already prepare",
+      "will have already prepared",
+      "will be preparing"
+    ],
+    "a": 1,
+    "e": "Chuẩn bị xong trước khi bạn đến.",
+    "id": "g_0552",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "___ you ___ (not / finish) your work by lunch?",
+    "o": [
+      "Won't / have finished",
+      "Won't have / finished",
+      "Didn't / finish"
+    ],
+    "a": 0,
+    "e": "Won't + S + have + V3 là câu hỏi phủ định.",
+    "id": "g_0553",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "He ___ (save) enough money before he buys a car next month.",
+    "o": [
+      "will save",
+      "will have saved",
+      "saves"
+    ],
+    "a": 1,
+    "e": "Tiết kiệm đủ tiền trước khi mua xe.",
+    "id": "g_0554",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "By the year 2050, humans ___ (colonize) Mars.",
+    "o": [
+      "will colonize",
+      "will have colonized",
+      "are colonizing"
+    ],
+    "a": 1,
+    "e": "Câu ví dụ giả định dự đoán hoàn thành trước 2050, không phải khẳng định thực tế.",
+    "id": "g_0555",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "By Christmas, they ___ (decorate) the entire house.",
+    "o": [
+      "will decorate",
+      "will have decorated",
+      "will be decorating"
+    ],
+    "a": 1,
+    "e": "Trang trí xong trước Giáng sinh.",
+    "id": "g_0556",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "We ___ (not/solve) this problem by next week.",
+    "o": [
+      "won't solve",
+      "won't have solved",
+      "don't solve"
+    ],
+    "a": 1,
+    "e": "Chưa giải quyết xong vào mốc tương lai.",
+    "id": "g_0557",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "___ the rain ___ (stop) by noon?",
+    "o": [
+      "Will / have stopped",
+      "Will have / stopped",
+      "Has / stopped"
+    ],
+    "a": 0,
+    "e": "Will + S + have + V3.",
+    "id": "g_0558",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "Before the movie starts, I ___ (buy) popcorn.",
+    "o": [
+      "will buy",
+      "will have bought",
+      "buy"
+    ],
+    "a": 1,
+    "e": "Nhấn mạnh mua xong trước khi phim bắt đầu; will buy cũng đúng.",
+    "id": "g_0559",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Thì tương lai hoàn thành",
+    "q": "By the time the police arrive, the thief ___ (catch).",
+    "o": [
+      "will catch",
+      "will have caught",
+      "will have been caught"
+    ],
+    "a": 2,
+    "e": "Bị động tương lai hoàn thành: will have been + V3.",
+    "id": "g_0560",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "She ___ (pass) the exam if she had studied harder.",
+    "o": [
+      "could pass",
+      "could have passed",
+      "must pass"
+    ],
+    "a": 1,
+    "e": "Could have + V3 diễn tả khả năng quá khứ không thành hiện thực trong điều kiện loại 3.",
+    "id": "g_0561",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "I'm so tired. I ___ (stay up) so late last night.",
+    "o": [
+      "shouldn't stay up",
+      "shouldn't have stayed up",
+      "mustn't stay up"
+    ],
+    "a": 1,
+    "e": "Shouldn't have + V3: đáng lẽ không nên làm trong quá khứ.",
+    "id": "g_0562",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "He's not here. He ___ (leave) early.",
+    "o": [
+      "must leave",
+      "must have left",
+      "should leave"
+    ],
+    "a": 1,
+    "e": "Must have + V3 diễn tả suy luận mạnh về quá khứ.",
+    "id": "g_0563",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "You ___ (buy) milk. We already have plenty in the fridge.",
+    "o": [
+      "needn't buy",
+      "needn't have bought",
+      "shouldn't buy"
+    ],
+    "a": 1,
+    "e": "Needn't have + V3: đã làm nhưng không cần thiết; needn't buy phù hợp nếu chưa mua.",
+    "id": "g_0564",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "If I had known about the party, I ___ (go).",
+    "o": [
+      "would go",
+      "would have gone",
+      "will go"
+    ],
+    "a": 1,
+    "e": "Would have + V3 diễn tả kết quả giả định quá khứ.",
+    "id": "g_0565",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "They ___ (see) the aurora borealis, but the sky was too cloudy.",
+    "o": [
+      "might see",
+      "might have seen",
+      "should see"
+    ],
+    "a": 1,
+    "e": "Might have + V3 diễn tả khả năng quá khứ, ở đây ngữ cảnh gợi ý cơ hội không thành.",
+    "id": "g_0566",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "She's crying. Something bad ___ (happen) to her.",
+    "o": [
+      "must happen",
+      "must have happened",
+      "should happen"
+    ],
+    "a": 1,
+    "e": "Suy luận mạnh về sự việc quá khứ dựa trên bằng chứng hiện tại.",
+    "id": "g_0567",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "We ___ (warn) them about the danger, but we didn't know ourselves.",
+    "o": [
+      "should warn",
+      "should have warned",
+      "must warn"
+    ],
+    "a": 1,
+    "e": "Should have + V3 diễn tả điều đáng lẽ nên làm trong quá khứ.",
+    "id": "g_0568",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "The road was very slippery. We ___ (have) an accident.",
+    "o": [
+      "could have",
+      "could have had",
+      "should have"
+    ],
+    "a": 1,
+    "e": "Could have had diễn tả nguy cơ tai nạn trong quá khứ.",
+    "id": "g_0569",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "She ___ (study) harder if she wanted to get into that university.",
+    "o": [
+      "should study",
+      "should have studied",
+      "must study"
+    ],
+    "a": 1,
+    "e": "Should have + V3 đưa ra lời khuyên về việc đã qua.",
+    "id": "g_0570",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "He ___ (not seen) the warning sign, or he wouldn't have continued.",
+    "o": [
+      "must not see",
+      "must not have seen",
+      "should not see"
+    ],
+    "a": 1,
+    "e": "Must not have + V3 diễn tả suy luận rằng việc đó đã không xảy ra.",
+    "id": "g_0571",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "If I had brought my camera, I ___ (take) some pictures.",
+    "o": [
+      "would take",
+      "would have taken",
+      "will take"
+    ],
+    "a": 1,
+    "e": "Điều kiện loại 3: would have + V3.",
+    "id": "g_0572",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "You ___ (worry) so much; everything turned out fine.",
+    "o": [
+      "needn't worry",
+      "needn't have worried",
+      "shouldn't worry"
+    ],
+    "a": 1,
+    "e": "Needn't have + V3: đã lo nhưng thực ra không cần.",
+    "id": "g_0573",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "The plane ___ (land) safely, despite the bad weather.",
+    "o": [
+      "could land",
+      "could have landed",
+      "should land"
+    ],
+    "a": 1,
+    "e": "Could have landed chỉ khả năng trong quá khứ, không xác nhận máy bay thực sự hạ cánh.",
+    "id": "g_0574",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "They ___ (call) for help, but they chose to handle it themselves.",
+    "o": [
+      "might call",
+      "might have called",
+      "should call"
+    ],
+    "a": 1,
+    "e": "Might have + V3 diễn tả cơ hội trong quá khứ không được thực hiện theo ngữ cảnh.",
+    "id": "g_0575",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "She ___ (be) very upset when she heard the news.",
+    "o": [
+      "must be",
+      "must have been",
+      "should be"
+    ],
+    "a": 1,
+    "e": "Must have been diễn tả suy luận mạnh về trạng thái quá khứ.",
+    "id": "g_0576",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "If you had prepared better, you ___ (not fail) the test.",
+    "o": [
+      "would not fail",
+      "would not have failed",
+      "will not fail"
+    ],
+    "a": 1,
+    "e": "Điều kiện loại 3: would not have + V3.",
+    "id": "g_0577",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "He's fluent in French now. He ___ (live) in France for years.",
+    "o": [
+      "must live",
+      "must have lived",
+      "should live"
+    ],
+    "a": 1,
+    "e": "Must have lived diễn tả suy luận mạnh về quá khứ, không phải bằng chứng chắc chắn.",
+    "id": "g_0578",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "You ___ (come) to the party if you wanted to. It was great!",
+    "o": [
+      "could come",
+      "could have come",
+      "should come"
+    ],
+    "a": 1,
+    "e": "Could have + V3 diễn tả cơ hội đã có nhưng không thực hiện.",
+    "id": "g_0579",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Dạng quá khứ của động từ khuyết thiếu",
+    "q": "It ___ (rain) overnight. The ground is still wet.",
+    "o": [
+      "must rain",
+      "must have rained",
+      "should rain"
+    ],
+    "a": 1,
+    "e": "Must have rained: suy luận về mưa dựa trên mặt đất ướt.",
+    "id": "g_0580",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "She's very intelligent; ___, she's also incredibly hardworking.",
+    "o": [
+      "however",
+      "moreover",
+      "therefore"
+    ],
+    "a": 1,
+    "e": "Moreover: hơn nữa, bổ sung thông tin.",
+    "id": "g_0581",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "The weather was terrible; ___, we still managed to enjoy our picnic.",
+    "o": [
+      "consequently",
+      "however",
+      "in addition"
+    ],
+    "a": 1,
+    "e": "However: tuy nhiên, biểu thị tương phản.",
+    "id": "g_0582",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "He didn't study for the exam; ___, he failed.",
+    "o": [
+      "consequently",
+      "nevertheless",
+      "besides"
+    ],
+    "a": 0,
+    "e": "Consequently: do đó, chỉ kết quả.",
+    "id": "g_0583",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "___, you need to gather all the ingredients. ___, you can start cooking.",
+    "o": [
+      "Firstly...Then",
+      "Although...However",
+      "Because...So"
+    ],
+    "a": 0,
+    "e": "Firstly và Then biểu thị trình tự.",
+    "id": "g_0584",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "Many animals are endangered; ___, the giant panda and the blue whale.",
+    "o": [
+      "therefore",
+      "for example",
+      "in conclusion"
+    ],
+    "a": 1,
+    "e": "For example: ví dụ; dấu câu có thể viết tự nhiên hơn bằng dấu hai chấm hoặc câu đầy đủ.",
+    "id": "g_0585",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "He presented many arguments. ___, his main point was clear.",
+    "o": [
+      "In short",
+      "On the other hand",
+      "Similarly"
+    ],
+    "a": 0,
+    "e": "In short: tóm lại.",
+    "id": "g_0586",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "She said she was busy, and ___, she barely had time to eat.",
+    "o": [
+      "in fact",
+      "otherwise",
+      "instead"
+    ],
+    "a": 0,
+    "e": "In fact: thực tế, nhấn mạnh hoặc xác nhận thông tin.",
+    "id": "g_0587",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "He's a philatelist; ___, he collects stamps.",
+    "o": [
+      "however",
+      "in other words",
+      "consequently"
+    ],
+    "a": 1,
+    "e": "In other words: nói cách khác, diễn đạt lại.",
+    "id": "g_0588",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "___ the heavy rain, they continued their outdoor activities.",
+    "o": [
+      "Because of",
+      "Despite",
+      "Due to"
+    ],
+    "a": 1,
+    "e": "Despite + danh từ/cụm danh từ: mặc dù.",
+    "id": "g_0589",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "___, I think we should try a different approach.",
+    "o": [
+      "However",
+      "Personally",
+      "Therefore"
+    ],
+    "a": 1,
+    "e": "Personally: theo quan điểm cá nhân.",
+    "id": "g_0590",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "Some people prefer coffee, ___ others prefer tea.",
+    "o": [
+      "whereas",
+      "therefore",
+      "in addition"
+    ],
+    "a": 0,
+    "e": "Whereas: trong khi, đối chiếu hai sự việc.",
+    "id": "g_0591",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "The train was delayed; ___, we arrived late.",
+    "o": [
+      "as a result",
+      "for example",
+      "in contrast"
+    ],
+    "a": 0,
+    "e": "As a result: kết quả là.",
+    "id": "g_0592",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "___ it was raining, we went for a walk.",
+    "o": [
+      "Because",
+      "Although",
+      "So"
+    ],
+    "a": 1,
+    "e": "Although + mệnh đề: mặc dù.",
+    "id": "g_0593",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "___ you're busy, I'll just leave the report on your desk.",
+    "o": [
+      "While",
+      "Since",
+      "Despite"
+    ],
+    "a": 1,
+    "e": "Since: vì, chỉ nguyên nhân.",
+    "id": "g_0594",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "She finished her work. ___, she went home.",
+    "o": [
+      "Afterwards",
+      "However",
+      "For instance"
+    ],
+    "a": 0,
+    "e": "Afterwards: sau đó, trình tự thời gian.",
+    "id": "g_0595",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "It was a very difficult task; ___, almost impossible.",
+    "o": [
+      "otherwise",
+      "indeed",
+      "similarly"
+    ],
+    "a": 1,
+    "e": "Indeed: thực sự, dùng để nhấn mạnh.",
+    "id": "g_0596",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "He lacks empathy; ___, he can't understand other people's feelings.",
+    "o": [
+      "to put it another way",
+      "therefore",
+      "in addition"
+    ],
+    "a": 0,
+    "e": "To put it another way: nói cách khác; therefore cũng có thể phù hợp nếu diễn tả hệ quả.",
+    "id": "g_0597",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "Online learning offers flexibility. ___, it requires self-discipline.",
+    "o": [
+      "Consequently",
+      "On the other hand",
+      "Similarly"
+    ],
+    "a": 1,
+    "e": "On the other hand: mặt khác, đối chiếu khía cạnh.",
+    "id": "g_0598",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "First, mix the ingredients. Next, pour into a pan. ___, bake for 30 minutes.",
+    "o": [
+      "However",
+      "Finally",
+      "Therefore"
+    ],
+    "a": 1,
+    "e": "Finally: cuối cùng, bước cuối trong trình tự.",
+    "id": "g_0599",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Từ nối/Liên từ",
+    "q": "___, I don't think that's a good idea.",
+    "o": [
+      "In conclusion",
+      "To be honest",
+      "For example"
+    ],
+    "a": 1,
+    "e": "To be honest: thật lòng mà nói.",
+    "id": "g_0600",
+    "source": "own",
+    "status": "ready"
+  }
+]

@@ -1,0 +1,663 @@
+import React, { useEffect, useState } from 'react';
+import { audioCtrl } from './audio';
+import { SkillIcon } from './components/Icons';
+import { ResultView } from './components/ResultView';
+import { Runner } from './components/Runner';
+import {
+  findItemById,
+  getTopics,
+  loadAllForMock,
+  loadExams,
+  loadPartData,
+  MOCK_CONFIGS,
+  PART_META,
+  pickFromPool,
+  shuf,
+  SKILL_LIST,
+  SKILL_NAMES,
+  type MockConfig,
+  type TopicGroup,
+} from './data';
+import { grade, LV, onlyG, rank, total } from './scoring';
+import {
+  clearActiveSession,
+  loadState,
+  restoreActiveSession,
+  saveActiveSession,
+  saveState,
+  today,
+} from './storage';
+import type {
+  HistoryEntry,
+  PartCode,
+  RunItem,
+  RunSection,
+  RunState,
+  SkillCode,
+  UserState,
+} from './types';
+
+type Tab = 'home' | 'mock' | 'res';
+
+const PageHeader: React.FC<{ title: string; onBack: () => void }> = ({ title, onBack }) => (
+  <div className="row" style={{ marginBottom: 12 }}>
+    <button type="button" aria-label="Quay lại" style={{ fontSize: 24 }} onClick={onBack}>
+      ←
+    </button>
+    <h1 style={{ fontSize: 20 }}>{title}</h1>
+  </div>
+);
+
+export const App: React.FC = () => {
+  const [state, setState] = useState<UserState>(loadState);
+  const [tab, setTab] = useState<Tab>('home');
+  const [sk, setSk] = useState<SkillCode | null>(null);
+  const [part, setPart] = useState<PartCode | null>(null);
+  const [topicTab, setTopicTab] = useState<'hot' | 'more'>('hot');
+  const [topics, setTopics] = useState<TopicGroup[]>([]);
+  const [partCounts, setPartCounts] = useState<Partial<Record<PartCode, number>>>({});
+  const [cfg, setCfg] = useState<{ t: PartCode; n: number; ownLen: number; realLen: number } | null>(
+    null
+  );
+  const [run, setRun] = useState<RunState | null>(null);
+  const [loading, setLoading] = useState(false);
+  const [errMsg, setErrMsg] = useState<string | null>(null);
+
+  useEffect(() => {
+    restoreActiveSession().then((restored) => {
+      if (restored) setRun(restored);
+    });
+  }, []);
+
+  const updateState = (updater: (prev: UserState) => UserState) => {
+    setState((prev) => {
+      const next = updater(prev);
+      saveState(next);
+      return next;
+    });
+  };
+
+  useEffect(() => {
+    if (!sk) return;
+    const ps = (Object.keys(PART_META) as PartCode[]).filter((t) => PART_META[t].k === sk);
+    Promise.all(ps.map(async (t) => [t, (await getTopics(t)).length] as const))
+      .then((entries) => {
+        const next: Partial<Record<PartCode, number>> = {};
+        for (const [t, count] of entries) next[t] = count;
+        setPartCounts(next);
+      })
+      .catch(() => {});
+  }, [sk]);
+
+  useEffect(() => {
+    if (!part) {
+      setTopics([]);
+      return;
+    }
+    setLoading(true);
+    setErrMsg(null);
+    getTopics(part)
+      .then((list) => {
+        setTopics(list);
+        setTopicTab('hot');
+      })
+      .catch((e) => setErrMsg(e instanceof Error ? e.message : 'Lỗi tải dữ liệu'))
+      .finally(() => setLoading(false));
+  }, [part]);
+
+  const startSession = (
+    name: string,
+    secs: RunSection[],
+    opts: { mock?: boolean; key?: string } = {}
+  ) => {
+    const firstSec = secs[0];
+    const now = Date.now();
+    const preparedSecs = secs.map((s) => ({
+      ...s,
+      items: s.items.map((it) => ({
+        ...it,
+        ord: it.t === 'r2' && !it.ord ? shuf([0, 1, 2, 3, 4]) : it.ord,
+      })),
+    }));
+    const nextRun: RunState = {
+      name,
+      secs: preparedSecs,
+      s: 0,
+      i: 0,
+      end: firstSec.min ? now + firstSec.min * 60000 : 0,
+      t0: now,
+      done: false,
+      mock: Boolean(opts.mock),
+      key: opts.key,
+      pend: [],
+      sum: {},
+    };
+    saveActiveSession(nextRun);
+    setRun(nextRun);
+    window.scrollTo(0, 0);
+  };
+
+  const finishRun = (current: RunState) => {
+    audioCtrl.stop();
+    clearActiveSession();
+    const sum: Partial<Record<SkillCode, [number, number]>> = {};
+    const allItems = current.secs.flatMap((s) => s.items);
+    for (const it of allItems) {
+      const g = grade(it);
+      if (g) {
+        const k = PART_META[it.t].k;
+        sum[k] = sum[k] || [0, 0];
+        sum[k]![0] += g[0];
+        sum[k]![1] += g[1];
+      }
+    }
+    const sc: Partial<Record<SkillCode, number>> = {};
+    for (const k of Object.keys(sum) as SkillCode[]) {
+      const [ok, tot] = sum[k]!;
+      sc[k] = Math.round((ok / tot) * 50);
+    }
+    const pend = [
+      ...new Set(
+        allItems.map((i) => PART_META[i.t].k).filter((k): k is SkillCode => k === 'w' || k === 's')
+      ),
+    ];
+    const h: HistoryEntry = {
+      n: current.name,
+      d: today(),
+      at: new Date().toLocaleString('vi-VN', {
+        hour: '2-digit',
+        minute: '2-digit',
+        day: '2-digit',
+        month: '2-digit',
+      }),
+      sc,
+      sum,
+      pend,
+      items: allItems.map((x) => ({
+        t: x.t,
+        id: x.d.id,
+        a: x.a,
+        ord: x.ord,
+      })),
+    };
+    updateState((prev) => {
+      const nextDone = current.key ? { ...prev.done, [current.key]: 1 as const } : prev.done;
+      return {
+        ...prev,
+        hist: [h, ...prev.hist].slice(0, 60),
+        done: nextDone,
+      };
+    });
+    setRun({
+      ...current,
+      done: true,
+      h,
+      pend,
+      sum,
+      step: pend.length ? 'ai' : '',
+    });
+    window.scrollTo(0, 0);
+  };
+
+  const handleNextSection = () => {
+    if (!run) return;
+    if (run.s < run.secs.length - 1) {
+      const nextS = run.s + 1;
+      const nextSec = run.secs[nextS];
+      const now = Date.now();
+      const nextRun: RunState = {
+        ...run,
+        s: nextS,
+        i: 0,
+        end: nextSec.min ? now + nextSec.min * 60000 : 0,
+        t0: now,
+      };
+      saveActiveSession(nextRun);
+      setRun(nextRun);
+      window.scrollTo(0, 0);
+    } else {
+      finishRun(run);
+    }
+  };
+
+  const openConfig = async (t: PartCode) => {
+    setLoading(true);
+    try {
+      const { own, real } = await loadPartData(t);
+      setCfg({ t, n: PART_META[t].def, ownLen: own.length, realLen: real.length });
+      window.scrollTo(0, 0);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const startRandomMix = async () => {
+    if (!cfg) return;
+    setLoading(true);
+    try {
+      const { own, real } = await loadPartData(cfg.t);
+      const picked = pickFromPool(own, real, cfg.n, state.ratio);
+      const k = PART_META[cfg.t].k;
+      const items: RunItem[] = picked.map((d) => ({ t: cfg.t, d, a: {} }));
+      startSession(`Luyện trộn · ${SKILL_NAMES[k]}`, [
+        { k, min: Math.ceil(PART_META[cfg.t].min * cfg.n), items },
+      ]);
+      setCfg(null);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const startMock = async (m: MockConfig) => {
+    setLoading(true);
+    setErrMsg(null);
+    try {
+      await loadAllForMock(m.sec);
+      const exams = await loadExams();
+      const fullExam = shuf(exams.filter((e) => ['1', '2', '3', '4'].every((p) => e.w[p])))[0];
+      const secs: RunSection[] = [];
+      for (const [k, min, partMap] of m.sec) {
+        const items: RunItem[] = [];
+        for (const [t, count] of Object.entries(partMap) as Array<[PartCode, number]>) {
+          const { own, real } = await loadPartData(t);
+          if (m.id === 'full' && k === 'w' && fullExam) {
+            const match = real.find((d) => (d as { n?: number }).n === fullExam.n);
+            if (match) {
+              items.push({ t, d: match, a: {} });
+              continue;
+            }
+          }
+          const picked = pickFromPool(own, real, count, state.ratio);
+          for (const d of picked) items.push({ t, d, a: {} });
+        }
+        secs.push({ k, min, items });
+      }
+      startSession(m.id === 'full' ? 'Thi thử' : `${m.n} · ${m.label}`, secs, { mock: true });
+    } catch (e) {
+      setErrMsg(e instanceof Error ? e.message : 'Lỗi tải đề thi');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const openHistory = async (h: HistoryEntry) => {
+    setLoading(true);
+    setErrMsg(null);
+    try {
+      const resolved: RunItem[] = [];
+      for (const item of h.items || []) {
+        const d = await findItemById(item.t, item.id);
+        if (d) {
+          resolved.push({ t: item.t, d, a: item.a || {}, ord: item.ord });
+        }
+      }
+      setRun({
+        name: h.n,
+        secs: [{ k: 'g', min: 0, items: resolved }],
+        s: 0,
+        i: 0,
+        end: 0,
+        t0: 0,
+        done: true,
+        mock: false,
+        h,
+        pend: h.pend || [],
+        sum: h.sum || {},
+      });
+      window.scrollTo(0, 0);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const goTab = (next: Tab) => {
+    audioCtrl.stop();
+    clearActiveSession();
+    setRun(null);
+    setCfg(null);
+    setSk(null);
+    setPart(null);
+    setTab(next);
+    window.scrollTo(0, 0);
+  };
+
+  const renderHome = () => {
+    if (cfg) {
+      const meta = PART_META[cfg.t];
+      const unit = cfg.t === 'g' || cfg.t === 'l1' ? 'câu' : 'bài';
+      const opts = cfg.t === 'g' || cfg.t === 'l1' ? [5, 10, 20, 30] : [1, 2, 3];
+      const maxLen = cfg.ownLen || cfg.realLen;
+      return (
+        <>
+          <PageHeader title="Luyện trộn" onBack={() => setCfg(null)} />
+          <p className="m">{meta.n}</p>
+          <h2>Số {unit}</h2>
+          <div className="seg">
+            {opts
+              .filter((v) => v <= maxLen)
+              .map((v) => (
+                <button
+                  key={v}
+                  type="button"
+                  className={cfg.n === v ? 'sel' : ''}
+                  onClick={() => setCfg({ ...cfg, n: v })}
+                >
+                  {v}
+                </button>
+              ))}
+          </div>
+          <h2>Tỉ lệ nguồn đề</h2>
+          <div className="card">
+            <div className="row">
+              <b className="grow">Thực tế {state.ratio}%</b>
+              <b>Tự soạn {100 - state.ratio}%</b>
+            </div>
+            <input
+              type="range"
+              min={0}
+              max={100}
+              step={10}
+              value={state.ratio}
+              aria-label="Tỉ lệ đề thực tế"
+              onChange={(e) => updateState((p) => ({ ...p, ratio: Number(e.target.value) }))}
+            />
+            {!cfg.realLen ? (
+              <div className="m">Phần này hiện chỉ có đề tự soạn.</div>
+            ) : !cfg.ownLen ? (
+              <div className="m">Phần này hiện chỉ có đề thực tế.</div>
+            ) : null}
+          </div>
+          <br />
+          <button type="button" className="btn" onClick={startRandomMix}>
+            Bắt đầu · {Math.ceil(meta.min * cfg.n)} phút
+          </button>
+        </>
+      );
+    }
+
+    if (part) {
+      const skill = SKILL_LIST.find((s) => s.k === PART_META[part].k)!;
+      const hot = topics.filter((x) => x.hot);
+      const other = topics.filter((x) => !x.hot);
+      const shown = hot.length ? (topicTab === 'hot' ? hot : other) : topics;
+      return (
+        <>
+          <PageHeader title={PART_META[part].n.replace('Part', 'Phần')} onBack={() => setPart(null)} />
+          {hot.length ? (
+            <div className="tabs">
+              <button
+                type="button"
+                className={topicTab === 'hot' ? 'sel' : ''}
+                onClick={() => setTopicTab('hot')}
+              >
+                🔥 Đang ra thi ({hot.length})
+              </button>
+              <button
+                type="button"
+                className={topicTab === 'more' ? 'sel' : ''}
+                onClick={() => setTopicTab('more')}
+              >
+                Luyện thêm ({other.length})
+              </button>
+            </div>
+          ) : null}
+          {part !== 'w5' ? (
+            <button
+              type="button"
+              className="btn alt"
+              style={{ marginBottom: 10 }}
+              onClick={() => openConfig(part)}
+            >
+              Luyện trộn ngẫu nhiên
+            </button>
+          ) : null}
+          {loading ? <div className="card m">Đang tải dữ liệu…</div> : null}
+          {errMsg ? <div className="card m">{errMsg}</div> : null}
+          {shown.map((x) => {
+            const doneKey = `${part}:${x.n}`;
+            return (
+              <button
+                key={x.n}
+                type="button"
+                className="card"
+                onClick={() => {
+                  const list: RunItem[] = x.items.map((d) => ({ t: part, d, a: {} }));
+                  startSession(
+                    `${SKILL_NAMES[PART_META[part].k]} · ${x.n}`,
+                    [{ k: PART_META[part].k, min: Math.ceil(PART_META[part].min * list.length), items: list }],
+                    { key: doneKey }
+                  );
+                }}
+              >
+                <SkillIcon k={skill.k} color={skill.c} />
+                <span className="grow">
+                  <b>{x.n}</b>
+                  {x.items.length > 1 ? (
+                    <div className="m">
+                      {x.items.length} {part === 'g' || part === 'l1' ? 'câu' : 'phiên bản'}
+                    </div>
+                  ) : null}
+                </span>
+                {state.done[doneKey] ? <span className="chk">✓</span> : <span className="m">›</span>}
+              </button>
+            );
+          })}
+        </>
+      );
+    }
+
+    if (sk) {
+      const skill = SKILL_LIST.find((s) => s.k === sk)!;
+      const ps = (Object.keys(PART_META) as PartCode[]).filter((t) => PART_META[t].k === sk);
+      return (
+        <>
+          <PageHeader title={`Luyện tập kỹ năng ${skill.n}`} onBack={() => setSk(null)} />
+          {ps.map((t) => (
+            <button
+              key={t}
+              type="button"
+              className="card sk"
+              onClick={() => {
+                setPart(t);
+                window.scrollTo(0, 0);
+              }}
+            >
+              <SkillIcon k={skill.k} color={skill.c} />
+              <span className="grow">
+                <b>{PART_META[t].n.replace('Part', 'Phần').replace(' · ', ': ')}</b>
+                <div className="m">
+                  {partCounts[t] != null ? `${partCounts[t]} chủ đề` : 'Đang tải…'}
+                </div>
+              </span>
+              <span className="m">›</span>
+            </button>
+          ))}
+          {sk === 'r' ? (
+            <div className="card sk m">Phần 4: Đọc hiểu văn bản dài · đang cập nhật</div>
+          ) : null}
+          {sk === 'l' ? (
+            <div className="card sk m">Phần 4: Độc thoại · đang cập nhật</div>
+          ) : null}
+        </>
+      );
+    }
+
+    return (
+      <>
+        <h1>Kỹ năng</h1>
+        <p className="m" style={{ margin: '6px 0 14px' }}>
+          Chọn kỹ năng bạn muốn luyện
+        </p>
+        {SKILL_LIST.map((s) => (
+          <button
+            key={s.k}
+            type="button"
+            className="card sk"
+            onClick={() => {
+              setSk(s.k);
+              window.scrollTo(0, 0);
+            }}
+          >
+            <SkillIcon k={s.k} color={s.c} />
+            <span className="grow">
+              <b style={{ fontSize: 18 }}>{s.n}</b>
+              <div className="m">{s.d}</div>
+            </span>
+            <span className="m">›</span>
+          </button>
+        ))}
+      </>
+    );
+  };
+
+  const renderMock = () => (
+    <>
+      <h1 style={{ marginBottom: 14 }}>Thi thử</h1>
+      {errMsg ? <div className="card m">{errMsg}</div> : null}
+      {MOCK_CONFIGS.map((m) => (
+        <button
+          key={m.id}
+          type="button"
+          className="card mk"
+          disabled={loading}
+          onClick={() => startMock(m)}
+        >
+          <b className="grow">{m.n}</b>
+          <span className="tag">{m.label}</span>
+        </button>
+      ))}
+    </>
+  );
+
+  const renderResults = () => {
+    const last = state.hist.find((h) => rank(h));
+    const lastRank = last ? rank(last) : null;
+    return (
+      <>
+        <h1 style={{ marginBottom: 14 }}>Kết quả</h1>
+        {last && lastRank ? (
+          <>
+            <div className="hero row">
+              <span className="rank">{lastRank}</span>
+              <span className="grow">
+                <b>Xếp hạng gần nhất</b>
+                <div>{last.n}</div>
+              </span>
+            </div>
+            <div className="ladder">
+              {LV.map((l) => (
+                <span key={l} className={l === lastRank ? 'sel' : ''}>
+                  {l}
+                </span>
+              ))}
+            </div>
+          </>
+        ) : null}
+        <button type="button" className="btn" onClick={() => goTab('mock')}>
+          Kiểm tra ngay
+        </button>
+        <br />
+        {state.hist.length ? (
+          state.hist.map((h, idx) => {
+            const t = total(h);
+            const r = rank(h);
+            return (
+              <button
+                key={idx}
+                type="button"
+                className="card"
+                onClick={() => openHistory(h)}
+              >
+                <span className="grow">
+                  <b>{h.n}</b>
+                  <div className="m">{h.at || h.d}</div>
+                </span>
+                {!onlyG(h) ? <span className="lv">{r || 'Chờ điểm'}</span> : null}
+                <span style={{ textAlign: 'right' }}>
+                  <b style={{ fontSize: 22 }}>{t.v ?? '–'}</b>
+                  <span className="m">/{t.max}</span>
+                  {t.wait ? <div className="m">tạm tính</div> : null}
+                </span>
+              </button>
+            );
+          })
+        ) : (
+          <div className="card m">Chưa có lần kiểm tra nào.</div>
+        )}
+      </>
+    );
+  };
+
+  return (
+    <>
+      <main id="app">
+        {run ? (
+          run.done ? (
+            <ResultView
+              run={run}
+              hist={state.hist}
+              onSetStep={(step) => setRun({ ...run, step })}
+              onUpdateAiScore={(k, val) => {
+                if (!run.h) return;
+                const nextSc = { ...run.h.sc };
+                if (val === undefined) delete nextSc[k];
+                else nextSc[k] = val;
+                const updatedH = { ...run.h, sc: nextSc };
+                updateState((prev) => ({
+                  ...prev,
+                  hist: prev.hist.map((item) => (item === run.h ? updatedH : item)),
+                }));
+                setRun({ ...run, h: updatedH });
+              }}
+              onOpenHistory={openHistory}
+              onGoResults={() => goTab('res')}
+            />
+          ) : (
+            <Runner
+              run={run}
+              onUpdate={(next) => {
+                saveActiveSession(next);
+                setRun(next);
+              }}
+              onNextSection={handleNextSection}
+              onQuit={() => {
+                clearActiveSession();
+                setRun(null);
+              }}
+            />
+          )
+        ) : tab === 'home' ? (
+          renderHome()
+        ) : tab === 'mock' ? (
+          renderMock()
+        ) : (
+          renderResults()
+        )}
+      </main>
+
+      {!run ? (
+        <nav className="bottom-nav">
+          <div>
+            {(
+              [
+                ['home', '◉', 'Kỹ năng'],
+                ['mock', '◷', 'Thi thử'],
+                ['res', '★', 'Kết quả'],
+              ] as const
+            ).map(([id, ico, label]) => (
+              <button
+                key={id}
+                type="button"
+                aria-current={tab === id}
+                onClick={() => goTab(id)}
+              >
+                <b>{ico}</b>
+                {label}
+              </button>
+            ))}
+          </div>
+        </nav>
+      ) : null}
+    </>
+  );
+};

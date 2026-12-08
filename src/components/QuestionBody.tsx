@@ -1,0 +1,496 @@
+import React, { useEffect, useState } from 'react';
+import { audioCtrl, estimateSecs, getLines, mmss } from '../audio';
+import { PART_META } from '../data';
+import { fields, words } from '../scoring';
+import type {
+  GrammarItem,
+  ListeningP1Item,
+  ListeningP2Item,
+  ListeningP3Item,
+  ReadingP1Item,
+  ReadingP2Item,
+  ReadingP3Item,
+  RunItem,
+  WritingSpeakingTask,
+} from '../types';
+
+const AudioPlayer: React.FC<{
+  playerKey: string;
+  it: RunItem;
+  rev: boolean;
+  mock: boolean;
+  onPlayCount?: () => void;
+}> = ({ playerKey, it, rev, mock, onPlayCount }) => {
+  const est = estimateSecs(it.t, it.d);
+  const hasAudio = Boolean((it.d as { audio?: string }).audio) || est > 0;
+  const [pos, setPos] = useState(0);
+  const [dur, setDur] = useState(est);
+  const [err, setErr] = useState('');
+
+  useEffect(() => {
+    setPos(0);
+    setDur(est);
+    setErr('');
+  }, [playerKey, est]);
+
+  const out = !rev && mock && (it.plays || 0) >= 2;
+  const hasRealAudio = Boolean((it.d as { audio?: string }).audio);
+
+  const handlePlay = () => {
+    if (audioCtrl.activeKey === playerKey) {
+      audioCtrl.stop(() => setPos(0));
+      return;
+    }
+    if (mock && !rev) {
+      onPlayCount?.();
+    }
+    audioCtrl.play(
+      playerKey,
+      it.t,
+      it.d,
+      (sec, totalDur) => {
+        setPos(sec);
+        setDur(totalDur || est || 1);
+      },
+      () => setPos(0),
+      (msg) => setErr(msg)
+    );
+  };
+
+  return (
+    <div className="card pl">
+      <button
+        type="button"
+        className="play"
+        disabled={!hasAudio || out}
+        onClick={handlePlay}
+      >
+        ▶ Play/Stop
+      </button>
+      <div className="track">
+        <span className="now">{mmss(pos)}</span>
+        <input
+          type="range"
+          value={pos}
+          max={dur || 1}
+          readOnly
+          disabled
+          aria-label="Tiến độ nghe"
+        />
+        <span>{mmss(dur)}</span>
+      </div>
+      <div className="m">
+        {err
+          ? err
+          : !hasAudio
+            ? 'Chưa có file nghe'
+            : mock && !rev
+              ? `Còn ${Math.max(0, 2 - (it.plays || 0))} lượt nghe`
+              : hasRealAudio
+                ? 'Audio chuẩn'
+                : 'Giọng đọc máy (tạm thời)'}
+      </div>
+    </div>
+  );
+};
+
+const TranscriptBox: React.FC<{ it: RunItem }> = ({ it }) => {
+  const ls = getLines(it.t, it.d);
+  return (
+    <details className="card ts">
+      <summary>Transcript</summary>
+      {ls.length ? (
+        ls.map((l, idx) => (
+          <p key={idx}>
+            {l[1] ? <b>{l[1]}: </b> : null}
+            {l[2]}
+          </p>
+        ))
+      ) : (
+        <p className="m">Chưa có transcript cho câu này.</p>
+      )}
+    </details>
+  );
+};
+
+const SpeakingTimer: React.FC<{ prep: number; speak: number }> = ({ prep, speak }) => {
+  const [text, setText] = useState('');
+
+  useEffect(() => {
+    return () => {};
+  }, [prep, speak]);
+
+  useEffect(() => {
+    let id: number | null = null;
+    if (!text) return;
+    if (text === 'Hết giờ') return;
+    const n = Number(text);
+    if (Number.isNaN(n)) return;
+    id = window.setTimeout(() => {
+      const next = n - 1;
+      setText(next > 0 ? String(next) : 'Hết giờ');
+    }, 1000);
+    return () => {
+      if (id !== null) window.clearTimeout(id);
+    };
+  }, [text]);
+
+  return (
+    <div className="card">
+      <b>Luyện nhịp nói</b>
+      <div className="m">
+        {prep ? 'Chuẩn bị 60 giây, nói 2 phút' : `${speak} giây cho mỗi câu`}
+      </div>
+      <div className="seg">
+        {prep ? (
+          <button type="button" onClick={() => setText(String(prep))}>
+            Chuẩn bị {prep}s
+          </button>
+        ) : null}
+        <button type="button" onClick={() => setText(String(speak))}>
+          Nói {speak}s
+        </button>
+      </div>
+      <div
+        style={{ fontSize: 34, fontWeight: 800, textAlign: 'center', minHeight: text ? 46 : 0 }}
+        aria-live="polite"
+      >
+        {text}
+      </div>
+    </div>
+  );
+};
+
+export const QuestionBody: React.FC<{
+  it: RunItem;
+  rev: boolean;
+  mock: boolean;
+  playerKey: string;
+  onAnswer: (key: string, val: number | string | undefined) => void;
+  onMoveR2?: (idx: number, dir: -1 | 1) => void;
+  onPlayCount?: () => void;
+}> = ({ it, rev, mock, playerKey, onAnswer, onMoveR2, onPlayCount }) => {
+  const t = it.t;
+
+  if (t === 'g' || t === 'l1') {
+    const d = it.d as GrammarItem | ListeningP1Item;
+    return (
+      <>
+        <div className="card">
+          <b style={{ fontSize: 17 }}>{d.q}</b>
+        </div>
+        {t === 'l1' && (
+          <AudioPlayer
+            playerKey={playerKey}
+            it={it}
+            rev={rev}
+            mock={mock}
+            onPlayCount={onPlayCount}
+          />
+        )}
+        {d.o.map((label, j) => {
+          const cls = rev
+            ? j === d.a
+              ? 'ok'
+              : it.a[0] === j
+                ? 'no'
+                : ''
+            : it.a[0] === j
+              ? 'sel'
+              : '';
+          return (
+            <button
+              key={j}
+              type="button"
+              className={`opt ${cls}`}
+              disabled={rev}
+              onClick={() => onAnswer('0', j)}
+            >
+              <b>{'ABCD'[j]}</b>
+              <span>{label}</span>
+            </button>
+          );
+        })}
+        {rev && 'e' in d && d.e ? <div className="why">{d.e}</div> : null}
+        {rev && t === 'l1' ? (
+          <>
+            <br />
+            <TranscriptBox it={it} />
+          </>
+        ) : null}
+      </>
+    );
+  }
+
+  if (t === 'r1') {
+    const d = it.d as ReadingP1Item;
+    return (
+      <>
+        {d.i.map((q, i) => {
+          const val = it.a[i];
+          const cls = rev ? (val === q.a ? 'ok' : 'no') : '';
+          return (
+            <div className="card" key={i}>
+              <p style={{ marginBottom: 8 }}>
+                {i + 1}. {q.q}
+              </p>
+              <select
+                className={cls}
+                disabled={rev}
+                value={val === undefined ? '' : String(val)}
+                onChange={(e) =>
+                  onAnswer(String(i), e.target.value === '' ? undefined : Number(e.target.value))
+                }
+              >
+                <option value="">Chọn…</option>
+                {q.o.map((optLabel, j) => (
+                  <option key={j} value={j}>
+                    {optLabel}
+                  </option>
+                ))}
+              </select>
+              {rev && val !== q.a ? (
+                <div className="why">
+                  Đáp án: <b>{q.o[q.a]}</b>
+                </div>
+              ) : null}
+              {rev && q.e ? <div className="m">{q.e}</div> : null}
+            </div>
+          );
+        })}
+      </>
+    );
+  }
+
+  if (t === 'r2') {
+    const d = it.d as ReadingP2Item;
+    const ord = it.ord || [0, 1, 2, 3, 4];
+    return (
+      <>
+        <h2>{d.t}</h2>
+        {d.prov ? <span className="tag h">Đáp án tạm, cần kiểm tra</span> : null}
+        <div className="card" style={{ background: 'var(--soft)' }}>
+          {d.f}
+        </div>
+        {ord.map((v, i) => (
+          <div className={`card row ${rev ? (v === i ? 'ok' : 'no') : ''}`} key={i}>
+            <b>{i + 1}</b>
+            <span className="grow">{d.s[v]}</span>
+            {!rev && onMoveR2 ? (
+              <span style={{ display: 'grid', gap: 4 }}>
+                <button
+                  type="button"
+                  className="ico"
+                  disabled={i === 0}
+                  aria-label="Lên"
+                  onClick={() => onMoveR2(i, -1)}
+                >
+                  ↑
+                </button>
+                <button
+                  type="button"
+                  className="ico"
+                  disabled={i === 4}
+                  aria-label="Xuống"
+                  onClick={() => onMoveR2(i, 1)}
+                >
+                  ↓
+                </button>
+              </span>
+            ) : null}
+          </div>
+        ))}
+        {rev ? (
+          <div className="why">
+            <b>Thứ tự đúng</b>
+            <ol style={{ paddingLeft: 18 }}>
+              {d.s.map((s, idx) => (
+                <li key={idx}>{s}</li>
+              ))}
+            </ol>
+            {d.e}
+            {d.vi ? (
+              <>
+                <br />
+                <br />
+                {d.vi}
+              </>
+            ) : null}
+          </div>
+        ) : null}
+      </>
+    );
+  }
+
+  if (t === 'r3') {
+    const d = it.d as ReadingP3Item;
+    const labels = ['Person A', 'Person B', 'Person C', 'Person D'];
+    return (
+      <>
+        <h2>{d.t.replace(/^\d+ \| /, '')}</h2>
+        {d.p.map((p, i) => (
+          <div className="card" key={i}>
+            <b>Person {'ABCD'[i]}</b>
+            <p>{p}</p>
+          </div>
+        ))}
+        {d.q.map((q, i) => {
+          const val = it.a[i];
+          const cls = rev ? (val === q.a ? 'ok' : 'no') : '';
+          return (
+            <div className="card" key={i}>
+              <p style={{ marginBottom: 8 }}>
+                {i + 1}. {q.q}
+              </p>
+              <select
+                className={cls}
+                disabled={rev}
+                value={val === undefined ? '' : String(val)}
+                onChange={(e) =>
+                  onAnswer(String(i), e.target.value === '' ? undefined : Number(e.target.value))
+                }
+              >
+                <option value="">Chọn…</option>
+                {labels.map((lab, j) => (
+                  <option key={j} value={j}>
+                    {lab}
+                  </option>
+                ))}
+              </select>
+              {rev && val !== q.a ? (
+                <div className="why">
+                  Đáp án: <b>{labels[q.a]}</b>
+                </div>
+              ) : null}
+              {rev && q.e ? <div className="m">{q.e}</div> : null}
+            </div>
+          );
+        })}
+      </>
+    );
+  }
+
+  if (t === 'l2' || t === 'l3') {
+    const d = it.d as ListeningP2Item | ListeningP3Item;
+    const labels =
+      t === 'l2' ? ['Person A', 'Person B', 'Person C', 'Person D'] : ['Man', 'Woman', 'Both'];
+    return (
+      <>
+        <h2>{d.t.replace(/^Topic:\s*/i, '')}</h2>
+        <AudioPlayer
+          playerKey={playerKey}
+          it={it}
+          rev={rev}
+          mock={mock}
+          onPlayCount={onPlayCount}
+        />
+        {d.q.map((q, i) => {
+          const val = it.a[i];
+          const cls = rev ? (val === q.a ? 'ok' : 'no') : '';
+          return (
+            <div className="card" key={i}>
+              <p style={{ marginBottom: 8 }}>
+                {i + 1}. {t === 'l2' ? 'Ai: ' : ''}
+                {q.q}
+              </p>
+              <select
+                className={cls}
+                disabled={rev}
+                value={val === undefined ? '' : String(val)}
+                onChange={(e) =>
+                  onAnswer(String(i), e.target.value === '' ? undefined : Number(e.target.value))
+                }
+              >
+                <option value="">Chọn…</option>
+                {labels.map((lab, j) => (
+                  <option key={j} value={j}>
+                    {lab}
+                  </option>
+                ))}
+              </select>
+              {rev && val !== q.a ? (
+                <div className="why">
+                  Đáp án: <b>{labels[q.a]}</b>
+                </div>
+              ) : null}
+            </div>
+          );
+        })}
+        {rev ? <TranscriptBox it={it} /> : null}
+      </>
+    );
+  }
+
+  const ws = it.d as WritingSpeakingTask;
+  const promptCard = (
+    <div className="card">
+      <span className="tag">Đề {ws.n}</span>
+      {ws.frame && !ws.img.length ? (
+        <div className="frame">
+          Khung hình đề viết
+          <br />
+          (chờ bổ sung ảnh)
+        </div>
+      ) : null}
+      {ws.img.map((src, idx) => (
+        <img key={idx} className="pic" src={`./data/${src}`} alt="Ảnh đề bài" />
+      ))}
+      {ws.x.map((line, idx) => (
+        <p key={idx} style={{ marginTop: 6 }}>
+          {line}
+        </p>
+      ))}
+    </div>
+  );
+
+  if (PART_META[t].k === 'w') {
+    return (
+      <>
+        {promptCard}
+        {fields(it).map(([label, hint, oneLine], i) => {
+          const val = String(it.a[i] || '');
+          return (
+            <React.Fragment key={i}>
+              <p style={{ marginTop: 12, fontWeight: 600 }}>{label}</p>
+              {oneLine ? (
+                <input
+                  type="text"
+                  disabled={rev}
+                  value={val}
+                  onChange={(e) => onAnswer(String(i), e.target.value)}
+                />
+              ) : (
+                <textarea
+                  disabled={rev}
+                  value={val}
+                  onChange={(e) => onAnswer(String(i), e.target.value)}
+                />
+              )}
+              <div className="m">
+                {hint} · {words(val)} từ
+              </div>
+            </React.Fragment>
+          );
+        })}
+      </>
+    );
+  }
+
+  const secMap: Record<string, [number, number]> = {
+    s1: [0, 30],
+    s2: [0, 45],
+    s3: [0, 45],
+    s4: [60, 120],
+  };
+  const [prep, speak] = secMap[t] || [0, 45];
+  return (
+    <>
+      {promptCard}
+      <SpeakingTimer prep={prep} speak={speak} />
+      <div className="why">
+        Chụp màn hình đề này, gửi cho AI bạn chọn, trả lời bằng giọng nói rồi xin điểm /50. Nhập
+        điểm sau khi nộp bài.
+      </div>
+    </>
+  );
+};

@@ -1,0 +1,206 @@
+export type SkillCode = 'g' | 'r' | 'l' | 'w' | 's';
+export type PartCode =
+  | 'g'
+  | 'r1'
+  | 'r2'
+  | 'r3'
+  | 'l1'
+  | 'l2'
+  | 'l3'
+  | 'w1'
+  | 'w2'
+  | 'w3'
+  | 'w4'
+  | 'w5'
+  | 's1'
+  | 's2'
+  | 's3'
+  | 's4';
+
+export interface BaseMeta {
+  id: string;
+  source: 'own' | 'real';
+  status: 'ready' | 'provisional' | 'draft';
+}
+
+export interface GrammarItem extends BaseMeta {
+  t: string;
+  q: string;
+  o: [string, string, string];
+  a: 0 | 1 | 2;
+  e?: string;
+}
+
+export interface ReadingP1Sub {
+  q: string;
+  o: [string, string, string];
+  a: 0 | 1 | 2;
+  e?: string;
+}
+
+export interface ReadingP1Item extends BaseMeta {
+  t: string;
+  i: ReadingP1Sub[];
+}
+
+export interface ReadingP2Item extends BaseMeta {
+  t: string;
+  f: string;
+  s: string[];
+  e?: string;
+  vi?: string;
+  prov?: boolean;
+}
+
+export interface ReadingP3Sub {
+  q: string;
+  a: 0 | 1 | 2 | 3;
+  e?: string;
+}
+
+export interface ReadingP3Item extends BaseMeta {
+  t: string;
+  p: string[];
+  q: ReadingP3Sub[];
+}
+
+export interface ListeningP1Item extends BaseMeta {
+  no?: number;
+  q: string;
+  vi?: string;
+  o: [string, string, string];
+  a: 0 | 1 | 2;
+  script?: string;
+  audio?: string;
+}
+
+export interface ListeningP2Sub {
+  q: string;
+  a: 0 | 1 | 2 | 3;
+}
+
+export interface ListeningP2Item extends BaseMeta {
+  t: string;
+  sp: string[];
+  q: ListeningP2Sub[];
+  audio?: string;
+}
+
+export interface ListeningP3Sub {
+  q: string;
+  a: 0 | 1 | 2;
+}
+
+export interface ListeningP3Item extends BaseMeta {
+  t: string;
+  d: Array<['M' | 'W', string]>;
+  q: ListeningP3Sub[];
+  audio?: string;
+}
+
+export interface WritingSpeakingTask extends BaseMeta {
+  n: number;
+  x: string[];
+  img: string[];
+  frame?: boolean;
+}
+
+export interface ExamBundle extends BaseMeta {
+  n: number;
+  w: Record<string, WritingSpeakingTask>;
+  s: Record<string, WritingSpeakingTask>;
+}
+
+export type AnyItemData =
+  | GrammarItem
+  | ReadingP1Item
+  | ReadingP2Item
+  | ReadingP3Item
+  | ListeningP1Item
+  | ListeningP2Item
+  | ListeningP3Item
+  | WritingSpeakingTask;
+
+export interface HotTopics {
+  r2: string[];
+  r3: string[];
+  l2: string[];
+  l3: string[];
+  w: string[];
+}
+
+export interface RunItem {
+  t: PartCode;
+  d: AnyItemData;
+  a: Record<string, number | string | undefined>;
+  ord?: number[];
+  checked?: boolean;
+  plays?: number;
+}
+
+export interface RunSection {
+  k: SkillCode;
+  min: number;
+  items: RunItem[];
+}
+
+export interface StoredItem {
+  t: PartCode;
+  id: string;
+  a: Record<string, number | string | undefined>;
+  ord?: number[];
+}
+
+export interface HistoryEntry {
+  n: string;
+  d: string;
+  at: string;
+  sc: Partial<Record<SkillCode, number>>;
+  sum: Partial<Record<SkillCode, [number, number]>>;
+  pend: SkillCode[];
+  items: StoredItem[];
+}
+
+export interface UserState {
+  hist: HistoryEntry[];
+  done: Record<string, 1>;
+  ratio: number;
+}
+
+export interface ActiveSession {
+  name: string;
+  secs: Array<{
+    k: SkillCode;
+    min: number;
+    items: Array<{
+      t: PartCode;
+      id: string;
+      a: Record<string, number | string | undefined>;
+      ord?: number[];
+      checked?: boolean;
+      plays?: number;
+    }>;
+  }>;
+  s: number;
+  i: number;
+  end: number;
+  t0: number;
+  mock: boolean;
+  key?: string;
+}
+
+export interface RunState {
+  name: string;
+  secs: RunSection[];
+  s: number;
+  i: number;
+  end: number;
+  t0: number;
+  done: boolean;
+  mock: boolean;
+  key?: string;
+  step?: 'ai' | '';
+  h?: HistoryEntry;
+  pend: SkillCode[];
+  sum: Partial<Record<SkillCode, [number, number]>>;
+}

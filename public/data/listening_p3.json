@@ -1,0 +1,690 @@
+[
+  {
+    "t": "changes in the workplace",
+    "d": [
+      [
+        "W",
+        "I'm thinking about switching to another job."
+      ],
+      [
+        "M",
+        "Why? Your current job is very stable."
+      ],
+      [
+        "W",
+        "I think I should try my hand at different fields. The jobs I take should only last around 1-2 years. I don't like staying too long in one job or with one company; that would be really boring. Nowadays, many companies offer temporary jobs, which allows me to try out different fields."
+      ],
+      [
+        "M",
+        "Oh, but if you stay longer at one company, they might offer you more opportunities for career advancement. I always want to stay long-term with a company that suits me."
+      ],
+      [
+        "W",
+        "Nowadays, young people who have just graduated from university are very talented and have many qualifications. I'm afraid that if I stick with one job and don't change to accumulate knowledge in various fields, it will be hard to compete with these young, talented people."
+      ],
+      [
+        "M",
+        "We also need to consider job satisfaction. If we do well, we need to be encouraged and motivated. That helps employees feel that their efforts and contributions to the company are worthwhile."
+      ],
+      [
+        "W",
+        "You're absolutely right, I couldn't agree more. In this age of technological advancement, many jobs have been replaced by machines. More and more people are losing their jobs due to the development of technology and engineering. I think this is a concerning issue."
+      ],
+      [
+        "M",
+        "I don't think so. Technology is helping us do our work more quickly, easily, and conveniently than ever. If we know how to leverage technology in our jobs, productivity will increase significantly, which in turn helps develop the economy and society."
+      ]
+    ],
+    "q": [
+      {
+        "q": "Continuity is important when planning a career",
+        "a": 0
+      },
+      {
+        "q": "Job security cannot be guaranteed",
+        "a": 1
+      },
+      {
+        "q": "Job satisfaction is important for motivator",
+        "a": 2
+      },
+      {
+        "q": "Technological improvement is good for the economy",
+        "a": 0
+      }
+    ],
+    "id": "l3_0001",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "the subject of beauty",
+    "d": [
+      [
+        "W",
+        "Hi, what are you reading?"
+      ],
+      [
+        "M",
+        "I'm reading an article about the concept of beauty."
+      ],
+      [
+        "W",
+        "Oh really, that sounds interesting. Beauty is something that can't be defined because everyone has a different perspective on it, right?"
+      ],
+      [
+        "M",
+        "Actually, people have quite similar perspectives on beauty. We always prefer beautiful things and are drawn to them."
+      ],
+      [
+        "W",
+        "Beauty in the past and now is very different. The older generation might see traditional things as beautiful, while the younger generation considers unique and unconventional things as beautiful. So, not everyone has the same view on beauty."
+      ],
+      [
+        "M",
+        "Beauty can be found in many places we wouldn't expect, or even within something considered ugly, there's always some beauty present. So, nothing in the world is entirely ugly."
+      ],
+      [
+        "W",
+        "Exactly. That's why the definition of beauty is constantly changing. In a few decades, people might find things beautiful that we once considered ugly."
+      ],
+      [
+        "M",
+        "That's one perspective. Let's wait and see how it changes."
+      ]
+    ],
+    "q": [
+      {
+        "q": "People share the very similar ideas about beauty",
+        "a": 0
+      },
+      {
+        "q": "Views of beauty change over time",
+        "a": 1
+      },
+      {
+        "q": "Beauty can be found in unlikely places",
+        "a": 2
+      },
+      {
+        "q": "Traditional ideas of beauty are going to change",
+        "a": 1
+      }
+    ],
+    "id": "l3_0002",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "actors",
+    "d": [
+      [
+        "W",
+        "What do you think about casting actors before casting them?"
+      ],
+      [
+        "M",
+        "I think it's absolutely necessary and the most important thing because it determines whether the actor is suitable for the role or not."
+      ],
+      [
+        "W",
+        "I understand that auditions are important. But if we only rely on a 15 to 20 minute audition, that short period of time cannot really show us the actor's full potential."
+      ],
+      [
+        "M",
+        "That's a good point. So I think it's better to let actors perform freestyle, not relying on the script, so that they can improvise, thereby clearly showing their acting skills."
+      ],
+      [
+        "W",
+        "But actors often respond best to a good script. And they also need a script provided by the director and directed to act according to the script. Actors can’t always act freely."
+      ],
+      [
+        "M",
+        "What do you think about stage actors moving to film acting?"
+      ],
+      [
+        "W",
+        "I think they are two completely different fields. When I was studying acting in college, stage acting and film acting were two completely separate subjects. They require different skills and qualities from the actor. So, it’s not easy to move from stage acting to film acting and vice versa."
+      ],
+      [
+        "M",
+        "That’s right. These are two very different forms of acting and they require different skills from the actor. However, as actors, I think we all need encouragement and support from the audience."
+      ],
+      [
+        "W",
+        "I completely agree. Actors need praise and feedback to feel recognized for their efforts and contributions."
+      ]
+    ],
+    "q": [
+      {
+        "q": "Auditions are the most important of casting",
+        "a": 0
+      },
+      {
+        "q": "Actors respond best to a strong script",
+        "a": 1
+      },
+      {
+        "q": "Theatre acting and movie acting require different skills",
+        "a": 2
+      },
+      {
+        "q": "Actors need to be praised",
+        "a": 2
+      }
+    ],
+    "id": "l3_0003",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "information and technology",
+    "d": [
+      [
+        "M",
+        "Hi, what have you been studying lately?"
+      ],
+      [
+        "W",
+        "Oh, I'm still studying technology and information systems—it's a really hot topic these days."
+      ],
+      [
+        "M",
+        "That's a fascinating field. I still can't imagine the future of humanity alongside technology. I think within the next hundred years, humans won't be able to keep up with the pace of information technology development."
+      ],
+      [
+        "W",
+        "I believe that the younger generation and future generations will become increasingly smarter, and they'll discover even more amazing things about information technology to benefit society."
+      ],
+      [
+        "M",
+        "But if technology advances too quickly and becomes too sophisticated, won't that cause a lot of people to lose their jobs? Many industries could be replaced by machines and robots. In the future, machines might even be smarter than humans."
+      ],
+      [
+        "W",
+        "I think machines are just there to support humans in their work; they can't replace us or be smarter than us. If machines and robots are involved in the work process, they will make our jobs less strenuous and improve efficiency. This, in turn, will drive continuous economic and social development alongside technological advancements."
+      ],
+      [
+        "M",
+        "What about the issue of personal data breaches? We should have more policies to protect personal information and prevent machines from leaking important personal data."
+      ],
+      [
+        "W",
+        "I agree with you. A major issue with information technology is the potential for data breaches. If we can improve this, it would be fantastic."
+      ]
+    ],
+    "q": [
+      {
+        "q": "The future generation will fail to cope with new information",
+        "a": 0
+      },
+      {
+        "q": "The information revolution will be good for the economy",
+        "a": 1
+      },
+      {
+        "q": "No computer is superior to the human brain",
+        "a": 1
+      },
+      {
+        "q": "More should be done to protect individual privacy",
+        "a": 2
+      }
+    ],
+    "id": "l3_0004",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "internet",
+    "d": [
+      [
+        "W",
+        "These days, there's so much information on the internet that I feel overwhelmed."
+      ],
+      [
+        "M",
+        "That's true. A lot of people feel the same way, especially with the mix of real and fake information. Sometimes we end up reading fake news."
+      ],
+      [
+        "W",
+        "That's why using the internet requires both knowledge and skills. Without good information-searching skills, we can waste a lot of time. There’s so much content uploaded to the internet every day, and we have to be cautious because it might not be accurate. As a result, people are gradually changing how they perceive the information they encounter online. It’s not like in the past when we read newspapers and believed everything was true."
+      ],
+      [
+        "M",
+        "Additionally, the internet has made people much more impatient than before. They want everything to yield quick results. People are losing the ability to wait for outcomes like they used to."
+      ],
+      [
+        "W",
+        "Exactly, because the internet allows us to find millions of results in less than a second. We're getting used to that, which is leading to a decline in patience and tolerance."
+      ]
+    ],
+    "q": [
+      {
+        "q": "There is too much information on the internet",
+        "a": 2
+      },
+      {
+        "q": "Using internet requires skills",
+        "a": 1
+      },
+      {
+        "q": "The internet is changing the way we think",
+        "a": 1
+      },
+      {
+        "q": "Internet has made people less patient",
+        "a": 2
+      }
+    ],
+    "id": "l3_0005",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "arts",
+    "d": [
+      [
+        "W",
+        "What magazine are you reading?"
+      ],
+      [
+        "M",
+        "I'm reading about art."
+      ],
+      [
+        "W",
+        "That sounds interesting. I think art is only for the wealthy. Poor people don’t have the opportunity or time to enjoy art."
+      ],
+      [
+        "M",
+        "Actually, art isn’t limited to any one group. If we have an interest, we can access art because it’s all around us."
+      ],
+      [
+        "W",
+        "I wish that when I was a child and in school, I had more exposure to the arts. I'm really glad that now, when my child goes to school, they can have more exposure to the arts."
+      ],
+      [
+        "M",
+        "Yes, that's great news. I hope that the authorities and the government will invest more in the arts and make them accessible to everyone, especially by adding more art classes in schools so that students can be exposed to art early on."
+      ],
+      [
+        "W",
+        "I agree. Children should be introduced to the arts early so they can develop their own sense of beauty sooner."
+      ],
+      [
+        "M",
+        "I think with the development of technology, where we just scroll a bit and see art videos and images flooding social media, art is becoming more accessible than ever."
+      ],
+      [
+        "W",
+        "Really? Let's wait and see how it unfolds.."
+      ]
+    ],
+    "q": [
+      {
+        "q": "Art is only suitable for the privileged few",
+        "a": 1
+      },
+      {
+        "q": "The government should invest more in arts",
+        "a": 0
+      },
+      {
+        "q": "Children should be exposed to art early",
+        "a": 2
+      },
+      {
+        "q": "In the future, art will become more accessible",
+        "a": 0
+      }
+    ],
+    "id": "l3_0006",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "politics",
+    "d": [
+      [
+        "M",
+        "Have you heard about the upcoming presidential election? A lot of young people have already voted, which shows that they're becoming more interested in politics."
+      ],
+      [
+        "W",
+        "Yes, it's very different from our time. When I was 18, I never paid attention to politics."
+      ],
+      [
+        "M",
+        "The technology era now gives us so many ways to engage with politics. Politicians often post their political activities on social media much more than they did in the past."
+      ],
+      [
+        "W",
+        "Actually, politicians still carry out traditional political activities too. They still hand out flyers and participate in volunteer work."
+      ],
+      [
+        "M",
+        "The development of information technology also overwhelms us with information. There’s so much news online that we don't know what to read. This makes keeping up with political news much more challenging than before."
+      ],
+      [
+        "W",
+        "I think that as technology advances, it becomes easier for us to stay updated on the news. Technology allows us to use advanced filters to easily sort out the news we need to know."
+      ],
+      [
+        "M",
+        "There are also more women involved in politics now than before. It seems society has become more open to women."
+      ],
+      [
+        "W",
+        "Exactly. Women have the same education and learning abilities as men. They even lead in many areas of life. In the future, more and more women will be participating in political activities."
+      ]
+    ],
+    "q": [
+      {
+        "q": "Young people are becoming more interested in politics",
+        "a": 2
+      },
+      {
+        "q": "Social media has changed political activism",
+        "a": 0
+      },
+      {
+        "q": "People are better informed political issues",
+        "a": 1
+      },
+      {
+        "q": "More women are likely to participate in politics",
+        "a": 2
+      }
+    ],
+    "id": "l3_0007",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "urban farming",
+    "d": [
+      [
+        "M",
+        "The government is discussing adding more farming space to big cities. What do you think about this?"
+      ],
+      [
+        "W",
+        "I think it’s a bad idea. Cities are already too crowded, and people don’t even have enough land for housing. How can we take land for farming and raising livestock?"
+      ],
+      [
+        "M",
+        "We could use spaces like balconies or parks for farming. These farming areas would make the city more beautiful and a better place to live. Plus, it would benefit the local economy since the city could become more self-sufficient in food production without relying on imports from other regions."
+      ],
+      [
+        "W",
+        "I agree that farming areas would make the landscape greener and more attractive. But adding farming space won’t significantly boost the local economy. Farmers have been transporting food into cities for a long time, and we’ve never had issues with food supply or shortages."
+      ],
+      [
+        "M",
+        "You make a good point. With limited farming space, it wouldn’t be enough to meet the food demands of city residents. We would still rely on food supplies from suburban areas."
+      ],
+      [
+        "W",
+        "Exactly. A few small farming spaces won’t fulfill the food demand, but they would take up a lot of valuable land that could be used for housing."
+      ]
+    ],
+    "q": [
+      {
+        "q": "Living space is more important than farming space",
+        "a": 1
+      },
+      {
+        "q": "Urban farming sites can be visually appealing",
+        "a": 2
+      },
+      {
+        "q": "Urban farming can benefit local economics",
+        "a": 0
+      },
+      {
+        "q": "Urban farming cannot meet food needs",
+        "a": 2
+      }
+    ],
+    "id": "l3_0008",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "community. (học chay đán án)",
+    "d": [
+      [
+        "M",
+        "You know, I believe building design can shape people’s behaviors and interactions from the start. When spaces are designed well, people feel comfortable and naturally start connecting."
+      ],
+      [
+        "W",
+        "Of course, design matters, but there’s no shortcut to building real community connections. Creating community takes time and consistency, even in spaces that encourage interaction."
+      ],
+      [
+        "M",
+        "Really? But I also feel that work communities and social communities aren’t as different as we might think. Both require spaces that help people feel connected and valued, whether it’s at work or in social settings."
+      ],
+      [
+        "W",
+        "I’m not sure I agree with that. Work communities and social communities serve very different purposes. In a social community, people gather out of personal interest and shared hobbies, but in work communities, people connect because of their job roles. That can affect how close they feel and how they interact with one another."
+      ],
+      [
+        "M",
+        "I see your point, but even in work communities, people still find ways to connect on a personal level. A good work environment encourages friendships that might go beyond work topics."
+      ],
+      [
+        "W",
+        "That’s a good point. And with technology, people can now connect for both work and social reasons, even if they’re not physically together. But I still think it’s important to build spaces where people can gather in person."
+      ],
+      [
+        "M",
+        "Yes, I agree, but I think technology has really changed how communities form. It makes connecting so much easier, and people don’t always need to meet face-to-face to feel a sense of community."
+      ],
+      [
+        "W",
+        "I see that, but I don’t think online connections can fully replace in-person gatherings. There’s a different energy when people come together in real spaces—something technology just can’t replicate."
+      ],
+      [
+        "M",
+        "I understand, but I feel that virtual spaces can be just as meaningful. Technology adds a new layer, making it possible for communities to thrive even across distances, and that’s valuable in its own way."
+      ]
+    ],
+    "q": [
+      {
+        "q": "Building design can influence people's behavior",
+        "a": 2
+      },
+      {
+        "q": "Creating community can take time",
+        "a": 1
+      },
+      {
+        "q": "Work communities and social communities are the same",
+        "a": 0
+      },
+      {
+        "q": "Technology has changed how community forms",
+        "a": 2
+      }
+    ],
+    "id": "l3_0009",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Children and Teenagers with Technology",
+    "d": [
+      [
+        "M",
+        "I've been thinking about how children and young people use technology nowadays. They seem very interested in learning through computers, tablets, and educational apps."
+      ],
+      [
+        "W",
+        "I agree. Technology-based lessons can make learning more enjoyable, and many children are excited to use digital tools in class."
+      ],
+      [
+        "M",
+        "However, I think technology can also affect their communication skills. Some children spend so much time online that they find it difficult to communicate with people face to face."
+      ],
+      [
+        "W",
+        "Yes, I've noticed that too. They may feel confident when sending messages, but they sometimes struggle to have conversations without using a device."
+      ],
+      [
+        "M",
+        "Another problem is that many families don't know how to manage their children's use of technology. I think parents need more support and guidance to set appropriate rules at home."
+      ],
+      [
+        "W",
+        "That may be true, but I also believe children can learn to control their own online behaviour. With proper education, they can understand when to stop using technology and how to interact responsibly online."
+      ]
+    ],
+    "q": [
+      {
+        "q": "Children are interested in technology-based learning",
+        "a": 2
+      },
+      {
+        "q": "Children have trouble communicating offline",
+        "a": 2
+      },
+      {
+        "q": "Families need help managing technology",
+        "a": 0
+      },
+      {
+        "q": "Children can learn to regulate their online interactions",
+        "a": 1
+      }
+    ],
+    "id": "l3_0010",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Environmental volunteer program",
+    "d": [
+      [
+        "M",
+        "I watched a news report about the clean-up program yesterday. To be honest, I think the media made it sound much more successful than it really was."
+      ],
+      [
+        "W",
+        "I agree. They only showed the best parts and ignored many problems. The benefits of the program were clearly exaggerated."
+      ],
+      [
+        "M",
+        "Exactly. And even with programs like this, I still think littering will always be a problem. Some people just do not care enough about public places."
+      ],
+      [
+        "W",
+        "Maybe, but I don't think we should give up. Volunteers can still make a difference."
+      ],
+      [
+        "M",
+        "That's true, but the problem will never completely disappear."
+      ],
+      [
+        "W",
+        "For me, the reason why volunteers join is not very important. Whether they do it because they care about the environment or because they want experience, the result can still be the same if they work hard."
+      ],
+      [
+        "M",
+        "I see your point. But I think we need stricter rules too. In my opinion, punishment is the most effective way to stop people from littering."
+      ],
+      [
+        "W",
+        "I'm not sure it is the best way. Education is also important."
+      ],
+      [
+        "M",
+        "Education helps, but without fines or punishment, many people will not change their behavior."
+      ]
+    ],
+    "q": [
+      {
+        "q": "The media exaggerates the benefits of the program",
+        "a": 2
+      },
+      {
+        "q": "Littering will always be a problem",
+        "a": 0
+      },
+      {
+        "q": "The motivation of volunteers does not affect the outcome of the program",
+        "a": 1
+      },
+      {
+        "q": "Punishment is the most effective way to prevent littering",
+        "a": 0
+      }
+    ],
+    "id": "l3_0011",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Local Cultural Differences",
+    "d": [
+      [
+        "M",
+        "Have you ever thought about how different local cultures can be, even within the same country?"
+      ],
+      [
+        "W",
+        "Definitely. When I visited different regions last year, I was really surprised by how unique each place felt — the food, the festivals, the daily customs."
+      ],
+      [
+        "M",
+        "For me, the hardest part is always the language. Even when people share a national language, local dialects and accents can create real misunderstandings. I honestly think language is the biggest barrier to experiencing a different local culture."
+      ],
+      [
+        "W",
+        "I would not say language alone is the biggest issue. There are other challenges too, like differences in values and social customs. But I am also concerned about how globalisation is affecting local cultures. International trends are slowly replacing traditional customs everywhere."
+      ],
+      [
+        "M",
+        "I think you are right about that. Globalisation is clearly changing the way people live, and local traditions are not as strong as they used to be."
+      ],
+      [
+        "W",
+        "What worries me most is that younger people seem less motivated to learn about their own heritage. They are more interested in global trends than in local traditions."
+      ],
+      [
+        "M",
+        "I am not completely sure about that. Some young people are actually very proud of where they come from and work hard to keep their traditions alive."
+      ],
+      [
+        "W",
+        "Maybe a few are. But in general, local knowledge is not being passed on the way it used to be. That is why I believe travel is really the most effective way to truly understand and appreciate cultural differences. You learn so much more by being there in person than by reading about it."
+      ],
+      [
+        "M",
+        "Travel can certainly be eye-opening. But I think there are other good ways to learn too, such as online resources and cultural events."
+      ]
+    ],
+    "q": [
+      {
+        "q": "Language is the main barrier to experiencing a local culture",
+        "a": 0
+      },
+      {
+        "q": "Globalization is having an impact on local cultures",
+        "a": 2
+      },
+      {
+        "q": "Young people are less interested in their own local heritage",
+        "a": 1
+      },
+      {
+        "q": "Travel is the best way to understand cultural differences",
+        "a": 1
+      }
+    ],
+    "id": "l3_0012",
+    "source": "own",
+    "status": "ready"
+  }
+]

@@ -1,0 +1,441 @@
+{
+ "part1_chi_co_dap_an": [
+  {
+   "no": 147,
+   "q": "A mom talks to her son about buying food.",
+   "answer": "10 pounds"
+  },
+  {
+   "no": 148,
+   "q": "How much does a bus card cost?",
+   "answer": "$20"
+  },
+  {
+   "no": 149,
+   "q": "What bus number stops near the boy’s home?",
+   "answer": "Eight"
+  },
+  {
+   "no": 150,
+   "q": "What time does the party start?",
+   "answer": "Three o’clock"
+  },
+  {
+   "no": 151,
+   "q": "A woman talks to her friend.",
+   "answer": "At 5:30 pm"
+  },
+  {
+   "no": 152,
+   "q": "What time is dinner?",
+   "answer": "7.30"
+  },
+  {
+   "no": 153,
+   "q": "A man has a new job.",
+   "answer": "3 days"
+  },
+  {
+   "no": 154,
+   "q": "Why can’t he do the job today?",
+   "answer": "He has another appointment"
+  },
+  {
+   "no": 155,
+   "q": "What is the man going to do?",
+   "answer": "Get something to eat"
+  },
+  {
+   "no": 156,
+   "q": "What is the new health center next to?",
+   "answer": "A train station"
+  },
+  {
+   "no": 157,
+   "q": "In which room will the director’s presentation happen?",
+   "answer": "The meeting room"
+  },
+  {
+   "no": 158,
+   "q": "On which floor is the French class?",
+   "answer": "Second"
+  },
+  {
+   "no": 159,
+   "q": "Where is she taking the staff to?",
+   "answer": "To a different country"
+  },
+  {
+   "no": 160,
+   "q": "What is she going to take with her?",
+   "answer": "Games"
+  },
+  {
+   "no": 161,
+   "q": "What can the staff use?",
+   "answer": "The computers"
+  },
+  {
+   "no": 162,
+   "q": "What do they decide to write about?",
+   "answer": "Historian"
+  },
+  {
+   "no": 163,
+   "q": "A trainer talks to his student.",
+   "answer": "Land"
+  },
+  {
+   "no": 164,
+   "q": "What does the teacher want the student to do?",
+   "answer": "Complete the assignment on time"
+  },
+  {
+   "no": 165,
+   "q": "What do the students need to do every Tuesday?",
+   "answer": "Write a report"
+  },
+  {
+   "no": 166,
+   "q": "Why can the repairman not do the job today?",
+   "answer": "He has another appointment"
+  },
+  {
+   "no": 167,
+   "q": "Where is the director’s presentation?",
+   "answer": "In the meeting room"
+  },
+  {
+   "no": 168,
+   "q": "Listen to a radio programme about a new restaurant.",
+   "answer": "The place was cold"
+  },
+  {
+   "no": 169,
+   "q": "What does the customer complain about?",
+   "answer": "The wifi was too slow"
+  }
+ ],
+ "part1_can_ra_lai": [],
+ "part3_can_ra_lai": [
+  {
+   "topic": "music",
+   "dialogueLines": 9,
+   "answers": 2
+  },
+  {
+   "topic": "University and technology",
+   "dialogueLines": 11,
+   "answers": 3
+  },
+  {
+   "topic": "Homeschooling (Chủ đề này chỉ có mẹo nhớ, chưa có đoạn hội thoại.)",
+   "dialogueLines": 0,
+   "answers": 0
+  },
+  {
+   "topic": "Work Business / Business and Cultural (Chủ đề này chỉ có mẹo nhớ, chưa có đoạn hội thoại.)",
+   "dialogueLines": 0,
+   "answers": 0
+  }
+ ],
+ "part4_chi_co_dap_an": [
+  {
+   "topic": "a break from studying : nghỉ học",
+   "answers": [
+    "He wasn't ready to start higher education",
+    "To be more independent"
+   ]
+  },
+  {
+   "topic": "a book about a life of a scientist : sách về lifr của scientist",
+   "answers": [
+    "It uses simple language to describe complex ideas",
+    "It is similar to the previous book about the scientist"
+   ]
+  },
+  {
+   "topic": "sport : thể thao",
+   "answers": [
+    "They have a harmful effect",
+    "It helps balance student's lives"
+   ]
+  },
+  {
+   "topic": "television series: dịch vụ tivi",
+   "answers": [
+    "It has the consistent quality throughout",
+    "Viewer habits influence the way that series are made"
+   ]
+  },
+  {
+   "topic": "advertising and sponsoring : quảng cáo và tài trợ",
+   "answers": [
+    "It can help reach new customers",
+    "They can generate negative publicity for the sport"
+   ]
+  },
+  {
+   "topic": "2 famous writers nhà văn nổi tiếng",
+   "answers": [
+    "They both makes references to each other in their work",
+    "The meaning of their work is not always easily identified"
+   ]
+  },
+  {
+   "topic": "a regional development plan: dự án phát triển địa phương",
+   "answers": [
+    "It doesn't do enough to promote alternatives to driving",
+    "The plan is not making efficient use of existing land"
+   ]
+  },
+  {
+   "topic": "life after university : sống sau đại học",
+   "answers": [
+    "Be flexible and open minded",
+    "They are becoming more competitive"
+   ]
+  },
+  {
+   "topic": "Security cameras: camera an ninh",
+   "answers": [
+    "Employees probably worry unnecessarily",
+    "People should feel reassured"
+   ]
+  },
+  {
+   "topic": "a new novel of a famous writer.",
+   "answers": [
+    "It is quite different compared to his previous works",
+    "He should listen to the critics before writing the next novel"
+   ]
+  },
+  {
+   "topic": "a musician's life: cuộc sống của nhạc sĩ",
+   "answers": [
+    "He will probably retire from singing",
+    "He could have been more successful"
+   ]
+  },
+  {
+   "topic": "a new guide: hướng dẫn mới",
+   "answers": [
+    "It creates a sense of adventure",
+    "It is only suitable for a particular generation"
+   ]
+  },
+  {
+   "topic": "a research into happiness: 1 nghiên cứu về hạnh phúc",
+   "answers": [
+    "It has not been accurately reported by the media",
+    "The research is unlikely to find a conclusive answer"
+   ]
+  },
+  {
+   "topic": "criticism of the new novel : phê bình tiểu thuyết mới",
+   "answers": [
+    "The characters were interesting",
+    "It will establish the author's popularity"
+   ]
+  },
+  {
+   "topic": "writer's block",
+   "answers": [
+    "﻿﻿Create dedicated periods",
+    "﻿﻿Refusing to seek the advice of other people"
+   ]
+  },
+  {
+   "topic": "professionalism at work",
+   "answers": [
+    "Maintain the positive attitude",
+    "Change its definition"
+   ]
+  },
+  {
+   "topic": "making plans",
+   "answers": [
+    "They help you make decisions",
+    "It requires you to set yourself certain limits"
+   ]
+  },
+  {
+   "topic": "a promotion campaign for a product",
+   "answers": [
+    "It is making exaggerated claims",
+    "It costs too much to make to be profitable"
+   ]
+  },
+  {
+   "topic": "script production",
+   "answers": [
+    "The characters' background are not adequately explored",
+    "The new industry demands are negatively influencing script production"
+   ]
+  },
+  {
+   "topic": "a new restaurant",
+   "answers": [
+    "The standard of service wasn’t good",
+    "They need to make the customers feel valued and welcome"
+   ]
+  },
+  {
+   "topic": "Work from home:",
+   "answers": [
+    "It wasn't as good as she expected",
+    "It depends on your situation and personality"
+   ]
+  },
+  {
+   "topic": "managing financial spending",
+   "answers": [
+    "Monitor your spending for a weekly plan",
+    "Seek advice from someone who have experience"
+   ]
+  },
+  {
+   "topic": "the importance of sleep",
+   "answers": [
+    "Blocking out noise and light is key",
+    "People can't always recognize the symptoms of tiredness"
+   ]
+  },
+  {
+   "topic": "A break from studying ( Nghỉ giải lao sau giờ học ) (Key Aptis)",
+   "answers": []
+  },
+  {
+   "topic": "A break from studying ( Nghỉ giải lao sau giờ học ) (Pre Aptis)",
+   "answers": []
+  },
+  {
+   "topic": "A book about a life of a scientist ( Một cuốn sách về cuộc đời của một nhà khoa học ) (Key Aptis)",
+   "answers": []
+  },
+  {
+   "topic": "A book about a life of a scientist ( Một cuốn sách về cuộc đời của một nhà khoa học) (Pre Aptis)",
+   "answers": []
+  },
+  {
+   "topic": "The sport ( Thể Thao )",
+   "answers": []
+  },
+  {
+   "topic": "Television series (Phim truyền hình)",
+   "answers": []
+  },
+  {
+   "topic": "2 famous writers ( 2 nhà văn nổi tiếng ) ( Pre Aptis )",
+   "answers": []
+  },
+  {
+   "topic": "Advertising and sponsoring ( Quảng cáo và tài trợ ).",
+   "answers": []
+  },
+  {
+   "topic": "Famous writers ( nhà văn nổi tiếng ) ( Aptis Key )",
+   "answers": []
+  },
+  {
+   "topic": "A regional development plan ( Kế hoạch phát triển khu vực ) ( Aptis Key )",
+   "answers": []
+  },
+  {
+   "topic": "A regional development plan ( Kế hoạch phát triển khu vực ) ( Pre Aptis )",
+   "answers": []
+  },
+  {
+   "topic": "Life after university ( Cuộc sống sau đại học )",
+   "answers": []
+  },
+  {
+   "topic": "Security cameras ( Bảo vệ cameras )",
+   "answers": []
+  },
+  {
+   "topic": "A new novel of a famous writer ( Tiểu thuyết mới của một nhà văn nổi tiếng) ( Aptis key ).",
+   "answers": []
+  },
+  {
+   "topic": "A new novel of a famous writer ( Tiểu thuyết mới của một nhà văn nổi tiếng) ( Pre Aptis ).",
+   "answers": []
+  },
+  {
+   "topic": "A musician's life ( Cuộc sống của 1 nhạc sỹ )",
+   "answers": []
+  },
+  {
+   "topic": "A new guide ( Một hướng dẫn viên mới )",
+   "answers": []
+  },
+  {
+   "topic": "A research into happiness ( nghiên cứu về hạnh phúc )",
+   "answers": []
+  },
+  {
+   "topic": "Criticism of the new novel ( Chỉ trích về tiểu thuyết mới )",
+   "answers": []
+  },
+  {
+   "topic": "Writer's block ( Khóa người viết )",
+   "answers": []
+  },
+  {
+   "topic": "Making plans ( Kế hoạch làm )",
+   "answers": []
+  },
+  {
+   "topic": "A promotion campaign for a product ( chiến dịch quản cáo cho sản phẩm ) ( Aptis key )",
+   "answers": []
+  },
+  {
+   "topic": "A promotion campaign for a product ( chiến dịch quản cáo cho sản phẩm ) ( Pre Aptis )",
+   "answers": []
+  },
+  {
+   "topic": "Script production ( Sản xuất kịch bản) ( Aptis key)",
+   "answers": []
+  },
+  {
+   "topic": "Script production ( Sản xuất kịch bản) ( Pre Aptis)",
+   "answers": []
+  },
+  {
+   "topic": "A new restaurant ( Nhà hàng mới )",
+   "answers": []
+  },
+  {
+   "topic": "Work from home ( Làm việc tại nhà )",
+   "answers": []
+  },
+  {
+   "topic": "Managing financial spending (Quản lý chi tiêu tài chính) ( Aptis key )",
+   "answers": []
+  },
+  {
+   "topic": "Manage personal finances ( Quản lý tài chính cá nhân) ( Pre Aptis)",
+   "answers": []
+  },
+  {
+   "topic": "Nutritionist ( dinh dưỡng )",
+   "answers": []
+  },
+  {
+   "topic": "Cycling expedition ( thám hiểm bằng xe đạp )",
+   "answers": []
+  },
+  {
+   "topic": "Goal setting ( Thiết lập mục tiêu )",
+   "answers": []
+  },
+  {
+   "topic": "A newly broadcast TV series ( Một loạt phim truyền hình mới được phát sóng )",
+   "answers": []
+  },
+  {
+   "topic": "Advertising industry ( ngành công nghiệp quảng cáo )",
+   "answers": []
+  }
+ ]
+}

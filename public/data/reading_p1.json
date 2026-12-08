@@ -1,0 +1,1046 @@
+[
+  {
+    "t": "Reading – Bộ đề 1 – Bài 1",
+    "i": [
+      {
+        "q": "Tomorrow I'm going to the bus [ ... ] to meet my cousin.",
+        "o": [
+          "depot",
+          "station",
+          "garage"
+        ],
+        "a": 1,
+        "e": "Trạm xe buýt - nơi để gặp người."
+      },
+      {
+        "q": "Luckily, one of the bus [ ... ] is close to my house.",
+        "o": [
+          "stops",
+          "offices",
+          "lanes"
+        ],
+        "a": 0,
+        "e": "Trạm dừng xe buýt."
+      },
+      {
+        "q": "My house is easy to find – it's [ ... ] and stands out.",
+        "o": [
+          "expensive",
+          "green",
+          "cheap"
+        ],
+        "a": 1,
+        "e": "Màu xanh - dễ nhận ra/nổi bật."
+      },
+      {
+        "q": "This evening I'll make eggs for [ ... ] – it's quick.",
+        "o": [
+          "dinner",
+          "lunch",
+          "breakfast"
+        ],
+        "a": 0,
+        "e": "Bữa tối - vì “This evening”."
+      },
+      {
+        "q": "After that, we can watch [ ... ] on TV.",
+        "o": [
+          "books",
+          "films",
+          "songs"
+        ],
+        "a": 1,
+        "e": "Phim - vì xem “on TV”."
+      }
+    ],
+    "id": "r1_0001",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Reading – Bộ đề 1 – Bài 2",
+    "i": [
+      {
+        "q": "I wake up with the sun each [ ... ] and run.",
+        "o": [
+          "morning",
+          "night",
+          "evening"
+        ],
+        "a": 0,
+        "e": "Buổi sáng - thức dậy cùng mặt trời."
+      },
+      {
+        "q": "My [ ... ] from my university class run in the park too.",
+        "o": [
+          "friends",
+          "parents",
+          "grandparents"
+        ],
+        "a": 0,
+        "e": "Bạn bè - những người cùng lớp đại học."
+      },
+      {
+        "q": "I [ ... ] my car at home and walk to work.",
+        "o": [
+          "leave",
+          "drive",
+          "lose"
+        ],
+        "a": 0,
+        "e": "Để lại - để xe ở nhà và đi bộ đi làm."
+      },
+      {
+        "q": "Doing exercises is [ ... ] because it makes my body strong.",
+        "o": [
+          "dangerous",
+          "bad",
+          "good"
+        ],
+        "a": 2,
+        "e": "Tốt - vì nó làm cơ thể khỏe mạnh."
+      },
+      {
+        "q": "I also drink more water and eat healthy [ ... ].",
+        "o": [
+          "sports",
+          "drinks",
+          "food"
+        ],
+        "a": 2,
+        "e": "Thức ăn - ăn thức ăn lành mạnh."
+      }
+    ],
+    "id": "r1_0002",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Reading – Bộ đề 1 – Bài 3",
+    "i": [
+      {
+        "q": "I had a chance to visit a [ ... ] where my uncle lives.",
+        "o": [
+          "factory",
+          "museum",
+          "farm"
+        ],
+        "a": 2,
+        "e": "Trang trại - nơi chú sống."
+      },
+      {
+        "q": "It was [ ... ], and I loved playing with my cousins.",
+        "o": [
+          "sad",
+          "exciting",
+          "boring"
+        ],
+        "a": 1,
+        "e": "Thú vị - vì thích chơi với anh chị em họ."
+      },
+      {
+        "q": "Sometimes, they [ ... ] me alone in a field and went home.",
+        "o": [
+          "took",
+          "left",
+          "found"
+        ],
+        "a": 1,
+        "e": "Bỏ lại - để tôi ở lại một mình trên cánh đồng."
+      },
+      {
+        "q": "I had to find the [ ... ] to get home.",
+        "o": [
+          "school",
+          "shop",
+          "street"
+        ],
+        "a": 2,
+        "e": "Con đường - để tìm đường về nhà."
+      },
+      {
+        "q": "We sometimes [ ... ] cane juice when we're tired.",
+        "o": [
+          "drink",
+          "cook",
+          "sell"
+        ],
+        "a": 0,
+        "e": "Uống - uống nước mía khi mệt."
+      }
+    ],
+    "id": "r1_0003",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Reading – Bộ đề 1 – Bài 4",
+    "i": [
+      {
+        "q": "Yesterday, we visited a [ ... ] village with ten houses.",
+        "o": [
+          "big",
+          "busy",
+          "small"
+        ],
+        "a": 2,
+        "e": "Nhỏ - ngôi làng chỉ có mười ngôi nhà."
+      },
+      {
+        "q": "We [ ... ] in a house for two nights.",
+        "o": [
+          "stay",
+          "live",
+          "work"
+        ],
+        "a": 0,
+        "e": "Ở lại/Lưu trú - ở trong một ngôi nhà hai đêm."
+      },
+      {
+        "q": "There is a [ ... ] with flowers and grass.",
+        "o": [
+          "kitchen",
+          "garden",
+          "bedroom"
+        ],
+        "a": 1,
+        "e": "Khu vườn - nơi có hoa và cỏ."
+      },
+      {
+        "q": "There are lots of [ ... ], and birds live in them.",
+        "o": [
+          "trees",
+          "flowers",
+          "vegetables"
+        ],
+        "a": 0,
+        "e": "Cây cối - nơi chim chóc sinh sống."
+      },
+      {
+        "q": "Today, we will visit the [ ... ] buildings in this village, which have a long history.",
+        "o": [
+          "modern",
+          "new",
+          "old"
+        ],
+        "a": 2,
+        "e": "Cũ - những tòa nhà có lịch sử lâu đời."
+      }
+    ],
+    "id": "r1_0004",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Reading – Bộ đề 1 – Bài 5",
+    "i": [
+      {
+        "q": "My beautiful house has a [ ... ] garden, only two metres wide.",
+        "o": [
+          "small",
+          "wide",
+          "big"
+        ],
+        "a": 0,
+        "e": "Nhỏ - khu vườn chỉ rộng hai mét."
+      },
+      {
+        "q": "It has a nice kitchen, so I really [ ... ] cooking in it.",
+        "o": [
+          "hate",
+          "love",
+          "fear"
+        ],
+        "a": 1,
+        "e": "Thích - căn bếp đẹp nên rất thích nấu ăn."
+      },
+      {
+        "q": "I work in a [ ... ] in town and sell clothes.",
+        "o": [
+          "shop",
+          "bank",
+          "school"
+        ],
+        "a": 0,
+        "e": "Cửa hàng - nơi làm việc và bán quần áo."
+      },
+      {
+        "q": "I meet many [ ... ] and we talk about clothes.",
+        "o": [
+          "animals",
+          "people",
+          "trees"
+        ],
+        "a": 1,
+        "e": "Mọi người - gặp gỡ và nói chuyện về quần áo."
+      },
+      {
+        "q": "I will [ ... ] you at your house soon.",
+        "o": [
+          "lose",
+          "forget",
+          "visit"
+        ],
+        "a": 2,
+        "e": "Thăm - sẽ đến thăm nhà bạn sớm."
+      }
+    ],
+    "id": "r1_0005",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Reading – Bộ đề 1 – Bài 6",
+    "i": [
+      {
+        "q": "We are [ ... ] in a house in a small village.",
+        "o": [
+          "staying",
+          "leaving",
+          "going"
+        ],
+        "a": 0,
+        "e": "Đang ở/Lưu trú - ở trong một ngôi nhà tại ngôi làng nhỏ."
+      },
+      {
+        "q": "The house has many trees in its [ ... ].",
+        "o": [
+          "bedroom",
+          "kitchen",
+          "garden"
+        ],
+        "a": 2,
+        "e": "Khu vườn - nơi có nhiều cây cối."
+      },
+      {
+        "q": "It was fun fishing with my [ ... ], my son and daughter.",
+        "o": [
+          "children",
+          "parents",
+          "teachers"
+        ],
+        "a": 0,
+        "e": "Những đứa con - cụ thể là con trai và con gái."
+      },
+      {
+        "q": "We are going to [ ... ] the local town tomorrow.",
+        "o": [
+          "build",
+          "sell",
+          "visit"
+        ],
+        "a": 2,
+        "e": "Thăm/Đến - sẽ đến thị trấn địa phương vào ngày mai."
+      },
+      {
+        "q": "The town has many [ ... ] buildings and they have a long history.",
+        "o": [
+          "old",
+          "new",
+          "modern"
+        ],
+        "a": 0,
+        "e": "Cũ - những tòa nhà có lịch sử lâu đời."
+      }
+    ],
+    "id": "r1_0006",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Reading – Bộ đề 1 – Bài 7",
+    "i": [
+      {
+        "q": "My [ ... ] is now far from work and I sleep there.",
+        "o": [
+          "home",
+          "office",
+          "school"
+        ],
+        "a": 0,
+        "e": "Nhà - nơi ở xa chỗ làm và là nơi ngủ."
+      },
+      {
+        "q": "I have to [ ... ] my car to work every day.",
+        "o": [
+          "park",
+          "ride",
+          "drive"
+        ],
+        "a": 2,
+        "e": "Lái xe - lái ô tô đi làm mỗi ngày."
+      },
+      {
+        "q": "I sometimes meet [ ... ] at the coffee shop for lunch.",
+        "o": [
+          "babies",
+          "friends",
+          "pilots"
+        ],
+        "a": 1,
+        "e": "Bạn bè - gặp bạn bè ở quán cà phê để ăn trưa."
+      },
+      {
+        "q": "We walk in the [ ... ] sometimes and enjoy it.",
+        "o": [
+          "hospital",
+          "bank",
+          "park"
+        ],
+        "a": 2,
+        "e": "Công viên - đi dạo trong công viên và tận hưởng."
+      },
+      {
+        "q": "The trees are [ ... ] so we like looking at them.",
+        "o": [
+          "dirty",
+          "ugly",
+          "pretty"
+        ],
+        "a": 2,
+        "e": "Đẹp - cây cối đẹp nên thích ngắm nhìn."
+      }
+    ],
+    "id": "r1_0007",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Reading – Bộ đề 1 – Bài 8",
+    "i": [
+      {
+        "q": "My [ ... ] at work are really friendly and kind.",
+        "o": [
+          "colleagues",
+          "parents",
+          "children"
+        ],
+        "a": 0,
+        "e": "Đồng nghiệp - những người làm việc cùng rất thân thiện và tốt bụng."
+      },
+      {
+        "q": "They sometimes help me [ ... ] the documents in good English.",
+        "o": [
+          "sell",
+          "lose",
+          "write"
+        ],
+        "a": 2,
+        "e": "Viết - giúp viết tài liệu bằng tiếng Anh tốt."
+      },
+      {
+        "q": "We also like to [ ... ] for some clothes on weekends.",
+        "o": [
+          "swim",
+          "cook",
+          "shop"
+        ],
+        "a": 2,
+        "e": "Mua sắm - thích mua sắm quần áo vào cuối tuần."
+      },
+      {
+        "q": "We all have enough [ ... ] to pay for clothes.",
+        "o": [
+          "water",
+          "money",
+          "food"
+        ],
+        "a": 1,
+        "e": "Tiền - có đủ tiền để trả cho quần áo."
+      },
+      {
+        "q": "All things we buy at the stores go in a shopping [ ... ].",
+        "o": [
+          "hat",
+          "bag",
+          "shirt"
+        ],
+        "a": 1,
+        "e": "Túi - đồ mua ở cửa hàng được đựng trong túi mua sắm."
+      }
+    ],
+    "id": "r1_0008",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Reading – Bộ đề 1 – Bài 9",
+    "i": [
+      {
+        "q": "I saw you waiting for the [ ... ] at the stop.",
+        "o": [
+          "plane",
+          "bus",
+          "boat"
+        ],
+        "a": 1,
+        "e": "Xe buýt - đợi xe buýt ở trạm."
+      },
+      {
+        "q": "Normally, I [ ... ] my bike to school, but it's winter.",
+        "o": [
+          "ride",
+          "drive",
+          "have"
+        ],
+        "a": 0,
+        "e": "Đạp/Lái - thường đạp xe đến trường."
+      },
+      {
+        "q": "Since the weather outside is getting [ ... ], my dad drives me.",
+        "o": [
+          "hotter",
+          "colder",
+          "warmer"
+        ],
+        "a": 1,
+        "e": "Lạnh hơn - vì đang là mùa đông nên thời tiết lạnh hơn."
+      },
+      {
+        "q": "We pass your house, so we can [ ... ] you up.",
+        "o": [
+          "get",
+          "take",
+          "pick"
+        ],
+        "a": 2,
+        "e": "Đón - cụm từ “pick someone up” nghĩa là đón ai đó."
+      },
+      {
+        "q": "You're on the [ ... ] to school, so no problem.",
+        "o": [
+          "map",
+          "way",
+          "corner"
+        ],
+        "a": 1,
+        "e": "Đường - cụm từ “on the way to...” nghĩa là trên đường đến...."
+      }
+    ],
+    "id": "r1_0009",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Reading – Bộ đề 1 – Bài 10",
+    "i": [
+      {
+        "q": "We have the chance to watch our favorite [ ... ] in films.",
+        "o": [
+          "actors",
+          "friends",
+          "teachers"
+        ],
+        "a": 0,
+        "e": "Diễn viên - xem những diễn viên yêu thích trong phim."
+      },
+      {
+        "q": "We often spend time [ ... ] films at night.",
+        "o": [
+          "eating",
+          "watching",
+          "reading"
+        ],
+        "a": 1,
+        "e": "Xem - dành thời gian xem phim vào buổi tối."
+      },
+      {
+        "q": "It is because we have some [ ... ] movies to enjoy.",
+        "o": [
+          "bad",
+          "good",
+          "boring"
+        ],
+        "a": 1,
+        "e": "Hay/Tốt - có những bộ phim hay để thưởng thức."
+      },
+      {
+        "q": "Sometimes, we talk on our [ ... ] when we are not together.",
+        "o": [
+          "keys",
+          "phones",
+          "bags"
+        ],
+        "a": 1,
+        "e": "Điện thoại - nói chuyện qua điện thoại khi không ở cùng nhau."
+      },
+      {
+        "q": "And my friends order [ ... ] to eat while we watch.",
+        "o": [
+          "tickets",
+          "drinks",
+          "food"
+        ],
+        "a": 2,
+        "e": "Đồ ăn - gọi đồ ăn để ăn trong lúc xem."
+      }
+    ],
+    "id": "r1_0010",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Reading – Bộ đề 1 – Bài 11",
+    "i": [
+      {
+        "q": "I imagine you don't want to [ ... ] this happiness.",
+        "o": [
+          "say",
+          "take",
+          "miss"
+        ],
+        "a": 2,
+        "e": "Bỏ lỡ - không muốn bỏ lỡ niềm vui này."
+      },
+      {
+        "q": "I [ ... ] you earlier but you were not home to answer.",
+        "o": [
+          "called",
+          "played",
+          "watched"
+        ],
+        "a": 0,
+        "e": "Gọi - gọi cho bạn sớm hơn nhưng bạn không có nhà."
+      },
+      {
+        "q": "Can you be [ ... ] to go before 7 p.m.?",
+        "o": [
+          "ready",
+          "quiet",
+          "late"
+        ],
+        "a": 0,
+        "e": "Sẵn sàng - sẵn sàng đi trước 7 giờ tối."
+      },
+      {
+        "q": "I can [ ... ] you at your place then.",
+        "o": [
+          "sell",
+          "build",
+          "meet"
+        ],
+        "a": 2,
+        "e": "Gặp - có thể gặp bạn tại chỗ của bạn."
+      },
+      {
+        "q": "Don't have too much [ ... ] because we're going to eat a cake.",
+        "o": [
+          "dinner",
+          "time",
+          "place"
+        ],
+        "a": 0,
+        "e": "Bữa tối - đừng ăn tối quá nhiều vì chúng ta sẽ ăn bánh."
+      }
+    ],
+    "id": "r1_0011",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Reading – Bộ đề 1 – Bài 12",
+    "i": [
+      {
+        "q": "I start [ ... ] in the morning, before the sun comes up.",
+        "o": [
+          "early",
+          "late",
+          "last"
+        ],
+        "a": 0,
+        "e": "Sớm - bắt đầu sớm vào buổi sáng, trước khi mặt trời mọc)."
+      },
+      {
+        "q": "I have [ ... ] in the middle of the day.",
+        "o": [
+          "lunch",
+          "supper",
+          "breakfast"
+        ],
+        "a": 0,
+        "e": "Bữa trưa - ăn trưa vào giữa ngày)."
+      },
+      {
+        "q": "I [ ... ] the office when my work is finished.",
+        "o": [
+          "leave",
+          "enter",
+          "open"
+        ],
+        "a": 0,
+        "e": "Rời đi - rời văn phòng khi công việc xong)."
+      },
+      {
+        "q": "I go home in my new [ ... ], which I drive myself.",
+        "o": [
+          "plane",
+          "car",
+          "boat"
+        ],
+        "a": 1,
+        "e": "Ô tô - về nhà bằng ô tô mới tự lái)."
+      },
+      {
+        "q": "I go to bed when I feel [ ... ] and my eyes want to close.",
+        "o": [
+          "sleepy",
+          "angry",
+          "alert"
+        ],
+        "a": 0,
+        "e": "Buồn ngủ - đi ngủ khi cảm thấy buồn ngủ và mắt muốn nhắm lại)."
+      }
+    ],
+    "id": "r1_0012",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Reading – Bộ đề 2 – Bài 1",
+    "i": [
+      {
+        "q": "I [ ... ] in an apartment near the city center.",
+        "o": [
+          "drive",
+          "swim",
+          "live"
+        ],
+        "a": 2,
+        "e": "Sống - sống trong một căn hộ gần trung tâm thành phố."
+      },
+      {
+        "q": "I [ ... ] the rooms in the apartment with a friend.",
+        "o": [
+          "wear",
+          "share",
+          "carry"
+        ],
+        "a": 1,
+        "e": "Chia sẻ - dùng chung các phòng trong căn hộ với một người bạn."
+      },
+      {
+        "q": "She and I were in the same [ ... ] at school.",
+        "o": [
+          "hospital",
+          "shop",
+          "class"
+        ],
+        "a": 2,
+        "e": "Lớp học - học cùng lớp ở trường."
+      },
+      {
+        "q": "We [ ... ] to work in my car every day.",
+        "o": [
+          "drive",
+          "run",
+          "walk"
+        ],
+        "a": 0,
+        "e": "Lái xe - lái xe đi làm mỗi ngày."
+      },
+      {
+        "q": "In the evenings, we like to [ ... ] different food for our friends.",
+        "o": [
+          "drink",
+          "cook",
+          "eat"
+        ],
+        "a": 1,
+        "e": "Nấu ăn - nấu các món ăn khác nhau cho bạn bè."
+      }
+    ],
+    "id": "r1_0013",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Reading – Bộ đề 2 – Bài 2",
+    "i": [
+      {
+        "q": "I saw some shoes through the shop [ ... ] in the afternoon.",
+        "o": [
+          "curtain",
+          "table",
+          "window"
+        ],
+        "a": 2,
+        "e": "Cửa sổ - nhìn thấy giày qua cửa sổ cửa hàng."
+      },
+      {
+        "q": "But I didn't [ ... ] them because they were too expensive.",
+        "o": [
+          "buy",
+          "find",
+          "wash"
+        ],
+        "a": 0,
+        "e": "Mua - không mua vì quá đắt."
+      },
+      {
+        "q": "Then I went shopping and bought some food at the [ ... ].",
+        "o": [
+          "park",
+          "market",
+          "classroom"
+        ],
+        "a": 1,
+        "e": "Chợ - mua thức ăn ở chợ."
+      },
+      {
+        "q": "At home, I ate a piece of chocolate [ ... ].",
+        "o": [
+          "soup",
+          "cake",
+          "milk"
+        ],
+        "a": 1,
+        "e": "Bánh - ăn một miếng bánh sô-cô-la."
+      },
+      {
+        "q": "In the evening, I [ ... ] a programme on TV.",
+        "o": [
+          "read",
+          "watched",
+          "wrote"
+        ],
+        "a": 1,
+        "e": "Xem - xem một chương trình trên TV."
+      }
+    ],
+    "id": "r1_0014",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Reading – Bộ đề 2 – Bài 3",
+    "i": [
+      {
+        "q": "The water is so [ ... ] that I can see the fish.",
+        "o": [
+          "colorful",
+          "clear",
+          "cold"
+        ],
+        "a": 1,
+        "e": "Trong veo - nước trong đến mức có thể nhìn thấy cá."
+      },
+      {
+        "q": "The [ ... ] is always out and it's very hot.",
+        "o": [
+          "sun",
+          "cloud",
+          "wind"
+        ],
+        "a": 0,
+        "e": "Mặt trời - trời luôn nắng và rất nóng."
+      },
+      {
+        "q": "After [ ... ] so hard all year, I need to rest.",
+        "o": [
+          "working",
+          "eating",
+          "sleeping"
+        ],
+        "a": 0,
+        "e": "Làm việc - làm việc vất vả cả năm nên cần nghỉ ngơi."
+      },
+      {
+        "q": "I am having an [ ... ] holiday and I love it here.",
+        "o": [
+          "awful",
+          "empty",
+          "enjoyable"
+        ],
+        "a": 2,
+        "e": "Thú vị - kỳ nghỉ thú vị và rất thích nơi này."
+      },
+      {
+        "q": "I hope to [ ... ] a letter from you soon.",
+        "o": [
+          "tell",
+          "read",
+          "forward"
+        ],
+        "a": 1,
+        "e": "Đọc - hy vọng sớm nhận được/đọc được thư từ bạn."
+      }
+    ],
+    "id": "r1_0015",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Reading – Bộ đề 2 – Bài 4",
+    "i": [
+      {
+        "q": "The whole contract is fifty-five pages, so it's very [ ... ].",
+        "o": [
+          "long",
+          "cheap",
+          "small"
+        ],
+        "a": 0,
+        "e": "Dài - toàn bộ hợp đồng dài 55 trang nên rất dài."
+      },
+      {
+        "q": "Can you read it carefully and check every [ ... ]?",
+        "o": [
+          "pencil",
+          "envelope",
+          "detail"
+        ],
+        "a": 2,
+        "e": "Chi tiết - đọc kỹ và kiểm tra từng chi tiết."
+      },
+      {
+        "q": "I'll make a photocopy of it and give you a [ ... ].",
+        "o": [
+          "map",
+          "copy",
+          "ticket"
+        ],
+        "a": 1,
+        "e": "Bản sao - tạo bản photocopy và đưa cho bạn một bản sao."
+      },
+      {
+        "q": "I'm very [ ... ] and don't have much free time.",
+        "o": [
+          "quiet",
+          "free",
+          "busy"
+        ],
+        "a": 2,
+        "e": "Bận rộn - rất bận và không có nhiều thời gian rảnh."
+      },
+      {
+        "q": "I have a business meeting with an important company [ ... ].",
+        "o": [
+          "uncle",
+          "client",
+          "aunt"
+        ],
+        "a": 1,
+        "e": "Khách hàng - có cuộc họp kinh doanh với một khách hàng quan trọng của công ty."
+      }
+    ],
+    "id": "r1_0016",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Reading – Bộ đề 2 – Bài 5",
+    "i": [
+      {
+        "q": "My colleague is [ ... ], so he is at the doctor's today.",
+        "o": [
+          "sick",
+          "tall",
+          "happy"
+        ],
+        "a": 0,
+        "e": "Ốm - đồng nghiệp bị ốm nên đang ở chỗ bác sĩ."
+      },
+      {
+        "q": "I need to [ ... ] some reports on my computer today.",
+        "o": [
+          "drink",
+          "eat",
+          "read"
+        ],
+        "a": 2,
+        "e": "Đọc - cần đọc một số báo cáo trên máy tính hôm nay."
+      },
+      {
+        "q": "I also have an important [ ... ] with a client.",
+        "o": [
+          "exam",
+          "meeting",
+          "holiday"
+        ],
+        "a": 1,
+        "e": "Cuộc họp - có một cuộc họp quan trọng với khách hàng."
+      },
+      {
+        "q": "The phone in my office is [ ... ] all the time.",
+        "o": [
+          "cooking",
+          "singing",
+          "ringing"
+        ],
+        "a": 2,
+        "e": "Đang reo - điện thoại trong văn phòng reo liên tục."
+      },
+      {
+        "q": "I need to take a break and [ ... ] some coffee.",
+        "o": [
+          "drink",
+          "eat",
+          "watch"
+        ],
+        "a": 0,
+        "e": "Uống - cần nghỉ ngơi và uống chút cà phê."
+      }
+    ],
+    "id": "r1_0017",
+    "source": "own",
+    "status": "ready"
+  },
+  {
+    "t": "Reading – Bộ đề 2 – Bài 6",
+    "i": [
+      {
+        "q": "I am never [ ... ] for work because I always leave home early.",
+        "o": [
+          "late",
+          "ready",
+          "early"
+        ],
+        "a": 0,
+        "e": "Muộn - không bao giờ đi làm muộn vì luôn rời nhà sớm."
+      },
+      {
+        "q": "In the morning, I attend the team [ ... ] in the office.",
+        "o": [
+          "meeting",
+          "hospital",
+          "holiday"
+        ],
+        "a": 0,
+        "e": "Cuộc họp - tham dự cuộc họp nhóm ở văn phòng."
+      },
+      {
+        "q": "I have lunch outside in the [ ... ] near my work.",
+        "o": [
+          "home",
+          "park",
+          "tree"
+        ],
+        "a": 1,
+        "e": "Công viên - ăn trưa ở ngoài công viên gần chỗ làm."
+      },
+      {
+        "q": "After work, I pay for food at a [ ... ].",
+        "o": [
+          "room",
+          "flat",
+          "shop"
+        ],
+        "a": 2,
+        "e": "Cửa hàng - trả tiền đồ ăn ở cửa hàng."
+      },
+      {
+        "q": "I always [ ... ] a good dinner for myself.",
+        "o": [
+          "sell",
+          "cook",
+          "wash"
+        ],
+        "a": 1,
+        "e": "Nấu ăn - luôn tự nấu một bữa tối ngon cho bản thân."
+      }
+    ],
+    "id": "r1_0018",
+    "source": "own",
+    "status": "ready"
+  }
+]
