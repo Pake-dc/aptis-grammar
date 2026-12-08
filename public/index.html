@@ -20,8 +20,12 @@ main{max-width:640px;margin:auto;padding:16px}
 main>.row:last-child{padding-bottom:calc(12px + env(safe-area-inset-bottom))}
 h1{font-size:1.5rem;margin:8px 0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
-button,select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:44px;max-width:100%;cursor:pointer}
+button,select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:44px;max-width:100%;cursor:pointer;touch-action:manipulation}
 .main{background:var(--acc);border-color:var(--acc);color:var(--card);font-weight:600}
+.ghost{background:transparent;border-color:transparent;color:var(--mute)}
+.loop{display:flex;flex-direction:column;gap:8px}
+.loop .ghost{margin-top:8px}
+.loop button{width:100%}
 .opt{display:block;width:100%;text-align:left;margin:8px 0}
 .opt.sel{border:2px solid var(--acc)}
 .ok{background:var(--okbg);border-color:var(--ok)}
@@ -50,6 +54,10 @@ const byId=new Map(ALL.map(q=>[q.id,q]));
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const stem=q=>esc(hide&&q.src==='bank'?q.q.replace(/\s*\([^)]*\)/g,''):q.q);
+function newExam(){
+  const pool=s=>shuffle(ALL.filter(q=>q.src===s&&!q.flag));
+  start(shuffle([...pool('de').slice(0,mix),...pool('bank').slice(0,N-mix)]),true);
+}
 
 function home(){
   clearInterval(timer);
@@ -64,10 +72,7 @@ function home(){
   mixEl=document.getElementById('mix');
   mixEl.onchange=()=>mix=+mixEl.value;
   document.getElementById('hide').onchange=e=>hide=e.target.checked;
-  document.getElementById('go').onclick=()=>{
-    const pool=s=>shuffle(ALL.filter(q=>q.src===s&&!q.flag));
-    start(shuffle([...pool('de').slice(0,mix),...pool('bank').slice(0,N-mix)]),true);
-  };
+  document.getElementById('go').onclick=newExam;
   const r=document.getElementById('redo');
   if(r) r.onclick=()=>start(shuffle(ALL.filter(q=>d.wrong.includes(q.id))).slice(0,N),false);
 }
@@ -81,7 +86,7 @@ function start(list,timed){
 }
 function persist(){
   const d=load();
-  d.inprogress={ids:S.list.map(q=>q.id),order:S.order,ans:S.ans,i:S.i,end:S.end,timed:!!S.end};
+  d.inprogress={ids:S.list.map(q=>q.id),order:S.order,ans:S.ans,i:S.i,end:S.end,timed:!!S.end,mix,hide};
   save(d);
 }
 function discard(){
@@ -106,6 +111,8 @@ function restore(){
     typeof p.timed==='boolean'&&Number.isFinite(p.end)&&
     (p.timed?p.end>0:p.end===0);
   if(!valid){discard();home();return}
+  if([0,5,10,15,25].includes(p.mix))mix=p.mix;
+  if(typeof p.hide==='boolean')hide=p.hide;
   S={list:p.ids.map(id=>byId.get(id)),order:p.order,ans:p.ans.map(a=>a===null?undefined:a),i:p.i,end:p.end};
   if(S.end&&Date.now()>=S.end){finish();return}
   $.innerHTML=`<div class="card resume"><h1>Bạn có bài đang làm dở</h1>
@@ -157,17 +164,32 @@ function finish(){
   clearInterval(timer);
   const res=S.list.map((q,i)=>q.a.includes(S.ans[i]));
   const score=res.filter(Boolean).length;
+  const justWrongList=S.list.filter((_,i)=>!res[i]);
+  const sameList=S.list, timedJustNow=!!S.end;
   const d=load(), w=new Set(d.wrong||[]);
   delete d.inprogress;
   S.list.forEach((q,i)=>res[i]?w.delete(q.id):w.add(q.id));
   d.wrong=[...w];
   d.history=[...(d.history||[]),{t:new Date().toLocaleString('vi-VN'),s:score,n:S.list.length}].slice(-20);
   save(d);
-  $.innerHTML=`<h1>Đúng ${score}/${S.list.length}</h1><button class="main" id="home">Về trang đầu</button>`+
+  $.innerHTML=`<h1>Đúng ${score}/${S.list.length}</h1>
+  <div class="card loop">
+    ${justWrongList.length?`<button class="main" id="just-wrong">Làm lại câu vừa sai (${justWrongList.length} câu)</button>`:''}
+    ${w.size?`<button id="wrong-bank">Ôn kho câu sai (${w.size} câu)</button>`:''}
+    <button id="new-exam">Làm đề mới (${N} câu)</button>
+    <button id="same-exam">Làm lại đúng đề này</button>
+    <button class="ghost" id="home">Về trang đầu</button>
+  </div>`+
   S.list.map((q,i)=>`<div class="card"><div class="mute">Câu ${i+1} · ${res[i]?'Đúng':S.ans[i]===undefined?'Bỏ trống':'Sai'} · ${esc(q.topic)}</div>
    <p class="q">${esc(q.q)}</p>
    ${S.order[i].map((k,p)=>`<div class="opt card ${q.a.includes(k)?'ok':S.ans[i]===k?'no':''}">${'ABC'[p]}. ${esc(q.o[k])}${S.ans[i]===k?' (bạn chọn)':''}${q.wrong&&q.wrong[k]?`<div class="mute">${esc(q.wrong[k])}</div>`:''}</div>`).join('')}
    <p><b>Giải thích:</b> ${esc(q.why)}</p></div>`).join('');
+  const justWrong=document.getElementById('just-wrong');
+  if(justWrong)justWrong.onclick=()=>start(justWrongList,false);
+  const wrongBank=document.getElementById('wrong-bank');
+  if(wrongBank)wrongBank.onclick=()=>start(shuffle(ALL.filter(q=>w.has(q.id))).slice(0,N),false);
+  document.getElementById('new-exam').onclick=newExam;
+  document.getElementById('same-exam').onclick=()=>start(sameList,timedJustNow);
   document.getElementById('home').onclick=home;
   scrollTo(0,0);
 }

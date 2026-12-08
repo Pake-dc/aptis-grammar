@@ -6,7 +6,8 @@ Cập nhật bảng dưới mỗi khi mở task mới hoặc đổi trạng thá
 
 | # | Task | Thư mục | Vai trò đang giữ | Trạng thái | Ngày mở | Ghi chú |
 | :-: | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | Mobile UI/UX & Add-to-Home-Screen + Giữ bài đang làm khi tải lại trang | [dot1-mobile-resume/SPEC.md](dot1-mobile-resume/SPEC.md) | Chờ giao Dev (Codex) | Mở | 2026-12-08 | AC + UI/UX spec đã xong (Claude Code). Chưa code. |
+| 1 | Mobile UI/UX & Add-to-Home-Screen + Giữ bài đang làm khi tải lại trang | [dot1-mobile-resume/SPEC.md](dot1-mobile-resume/SPEC.md) | Chờ bạn test trên iPhone thật | QC | 2026-12-08 | Dev đã code, Claude Code QC đối chiếu AC: PASS. Chờ xác nhận test thiết bị thật. |
+| 2 | Vòng lặp ôn tập liên tục ở màn kết quả + touch-action:manipulation | [dot2-vong-lap-on-tap/SPEC.md](dot2-vong-lap-on-tap/SPEC.md) | Chờ bạn test trên iPhone thật | QC | 2026-12-08 | Dev đã code, Claude Code QC đối chiếu AC: PASS. Chờ xác nhận test thiết bị thật. |
 
 ## Quy ước thư mục task
 - `SPEC.md`: đề bài từ SA + AC/UI-UX từ BA (gộp 1 file hoặc để SA/BA ghi thêm vào cùng file nếu cùng task).
