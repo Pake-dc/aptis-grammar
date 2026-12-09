@@ -1,2046 +1,3621 @@
 [
-  {
-    "no": 1,
-    "q": "What is not original?",
-    "vi": "Không có sẵn- nội thất",
-    "o": [
-      "Furniture",
-      "Door",
-      "Window"
-    ],
-    "a": 0,
-    "id": "l1_0001",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 2,
-    "q": "What did she advice for people who lack motivation at work?",
-    "vi": "thiếu động lực- nhảy việc",
-    "o": [
-      "quit the job",
-      "ask for a salary increase",
-      "request a transfer"
-    ],
-    "a": 2,
-    "id": "l1_0002",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 3,
-    "q": "What time do they meet?",
-    "vi": "mấy giờ họp 6h30 chiều",
-    "o": [
-      "7.30pm",
-      "6.30pm",
-      "9.30pm"
-    ],
-    "a": 1,
-    "id": "l1_0003",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 4,
-    "q": "Where does she go shopping?",
-    "vi": "Mua sắm ở tttm mới",
-    "o": [
-      "at a new shopping mall",
-      "at a local market",
-      "at a convenient store"
-    ],
-    "a": 0,
-    "id": "l1_0004",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 5,
-    "q": "What is her favorite thing to do in her spare time?",
-    "vi": "Thích làm gì khi rảnh- coi phim",
-    "o": [
-      "going shopping",
-      "playing sports",
-      "going to the theatre"
-    ],
-    "a": 2,
-    "id": "l1_0005",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 6,
-    "q": "Which sports is she good at?",
-    "vi": "Cô ấy chơi giỏi- đá banh",
-    "o": [
-      "Running",
-      "Swimming",
-      "Football"
-    ],
-    "a": 2,
-    "id": "l1_0006",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 7,
-    "q": "How long does it take her to ride her bike?",
-    "vi": "Cô ấy đi xe đạp- 35 phút",
-    "o": [
-      "35 minutes",
-      "25 minutes",
-      "20 minutes"
-    ],
-    "a": 0,
-    "id": "l1_0007",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 8,
-    "q": "When do they meet each other?",
-    "vi": "Khi nào gặp mặt nhau – sáng thứ 5",
-    "o": [
-      "On Thursday morning",
-      "On Wednesday morning",
-      "On Tuesday morning"
-    ],
-    "a": 0,
-    "id": "l1_0008",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 9,
-    "q": "What time does she meet her child?",
-    "vi": "Khi nào gặp tụi nhỏ- 3 giờ",
-    "o": [
-      "Seven o’clock",
-      "Three o'clock",
-      "Two o’clock"
-    ],
-    "a": 1,
-    "id": "l1_0009",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 10,
-    "q": "What color is Jack's house?",
-    "vi": "Nhà jack màu đỏ",
-    "o": [
-      "Red",
-      "Black",
-      "Green"
-    ],
-    "a": 0,
-    "id": "l1_0010",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 11,
-    "q": "What does he do after work?",
-    "vi": "Sau khi đi làm anh ấy chơi đá banh",
-    "o": [
-      "Go to the coffee shop",
-      "Play football",
-      "Go home"
-    ],
-    "a": 1,
-    "id": "l1_0011",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 12,
-    "q": "What subject does her son like to study?",
-    "vi": "Môn học con trai anh ta thích- vẽ",
-    "o": [
-      "Science",
-      "Art",
-      "Math"
-    ],
-    "a": 1,
-    "id": "l1_0012",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 13,
-    "q": "How many weeks did they spend in India?",
-    "vi": "Dành mấy tuần ở ấn độ- 2",
-    "o": [
-      "One week",
-      "Three weeks",
-      "Two weeks"
-    ],
-    "a": 2,
-    "id": "l1_0013",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 14,
-    "q": "What day is the new appointment?",
-    "vi": "Ngày mấy có cuộc hẹn mới- thứ năm ngày 13",
-    "o": [
-      "Thursday 13th",
-      "Tuesday 13th",
-      "Wednesday 10th"
-    ],
-    "a": 0,
-    "id": "l1_0014",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 15,
-    "q": "What does the man drink?",
-    "vi": "Anh ấy uống – trà đá",
-    "o": [
-      "Water and iced tea",
-      "Water",
-      "Iced tea"
-    ],
-    "a": 2,
-    "id": "l1_0015",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 16,
-    "q": "What time does she usually write?",
-    "vi": "Cô ấy thường viết- chiều",
-    "o": [
-      "In the evenings",
-      "In the afternoons",
-      "In the mornings"
-    ],
-    "a": 1,
-    "id": "l1_0016",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 17,
-    "q": "How does he travel?",
-    "vi": "Đi du lịch bằng tàu",
-    "o": [
-      "by train",
-      "by car",
-      "by bus"
-    ],
-    "a": 0,
-    "id": "l1_0017",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 18,
-    "q": "What does she usually do on Saturdays?",
-    "vi": "thường làm vào chủ nhật- nhìn gia đình",
-    "o": [
-      "plays sports",
-      "goes to the park",
-      "sees her family"
-    ],
-    "a": 2,
-    "id": "l1_0018",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 19,
-    "q": "What does his wife like to do?",
-    "vi": "vợ anh ấy thích- chụp hình",
-    "o": [
-      "sightseeing",
-      "going shopping",
-      "photography"
-    ],
-    "a": 2,
-    "id": "l1_0019",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 20,
-    "q": "Why did she become a scientist?",
-    "vi": "Cô ấy trở thành scientist vì hòn đá lớn",
-    "o": [
-      "a large stone",
-      "her dream",
-      "her favorite collection"
-    ],
-    "a": 0,
-    "id": "l1_0020",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 21,
-    "q": "When can they play football at school?",
-    "vi": "Khi nào có thể chơi đá banh ở trừng- thứ 4 chiều",
-    "o": [
-      "friday afternoon",
-      "wednesday afternoon",
-      "thursday afternoon"
-    ],
-    "a": 1,
-    "id": "l1_0021",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 22,
-    "q": "How many buildings will the town have?",
-    "vi": "Có bao nhiêu ngôi nhà- 2000",
-    "o": [
-      "1000",
-      "2000",
-      "3000"
-    ],
-    "a": 1,
-    "id": "l1_0022",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 23,
-    "q": "What was the writer's first job?",
-    "vi": "Công việc đầu tiên của nhà văn- teacher",
-    "o": [
-      "cook",
-      "reporter",
-      "teacher"
-    ],
-    "a": 2,
-    "id": "l1_0023",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 24,
-    "q": "How did he adjust the meeting?",
-    "vi": "điều chỉnh gì cho cuộc họp- không có ảnh",
-    "o": [
-      "cancel the meeting",
-      "having the meeting without him",
-      "having the meeting another day"
-    ],
-    "a": 1,
-    "id": "l1_0024",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 25,
-    "q": "What time is the meeting?",
-    "vi": "mấy giờ họp- 10h15",
-    "o": [
-      "9.15",
-      "10.15",
-      "10.30"
-    ],
-    "a": 1,
-    "id": "l1_0025",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 26,
-    "q": "Why did he call his friend?",
-    "vi": "Sao cô ấy gọi bạn- đề xuất uống nước",
-    "o": [
-      "To make an appointment",
-      "To say hello",
-      "Suggest a drink"
-    ],
-    "a": 2,
-    "id": "l1_0026",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 27,
-    "q": "What is the mother asking her daughter to buy?",
-    "vi": "mẹ cô ấy kêu mua - trứng",
-    "o": [
-      "eggs",
-      "chocolates",
-      "bread"
-    ],
-    "a": 0,
-    "id": "l1_0027",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 28,
-    "q": "When do they meet?",
-    "vi": "Khi nào chúng ta gặp- 10h",
-    "o": [
-      "8.00",
-      "9.00",
-      "10.00"
-    ],
-    "a": 2,
-    "id": "l1_0028",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 29,
-    "q": "Why can't she pick up her child?",
-    "vi": "Sao cô ấy không bế con- tan làm trễ",
-    "o": [
-      "meet her client",
-      "have an urgent meeting",
-      "stay late at the office"
-    ],
-    "a": 2,
-    "id": "l1_0029",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 30,
-    "q": "What movie does she recommend?",
-    "vi": "Phim cô ấy rcm- action films",
-    "o": [
-      "comedy film",
-      "action film",
-      "horror film"
-    ],
-    "a": 1,
-    "id": "l1_0030",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 31,
-    "q": "A man is calling his friend.",
-    "vi": "Where is he? Anh ấy gọi bạn – anh ấy ở sảnh thị trấn( toà thị chính)",
-    "o": [
-      "the park",
-      "the station",
-      "the town hall"
-    ],
-    "a": 2,
-    "id": "l1_0031",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 32,
-    "q": "What means of transport does he use to get to work?",
-    "vi": "Phương tiện chính cô ấy đi làm- xe bus",
-    "o": [
-      "by bus",
-      "by train",
-      "by car"
-    ],
-    "a": 0,
-    "id": "l1_0032",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 33,
-    "q": "What time do experts recommend eating fruit?",
-    "vi": "Chuyên gia khuyên nên ăn trái câi- sáng",
-    "o": [
-      "in the morning",
-      "in the afternoon",
-      "in the evening"
-    ],
-    "a": 0,
-    "id": "l1_0033",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 34,
-    "q": "Why does she wake up early?",
-    "vi": "Sao cô ấy dậy sớm- có thời gian yên tĩnh",
-    "o": [
-      "to exercise",
-      "to have some quiet time",
-      "to do housework"
-    ],
-    "a": 1,
-    "id": "l1_0034",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 35,
-    "q": "Why is he learning to drive?",
-    "vi": "Sao anh ta học lái xe- lái xe đi làm",
-    "o": [
-      "driving a car is his dream",
-      "he hates public transport",
-      "he has to drive to work"
-    ],
-    "a": 2,
-    "id": "l1_0035",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 36,
-    "q": "What does he buy directly at the shop?",
-    "vi": "Mua trực tiếp từ shop- quần áo",
-    "o": [
-      "Books",
-      "Clothes",
-      "Trousers"
-    ],
-    "a": 1,
-    "id": "l1_0036",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 37,
-    "q": "What area is he describing?",
-    "vi": "Nơi anh ấy miêu tả- đại học",
-    "o": [
-      "a university area",
-      "a park",
-      "a library"
-    ],
-    "a": 0,
-    "id": "l1_0037",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 38,
-    "q": "A man wants to buy a new house.",
-    "vi": "What is his biggest problem? Mua nhà, vấn đề lớn- gia đình",
-    "o": [
-      "choosing the proper area",
-      "financial problems",
-      "persuading his family"
-    ],
-    "a": 2,
-    "id": "l1_0038",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 39,
-    "q": "How old is this city?",
-    "vi": "Có mấy thành phố- 1500",
-    "o": [
-      "150 years",
-      "1500 years",
-      "2000 years"
-    ],
-    "a": 1,
-    "id": "l1_0039",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 40,
-    "q": "What floor is the office on?",
-    "vi": "tầng nào của văn phòng- tầng1",
-    "o": [
-      "on the first floor",
-      "on the second floor",
-      "on the third floor"
-    ],
-    "a": 0,
-    "id": "l1_0040",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 41,
-    "q": "How much did he pay for the computer?",
-    "vi": "Anh ấy trả bao nhiêu cho máy tính- 250",
-    "o": [
-      "350 pounds",
-      "150 pounds",
-      "250 pounds"
-    ],
-    "a": 2,
-    "id": "l1_0041",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 42,
-    "q": "Where does he want to go tomorrow?",
-    "vi": "Anh ấy muốn đi đâu- toà thị chính",
-    "o": [
-      "The town hall",
-      "The city center",
-      "The museum"
-    ],
-    "a": 0,
-    "id": "l1_0042",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 43,
-    "q": "What did they bring for the picnic?",
-    "vi": "họ mang gì cho picnic- đồ ăn",
-    "o": [
-      "clothes",
-      "fruit",
-      "food"
-    ],
-    "a": 2,
-    "id": "l1_0043",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 44,
-    "q": "What is the population of this village?",
-    "vi": "Làng có mấy ngừoi- 10000",
-    "o": [
-      "10.000",
-      "2.000",
-      "5.000"
-    ],
-    "a": 0,
-    "id": "l1_0044",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 45,
-    "q": "Where will they meet?",
-    "vi": "gặp mhai ở đâu- công viên",
-    "o": [
-      "at the university",
-      "at the station",
-      "at the park"
-    ],
-    "a": 2,
-    "id": "l1_0045",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 46,
-    "q": "What color shirt did he buy?",
-    "vi": "Mua áo màu- đen",
-    "o": [
-      "Blue",
-      "Black",
-      "Red"
-    ],
-    "a": 1,
-    "id": "l1_0046",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 47,
-    "q": "What career did he choose?",
-    "vi": "nghề nhiệp chọn- kinh doanh",
-    "o": [
-      "to work in business",
-      "to be a teacher",
-      "to keep studying"
-    ],
-    "a": 0,
-    "id": "l1_0047",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 48,
-    "q": "When is the assignment due?",
-    "vi": "- hạn cuối nộp dl- t7",
-    "o": [
-      "on Friday",
-      "on Saturday",
-      "on Thursday"
-    ],
-    "a": 1,
-    "id": "l1_0048",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 49,
-    "q": "What course did he take?",
-    "vi": "Khó học anh ấy muốn- máy tính",
-    "o": [
-      "Management",
-      "Computer",
-      "Leadership"
-    ],
-    "a": 1,
-    "id": "l1_0049",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 50,
-    "q": "What did she like the most about the movie?",
-    "vi": "điều thích nhất ở bộ phim- cảnh núi",
-    "o": [
-      "the car scenes",
-      "the fight scenes",
-      "the mountain scenes"
-    ],
-    "a": 2,
-    "id": "l1_0050",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 51,
-    "q": "What did they both like about the movie?",
-    "vi": "Cô ấy cũng thích gì ở phim- cái kết",
-    "o": [
-      "the characters",
-      "the ending",
-      "the plot"
-    ],
-    "a": 1,
-    "id": "l1_0051",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 52,
-    "q": "What did he call to say?",
-    "vi": "Anh ấy gọi làm gì- cảm ơn",
-    "o": [
-      "to say hello",
-      "to meet Felix",
-      "to say thank you"
-    ],
-    "a": 2,
-    "id": "l1_0052",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 53,
-    "q": "How many copies did he sell?",
-    "vi": "Bán được bao nhiêu- 300000 copies",
-    "o": [
-      "Over 300000 copies",
-      "100.000 copies",
-      "30.000 copies"
-    ],
-    "a": 0,
-    "id": "l1_0053",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 54,
-    "q": "Where did they meet for the bus home?",
-    "vi": "gặp ở đâu để đi bus về nhà- chợ",
-    "o": [
-      "hotel entrance",
-      "bus station",
-      "market place"
-    ],
-    "a": 2,
-    "id": "l1_0054",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 55,
-    "q": "What did he forget?",
-    "vi": "Anh ấy quên kính",
-    "o": [
-      "Money",
-      "Phone",
-      "Glasses"
-    ],
-    "a": 2,
-    "id": "l1_0055",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 56,
-    "q": "Who did she take the picture of?",
-    "vi": "Ai chụp hình cho cô ấy- girl’s team",
-    "o": [
-      "The girl's team",
-      "The boy’s team",
-      "Anna, Sara and the girl's team"
-    ],
-    "a": 0,
-    "id": "l1_0056",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 57,
-    "q": "How many minutes did he have to speak?",
-    "vi": "Anh ấy nói nhiêu phút- 15",
-    "o": [
-      "10",
-      "15",
-      "25"
-    ],
-    "a": 1,
-    "id": "l1_0057",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 58,
-    "q": "What does this family do most weekends?",
-    "vi": "Gia đình cô ấy làm gì cuối tuần- đi bộ",
-    "o": [
-      "goes with their friends",
-      "goes bowling",
-      "goes for a walk"
-    ],
-    "a": 2,
-    "id": "l1_0058",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 59,
-    "q": "A girl is calling her mother.",
-    "vi": "Which dress does she want? Cô ấy muốn váy- dài màu đỏ",
-    "o": [
-      "long and green",
-      "long and red",
-      "short and red"
-    ],
-    "a": 1,
-    "id": "l1_0059",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 60,
-    "q": "Which room is her favourite?",
-    "vi": "Phòng cô ấy thích nhất- nhà tắm",
-    "o": [
-      "Bathroom",
-      "Kitchen",
-      "Bedroom"
-    ],
-    "a": 0,
-    "id": "l1_0060",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 61,
-    "q": "What did she do last weekend?",
-    "vi": "Cô ấy làm gì tuần trước- ở nhà",
-    "o": [
-      "Stayed at home",
-      "Went shopping",
-      "Went to the cinema"
-    ],
-    "a": 0,
-    "id": "l1_0061",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 62,
-    "q": "Which room is the largest in her house?",
-    "vi": "Phòng to nhất - bếp",
-    "o": [
-      "Living room",
-      "Bedroom",
-      "Kitchen"
-    ],
-    "a": 2,
-    "id": "l1_0062",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 63,
-    "q": "What is the weather like today?",
-    "vi": "thời tiết hôm nay - lạnh và ướt",
-    "o": [
-      "Cold and not wet",
-      "Hot and wet",
-      "Cold and wet"
-    ],
-    "a": 2,
-    "id": "l1_0063",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 64,
-    "q": "What number do you press to buy a new computer?",
-    "vi": "Máy tính có mấy nút- 3",
-    "o": [
-      "Two",
-      "Three",
-      "Four"
-    ],
-    "a": 1,
-    "id": "l1_0064",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 65,
-    "q": "How does she go to school?",
-    "vi": "Cô ấy đi gì đi học- đi bộ",
-    "o": [
-      "She walks",
-      "She drives",
-      "She goes by bus"
-    ],
-    "a": 0,
-    "id": "l1_0065",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 66,
-    "q": "What time does the train leave?",
-    "vi": "(for him to go on a business trip) tàu chạy mấy giờ- 9h15",
-    "o": [
-      "9.45",
-      "8.45",
-      "9.15"
-    ],
-    "a": 2,
-    "id": "l1_0066",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 67,
-    "q": "What does her sister look like?",
-    "vi": "chị cô ấy nhìn thấp",
-    "o": [
-      "Short",
-      "Tall",
-      "Thin"
-    ],
-    "a": 0,
-    "id": "l1_0067",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 68,
-    "q": "What does her sister drink?",
-    "vi": "chị cô ấy uống - trà",
-    "o": [
-      "Water",
-      "Tea",
-      "Coffee"
-    ],
-    "a": 1,
-    "id": "l1_0068",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 69,
-    "q": "A man is calling his wife.",
-    "vi": "Where did they meet? gặp vợ ở- ngoài shop",
-    "o": [
-      "At the park",
-      "At the station",
-      "Outside a shop"
-    ],
-    "a": 2,
-    "id": "l1_0069",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 70,
-    "q": "What time do he have dinner these days?",
-    "vi": "mấy giờ anh ấy ăn tối- 7h",
-    "o": [
-      "6 o'clock",
-      "7 o'clock",
-      "8 o'clock"
-    ],
-    "a": 1,
-    "id": "l1_0070",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 71,
-    "q": "What did the professor want her to do?",
-    "vi": "Giáo sư muốn cô ấy- thuyết trình ở hội nghị",
-    "o": [
-      "Do research",
-      "Make a report",
-      "Speak at the conference"
-    ],
-    "a": 2,
-    "id": "l1_0071",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 72,
-    "q": "What does he remember most about his school days?",
-    "vi": "Anh ấy nhớ gì ở trường - lịch sử",
-    "o": [
-      "Homework",
-      "History classes",
-      "Teachers"
-    ],
-    "a": 1,
-    "id": "l1_0072",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 73,
-    "q": "Where did she choose to go on holiday?",
-    "vi": "Cô ấy chọn đi đâu cho kì nghỉ- miền nam",
-    "o": [
-      "The south",
-      "The park",
-      "The mountain"
-    ],
-    "a": 0,
-    "id": "l1_0073",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 74,
-    "q": "What is special about the new song?",
-    "vi": "điểm đặc biệt của bài hát mới- từ ngữ",
-    "o": [
-      "The singer",
-      "The words",
-      "The melody"
-    ],
-    "a": 1,
-    "id": "l1_0074",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 75,
-    "q": "What causes air pollution?",
-    "vi": "Lý do ô nhiễm- cháy ở nông thôn",
-    "o": [
-      "Fire from the countryside",
-      "Pollutants from private cars",
-      "Smoke from factories"
-    ],
-    "a": 0,
-    "id": "l1_0075",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 76,
-    "q": "How much does the smallest car cost?",
-    "vi": "Phí xe nhỏ nhất- 3250",
-    "o": [
-      "1250 pounds",
-      "2250 pounds",
-      "3250 pounds"
-    ],
-    "a": 2,
-    "id": "l1_0076",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 77,
-    "q": "Which room will they study in?",
-    "vi": "học phòng nào- 301",
-    "o": [
-      "Room 201",
-      "Room 301",
-      "Room 302"
-    ],
-    "a": 1,
-    "id": "l1_0077",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 78,
-    "q": "How old is Stephanie?",
-    "vi": "Stephanie nhiêu tuổi- 21",
-    "o": [
-      "21",
-      "22",
-      "23"
-    ],
-    "a": 0,
-    "id": "l1_0078",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 79,
-    "q": "How does he feel?",
-    "vi": "Anh ấy thấy- ốm",
-    "o": [
-      "Sick",
-      "Sad",
-      "Well"
-    ],
-    "a": 0,
-    "id": "l1_0079",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 80,
-    "q": "The train was delayed.",
-    "vi": "What time does the train leave?  Tàu trễ, mấy giờ chạy- 9h30",
-    "o": [
-      "8.45",
-      "9.15",
-      "9.30"
-    ],
-    "a": 2,
-    "id": "l1_0080",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 81,
-    "q": "What do they plan to do together?",
-    "vi": "kế hoạc cạnh nhau- để sau",
-    "o": [
-      "Go to the coffee shop",
-      "Make plans later",
-      "Have dinner together"
-    ],
-    "a": 1,
-    "id": "l1_0081",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 82,
-    "q": "Where is she going with her family?",
-    "vi": "Cô ấy đi đâu với gia đình- núi",
-    "o": [
-      "The mountains",
-      "The lake",
-      "The park"
-    ],
-    "a": 0,
-    "id": "l1_0082",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 83,
-    "q": "Where do they wait for the bus?",
-    "vi": "Ta đợi bus ở đâu- ở cổngkhách sạn",
-    "o": [
-      "Next to the hotel",
-      "Near the hotel's main entrance",
-      "By the hotel's main entrance"
-    ],
-    "a": 2,
-    "id": "l1_0083",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 84,
-    "q": "Where is the tea served?",
-    "vi": "Món trà đã phục vụ ở- tàu",
-    "o": [
-      "The building",
-      "The river boat",
-      "The museum"
-    ],
-    "a": 1,
-    "id": "l1_0084",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 85,
-    "q": "A women is introducing a concert.",
-    "vi": "The concert will end with? người phụ nữ muốn kết nối với- nhóm thành phố yêu thích",
-    "o": [
-      "A surprise performance",
-      "Some special offers",
-      "The city’s favorite group"
-    ],
-    "a": 2,
-    "id": "l1_0085",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 86,
-    "q": "What is the phone number of the shop?",
-    "vi": "số đuện thoại của shop- 20 10 30",
-    "o": [
-      "20 10 30",
-      "10 20 30",
-      "30 10 20"
-    ],
-    "a": 0,
-    "id": "l1_0086",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 87,
-    "q": "A woman is calling her friend.",
-    "vi": "What did she lose? Cô ấy gọi bạn kêu mất- phone",
-    "o": [
-      "Phone",
-      "Bag",
-      "Key"
-    ],
-    "a": 0,
-    "id": "l1_0087",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 88,
-    "q": "What time will they meet?",
-    "vi": "mấy giờ ta gặp- 8 giờ kém 15",
-    "o": [
-      "Half past eight",
-      "Quarter to seven",
-      "Quarter to eight"
-    ],
-    "a": 2,
-    "id": "l1_0088",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 89,
-    "q": "Where did they go last year?",
-    "vi": "Ta đi đây năm ngoái- cắm trại",
-    "o": [
-      "Camping",
-      "Cycling",
-      "Bowling"
-    ],
-    "a": 0,
-    "id": "l1_0089",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 90,
-    "q": "How much do the cleaning products cost?",
-    "vi": "Giá làm sạch đồ- 1 cái 15",
-    "o": [
-      "one pound fifty",
-      "two pounds",
-      "one pence"
-    ],
-    "a": 0,
-    "id": "l1_0090",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 91,
-    "q": "What advice do they need for decorating their living room?",
-    "vi": "lời khuyên trang trí phòng- mua bàn mới",
-    "o": [
-      "How to buy a sofa",
-      "Where to buy cups",
-      "Where to buy a new table"
-    ],
-    "a": 2,
-    "id": "l1_0091",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 92,
-    "q": "Which area has the best weather?",
-    "vi": "Đâu là nơi có thời tiết tuyệt nhất- phía đông( east)",
-    "o": [
-      "In the south",
-      "In the east",
-      "In the west"
-    ],
-    "a": 1,
-    "id": "l1_0092",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 93,
-    "q": "Why was the flight cancelled?",
-    "vi": "tại sao huỷ- thời tiết xấu",
-    "o": [
-      "There are no flight staff",
-      "Plane maintenance",
-      "Poor weather conditions"
-    ],
-    "a": 2,
-    "id": "l1_0093",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 94,
-    "q": "Which door do they need to take to get to Edinburgh?",
-    "vi": "cửa nào tới Edin- số 2",
-    "o": [
-      "Two",
-      "Three",
-      "Four"
-    ],
-    "a": 0,
-    "id": "l1_0094",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 95,
-    "q": "When did they decide to meet?",
-    "vi": "quyết định khi nào gặp- 9h chủ nhật",
-    "o": [
-      "7am on Friday",
-      "9am on Sunday",
-      "9am on Saturday"
-    ],
-    "a": 2,
-    "id": "l1_0095",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 96,
-    "q": "How long does it take to get to the station?",
-    "vi": "Bao lâu đến được nhà ga- 20 phút",
-    "o": [
-      "15 minutes",
-      "20 minutes",
-      "25 minutes"
-    ],
-    "a": 1,
-    "id": "l1_0096",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 97,
-    "q": "Why was the museum visit cancelled?",
-    "vi": "Sao huỷ chuyến đ bảo tàng. - không đủ người",
-    "o": [
-      "Join other activities",
-      "Poor weather conditions",
-      "Not enough people"
-    ],
-    "a": 2,
-    "id": "l1_0097",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 98,
-    "q": "What did he usually do last year?",
-    "vi": "Cô ấy làm gì năm ngoái- đi xe đạp",
-    "o": [
-      "Running",
-      "Cycling",
-      "Walking"
-    ],
-    "a": 1,
-    "id": "l1_0098",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 99,
-    "q": "Where is the office?",
-    "vi": "Văn phòng ở đâu- đối diện khách sạn",
-    "o": [
-      "Opposite the hotel",
-      "Near the park",
-      "Opposite the station"
-    ],
-    "a": 0,
-    "id": "l1_0099",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 100,
-    "q": "What is his opinion on train travel?",
-    "vi": "lựa chọn du lịch- thực tế",
-    "o": [
-      "Convenient",
-      "Friendly",
-      "Practical"
-    ],
-    "a": 2,
-    "id": "l1_0100",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 101,
-    "q": "Where is the cafe?",
-    "vi": "Quán cafr ở- đối diện shop quà tặng",
-    "o": [
-      "Next to the station",
-      "Near the gift shop",
-      "Opposite the gift shop"
-    ],
-    "a": 2,
-    "id": "l1_0101",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 102,
-    "q": "Who is coming to visit him this weekend?",
-    "vi": "Ai tới thăm anh cuối tuần- chị và con bả",
-    "o": [
-      "His mother",
-      "His sister",
-      "His sister and her children"
-    ],
-    "a": 2,
-    "id": "l1_0102",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 103,
-    "q": "Who does she live with?",
-    "vi": "Cô ấy  sống với- bạn thân",
-    "o": [
-      "Her colleague",
-      "Her sister",
-      "Best friends"
-    ],
-    "a": 2,
-    "id": "l1_0103",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 104,
-    "q": "Why does she want to be a writer?",
-    "vi": "Sao cô ấy muốn làm nhà văn- giúp người",
-    "o": [
-      "Help people",
-      "Make money",
-      "Her dream"
-    ],
-    "a": 0,
-    "id": "l1_0104",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 105,
-    "q": "Where is the club near?",
-    "vi": "chỗ nào gần clb- công viên",
-    "o": [
-      "A park",
-      "A library",
-      "A coffee shop"
-    ],
-    "a": 0,
-    "id": "l1_0105",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 106,
-    "q": "What to feed the cat?",
-    "vi": "Mèo ăn gì- cá",
-    "o": [
-      "Milk",
-      "Fish",
-      "Cat food"
-    ],
-    "a": 1,
-    "id": "l1_0106",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 107,
-    "q": "what does he need to buy for his sister?",
-    "vi": "cần mua gì cho chị- socola",
-    "o": [
-      "Chocolates",
-      "Eggs",
-      "Milk"
-    ],
-    "a": 0,
-    "id": "l1_0107",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 108,
-    "q": "Why does she like the manager?",
-    "vi": "tại sao cô ấy thích quản lý- cười nhiều",
-    "o": [
-      "He was good at his job",
-      "He paid her a lot",
-      "He taught her a lot"
-    ],
-    "a": 2,
-    "id": "l1_0108",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 109,
-    "q": "What does he want to be?",
-    "vi": "Anh ấy muốn làm - viết văn( nhà văn)",
-    "o": [
-      "Reporter",
-      "Chef",
-      "Writer"
-    ],
-    "a": 2,
-    "id": "l1_0109",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 110,
-    "q": "What does he drink?",
-    "vi": "Anh ấy uống - nước.",
-    "o": [
-      "Tea",
-      "Juice",
-      "Water"
-    ],
-    "a": 2,
-    "id": "l1_0110",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 111,
-    "q": "What will she do?",
-    "vi": "Cô ấy sẽ làm gì- lái xe",
-    "o": [
-      "Go to the coffee shop",
-      "Go for a drive",
-      "Go on a picnic"
-    ],
-    "a": 1,
-    "id": "l1_0111",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 112,
-    "q": "What does she have in common with her mother?",
-    "vi": "Cô ấy giống mẹ - cùng sở thích",
-    "o": [
-      "They look like each other",
-      "They have similar interests",
-      "They have similar characteristics"
-    ],
-    "a": 1,
-    "id": "l1_0112",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 113,
-    "q": "What does he buy at the shop?",
-    "vi": "Mua gì ở shop- suit văn phòng",
-    "o": [
-      "a suit for the office",
-      "a dress for his wife",
-      "new clothes"
-    ],
-    "a": 0,
-    "id": "l1_0113",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 114,
-    "q": "What do birds do in winter?",
-    "vi": "Chim làm gì vào mùa đông- ở nhóm",
-    "o": [
-      "They look for food reserves",
-      "They stay in groups for protection",
-      "They migrate to other regions"
-    ],
-    "a": 1,
-    "id": "l1_0114",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 115,
-    "q": "How much are the eggs?",
-    "vi": "(1) trứng 1,5 đola",
-    "o": [
-      "1.25 pound",
-      "1.50 pound",
-      "2 pounds"
-    ],
-    "a": 1,
-    "id": "l1_0115",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 116,
-    "q": "A woman is calling her husband.",
-    "vi": "What time is lunch ready?- ăn trưa lúc- 2h chiều",
-    "o": [
-      "1pm",
-      "2pm",
-      "3pm"
-    ],
-    "a": 0,
-    "id": "l1_0116",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 117,
-    "q": "What time is the meeting?",
-    "vi": "họp mấy giờ- 2h chiều",
-    "o": [
-      "2pm",
-      "10am",
-      "11am"
-    ],
-    "a": 0,
-    "id": "l1_0117",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 118,
-    "q": "What does she usually do in the evening?",
-    "vi": "Luôn làm gì buổi tối- đi bộ",
-    "o": [
-      "listen to music",
-      "go for a walk",
-      "go to the coffee shop"
-    ],
-    "a": 1,
-    "id": "l1_0118",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 119,
-    "q": "What day do they meet?",
-    "vi": "thứ mấy gặp - thứ 3",
-    "o": [
-      "Tuesday",
-      "Thursday",
-      "Friday"
-    ],
-    "a": 0,
-    "id": "l1_0119",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 120,
-    "q": "A woman is talking about her job.",
-    "vi": "How is being a writer different from other jobs? sự khác biệt giữa 2 job- thời gian",
-    "o": [
-      "She works irregular time",
-      "She does not have a high salary",
-      "She has no fixed workplace"
-    ],
-    "a": 0,
-    "id": "l1_0120",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 121,
-    "q": "Where does she buy food?",
-    "vi": "Mua đồ ăn ở - tttm mới",
-    "o": [
-      "at a local market",
-      "at a convenient store",
-      "at a new shopping centrer"
-    ],
-    "a": 2,
-    "id": "l1_0121",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 122,
-    "q": "What time is the football match?",
-    "vi": "Đá banh - 1h chiều",
-    "o": [
-      "1pm",
-      "7pm",
-      "4pm"
-    ],
-    "a": 0,
-    "id": "l1_0122",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 123,
-    "q": "What does she drink for lunch?",
-    "vi": "Bưac trưa uống -trà",
-    "o": [
-      "Tea",
-      "Water",
-      "Iced tea"
-    ],
-    "a": 0,
-    "id": "l1_0123",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 124,
-    "q": "What colour is the teacher's house?",
-    "vi": "Nhà thầy màu trắng",
-    "o": [
-      "Blue",
-      "Red",
-      "White"
-    ],
-    "a": 2,
-    "id": "l1_0124",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 125,
-    "q": "How much are the eggs?",
-    "vi": "(2) trứng nhiêu tiền- 2,5",
-    "o": [
-      "1.25 pound",
-      "2 pounds",
-      "2.50 pounds"
-    ],
-    "a": 2,
-    "id": "l1_0125",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 126,
-    "q": "What does she do on her holidays?",
-    "vi": "Kỳ nghỉ làm gì- đi bộ",
-    "o": [
-      "Drawing",
-      "Walking",
-      "Cooking"
-    ],
-    "a": 1,
-    "id": "l1_0126",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 127,
-    "q": "What do they both buy?",
-    "vi": "cả 2 mua quần áo",
-    "o": [
-      "Books",
-      "Trousers",
-      "Clothes"
-    ],
-    "a": 2,
-    "id": "l1_0127",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 128,
-    "q": "What are the similarities between his mom and aunt?",
-    "vi": "điểm giống giưã mẹ và dì- cao",
-    "o": [
-      "They were thin",
-      "They have the same eye color",
-      "They have the same hair color"
-    ],
-    "a": 0,
-    "id": "l1_0128",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 129,
-    "q": "How many Americans are there?",
-    "vi": "Có mấy người mĩ- 1",
-    "o": [
-      "one",
-      "two",
-      "three"
-    ],
-    "a": 0,
-    "id": "l1_0129",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 130,
-    "q": "How many weeks have they been in India?",
-    "vi": "ở ấn độ mấy tuần -2",
-    "o": [
-      "1 week",
-      "2 weeks",
-      "3 weeks"
-    ],
-    "a": 1,
-    "id": "l1_0130",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 131,
-    "q": "What does she usually do in her free time?",
-    "vi": "Cô ấy làm gì vào giờ rảnh- phim + thể thao",
-    "o": [
-      "Go to the theatre and play sports",
-      "Play sports and go shopping",
-      "Stay at home and shop online"
-    ],
-    "a": 0,
-    "id": "l1_0131",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 132,
-    "q": "Where do they go when they travel to India?",
-    "vi": "Đi đâu khi du lịch ấn độ - công viên",
-    "o": [
-      "Go to the park",
-      "Go to famous places",
-      "Go out to eat"
-    ],
-    "a": 0,
-    "id": "l1_0132",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 133,
-    "q": "What outdoor activities do they do in the afternoon?",
-    "vi": "hoạt động gì chiều nay- chơi golf",
-    "o": [
-      "Play golf",
-      "Go to dance classes",
-      "Play bridge"
-    ],
-    "a": 0,
-    "id": "l1_0133",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 134,
-    "q": "Where does she walk every night?",
-    "vi": "Đi bộ ở đâu mỗi tối- đại học",
-    "o": [
-      "The university area",
-      "The park",
-      "The college"
-    ],
-    "a": 2,
-    "id": "l1_0134",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 135,
-    "q": "How many chairs do they need to prepare for a meeting?",
-    "vi": "cần nhiêu ghế cho buổi họp- 20",
-    "o": [
-      "10",
-      "20",
-      "30"
-    ],
-    "a": 1,
-    "id": "l1_0135",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 136,
-    "q": "Where did she ask the coffee shop to look for her lost item?",
-    "vi": "hỏi quán cf tìm đồ ở đâu- trong góc",
-    "o": [
-      "On the sofa",
-      "In the corner",
-      "On the table"
-    ],
-    "a": 1,
-    "id": "l1_0136",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 137,
-    "q": "Where did they meet?",
-    "vi": "gặp ở đâu- trước cổng",
-    "o": [
-      "The parking lot",
-      "The front entrance",
-      "The school gate"
-    ],
-    "a": 1,
-    "id": "l1_0137",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 138,
-    "q": "The daughter is calling her father.",
-    "vi": "What did she buy? Con gái gọi ba- mua váy",
-    "o": [
-      "Trousers",
-      "A dress",
-      "Glasses"
-    ],
-    "a": 1,
-    "id": "l1_0138",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 139,
-    "q": "There will be a school party soon, what should the teacher prepare?",
-    "vi": "Giáo viên nên cb gì cho tiệc- đồ ăn",
-    "o": [
-      "Prepare drinks",
-      "Arrange the seat",
-      "Order the food"
-    ],
-    "a": 2,
-    "id": "l1_0139",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 140,
-    "q": "When will she need a computer?",
-    "vi": "Khi nào cần máy tính- thứ 6",
-    "o": [
-      "Friday",
-      "Thursday",
-      "Monday"
-    ],
-    "a": 0,
-    "id": "l1_0140",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 141,
-    "q": "What country will they study next semester?",
-    "vi": "kỳ tới học ở nước nào - pháp",
-    "o": [
-      "France",
-      "Italy",
-      "Germany"
-    ],
-    "a": 0,
-    "id": "l1_0141",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 142,
-    "q": "What do they need to repair for the building?",
-    "vi": "Nhà cần sửa - cửa sổ",
-    "o": [
-      "Windows",
-      "Doors",
-      "Gate"
-    ],
-    "a": 0,
-    "id": "l1_0142",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 143,
-    "q": "What does the actor like to do?",
-    "vi": "diễn viên đang- vẽ",
-    "o": [
-      "Jogging",
-      "Swimming",
-      "Drawing"
-    ],
-    "a": 2,
-    "id": "l1_0143",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 144,
-    "q": "What new thing is being built at the school?",
-    "vi": "trường xây gì mới- phòng hội nghị",
-    "o": [
-      "A stadium",
-      "A Performance space",
-      "A school yard"
-    ],
-    "a": 1,
-    "id": "l1_0144",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 145,
-    "q": "What does he advice young people to do to save money?",
-    "vi": "lời khuyên tuêts kiệm tiền- nấu cơm",
-    "o": [
-      "Cook for yourself",
-      "Save money",
-      "Buy things online"
-    ],
-    "a": 0,
-    "id": "l1_0145",
-    "source": "own",
-    "status": "ready"
-  },
-  {
-    "no": 146,
-    "q": "What does he like about Dubai?",
-    "vi": "Thích gì ở dubai- job",
-    "o": [
-      "He gets a higher salary",
-      "He enjoys the weather here",
-      "He enjoys his job here"
-    ],
-    "a": 2,
-    "id": "l1_0146",
-    "source": "own",
-    "status": "ready"
-  }
+ {
+  "no": 1,
+  "q": "What is not original?",
+  "vi": "Không có sẵn- nội thất",
+  "o": [
+   "Furniture",
+   "Door",
+   "Window"
+  ],
+  "a": 0,
+  "id": "l1_0001",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 2,
+  "q": "What did she advice for people who lack motivation at work?",
+  "vi": "thiếu động lực- nhảy việc",
+  "o": [
+   "quit the job",
+   "ask for a salary increase",
+   "request a transfer"
+  ],
+  "a": 2,
+  "id": "l1_0002",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 3,
+  "q": "What time do they meet?",
+  "vi": "mấy giờ họp 6h30 chiều",
+  "o": [
+   "7.30pm",
+   "6.30pm",
+   "9.30pm"
+  ],
+  "a": 1,
+  "id": "l1_0003",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 4,
+  "q": "Where does she go shopping?",
+  "vi": "Mua sắm ở tttm mới",
+  "o": [
+   "at a new shopping mall",
+   "at a local market",
+   "at a convenient store"
+  ],
+  "a": 0,
+  "id": "l1_0004",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 5,
+  "q": "What is her favorite thing to do in her spare time?",
+  "vi": "Thích làm gì khi rảnh- coi phim",
+  "o": [
+   "going shopping",
+   "playing sports",
+   "going to the theatre"
+  ],
+  "a": 2,
+  "id": "l1_0005",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 6,
+  "q": "Which sports is she good at?",
+  "vi": "Cô ấy chơi giỏi- đá banh",
+  "o": [
+   "Running",
+   "Swimming",
+   "Football"
+  ],
+  "a": 2,
+  "id": "l1_0006",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 7,
+  "q": "How long does it take her to ride her bike?",
+  "vi": "Cô ấy đi xe đạp- 35 phút",
+  "o": [
+   "35 minutes",
+   "25 minutes",
+   "20 minutes"
+  ],
+  "a": 0,
+  "id": "l1_0007",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 8,
+  "q": "When do they meet each other?",
+  "vi": "Khi nào gặp mặt nhau – sáng thứ 5",
+  "o": [
+   "On Thursday morning",
+   "On Wednesday morning",
+   "On Tuesday morning"
+  ],
+  "a": 0,
+  "id": "l1_0008",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 9,
+  "q": "What time does she meet her child?",
+  "vi": "Khi nào gặp tụi nhỏ- 3 giờ",
+  "o": [
+   "Seven o’clock",
+   "Three o'clock",
+   "Two o’clock"
+  ],
+  "a": 1,
+  "id": "l1_0009",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 10,
+  "q": "What color is Jack's house?",
+  "vi": "Nhà jack màu đỏ",
+  "o": [
+   "Red",
+   "Black",
+   "Green"
+  ],
+  "a": 0,
+  "id": "l1_0010",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 11,
+  "q": "What does he do after work?",
+  "vi": "Sau khi đi làm anh ấy chơi đá banh",
+  "o": [
+   "Go to the coffee shop",
+   "Play football",
+   "Go home"
+  ],
+  "a": 1,
+  "id": "l1_0011",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 12,
+  "q": "What subject does her son like to study?",
+  "vi": "Môn học con trai anh ta thích- vẽ",
+  "o": [
+   "Science",
+   "Art",
+   "Math"
+  ],
+  "a": 1,
+  "id": "l1_0012",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 13,
+  "q": "How many weeks did they spend in India?",
+  "vi": "Dành mấy tuần ở ấn độ- 2",
+  "o": [
+   "One week",
+   "Three weeks",
+   "Two weeks"
+  ],
+  "a": 2,
+  "id": "l1_0013",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 14,
+  "q": "What day is the new appointment?",
+  "vi": "Ngày mấy có cuộc hẹn mới- thứ năm ngày 13",
+  "o": [
+   "Thursday 13th",
+   "Tuesday 13th",
+   "Wednesday 10th"
+  ],
+  "a": 0,
+  "id": "l1_0014",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 15,
+  "q": "What does the man drink?",
+  "vi": "Anh ấy uống – trà đá",
+  "o": [
+   "Water and iced tea",
+   "Water",
+   "Iced tea"
+  ],
+  "a": 2,
+  "id": "l1_0015",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 16,
+  "q": "What time does she usually write?",
+  "vi": "Cô ấy thường viết- chiều",
+  "o": [
+   "In the evenings",
+   "In the afternoons",
+   "In the mornings"
+  ],
+  "a": 1,
+  "id": "l1_0016",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 17,
+  "q": "How does he travel?",
+  "vi": "Đi du lịch bằng tàu",
+  "o": [
+   "by train",
+   "by car",
+   "by bus"
+  ],
+  "a": 0,
+  "id": "l1_0017",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 18,
+  "q": "What does she usually do on Saturdays?",
+  "vi": "thường làm vào chủ nhật- nhìn gia đình",
+  "o": [
+   "plays sports",
+   "goes to the park",
+   "sees her family"
+  ],
+  "a": 2,
+  "id": "l1_0018",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 19,
+  "q": "What does his wife like to do?",
+  "vi": "vợ anh ấy thích- chụp hình",
+  "o": [
+   "sightseeing",
+   "going shopping",
+   "photography"
+  ],
+  "a": 2,
+  "id": "l1_0019",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 20,
+  "q": "Why did she become a scientist?",
+  "vi": "Cô ấy trở thành scientist vì hòn đá lớn",
+  "o": [
+   "a large stone",
+   "her dream",
+   "her favorite collection"
+  ],
+  "a": 0,
+  "id": "l1_0020",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 21,
+  "q": "When can they play football at school?",
+  "vi": "Khi nào có thể chơi đá banh ở trừng- thứ 4 chiều",
+  "o": [
+   "friday afternoon",
+   "wednesday afternoon",
+   "thursday afternoon"
+  ],
+  "a": 1,
+  "id": "l1_0021",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 22,
+  "q": "How many buildings will the town have?",
+  "vi": "Có bao nhiêu ngôi nhà- 2000",
+  "o": [
+   "1000",
+   "2000",
+   "3000"
+  ],
+  "a": 1,
+  "id": "l1_0022",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 23,
+  "q": "What was the writer's first job?",
+  "vi": "Công việc đầu tiên của nhà văn- teacher",
+  "o": [
+   "cook",
+   "reporter",
+   "teacher"
+  ],
+  "a": 2,
+  "id": "l1_0023",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 24,
+  "q": "How did he adjust the meeting?",
+  "vi": "điều chỉnh gì cho cuộc họp- không có ảnh",
+  "o": [
+   "cancel the meeting",
+   "having the meeting without him",
+   "having the meeting another day"
+  ],
+  "a": 1,
+  "id": "l1_0024",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 25,
+  "q": "What time is the meeting?",
+  "vi": "mấy giờ họp- 10h15",
+  "o": [
+   "9.15",
+   "10.15",
+   "10.30"
+  ],
+  "a": 1,
+  "id": "l1_0025",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 26,
+  "q": "Why did he call his friend?",
+  "vi": "Sao cô ấy gọi bạn- đề xuất uống nước",
+  "o": [
+   "To make an appointment",
+   "To say hello",
+   "Suggest a drink"
+  ],
+  "a": 2,
+  "id": "l1_0026",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 27,
+  "q": "What is the mother asking her daughter to buy?",
+  "vi": "mẹ cô ấy kêu mua - trứng",
+  "o": [
+   "eggs",
+   "chocolates",
+   "bread"
+  ],
+  "a": 0,
+  "id": "l1_0027",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 28,
+  "q": "When do they meet?",
+  "vi": "Khi nào chúng ta gặp- 10h",
+  "o": [
+   "8.00",
+   "9.00",
+   "10.00"
+  ],
+  "a": 2,
+  "id": "l1_0028",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 29,
+  "q": "Why can't she pick up her child?",
+  "vi": "Sao cô ấy không bế con- tan làm trễ",
+  "o": [
+   "meet her client",
+   "have an urgent meeting",
+   "stay late at the office"
+  ],
+  "a": 2,
+  "id": "l1_0029",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 30,
+  "q": "What movie does she recommend?",
+  "vi": "Phim cô ấy rcm- action films",
+  "o": [
+   "comedy film",
+   "action film",
+   "horror film"
+  ],
+  "a": 1,
+  "id": "l1_0030",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 31,
+  "q": "A man is calling his friend.",
+  "vi": "Where is he? Anh ấy gọi bạn – anh ấy ở sảnh thị trấn( toà thị chính)",
+  "o": [
+   "the park",
+   "the station",
+   "the town hall"
+  ],
+  "a": 2,
+  "id": "l1_0031",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 32,
+  "q": "What means of transport does he use to get to work?",
+  "vi": "Phương tiện chính cô ấy đi làm- xe bus",
+  "o": [
+   "by bus",
+   "by train",
+   "by car"
+  ],
+  "a": 0,
+  "id": "l1_0032",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 33,
+  "q": "What time do experts recommend eating fruit?",
+  "vi": "Chuyên gia khuyên nên ăn trái câi- sáng",
+  "o": [
+   "in the morning",
+   "in the afternoon",
+   "in the evening"
+  ],
+  "a": 0,
+  "id": "l1_0033",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 34,
+  "q": "Why does she wake up early?",
+  "vi": "Sao cô ấy dậy sớm- có thời gian yên tĩnh",
+  "o": [
+   "to exercise",
+   "to have some quiet time",
+   "to do housework"
+  ],
+  "a": 1,
+  "id": "l1_0034",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 35,
+  "q": "Why is he learning to drive?",
+  "vi": "Sao anh ta học lái xe- lái xe đi làm",
+  "o": [
+   "driving a car is his dream",
+   "he hates public transport",
+   "he has to drive to work"
+  ],
+  "a": 2,
+  "id": "l1_0035",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 36,
+  "q": "What does he buy directly at the shop?",
+  "vi": "Mua trực tiếp từ shop- quần áo",
+  "o": [
+   "Books",
+   "Clothes",
+   "Trousers"
+  ],
+  "a": 1,
+  "id": "l1_0036",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 37,
+  "q": "What area is he describing?",
+  "vi": "Nơi anh ấy miêu tả- đại học",
+  "o": [
+   "a university area",
+   "a park",
+   "a library"
+  ],
+  "a": 0,
+  "id": "l1_0037",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 38,
+  "q": "A man wants to buy a new house.",
+  "vi": "What is his biggest problem? Mua nhà, vấn đề lớn- gia đình",
+  "o": [
+   "choosing the proper area",
+   "financial problems",
+   "persuading his family"
+  ],
+  "a": 2,
+  "id": "l1_0038",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 39,
+  "q": "How old is this city?",
+  "vi": "Có mấy thành phố- 1500",
+  "o": [
+   "150 years",
+   "1500 years",
+   "2000 years"
+  ],
+  "a": 1,
+  "id": "l1_0039",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 40,
+  "q": "What floor is the office on?",
+  "vi": "tầng nào của văn phòng- tầng1",
+  "o": [
+   "on the first floor",
+   "on the second floor",
+   "on the third floor"
+  ],
+  "a": 0,
+  "id": "l1_0040",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 41,
+  "q": "How much did he pay for the computer?",
+  "vi": "Anh ấy trả bao nhiêu cho máy tính- 250",
+  "o": [
+   "350 pounds",
+   "150 pounds",
+   "250 pounds"
+  ],
+  "a": 2,
+  "id": "l1_0041",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 42,
+  "q": "Where does he want to go tomorrow?",
+  "vi": "Anh ấy muốn đi đâu- toà thị chính",
+  "o": [
+   "The town hall",
+   "The city center",
+   "The museum"
+  ],
+  "a": 0,
+  "id": "l1_0042",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 43,
+  "q": "What did they bring for the picnic?",
+  "vi": "họ mang gì cho picnic- đồ ăn",
+  "o": [
+   "clothes",
+   "fruit",
+   "food"
+  ],
+  "a": 2,
+  "id": "l1_0043",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 44,
+  "q": "What is the population of this village?",
+  "vi": "Làng có mấy ngừoi- 10000",
+  "o": [
+   "10.000",
+   "2.000",
+   "5.000"
+  ],
+  "a": 0,
+  "id": "l1_0044",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 45,
+  "q": "Where will they meet?",
+  "vi": "gặp mhai ở đâu- công viên",
+  "o": [
+   "at the university",
+   "at the station",
+   "at the park"
+  ],
+  "a": 2,
+  "id": "l1_0045",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 46,
+  "q": "What color shirt did he buy?",
+  "vi": "Mua áo màu- đen",
+  "o": [
+   "Blue",
+   "Black",
+   "Red"
+  ],
+  "a": 1,
+  "id": "l1_0046",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 47,
+  "q": "What career did he choose?",
+  "vi": "nghề nhiệp chọn- kinh doanh",
+  "o": [
+   "to work in business",
+   "to be a teacher",
+   "to keep studying"
+  ],
+  "a": 0,
+  "id": "l1_0047",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 48,
+  "q": "When is the assignment due?",
+  "vi": "- hạn cuối nộp dl- t7",
+  "o": [
+   "on Friday",
+   "on Saturday",
+   "on Thursday"
+  ],
+  "a": 1,
+  "id": "l1_0048",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 49,
+  "q": "What course did he take?",
+  "vi": "Khó học anh ấy muốn- máy tính",
+  "o": [
+   "Management",
+   "Computer",
+   "Leadership"
+  ],
+  "a": 1,
+  "id": "l1_0049",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 50,
+  "q": "What did she like the most about the movie?",
+  "vi": "điều thích nhất ở bộ phim- cảnh núi",
+  "o": [
+   "the car scenes",
+   "the fight scenes",
+   "the mountain scenes"
+  ],
+  "a": 2,
+  "id": "l1_0050",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 51,
+  "q": "What did they both like about the movie?",
+  "vi": "Cô ấy cũng thích gì ở phim- cái kết",
+  "o": [
+   "the characters",
+   "the ending",
+   "the plot"
+  ],
+  "a": 1,
+  "id": "l1_0051",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 52,
+  "q": "What did he call to say?",
+  "vi": "Anh ấy gọi làm gì- cảm ơn",
+  "o": [
+   "to say hello",
+   "to meet Felix",
+   "to say thank you"
+  ],
+  "a": 2,
+  "id": "l1_0052",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 53,
+  "q": "How many copies did he sell?",
+  "vi": "Bán được bao nhiêu- 300000 copies",
+  "o": [
+   "Over 300000 copies",
+   "100.000 copies",
+   "30.000 copies"
+  ],
+  "a": 0,
+  "id": "l1_0053",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 54,
+  "q": "Where did they meet for the bus home?",
+  "vi": "gặp ở đâu để đi bus về nhà- chợ",
+  "o": [
+   "hotel entrance",
+   "bus station",
+   "market place"
+  ],
+  "a": 2,
+  "id": "l1_0054",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 55,
+  "q": "What did he forget?",
+  "vi": "Anh ấy quên kính",
+  "o": [
+   "Money",
+   "Phone",
+   "Glasses"
+  ],
+  "a": 2,
+  "id": "l1_0055",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 56,
+  "q": "Who did she take the picture of?",
+  "vi": "Ai chụp hình cho cô ấy- girl’s team",
+  "o": [
+   "The girl's team",
+   "The boy’s team",
+   "Anna, Sara and the girl's team"
+  ],
+  "a": 0,
+  "id": "l1_0056",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 57,
+  "q": "How many minutes did he have to speak?",
+  "vi": "Anh ấy nói nhiêu phút- 15",
+  "o": [
+   "10",
+   "15",
+   "25"
+  ],
+  "a": 1,
+  "id": "l1_0057",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 58,
+  "q": "What does this family do most weekends?",
+  "vi": "Gia đình cô ấy làm gì cuối tuần- đi bộ",
+  "o": [
+   "goes with their friends",
+   "goes bowling",
+   "goes for a walk"
+  ],
+  "a": 2,
+  "id": "l1_0058",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 59,
+  "q": "A girl is calling her mother.",
+  "vi": "Which dress does she want? Cô ấy muốn váy- dài màu đỏ",
+  "o": [
+   "long and green",
+   "long and red",
+   "short and red"
+  ],
+  "a": 1,
+  "id": "l1_0059",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 60,
+  "q": "Which room is her favourite?",
+  "vi": "Phòng cô ấy thích nhất- nhà tắm",
+  "o": [
+   "Bathroom",
+   "Kitchen",
+   "Bedroom"
+  ],
+  "a": 0,
+  "id": "l1_0060",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 61,
+  "q": "What did she do last weekend?",
+  "vi": "Cô ấy làm gì tuần trước- ở nhà",
+  "o": [
+   "Stayed at home",
+   "Went shopping",
+   "Went to the cinema"
+  ],
+  "a": 0,
+  "id": "l1_0061",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 62,
+  "q": "Which room is the largest in her house?",
+  "vi": "Phòng to nhất - bếp",
+  "o": [
+   "Living room",
+   "Bedroom",
+   "Kitchen"
+  ],
+  "a": 2,
+  "id": "l1_0062",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 63,
+  "q": "What is the weather like today?",
+  "vi": "thời tiết hôm nay - lạnh và ướt",
+  "o": [
+   "Cold and not wet",
+   "Hot and wet",
+   "Cold and wet"
+  ],
+  "a": 2,
+  "id": "l1_0063",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 64,
+  "q": "What number do you press to buy a new computer?",
+  "vi": "Máy tính có mấy nút- 3",
+  "o": [
+   "Two",
+   "Three",
+   "Four"
+  ],
+  "a": 1,
+  "id": "l1_0064",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 65,
+  "q": "How does she go to school?",
+  "vi": "Cô ấy đi gì đi học- đi bộ",
+  "o": [
+   "She walks",
+   "She drives",
+   "She goes by bus"
+  ],
+  "a": 0,
+  "id": "l1_0065",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 66,
+  "q": "What time does the train leave?",
+  "vi": "(for him to go on a business trip) tàu chạy mấy giờ- 9h15",
+  "o": [
+   "9.45",
+   "8.45",
+   "9.15"
+  ],
+  "a": 2,
+  "id": "l1_0066",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 67,
+  "q": "What does her sister look like?",
+  "vi": "chị cô ấy nhìn thấp",
+  "o": [
+   "Short",
+   "Tall",
+   "Thin"
+  ],
+  "a": 0,
+  "id": "l1_0067",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 68,
+  "q": "What does her sister drink?",
+  "vi": "chị cô ấy uống - trà",
+  "o": [
+   "Water",
+   "Tea",
+   "Coffee"
+  ],
+  "a": 1,
+  "id": "l1_0068",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 69,
+  "q": "A man is calling his wife.",
+  "vi": "Where did they meet? gặp vợ ở- ngoài shop",
+  "o": [
+   "At the park",
+   "At the station",
+   "Outside a shop"
+  ],
+  "a": 2,
+  "id": "l1_0069",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 70,
+  "q": "What time do he have dinner these days?",
+  "vi": "mấy giờ anh ấy ăn tối- 7h",
+  "o": [
+   "6 o'clock",
+   "7 o'clock",
+   "8 o'clock"
+  ],
+  "a": 1,
+  "id": "l1_0070",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 71,
+  "q": "What did the professor want her to do?",
+  "vi": "Giáo sư muốn cô ấy- thuyết trình ở hội nghị",
+  "o": [
+   "Do research",
+   "Make a report",
+   "Speak at the conference"
+  ],
+  "a": 2,
+  "id": "l1_0071",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 72,
+  "q": "What does he remember most about his school days?",
+  "vi": "Anh ấy nhớ gì ở trường - lịch sử",
+  "o": [
+   "Homework",
+   "History classes",
+   "Teachers"
+  ],
+  "a": 1,
+  "id": "l1_0072",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 73,
+  "q": "Where did she choose to go on holiday?",
+  "vi": "Cô ấy chọn đi đâu cho kì nghỉ- miền nam",
+  "o": [
+   "The south",
+   "The park",
+   "The mountain"
+  ],
+  "a": 0,
+  "id": "l1_0073",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 74,
+  "q": "What is special about the new song?",
+  "vi": "điểm đặc biệt của bài hát mới- từ ngữ",
+  "o": [
+   "The singer",
+   "The words",
+   "The melody"
+  ],
+  "a": 1,
+  "id": "l1_0074",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 75,
+  "q": "What causes air pollution?",
+  "vi": "Lý do ô nhiễm- cháy ở nông thôn",
+  "o": [
+   "Fire from the countryside",
+   "Pollutants from private cars",
+   "Smoke from factories"
+  ],
+  "a": 0,
+  "id": "l1_0075",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 76,
+  "q": "How much does the smallest car cost?",
+  "vi": "Phí xe nhỏ nhất- 3250",
+  "o": [
+   "1250 pounds",
+   "2250 pounds",
+   "3250 pounds"
+  ],
+  "a": 2,
+  "id": "l1_0076",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 77,
+  "q": "Which room will they study in?",
+  "vi": "học phòng nào- 301",
+  "o": [
+   "Room 201",
+   "Room 301",
+   "Room 302"
+  ],
+  "a": 1,
+  "id": "l1_0077",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 78,
+  "q": "How old is Stephanie?",
+  "vi": "Stephanie nhiêu tuổi- 21",
+  "o": [
+   "21",
+   "22",
+   "23"
+  ],
+  "a": 0,
+  "id": "l1_0078",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 79,
+  "q": "How does he feel?",
+  "vi": "Anh ấy thấy- ốm",
+  "o": [
+   "Sick",
+   "Sad",
+   "Well"
+  ],
+  "a": 0,
+  "id": "l1_0079",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 80,
+  "q": "The train was delayed.",
+  "vi": "What time does the train leave?  Tàu trễ, mấy giờ chạy- 9h30",
+  "o": [
+   "8.45",
+   "9.15",
+   "9.30"
+  ],
+  "a": 2,
+  "id": "l1_0080",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 81,
+  "q": "What do they plan to do together?",
+  "vi": "kế hoạc cạnh nhau- để sau",
+  "o": [
+   "Go to the coffee shop",
+   "Make plans later",
+   "Have dinner together"
+  ],
+  "a": 1,
+  "id": "l1_0081",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 82,
+  "q": "Where is she going with her family?",
+  "vi": "Cô ấy đi đâu với gia đình- núi",
+  "o": [
+   "The mountains",
+   "The lake",
+   "The park"
+  ],
+  "a": 0,
+  "id": "l1_0082",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 83,
+  "q": "Where do they wait for the bus?",
+  "vi": "Ta đợi bus ở đâu- ở cổngkhách sạn",
+  "o": [
+   "Next to the hotel",
+   "Near the hotel's main entrance",
+   "By the hotel's main entrance"
+  ],
+  "a": 2,
+  "id": "l1_0083",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 84,
+  "q": "Where is the tea served?",
+  "vi": "Món trà đã phục vụ ở- tàu",
+  "o": [
+   "The building",
+   "The river boat",
+   "The museum"
+  ],
+  "a": 1,
+  "id": "l1_0084",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 85,
+  "q": "A women is introducing a concert.",
+  "vi": "The concert will end with? người phụ nữ muốn kết nối với- nhóm thành phố yêu thích",
+  "o": [
+   "A surprise performance",
+   "Some special offers",
+   "The city’s favorite group"
+  ],
+  "a": 2,
+  "id": "l1_0085",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 86,
+  "q": "What is the phone number of the shop?",
+  "vi": "số đuện thoại của shop- 20 10 30",
+  "o": [
+   "20 10 30",
+   "10 20 30",
+   "30 10 20"
+  ],
+  "a": 0,
+  "id": "l1_0086",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 87,
+  "q": "A woman is calling her friend.",
+  "vi": "What did she lose? Cô ấy gọi bạn kêu mất- phone",
+  "o": [
+   "Phone",
+   "Bag",
+   "Key"
+  ],
+  "a": 0,
+  "id": "l1_0087",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 88,
+  "q": "What time will they meet?",
+  "vi": "mấy giờ ta gặp- 8 giờ kém 15",
+  "o": [
+   "Half past eight",
+   "Quarter to seven",
+   "Quarter to eight"
+  ],
+  "a": 2,
+  "id": "l1_0088",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 89,
+  "q": "Where did they go last year?",
+  "vi": "Ta đi đây năm ngoái- cắm trại",
+  "o": [
+   "Camping",
+   "Cycling",
+   "Bowling"
+  ],
+  "a": 0,
+  "id": "l1_0089",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 90,
+  "q": "How much do the cleaning products cost?",
+  "vi": "Giá làm sạch đồ- 1 cái 15",
+  "o": [
+   "one pound fifty",
+   "two pounds",
+   "one pence"
+  ],
+  "a": 0,
+  "id": "l1_0090",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 91,
+  "q": "What advice do they need for decorating their living room?",
+  "vi": "lời khuyên trang trí phòng- mua bàn mới",
+  "o": [
+   "How to buy a sofa",
+   "Where to buy cups",
+   "Where to buy a new table"
+  ],
+  "a": 2,
+  "id": "l1_0091",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 92,
+  "q": "Which area has the best weather?",
+  "vi": "Đâu là nơi có thời tiết tuyệt nhất- phía đông( east)",
+  "o": [
+   "In the south",
+   "In the east",
+   "In the west"
+  ],
+  "a": 1,
+  "id": "l1_0092",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 93,
+  "q": "Why was the flight cancelled?",
+  "vi": "tại sao huỷ- thời tiết xấu",
+  "o": [
+   "There are no flight staff",
+   "Plane maintenance",
+   "Poor weather conditions"
+  ],
+  "a": 2,
+  "id": "l1_0093",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 94,
+  "q": "Which door do they need to take to get to Edinburgh?",
+  "vi": "cửa nào tới Edin- số 2",
+  "o": [
+   "Two",
+   "Three",
+   "Four"
+  ],
+  "a": 0,
+  "id": "l1_0094",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 95,
+  "q": "When did they decide to meet?",
+  "vi": "quyết định khi nào gặp- 9h chủ nhật",
+  "o": [
+   "7am on Friday",
+   "9am on Sunday",
+   "9am on Saturday"
+  ],
+  "a": 2,
+  "id": "l1_0095",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 96,
+  "q": "How long does it take to get to the station?",
+  "vi": "Bao lâu đến được nhà ga- 20 phút",
+  "o": [
+   "15 minutes",
+   "20 minutes",
+   "25 minutes"
+  ],
+  "a": 1,
+  "id": "l1_0096",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 97,
+  "q": "Why was the museum visit cancelled?",
+  "vi": "Sao huỷ chuyến đ bảo tàng. - không đủ người",
+  "o": [
+   "Join other activities",
+   "Poor weather conditions",
+   "Not enough people"
+  ],
+  "a": 2,
+  "id": "l1_0097",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 98,
+  "q": "What did he usually do last year?",
+  "vi": "Cô ấy làm gì năm ngoái- đi xe đạp",
+  "o": [
+   "Running",
+   "Cycling",
+   "Walking"
+  ],
+  "a": 1,
+  "id": "l1_0098",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 99,
+  "q": "Where is the office?",
+  "vi": "Văn phòng ở đâu- đối diện khách sạn",
+  "o": [
+   "Opposite the hotel",
+   "Near the park",
+   "Opposite the station"
+  ],
+  "a": 0,
+  "id": "l1_0099",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 100,
+  "q": "What is his opinion on train travel?",
+  "vi": "lựa chọn du lịch- thực tế",
+  "o": [
+   "Convenient",
+   "Friendly",
+   "Practical"
+  ],
+  "a": 2,
+  "id": "l1_0100",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 101,
+  "q": "Where is the cafe?",
+  "vi": "Quán cafr ở- đối diện shop quà tặng",
+  "o": [
+   "Next to the station",
+   "Near the gift shop",
+   "Opposite the gift shop"
+  ],
+  "a": 2,
+  "id": "l1_0101",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 102,
+  "q": "Who is coming to visit him this weekend?",
+  "vi": "Ai tới thăm anh cuối tuần- chị và con bả",
+  "o": [
+   "His mother",
+   "His sister",
+   "His sister and her children"
+  ],
+  "a": 2,
+  "id": "l1_0102",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 103,
+  "q": "Who does she live with?",
+  "vi": "Cô ấy  sống với- bạn thân",
+  "o": [
+   "Her colleague",
+   "Her sister",
+   "Best friends"
+  ],
+  "a": 2,
+  "id": "l1_0103",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 104,
+  "q": "Why does she want to be a writer?",
+  "vi": "Sao cô ấy muốn làm nhà văn- giúp người",
+  "o": [
+   "Help people",
+   "Make money",
+   "Her dream"
+  ],
+  "a": 0,
+  "id": "l1_0104",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 105,
+  "q": "Where is the club near?",
+  "vi": "chỗ nào gần clb- công viên",
+  "o": [
+   "A park",
+   "A library",
+   "A coffee shop"
+  ],
+  "a": 0,
+  "id": "l1_0105",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 106,
+  "q": "What to feed the cat?",
+  "vi": "Mèo ăn gì- cá",
+  "o": [
+   "Milk",
+   "Fish",
+   "Cat food"
+  ],
+  "a": 1,
+  "id": "l1_0106",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 107,
+  "q": "what does he need to buy for his sister?",
+  "vi": "cần mua gì cho chị- socola",
+  "o": [
+   "Chocolates",
+   "Eggs",
+   "Milk"
+  ],
+  "a": 0,
+  "id": "l1_0107",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 108,
+  "q": "Why does she like the manager?",
+  "vi": "tại sao cô ấy thích quản lý- cười nhiều",
+  "o": [
+   "He was good at his job",
+   "He paid her a lot",
+   "He taught her a lot"
+  ],
+  "a": 2,
+  "id": "l1_0108",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 109,
+  "q": "What does he want to be?",
+  "vi": "Anh ấy muốn làm - viết văn( nhà văn)",
+  "o": [
+   "Reporter",
+   "Chef",
+   "Writer"
+  ],
+  "a": 2,
+  "id": "l1_0109",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 110,
+  "q": "What does he drink?",
+  "vi": "Anh ấy uống - nước.",
+  "o": [
+   "Tea",
+   "Juice",
+   "Water"
+  ],
+  "a": 2,
+  "id": "l1_0110",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 111,
+  "q": "What will she do?",
+  "vi": "Cô ấy sẽ làm gì- lái xe",
+  "o": [
+   "Go to the coffee shop",
+   "Go for a drive",
+   "Go on a picnic"
+  ],
+  "a": 1,
+  "id": "l1_0111",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 112,
+  "q": "What does she have in common with her mother?",
+  "vi": "Cô ấy giống mẹ - cùng sở thích",
+  "o": [
+   "They look like each other",
+   "They have similar interests",
+   "They have similar characteristics"
+  ],
+  "a": 1,
+  "id": "l1_0112",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 113,
+  "q": "What does he buy at the shop?",
+  "vi": "Mua gì ở shop- suit văn phòng",
+  "o": [
+   "a suit for the office",
+   "a dress for his wife",
+   "new clothes"
+  ],
+  "a": 0,
+  "id": "l1_0113",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 114,
+  "q": "What do birds do in winter?",
+  "vi": "Chim làm gì vào mùa đông- ở nhóm",
+  "o": [
+   "They look for food reserves",
+   "They stay in groups for protection",
+   "They migrate to other regions"
+  ],
+  "a": 1,
+  "id": "l1_0114",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 115,
+  "q": "How much are the eggs?",
+  "vi": "(1) trứng 1,5 đola",
+  "o": [
+   "1.25 pound",
+   "1.50 pound",
+   "2 pounds"
+  ],
+  "a": 1,
+  "id": "l1_0115",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 116,
+  "q": "A woman is calling her husband.",
+  "vi": "What time is lunch ready?- ăn trưa lúc- 2h chiều",
+  "o": [
+   "1pm",
+   "2pm",
+   "3pm"
+  ],
+  "a": 0,
+  "id": "l1_0116",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 117,
+  "q": "What time is the meeting?",
+  "vi": "họp mấy giờ- 2h chiều",
+  "o": [
+   "2pm",
+   "10am",
+   "11am"
+  ],
+  "a": 0,
+  "id": "l1_0117",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 118,
+  "q": "What does she usually do in the evening?",
+  "vi": "Luôn làm gì buổi tối- đi bộ",
+  "o": [
+   "listen to music",
+   "go for a walk",
+   "go to the coffee shop"
+  ],
+  "a": 1,
+  "id": "l1_0118",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 119,
+  "q": "What day do they meet?",
+  "vi": "thứ mấy gặp - thứ 3",
+  "o": [
+   "Tuesday",
+   "Thursday",
+   "Friday"
+  ],
+  "a": 0,
+  "id": "l1_0119",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 120,
+  "q": "A woman is talking about her job.",
+  "vi": "How is being a writer different from other jobs? sự khác biệt giữa 2 job- thời gian",
+  "o": [
+   "She works irregular time",
+   "She does not have a high salary",
+   "She has no fixed workplace"
+  ],
+  "a": 0,
+  "id": "l1_0120",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 121,
+  "q": "Where does she buy food?",
+  "vi": "Mua đồ ăn ở - tttm mới",
+  "o": [
+   "at a local market",
+   "at a convenient store",
+   "at a new shopping centrer"
+  ],
+  "a": 2,
+  "id": "l1_0121",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 122,
+  "q": "What time is the football match?",
+  "vi": "Đá banh - 1h chiều",
+  "o": [
+   "1pm",
+   "7pm",
+   "4pm"
+  ],
+  "a": 0,
+  "id": "l1_0122",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 123,
+  "q": "What does she drink for lunch?",
+  "vi": "Bưac trưa uống -trà",
+  "o": [
+   "Tea",
+   "Water",
+   "Iced tea"
+  ],
+  "a": 0,
+  "id": "l1_0123",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 124,
+  "q": "What colour is the teacher's house?",
+  "vi": "Nhà thầy màu trắng",
+  "o": [
+   "Blue",
+   "Red",
+   "White"
+  ],
+  "a": 2,
+  "id": "l1_0124",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 125,
+  "q": "How much are the eggs?",
+  "vi": "(2) trứng nhiêu tiền- 2,5",
+  "o": [
+   "1.25 pound",
+   "2 pounds",
+   "2.50 pounds"
+  ],
+  "a": 2,
+  "id": "l1_0125",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 126,
+  "q": "What does she do on her holidays?",
+  "vi": "Kỳ nghỉ làm gì- đi bộ",
+  "o": [
+   "Drawing",
+   "Walking",
+   "Cooking"
+  ],
+  "a": 1,
+  "id": "l1_0126",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 127,
+  "q": "What do they both buy?",
+  "vi": "cả 2 mua quần áo",
+  "o": [
+   "Books",
+   "Trousers",
+   "Clothes"
+  ],
+  "a": 2,
+  "id": "l1_0127",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 128,
+  "q": "What are the similarities between his mom and aunt?",
+  "vi": "điểm giống giưã mẹ và dì- cao",
+  "o": [
+   "They were thin",
+   "They have the same eye color",
+   "They have the same hair color"
+  ],
+  "a": 0,
+  "id": "l1_0128",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 129,
+  "q": "How many Americans are there?",
+  "vi": "Có mấy người mĩ- 1",
+  "o": [
+   "one",
+   "two",
+   "three"
+  ],
+  "a": 0,
+  "id": "l1_0129",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 130,
+  "q": "How many weeks have they been in India?",
+  "vi": "ở ấn độ mấy tuần -2",
+  "o": [
+   "1 week",
+   "2 weeks",
+   "3 weeks"
+  ],
+  "a": 1,
+  "id": "l1_0130",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 131,
+  "q": "What does she usually do in her free time?",
+  "vi": "Cô ấy làm gì vào giờ rảnh- phim + thể thao",
+  "o": [
+   "Go to the theatre and play sports",
+   "Play sports and go shopping",
+   "Stay at home and shop online"
+  ],
+  "a": 0,
+  "id": "l1_0131",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 132,
+  "q": "Where do they go when they travel to India?",
+  "vi": "Đi đâu khi du lịch ấn độ - công viên",
+  "o": [
+   "Go to the park",
+   "Go to famous places",
+   "Go out to eat"
+  ],
+  "a": 0,
+  "id": "l1_0132",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 133,
+  "q": "What outdoor activities do they do in the afternoon?",
+  "vi": "hoạt động gì chiều nay- chơi golf",
+  "o": [
+   "Play golf",
+   "Go to dance classes",
+   "Play bridge"
+  ],
+  "a": 0,
+  "id": "l1_0133",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 134,
+  "q": "Where does she walk every night?",
+  "vi": "Đi bộ ở đâu mỗi tối- đại học",
+  "o": [
+   "The university area",
+   "The park",
+   "The college"
+  ],
+  "a": 2,
+  "id": "l1_0134",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 135,
+  "q": "How many chairs do they need to prepare for a meeting?",
+  "vi": "cần nhiêu ghế cho buổi họp- 20",
+  "o": [
+   "10",
+   "20",
+   "30"
+  ],
+  "a": 1,
+  "id": "l1_0135",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 136,
+  "q": "Where did she ask the coffee shop to look for her lost item?",
+  "vi": "hỏi quán cf tìm đồ ở đâu- trong góc",
+  "o": [
+   "On the sofa",
+   "In the corner",
+   "On the table"
+  ],
+  "a": 1,
+  "id": "l1_0136",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 137,
+  "q": "Where did they meet?",
+  "vi": "gặp ở đâu- trước cổng",
+  "o": [
+   "The parking lot",
+   "The front entrance",
+   "The school gate"
+  ],
+  "a": 1,
+  "id": "l1_0137",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 138,
+  "q": "The daughter is calling her father.",
+  "vi": "What did she buy? Con gái gọi ba- mua váy",
+  "o": [
+   "Trousers",
+   "A dress",
+   "Glasses"
+  ],
+  "a": 1,
+  "id": "l1_0138",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 139,
+  "q": "There will be a school party soon, what should the teacher prepare?",
+  "vi": "Giáo viên nên cb gì cho tiệc- đồ ăn",
+  "o": [
+   "Prepare drinks",
+   "Arrange the seat",
+   "Order the food"
+  ],
+  "a": 2,
+  "id": "l1_0139",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 140,
+  "q": "When will she need a computer?",
+  "vi": "Khi nào cần máy tính- thứ 6",
+  "o": [
+   "Friday",
+   "Thursday",
+   "Monday"
+  ],
+  "a": 0,
+  "id": "l1_0140",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 141,
+  "q": "What country will they study next semester?",
+  "vi": "kỳ tới học ở nước nào - pháp",
+  "o": [
+   "France",
+   "Italy",
+   "Germany"
+  ],
+  "a": 0,
+  "id": "l1_0141",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 142,
+  "q": "What do they need to repair for the building?",
+  "vi": "Nhà cần sửa - cửa sổ",
+  "o": [
+   "Windows",
+   "Doors",
+   "Gate"
+  ],
+  "a": 0,
+  "id": "l1_0142",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 143,
+  "q": "What does the actor like to do?",
+  "vi": "diễn viên đang- vẽ",
+  "o": [
+   "Jogging",
+   "Swimming",
+   "Drawing"
+  ],
+  "a": 2,
+  "id": "l1_0143",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 144,
+  "q": "What new thing is being built at the school?",
+  "vi": "trường xây gì mới- phòng hội nghị",
+  "o": [
+   "A stadium",
+   "A Performance space",
+   "A school yard"
+  ],
+  "a": 1,
+  "id": "l1_0144",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 145,
+  "q": "What does he advice young people to do to save money?",
+  "vi": "lời khuyên tuêts kiệm tiền- nấu cơm",
+  "o": [
+   "Cook for yourself",
+   "Save money",
+   "Buy things online"
+  ],
+  "a": 0,
+  "id": "l1_0145",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "no": 146,
+  "q": "What does he like about Dubai?",
+  "vi": "Thích gì ở dubai- job",
+  "o": [
+   "He gets a higher salary",
+   "He enjoys the weather here",
+   "He enjoys his job here"
+  ],
+  "a": 2,
+  "id": "l1_0146",
+  "source": "own",
+  "status": "ready"
+ },
+ {
+  "q": "Listen to an announcement. Which platform should you wait at for the train?",
+  "vi": "Thông báo cho biết chuyến tàu 10:30 đến sân ga số 2.",
+  "o": [
+   "Platform 2",
+   "Platform 8",
+   "Platform 5"
+  ],
+  "a": 0,
+  "script": "Attention, all passengers! The 10:30 train to Greenfield is now arriving at Platform 2. Please make sure you have your ticket ready before boarding. This train will stop at River Station and Oakwood before reaching its final destination. Be careful when stepping onto the train, and mind the gap. For your safety, please keep your belongings close and follow all instructions from the staff. Thank you for traveling with us today!",
+  "id": "l1_0147",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0147.m4a"
+ },
+ {
+  "q": "A man is describing his school. What color is the teacher’s building?",
+  "vi": "Tòa nhà giáo viên được mô tả có màu trắng sáng.",
+  "o": [
+   "white",
+   "yellow",
+   "blue"
+  ],
+  "a": 0,
+  "script": "You know, I've been spending a lot of time at school lately. I really like our campus. One thing that stands out is the teachers' building. It's really nice and has a bright, white colour. I love how it looks against the blue sky. It's kind of a central point of the school, and it feels welcoming. I think it adds a lot to the overall atmosphere here.",
+  "id": "l1_0148",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0148.m4a"
+ },
+ {
+  "q": "What is the woman doing?",
+  "vi": "Người phụ nữ đang lau sàn và lau cửa sổ trong nhà.",
+  "o": [
+   "Swimming",
+   "Cleaning",
+   "Shopping"
+  ],
+  "a": 1,
+  "script": "I heard water and assumed she was swimming, but she's actually inside the house cleaning. She just finished mopping the kitchen floor and is now cleaning the windows. The sound of water is just from the bucket next to her. She plans to clean the living room before she stops for a break and heads to the shops.",
+  "id": "l1_0149",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0149.m4a"
+ },
+ {
+  "q": "Listen to an instruction. Which light shows that the computer is on?",
+  "vi": "Đèn xanh dương cho biết máy tính đã bật; đỏ là sạc, xanh lá là pin đầy.",
+  "o": [
+   "Green",
+   "Red",
+   "Blue"
+  ],
+  "a": 2,
+  "script": "When the computer is charging, a red light appears near the power socket. A green light shows that the battery is full. The blue light means the computer is switched on. It should remain steady after the system starts. If it flashes repeatedly and the screen stays dark, hold the power button for five seconds and ask technical support for help.",
+  "id": "l1_0150",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0150.m4a"
+ },
+ {
+  "q": "What country will they study in next semester?",
+  "vi": "Nhóm sinh viên cuối cùng quyết định chọn Pháp để du học trao đổi.",
+  "o": [
+   "Australia",
+   "Japan",
+   "France"
+  ],
+  "a": 2,
+  "script": "Next semester, my friends and I are joining an exchange program from our university. We had several options like Japan, Australia, and Germany. After talking with our teacher, we finally chose France because we want to learn more about French culture and improve our language skills. I'm very excited about studying there and visiting famous places like the Eiffel Tower and the Louvre Museum. It will be a great chance to make new friends and experience a different way of life.",
+  "id": "l1_0151",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0151.m4a"
+ },
+ {
+  "q": "What will the father do for his son?",
+  "vi": "Người cha sẽ liên hệ giáo viên khác để sắp xếp lớp học thêm cho con.",
+  "o": [
+   "Arrange extra classes",
+   "Teach him at home",
+   "Change schools"
+  ],
+  "a": 0,
+  "script": "Man: Good evening. I know my son is struggling with maths. Can you suggest a way to help him?",
+  "id": "l1_0152",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0152.m4a"
+ },
+ {
+  "q": "According to the man, what will influence the development of sea transport?",
+  "vi": "Người nói nhấn mạnh việc sử dụng công nghệ là yếu tố quan trọng nhất trong tương lai.",
+  "o": [
+   "It is mainly attractive because of its low cost",
+   "It will carry larger amounts of goods",
+   "The use of technology will increase"
+  ],
+  "a": 2,
+  "script": "Sea transport is still popular because ships can carry huge amounts of goods cheaply. However, the use of technology will be the biggest factor in the future. Better navigation, automated ports, and tracking systems will make travel safer and more efficient. Price is still important, but innovation will change how we manage ships and cargo.",
+  "id": "l1_0153",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0153.m4a"
+ },
+ {
+  "q": "A girl is talking about her day. What did she do in the morning?",
+  "vi": "Buổi sáng cô ấy leo đồi để ngắm cảnh thị trấn, sông và núi.",
+  "o": [
+   "Look at a view",
+   "Go for a walk in the park",
+   "Have breakfast at a cafe"
+  ],
+  "a": 0,
+  "script": "I didn't have breakfast at a café; I went for a walk in the park later in the afternoon. In the morning, I hiked up the hill to see the view over the town. The sky was clear, so I enjoyed the sight of the river and mountains. I stayed there for an hour taking photos before heading home for breakfast.",
+  "id": "l1_0154",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0154.m4a"
+ },
+ {
+  "q": "Listen to a man talking about his business trip. What does he like in Dubai?",
+  "vi": "Người đàn ông thích công việc của mình ở Dubai, hơn những yếu tố khác được đề cập.",
+  "o": [
+   "He enjoys his job here",
+   "He enjoys his food here",
+   "He enjoys his people here"
+  ],
+  "a": 0,
+  "script": "I've been living in Dubai for about two years now, and I really enjoy my work here. It's challenging, but that's what makes it exciting. The company I work for is great, and I get to meet people from all over the world. The food is also amazing, but the work itself is what keeps me happy. I can see myself staying here for a long time because I feel lucky to do what I love.",
+  "id": "l1_0155",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0155.m4a"
+ },
+ {
+  "q": "A man is talking about how he goes to work. Why does he prefer traveling by train?",
+  "vi": "Tàu hỏa thuận tiện, tránh kẹt xe và đưa anh đến gần văn phòng.",
+  "o": [
+   "It’s comfortable",
+   "It's practical",
+   "It’s cheaper"
+  ],
+  "a": 1,
+  "script": "Man: The train is not always the cheapest option, and some seats can be uncomfortable when the service is crowded. I prefer it because it is practical. It avoids the worst traffic, runs at useful times and takes me close to the office. I can also read or answer messages during the journey instead of concentrating on driving the whole way.",
+  "id": "l1_0156",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0156.m4a"
+ },
+ {
+  "q": "What did the two people buy?",
+  "vi": "Cả hai quyết định mua quần dài.",
+  "o": [
+   "trousers",
+   "jackets",
+   "shirts"
+  ],
+  "a": 0,
+  "script": "Yesterday, I went shopping with my friend after school because we wanted to buy some new clothes. We visited a few stores and looked at many different styles. After trying on several outfits, we both decided to buy a pair of trousers. Mine are black and my friend chose blue ones. We were really happy with our choices because they were comfortable and on sale. After shopping, we stopped by a cafe, had some drinks, and talked about our weekend plans.",
+  "id": "l1_0157",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0157.m4a"
+ },
+ {
+  "q": "Where does the woman meet?",
+  "vi": "Họ đổi địa điểm từ quán cà phê sang tòa thị chính.",
+  "o": [
+   "the town hall",
+   "the café",
+   "village"
+  ],
+  "a": 0,
+  "script": "I have an important meeting this afternoon, so I’m planning my schedule carefully. I’ll meet my colleagues to discuss the upcoming festival. At first, we thought about meeting at a café, but then we changed the plan. Now, we all agree to meet at the town hall because it’s big and easy to find.",
+  "id": "l1_0158",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0158.m4a"
+ },
+ {
+  "q": "A woman is talking about her favorite film on the radio. What film did she recommend?",
+  "vi": "Cô ấy giới thiệu phim hành động.",
+  "o": [
+   "a comedy",
+   "an action film",
+   "a romantic film"
+  ],
+  "a": 1,
+  "script": "Today, I want to recommend an action film that really impressed me. The lead actor, who is usually known for his romantic roles, delivered an outstanding performance. Of course, if you're in the mood for something lighter, there are plenty of comedies to enjoy as well. But if you're looking for excitement, this action film is definitely worth a watch.",
+  "id": "l1_0159",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0159.m4a"
+ },
+ {
+  "q": "Listen to a principal talking about new school facilities. What new facility will the school have?",
+  "vi": "Trường đã có thư viện và sân thể thao; cơ sở mới là không gian biểu diễn.",
+  "o": [
+   "a new library",
+   "a performance space",
+   "a sports field"
+  ],
+  "a": 1,
+  "script": "Our school is getting some exciting new facilities. We already have a library and a sports field, but we're adding something different now. The school will have a new performance space for plays, concerts and other events. It's going to be a great addition for the students. We're really looking forward to seeing it finished.",
+  "id": "l1_0160",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0160.m4a"
+ },
+ {
+  "q": "Two people are going to a picnic with their friends. What did they bring?",
+  "vi": "Hai người mang trái cây, không phải đồ uống hay bánh mì kẹp.",
+  "o": [
+   "Fruit",
+   "Drinks",
+   "Sandwiches"
+  ],
+  "a": 0,
+  "script": "Sarah made sandwiches, and Tom brought drinks for everyone. We brought fruit like grapes, apples, and a large box of strawberries to the picnic because they are easy to share and don't require cooking. After eating, we put the leftovers in a cool bag to keep them fresh for the trip home.",
+  "id": "l1_0161",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0161.m4a"
+ },
+ {
+  "q": "A woman shares her job with her friend. Why does she want to become a writer?",
+  "vi": "Mục đích chính là giúp mọi người hoàn thiện bản thân.",
+  "o": [
+   "to help people",
+   "to earn a lot of money",
+   "to become famous"
+  ],
+  "a": 0,
+  "script": "I have been thinking a lot about my job, and I really want to become a writer. It's not just about earning a lot of money or becoming famous for me. My main reason is to help people improve themselves. I believe stories can inspire and support others during hard times. I hope my writing can make a difference in their lives, and that's why I'm choosing this path.",
+  "id": "l1_0162",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0162.m4a"
+ },
+ {
+  "q": "Listen to the man talking. What did he leave in the yard?",
+  "vi": "Anh để quên đôi giày ngoài sân.",
+  "o": [
+   "a shirt",
+   "a laptop",
+   "shoes"
+  ],
+  "a": 2,
+  "script": "Man: I brought my laptop indoors as soon as it began to rain, and the shirt is hanging safely in the laundry room. What I left in the yard was my shoes. They were muddy after gardening, so I put them beside the back door and forgot about them. I need to collect them before the dog carries one away or the weather becomes wet again.",
+  "id": "l1_0163",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0163.m4a"
+ },
+ {
+  "q": "A man is talking to a shop assistant. What does the man buy in the shop?",
+  "vi": "Cuối cùng anh chọn mua quần áo.",
+  "o": [
+   "mugs",
+   "clothes",
+   "candles"
+  ],
+  "a": 1,
+  "script": "Man: Hi there, I need some help buying gifts for my friends.",
+  "id": "l1_0164",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0164.m4a"
+ },
+ {
+  "q": "Jane is calling her friend Martha. What time are they going to meet?",
+  "vi": "Jane đề nghị đổi giờ hẹn sang 5 giờ 30.",
+  "o": [
+   "4.00",
+   "6.00",
+   "5.30"
+  ],
+  "a": 2,
+  "script": "Hi Martha. I wanted to confirm our meeting time. We originally planned to meet at four o'clock, but I got busy and needed to push it back. How about 5:30? I think six o'clock is a bit too late for me. Let me know if 5:30 works for you. I'm looking forward to catching up and having some fun together.",
+  "id": "l1_0165",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0165.m4a"
+ },
+ {
+  "q": "Listen to a girl calling her mother. Why did she call her mother to pick her up at the airport?",
+  "vi": "Cô gái bị đau đầu và khó chịu ở bụng nên nhờ mẹ đón.",
+  "o": [
+   "Tired",
+   "Happy",
+   "Sick"
+  ],
+  "a": 2,
+  "script": "Girl: Mum, could you come get me at the airport?",
+  "id": "l1_0166",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0166.m4a"
+ },
+ {
+  "q": "Listen to a voice message. How does Evan feel?",
+  "vi": "Evan không khỏe.",
+  "o": [
+   "Sick",
+   "Well",
+   "Sad"
+  ],
+  "a": 0,
+  "script": "Hi Evan. This is Mom. I just wanted to leave you a message to check on you. I heard you're not feeling well, and I'm really worried about you. Make sure you're resting and drinking plenty of fluids. Do you need anything? I can bring you some soup or your favorite snacks. Please take care of yourself. I love you and hope you feel better soon. Call me back when you can.",
+  "id": "l1_0167",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0167.m4a"
+ },
+ {
+  "q": "A man is talking to a group of people. Where are they standing?",
+  "vi": "Các địa điểm như thư viện, giảng đường và ký túc xá cho thấy đây là khu đại học.",
+  "o": [
+   "A mall",
+   "An university area",
+   "A building"
+  ],
+  "a": 1,
+  "script": "We're currently standing in the main building complex. Just nearby, you'll see the library — a place where you'll likely spend a lot of your time studying and working on projects. A little further ahead is the main hall, which hosts student elections, performances, and a variety of campus events. If you're looking to stay active, the sports center is located right next to the lecture hall building. Finally, the dormitory is situated just outside the campus, conveniently located across the road.",
+  "id": "l1_0168",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0168.m4a"
+ },
+ {
+  "q": "Louis is having dinner in a new restaurant. What is his opinion about that restaurant?",
+  "vi": "Điều khiến Louis khó chịu nhất là phục vụ chậm.",
+  "o": [
+   "The food is delicious",
+   "The service is slow",
+   "The price is cheap"
+  ],
+  "a": 1,
+  "script": "I'm not impressed with this new restaurant. Honestly, we shouldn't have chosen to eat here. The prices are high, and I'm not even sure if the food is good or not. But what really bothers me is the slow service. It's taking forever to get our orders. It's been 25 minutes and I'm so hungry!",
+  "id": "l1_0169",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0169.m4a"
+ },
+ {
+  "q": "How does he travel?",
+  "vi": "Anh ấy đi tàu hỏa.",
+  "o": [
+   "By train",
+   "By car",
+   "By plane"
+  ],
+  "a": 0,
+  "script": "He travels most of the time, enjoying the convenience and comfort of his journeys. Whether it's for work or leisure, he finds it the best way to get around, especially because of the scenic views. He travels by train.",
+  "id": "l1_0170",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0170.m4a"
+ },
+ {
+  "q": "A teacher is talking to her students. Where are the students now?",
+  "vi": "Học sinh đang tham quan một ngôi nhà phố, không phải bảo tàng.",
+  "o": [
+   "In a museum",
+   "At school",
+   "In a townhouse"
+  ],
+  "a": 2,
+  "script": "I'm so glad we decided to take this field trip. It's a great way to learn about history in a more interactive way. I know some of you were hoping we could visit the museum instead, but I think this townhouse trip is a more unique experience. It is also near our school, which is more convenient for you. I hope you're all enjoying yourselves and learning a lot today!",
+  "id": "l1_0171",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0171.m4a"
+ },
+ {
+  "q": "Dan is going to university. Where should Dan turn right?",
+  "vi": "Dan rẽ phải ở đèn giao thông; tại bệnh viện thì rẽ trái.",
+  "o": [
+   "At the traffic lights",
+   "At the hospital",
+   "At the Main Street"
+  ],
+  "a": 0,
+  "script": "Today is my first day at university, and I want to make sure I'm on the right route. First, I'll go straight to Main Street. After that, I need to turn left at the hospital. I've heard that the university is not far from there. Once I reach the traffic lights, I'll turn right, and I should be able to see the campus soon. Is that the correct way?",
+  "id": "l1_0172",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0172.m4a"
+ },
+ {
+  "q": "Tom is talking with his friend about his teachers. What is his favourite teacher?",
+  "vi": "Cô Brown là giáo viên yêu thích của Tom.",
+  "o": [
+   "Mr. Styles",
+   "Miss Brown",
+   "Miss Taylor"
+  ],
+  "a": 1,
+  "script": "This semester, I'm in Miss Taylor's class. She's a new teacher, so I'm still getting to know her style. I've heard great things, but I really miss Miss. Brown. She was my favorite teacher! Miss Brown was so engaging and made learning fun. Unlike Mr. Styles, who is quite strict, Miss Brown always encouraged us to ask questions and express ourselves. I hope Miss Taylor will be just as inspiring!",
+  "id": "l1_0173",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0173.m4a"
+ },
+ {
+  "q": "A woman is talking to the police. What did she lose?",
+  "vi": "Cô bỏ quên túi trên ghế tàu.",
+  "o": [
+   "A wallet",
+   "A necklace",
+   "A bag"
+  ],
+  "a": 2,
+  "script": "I need to report a loss. I went shopping for jewelry to buy a necklace for my friend's wedding. Afterward, I took the 7.30 pm train home and realized I had left my bag on the seat. Thankfully, I was holding my wallet, so I still have that. The bag had some important items in it, and I really hope to find it.",
+  "id": "l1_0174",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0174.m4a"
+ },
+ {
+  "q": "A man is calling his friend. Where will they meet?",
+  "vi": "Anh đề nghị gặp cạnh công viên thay vì quán cà phê.",
+  "o": [
+   "In the cafe",
+   "At school",
+   "By the park"
+  ],
+  "a": 2,
+  "script": "Man: After finishing my classes at school, I wanted to ask if you'd like to meet up. How about we go to a café? It's a nice spot, but to be honest, we often end up there. I thought it might be refreshing to change things up a bit. How about we meet by the park instead? We can enjoy the fresh air and maybe take a walk. What do you think?",
+  "id": "l1_0175",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0175.m4a"
+ },
+ {
+  "q": "A tour guide is introducing a famous building. What is this building currently used for?",
+  "vi": "Hiện tòa nhà là cửa hàng bách hóa.",
+  "o": [
+   "A museum",
+   "A cinema",
+   "A department store"
+  ],
+  "a": 2,
+  "script": "Welcome, everyone! Today, I'd like to introduce you to this iconic building. Originally built in the 1920s, it served as a museum until 1940. After World War II, it was transformed into a cinema, showcasing films for the public. Today, this beautiful structure is now a bustling department store, offering a wide range of products.",
+  "id": "l1_0176",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0176.m4a"
+ },
+ {
+  "q": "A woman is going to the cinema with her husband. What time does the movie begin?",
+  "vi": "Phim bắt đầu lúc 6:40; 9:20 là giờ kết thúc.",
+  "o": [
+   "9:20",
+   "7:00",
+   "6:40"
+  ],
+  "a": 2,
+  "script": "Woman: I just checked the movie schedule, and the film actually begins at 6:40, not at 7:00 like I thought. After the movie, we'll finish around 9:20. Do you want to grab something to eat afterward? We can go to that new restaurant nearby and relax after the movie. It'll be nice to talk about the film while enjoying a meal together!",
+  "id": "l1_0177",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0177.m4a"
+ },
+ {
+  "q": "A saleswoman is talking to her customer. How much is the cheapest computer in the shop?",
+  "vi": "Máy tính rẻ nhất có giá 135 bảng.",
+  "o": [
+   "145 pounds",
+   "155 pounds",
+   "135 pounds"
+  ],
+  "a": 2,
+  "script": "So, we have several options for your computer. The one priced at £145 is great for light gaming and everyday use. If you need something more powerful for complex tasks, I recommend the £155 model, which offers better performance. However, if you're looking for something basic for simple tasks, the cheapest option at £135 would be perfect.",
+  "id": "l1_0178",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0178.m4a"
+ },
+ {
+  "q": "A man is talking to his friend. Why does he choose to be a doctor?",
+  "vi": "Mục tiêu chính là cứu người và chăm sóc người cần giúp đỡ.",
+  "o": [
+   "To make his family proud",
+   "To make a lot of money",
+   "To help people"
+  ],
+  "a": 2,
+  "script": "I've always wanted to be a doctor. It's fulfilling to know that I can make a difference in someone's life. My family is also proud of this career choice, and they have encouraged me along the way. Some friends say doctors earn a lot of money, which is a nice bonus, but my main goal remains to save lives and provide care to those who need it most.",
+  "id": "l1_0179",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0179.m4a"
+ },
+ {
+  "q": "Where should students submit their assignments?",
+  "vi": "Sinh viên nộp bài qua cổng trực tuyến, không nộp ở quầy lễ tân hay văn phòng.",
+  "o": [
+   "Main reception",
+   "Teacher's office",
+   "Online portal"
+  ],
+  "a": 2,
+  "script": "Please do not drop off your homework at my office, as I might be out. Also, the front desk is not allowed to take your work. Instead, please upload all assignments to the online portal. You will get an email confirmation once the upload is done. Please save that email until your grade comes back. If you have any trouble uploading, call technical support right away.",
+  "id": "l1_0180",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0180.m4a"
+ },
+ {
+  "q": "Listen to the instructions of a university. Where is the main office?",
+  "vi": "Văn phòng chính nằm ở first floor của tòa nhà trung tâm.",
+  "o": [
+   "on the first floor",
+   "on the second floor",
+   "in the basement"
+  ],
+  "a": 0,
+  "script": "Welcome to our university! When you enter the campus, you'll see the library on your left and the cafeteria on your right. If you need help with anything, the main office is on the first floor of the center campus building. There, you can ask about classes, schedules, or anything else. Behind the main building, you'll find the gym and sports area. For quiet study, there are some nice spots in the garden near the science building. Make sure to explore and enjoy your time here!",
+  "id": "l1_0181",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0181.m4a"
+ },
+ {
+  "q": "A man is talking about his job. Where is he working now?",
+  "vi": "Anh làm việc tại ngân hàng; các công ty lớn là khách hàng.",
+  "o": [
+   "In a big company",
+   "In a bank",
+   "At a university"
+  ],
+  "a": 1,
+  "script": "After leaving University, I started working in a bank. It's a busy place where I often deal with clients from big companies. The job is well paid, which is great, but it can also be quite stressful. I have to manage a lot of responsibilities and my deadlines. Still, I'm learning a lot and gaining valuable experience in the finance industry.",
+  "id": "l1_0182",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0182.m4a"
+ },
+ {
+  "q": "A man is calling his mother. How long will he be late?",
+  "vi": "Anh đến muộn 10 phút, không phải thời gian đi tàu.",
+  "o": [
+   "15 minutes",
+   "20 minutes",
+   "10 minutes"
+  ],
+  "a": 2,
+  "script": "Hi mom, it's me. I'm stuck in traffic right now, so I'll be late. The train takes about 20 minutes, but I'll arrive 10 minutes late. Don't worry, though! We still have 15 minutes until our appointment with Mr. Smith. I'll hurry as much as I can. I just wanted to let you know, so you're not waiting too long!",
+  "id": "l1_0183",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0183.m4a"
+ },
+ {
+  "q": "Louis is calling his friend Standar. Where will Luis meet Standar?",
+  "vi": "Cuối cùng anh chọn gặp bên ngoài nhà ga.",
+  "o": [
+   "Near the ticket counter",
+   "Outside the station",
+   "At the cafe"
+  ],
+  "a": 1,
+  "script": "Hi Standar. I just got to the train station. Should we meet at the cafe inside? No wait. That might be crowded. How about the benches near the ticket counter? No, that could be noisy. Let's keep it simple and just meet outside the station. It will be much easier to find each other there.",
+  "id": "l1_0184",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0184.m4a"
+ },
+ {
+  "q": "A man is calling his wife. Where will they meet?",
+  "vi": "Họ gặp bên ngoài cửa hàng đối diện nhà ga.",
+  "o": [
+   "At the station",
+   "Outside a shop",
+   "At the restaurant"
+  ],
+  "a": 1,
+  "script": "Hi honey, it's me! Just a reminder that the train leaves at 5, so you should arrive around 6 o'clock. I'll be there to pick you up at the train station. Let's meet outside the shop opposite the station. I can't wait to have dinner together! See you soon!",
+  "id": "l1_0185",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0185.m4a"
+ },
+ {
+  "q": "A woman is chatting with a friend about her afternoon plans. What is she going to do this afternoon?",
+  "vi": "Cô quyết định đi tham quan thành phố.",
+  "o": [
+   "Visit a museum",
+   "Relax at home",
+   "Go on a city tour"
+  ],
+  "a": 2,
+  "script": "Woman: I'm really looking forward to this afternoon! Normally, I just relax at home or maybe catch up on some shows, but today I want to do something different. I've decided to go on a city tour to explore some of the local sights. I thought about going to the park or even visiting a museum, but the city tour sounds much more exciting!",
+  "id": "l1_0186",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0186.m4a"
+ },
+ {
+  "q": "What color top is he going to buy?",
+  "vi": "Chỉ đỏ và đen có cỡ lớn; anh không thích đỏ nên chọn đen.",
+  "o": [
+   "Green",
+   "Black",
+   "Red"
+  ],
+  "a": 1,
+  "script": "Man: Hello, I would like to buy a top, please.",
+  "id": "l1_0187",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0187.m4a"
+ },
+ {
+  "q": "Listening to a woman's announcement. Where will they wait for the bus?",
+  "vi": "Họ đợi xe buýt cạnh lối vào chính khách sạn.",
+  "o": [
+   "Behind the hotel's main entrance",
+   "By the hotel's side entrance",
+   "By the hotel's main entrance"
+  ],
+  "a": 2,
+  "script": "We'll wait for the bus by the hotel's main entrance. It's the easiest place for the driver to see us. I know some people might think it's behind the hotel, but that's not where the buses usually stop. The side entrance can be confusing, too. So, let's just stand in front and be ready when the bus arrives!",
+  "id": "l1_0188",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0188.m4a"
+ },
+ {
+  "q": "Listen to the conversation about the directions. Where is the library located?",
+  "vi": "Thư viện ở bên trái quảng trường.",
+  "o": [
+   "On the left of the square",
+   "Behind the square",
+   "In front of the square"
+  ],
+  "a": 0,
+  "script": "If you're standing in the square, the library is easy to find. You'll see it on the left side, just past the bakery. It's a big building, so you can't miss it. Some people think it's in front of the square, but it's not. There's a small park in front, though. So, when you get to the square, just look to your left.",
+  "id": "l1_0189",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0189.m4a"
+ },
+ {
+  "q": "Listen to the speaker talking on the radio. What is she talking about?",
+  "vi": "Cô mô tả hành trình đi làm mỗi sáng.",
+  "o": [
+   "Her weekend plans",
+   "Her favorite hobby",
+   "Her journey to work"
+  ],
+  "a": 2,
+  "script": "Every morning, I take the same route to work. I live outside the city, so I need to take a bus first. After that, I get on the train, which is usually pretty crowded. It's a long ride, but I enjoy listening to music while traveling. When I finally reach the station, I walk for about ten minutes. It might sound tiring, but I like this routine because it gives me time to think.",
+  "id": "l1_0190",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0190.m4a"
+ },
+ {
+  "q": "Linda is talking about her mother. What do mother and daughter have in common?",
+  "vi": "Hai mẹ con có chung sở thích đọc sách và làm vườn.",
+  "o": [
+   "Same music taste",
+   "Same fashion sense",
+   "Similar interests"
+  ],
+  "a": 2,
+  "script": "My mom is such an important person in my life. We both enjoy many of the same activities, like reading and gardening. It's always nice to talk about our favorite books and spend time planting flowers together. While we might have some different tastes in fashion and music, our shared hobbies really bring us closer. I love how we can bond over these interests and have fun together.",
+  "id": "l1_0191",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0191.m4a"
+ },
+ {
+  "q": "Listen to an auction man talking about a cabinet. Which part of the cabinet is original?",
+  "vi": "Ngăn kéo là bộ phận còn nguyên bản.",
+  "o": [
+   "The handles",
+   "The drawer",
+   "The doors"
+  ],
+  "a": 1,
+  "script": "Ladies and gentlemen, welcome to today's auction! I have a beautiful cabinet here that I want to show you. This cabinet is made of high-quality wood, and it has a lovely design that will fit in any room. What makes it special is that the drawer is kept original, which adds to its charm and value. You can store your favorite items or use it as a display for your beautiful decorations. Don't miss this chance to own a unique piece of furniture! Let's start the bidding!",
+  "id": "l1_0192",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0192.m4a"
+ },
+ {
+  "q": "Anna is calling her friend. Where will they meet?",
+  "vi": "Anna xác nhận gặp ở khu chợ.",
+  "o": [
+   "At the park",
+   "At the mall",
+   "At the marketplace"
+  ],
+  "a": 2,
+  "script": "Hi, Mia. It's Anna. I hope you're having a great day! I wanted to see if we are still meeting at the marketplace later. I'm really excited because I want to try that new ice cream shop we talked about. I heard they have some amazing flavors! I'll be there around 3 P.M. Let's also check out the fresh fruits and vegetables. It's always fun to shop together! See you soon!",
+  "id": "l1_0193",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0193.m4a"
+ },
+ {
+  "q": "Listen to Anna talk about her old manager, George. What did Anna say about George?",
+  "vi": "George đã dạy Anna nhiều điều về công việc.",
+  "o": [
+   "He was very strict",
+   "He didn't like her",
+   "He taught her a lot"
+  ],
+  "a": 2,
+  "script": "Woman: You know, I want to talk about my old manager, George. He was a very smart man, and he taught me a lot about work. I remember the first time I joined the team; he showed me how to do my job well. George was not very strict, but he had high expectations. I learned to be better because of him. Overall, I am thankful for his guidance and support during my early days.",
+  "id": "l1_0194",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0194.m4a"
+ },
+ {
+  "q": "Listening to Sarah leaving a message for her friend. When does she want to meet?",
+  "vi": "Sarah muốn đổi giờ hẹn từ 2 giờ sang 3 giờ.",
+  "o": [
+   "Three o'clock",
+   "One o'clock",
+   "Two o'clock"
+  ],
+  "a": 0,
+  "script": "Girl: Hi John, this is Sarah calling. I'm leaving you a message about our meeting today. I know we said we'd meet at two, but something's come up. Can we change the time to three o'clock instead? I'll be at the usual coffee shop at three. Please call me back if this doesn't work for you.",
+  "id": "l1_0195",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0195.m4a"
+ },
+ {
+  "q": "How many bedrooms does the new house have?",
+  "vi": "Nhà mới có bốn phòng ngủ; hai và ba là số phòng của nhà cũ.",
+  "o": [
+   "Two bedrooms",
+   "Four bedrooms",
+   "Three bedrooms"
+  ],
+  "a": 1,
+  "script": "I used to live in a small house with my wife. It had two bedrooms, but after we had children, we moved to a three-bedroom house because we needed more space. Now, we've moved into a new house, and it's much bigger. It has four bedrooms, so there's plenty of room for everyone.",
+  "id": "l1_0196",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0196.m4a"
+ },
+ {
+  "q": "A girl is talking about a show she will attend. What will end with?",
+  "vi": "Chương trình kết thúc bằng một tiết mục bất ngờ.",
+  "o": [
+   "A surprise performance",
+   "A dance performance",
+   "A singing performance"
+  ],
+  "a": 0,
+  "script": "Hi, I'm Emma, and I'm super excited about a show I'm going to this weekend! It's happening on Saturday at 7 P.M. at the city theater. There will be different performances, like dancing and singing. I've heard the show is really fun, and I can't wait to see it. But the best part is that it will end with a surprise performance! I'm really curious to find out what it is!",
+  "id": "l1_0197",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0197.m4a"
+ },
+ {
+  "q": "Listen to a student talking about his studies. What course is the student going to take this year?",
+  "vi": "Năm nay Ben sẽ học khóa tin học.",
+  "o": [
+   "Science",
+   "Math",
+   "Computer"
+  ],
+  "a": 2,
+  "script": "Hi, I'm Ben, and I want to share a bit about my studies. Last term, I took English, math, and science. They were all interesting, but math was a bit tough for me. I worked hard, though, and got good results in the end. This year, I'm really excited because I'm going to take a computer course. I've always wanted to learn more about technology, so I'm looking forward to it!",
+  "id": "l1_0198",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0198.m4a"
+ },
+ {
+  "q": "A woman is talking to a police officer. What did she lose?",
+  "vi": "Cô ấy làm mất điện thoại.",
+  "o": [
+   "Bag",
+   "Wallet",
+   "Phone"
+  ],
+  "a": 2,
+  "script": "Woman: Excuse me, officer. I need help, please.",
+  "id": "l1_0199",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0199.m4a"
+ },
+ {
+  "q": "Two friends are talking about their school days. What was the woman good at?",
+  "vi": "Người phụ nữ giỏi bóng đá; người đàn ông giỏi bơi.",
+  "o": [
+   "Plays football",
+   "Swimming",
+   "Running"
+  ],
+  "a": 0,
+  "script": "Man: Hey, do you remember our old school days? You were on the football team, right?",
+  "id": "l1_0200",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0200.m4a"
+ },
+ {
+  "q": "A woman is talking to a shop assistant. Why does the woman return the dress?",
+  "vi": "Cô trả váy vì kích cỡ quá nhỏ.",
+  "o": [
+   "Because of its pattern",
+   "Because of its size",
+   "Because of its color"
+  ],
+  "a": 1,
+  "script": "I'd like to return this dress, please. The pattern is really beautiful, and I love it! The color is a bit unusual for me, but it looks nice when I wear it. The main issue is the size; it's too small. I hoped to lose weight, but I don't think I can do it in time. I just bought it yesterday, so I hope the return process is easy.",
+  "id": "l1_0201",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0201.m4a"
+ },
+ {
+  "q": "A man is talking about his routine after work. What is the man going to do after work?",
+  "vi": "Anh chạy bộ sau giờ làm để giải tỏa căng thẳng.",
+  "o": [
+   "Cycles home",
+   "Meets his client",
+   "Goes running"
+  ],
+  "a": 2,
+  "script": "After work, I'm usually exhausted because my job can be really tough. I always look forward to 5 o'clock, so I can finally check out and head home. Luckily, I live close by, which makes my evening routine a bit easier. I like to go for a run after work to clear my mind and shake off the stress. It helps me feel refreshed and ready for the next day.",
+  "id": "l1_0202",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0202.m4a"
+ },
+ {
+  "q": "A mom is calling her son to remind him about picking up groceries. How much is an egg?",
+  "vi": "Mỗi quả trứng giá 1,50 bảng theo lời người mẹ.",
+  "o": [
+   "£3.50 (Three pounds fifty)",
+   "£1.50 (One pound fifty)",
+   "£2.50 (Two pounds fifty)"
+  ],
+  "a": 1,
+  "script": "Hey sweetie, it's Mom! Can you please pick up three things on your way home? I need a dozen eggs, they're one pound fifty each. Also, grab a loaf of bread and some milk, please. Thanks, love you!",
+  "id": "l1_0203",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0203.m4a"
+ },
+ {
+  "q": "Listen to a woman explaining why he was late. What is the main reason he gets late?",
+  "vi": "Nguyên nhân chính là lỡ chuyến tàu, không phải ngủ quên.",
+  "o": [
+   "Overslept",
+   "Missed the train",
+   "Forgot something"
+  ],
+  "a": 1,
+  "script": "\"I've been late several times recently. Sometimes, I oversleep, but that wasn't the case today. I actually left on time, but I missed the train at the last minute. It's always the main reason I end up late. I try to double-check everything I need, so forgetting something isn't usually an issue for me either.\"",
+  "id": "l1_0204",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0204.m4a"
+ },
+ {
+  "q": "When is the work due?",
+  "vi": "Hạn nộp bài là thứ Bảy.",
+  "o": [
+   "Friday",
+   "Thursday",
+   "Saturday"
+  ],
+  "a": 2,
+  "script": "Woman: Excuse me, Professor. I wanted to ask about the project. Is Thursday our deadline?",
+  "id": "l1_0205",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0205.m4a"
+ },
+ {
+  "q": "Listen to an actor discussing his hobbies. What does the actor like to do in his free time?",
+  "vi": "Sở thích yêu thích nhất của diễn viên là vẽ.",
+  "o": [
+   "Playing sports",
+   "Drawing",
+   "Watching movies"
+  ],
+  "a": 1,
+  "script": "I don't have much free time with my acting schedule, but when I do, I like to relax. Many people think I spend my free time watching movies, but that's not my favorite hobby. Actually, I love drawing. It helps me clear my mind and get creative. I sometimes play sports too, but drawing is what I enjoy most.",
+  "id": "l1_0206",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0206.m4a"
+ },
+ {
+  "q": "Listen to Anna talking about her routine. Where does Anna go for a walk every morning?",
+  "vi": "Anna thích đi bộ ở khuôn viên trường trước giờ học.",
+  "o": [
+   "The neighborhood",
+   "The college",
+   "The park"
+  ],
+  "a": 1,
+  "script": "I really like to walk in the mornings. Every day, I take a nice walk before my classes start. I could walk around my neighborhood, but I prefer going to college. It's a great way for me to get a bit of exercise and clear my mind before the day begins. The campus is so peaceful in the mornings.",
+  "id": "l1_0207",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0207.m4a"
+ },
+ {
+  "q": "Listen to a friend talking about selling her music player. How much did she sell it for?",
+  "vi": "Giá bán cuối cùng là 50 đô la.",
+  "o": [
+   "50 dollars",
+   "40 dollars",
+   "60 dollars"
+  ],
+  "a": 0,
+  "script": "\"I sold my old music player last week. I considered selling it for around 60 dollars since it was in good condition, but I thought 40 dollars would be a bit too low. I finally sold it for 50 dollars, which felt just right. Now, I have a bit of extra cash to save or spend on something new.\"",
+  "id": "l1_0208",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0208.m4a"
+ },
+ {
+  "q": "Listen to a woman asking about a flight. How much does the flight in the morning cost?",
+  "vi": "Chuyến bay buổi sáng có giá 350 bảng.",
+  "o": [
+   "350 pounds",
+   "300 pounds",
+   "400 pounds"
+  ],
+  "a": 0,
+  "script": "\"I'm looking at flights and comparing prices. The morning flight I want is 350 pounds, which is a bit more than the 300-pound one later in the day. There's also another option that costs 400 pounds, but it includes extra services I don't need. So, I think I'll stick with the 350-pound one since it leaves at the right time for me.\"",
+  "id": "l1_0209",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0209.m4a"
+ },
+ {
+  "q": "The woman is calling a friend about meeting for dinner. How long does it take to get to the station?",
+  "vi": "Đi bộ nhanh đến ga mất khoảng 40 phút.",
+  "o": [
+   "50 minutes",
+   "30 minutes",
+   "40 minutes"
+  ],
+  "a": 2,
+  "script": "Woman: I'm excited about dinner tonight! I just need to check how long it takes to get to the station. Hmm, think it takes about 40 minutes if I walk quickly. I should leave soon so I don't miss the train. Or else, that would be another 30 minutes! can't wait to try that new restaurant! It's going to be great!",
+  "id": "l1_0210",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0210.m4a"
+ },
+ {
+  "q": "The doctor's office is calling about a change in the appointment. When is the new appointment?",
+  "vi": "Lịch hẹn mới là thứ Năm ngày 13.",
+  "o": [
+   "On Friday 14th",
+   "On Thursday 13th",
+   "On Thursday 30th"
+  ],
+  "a": 1,
+  "script": "Hello! This is the doctor's office calling to change your appointment. I wanted to let you know that the new appointment is on Thursday, the 13th. I understand you might have been expecting it to be on Friday the 14th. But we're all off this day due to the National Dentist Holiday. Please let us know if that works for you!",
+  "id": "l1_0211",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0211.m4a"
+ },
+ {
+  "q": "Helen is calling a friend about the place her whole family is standing while seeing her off to college. Where are they standing?",
+  "vi": "Gia đình đứng ở khu dân cư có nhiều nhà và căn hộ, gần nhưng không ngay tại trường đại học.",
+  "o": [
+   "Residential area",
+   "University area",
+   "Library complex"
+  ],
+  "a": 0,
+  "script": "Hi! I just wanted to call quickly before we head off. My family is all here to see me, and we're standing in this big area with lots of houses and apartments. It's a nice residential area, with some trees and small shops nearby. We're not right by the university, but it's close enough. There are lots of other students and families here, too, saying goodbye. It feels a bit emotional, but I'm also really excited to start this new journey.",
+  "id": "l1_0212",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0212.m4a"
+ },
+ {
+  "q": "A tour guide is introducing a tourist destination. How many people live in the town?",
+  "vi": "Dân số hiện nay là 10.000 người; 8.000 và 9.000 là số liệu cũ.",
+  "o": [
+   "10000",
+   "8000",
+   "9000"
+  ],
+  "a": 0,
+  "script": "Welcome to our town. Older guidebooks say around eight thousand people lived here, and an estimate from several years ago suggested nine thousand. The latest local records show that the population has reached ten thousand. Most new residents live near the railway station, while the historic centre still contains the small shops and cafés we will visit today.",
+  "id": "l1_0213",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0213.m4a"
+ },
+ {
+  "q": "What's the main change managers are going to do?",
+  "vi": "Quản lý điều chỉnh lịch trình, giữ nguyên địa điểm và ngân sách.",
+  "o": [
+   "Reduce the budget",
+   "Relocate the meeting",
+   "Adjust the schedule"
+  ],
+  "a": 2,
+  "script": "We talked about cutting the budget or moving the meeting to a bigger room, but we've decided to update the schedule instead. Morning sessions will be shorter to allow more time for team discussion in the afternoon. The venue and budget will stay the same. We will try this new timetable for one month before deciding to keep it.",
+  "id": "l1_0214",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0214.m4a"
+ },
+ {
+  "q": "When will lunch be ready?",
+  "vi": "Bữa trưa sẽ sẵn sàng lúc 2 giờ chiều.",
+  "o": [
+   "2PM",
+   "3PM",
+   "1PM"
+  ],
+  "a": 0,
+  "script": "Hey, today is our anniversary. I'll get home at half past one after finishing work at the office. I'd love to prepare a special lunch for you, so you can have a light snack before coming home. Lunch will be ready at two, so save some room to enjoy my cooking. Bye!",
+  "id": "l1_0215",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0215.m4a"
+ },
+ {
+  "q": "What is the way to exercise?",
+  "vi": "Đi bộ là cách tập thể dục đơn giản và dễ thực hiện.",
+  "o": [
+   "Walking",
+   "Cycling",
+   "Running"
+  ],
+  "a": 0,
+  "script": "One of the easiest and most accessible ways to exercise is by walking. It's simple, doesn't require any special equipment, and you can do it anywhere—whether it's around your neighborhood or at a park.",
+  "id": "l1_0216",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0216.m4a"
+ },
+ {
+  "q": "What does the man have to drink?",
+  "vi": "Không có nước ép nên anh đồng ý uống nước lọc.",
+  "o": [
+   "Coffee",
+   "Water",
+   "Juice"
+  ],
+  "a": 1,
+  "script": "Man: Hey, sis, your new house is so large!",
+  "id": "l1_0217",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0217.m4a"
+ },
+ {
+  "q": "Jorge is calling his friend about their plan for the weekend. What time does the football match start?",
+  "vi": "Trận đấu bắt đầu lúc 1 giờ chiều; 3 giờ là trận sau.",
+  "o": [
+   "3 pm",
+   "1 pm",
+   "5 pm"
+  ],
+  "a": 1,
+  "script": "Friend: Jorge, what time does our match start? I thought it was three.",
+  "id": "l1_0218",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0218.m4a"
+ },
+ {
+  "q": "A woman is talking about her plan for the holiday. What will she do during the holiday?",
+  "vi": "Cô dự định đi bộ mỗi ngày trong kỳ nghỉ.",
+  "o": [
+   "Go for a walk",
+   "Go for a bike ride",
+   "Go for a run"
+  ],
+  "a": 0,
+  "script": "I’m really excited about the holiday! I think I’ll go for a walk every day to enjoy the fresh air. I also considered going for a run, but walking sounds more relaxing. Maybe I’ll even try to go for a bike ride later. It’ll be nice to spend some time outdoors!",
+  "id": "l1_0219",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0219.m4a"
+ },
+ {
+  "q": "A receptionist is checking the client list of a clinic. How many American clients are there?",
+  "vi": "Chỉ có một khách hàng người Mỹ là Leslie.",
+  "o": [
+   "Three",
+   "Two",
+   "One"
+  ],
+  "a": 2,
+  "script": "Alright, let me go over the list of clients for today. We've got Carl, Harry, and Matthew, all from the UK. Leslie, who's from the US, is also scheduled for an appointment. Then, we have two more clients coming in from France. So that gives us one American, a few from the UK, and the rest from France. It looks like everything's in order!",
+  "id": "l1_0220",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0220.m4a"
+ },
+ {
+  "q": "A tour guide is talking about birds' behaviors. What do birds do in the winter?",
+  "vi": "Mùa đông chim tụ tập thành đàn để bảo vệ nhau khỏi động vật săn mồi.",
+  "o": [
+   "They feed their chicks",
+   "They stay together in groups for protection",
+   "They build nests"
+  ],
+  "a": 1,
+  "script": "Welcome, everyone! Today, we'll explore some interesting bird behaviors throughout the year. In spring, birds are busy building nests and finding mates, preparing for the arrival of their young. During summer, they're focused on feeding their chicks and teaching them how to fly. As autumn approaches, many birds begin to migrate, gathering food and energy for their long trips south. In winter, birds tend to stay together in groups for protection from predators. Each season brings out different survival strategies in these amazing creatures!",
+  "id": "l1_0221",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0221.m4a"
+ },
+ {
+  "q": "Who is Tom going to see this weekend?",
+  "vi": "Tom sẽ gặp chị/em gái và các con của cô ấy.",
+  "o": [
+   "His sister and her children",
+   "His colleagues",
+   "Miko"
+  ],
+  "a": 0,
+  "script": "My sister is coming to visit this weekend with her children. I'm busy earlier in the day, so I've asked Miko to help me collect them. I should be free by six o'clock, and I'll meet them all then.",
+  "id": "l1_0222",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0222.m4a"
+ },
+ {
+  "q": "What activity did the man enjoy last year?",
+  "vi": "Năm ngoái anh thích đạp xe; hai hoạt động còn lại là dự định năm nay.",
+  "o": [
+   "Walking",
+   "Collecting stamps",
+   "Cycling"
+  ],
+  "a": 2,
+  "script": "I'm looking for a new hobby this year. I've thought about collecting stamps, and I might also try walking because I'd like to spend more time outdoors. Last year, though, I did a lot of cycling, and I really enjoyed it, so now I want to try something different.",
+  "id": "l1_0223",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0223.m4a"
+ },
+ {
+  "q": "How much are the eggs?",
+  "vi": "Một tá trứng giá 2,50 bảng.",
+  "o": [
+   "2.50 pounds",
+   "3.50 pounds",
+   "1 pound"
+  ],
+  "a": 0,
+  "script": "Good morning! Let's check a few prices for today's shopping list. A fresh loaf of bread costs one pound, which is a great deal. If you're planning to buy a jar of honey, that will be three pounds fifty. Now, moving on to the main item—how much are the eggs today? A dozen fresh farm eggs come out to exactly two pounds fifty.",
+  "id": "l1_0224",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0224.m4a"
+ },
+ {
+  "q": "Where is the café located?",
+  "vi": "Cửa hàng quà tặng ở bên trái, quán cà phê ở bên phải, đối diện nhau.",
+  "o": [
+   "Opposite the gift shop",
+   "Near the main entrance",
+   "Behind gallery two"
+  ],
+  "a": 0,
+  "script": "I'll walk you through the layout here. On the ground floor, you've got several halls and a big gallery, and right where you're standing now is the main entrance. Up on the second floor, you'll find gallery two and gallery three. As you go past gallery two with all those nice historic paintings inside, look to your left, and you'll see the gift shop, and over on your right, you'll find the café. Enjoy your walk around!",
+  "id": "l1_0225",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0225.m4a"
+ },
+ {
+  "q": "Which sports is she good at?",
+  "vi": "Cô ấy giỏi bóng đá.",
+  "o": [
+   "Football",
+   "Running",
+   "Swimming"
+  ],
+  "a": 0,
+  "script": "She's always enjoyed sports, and football is the one she's really good at. She has great control over the ball and is quick on her feet, whether she's playing with friends or in a competitive setting.",
+  "id": "l1_0226",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0226.m4a"
+ },
+ {
+  "q": "How old is the city?",
+  "vi": "Thành phố có lịch sử 1.500 năm.",
+  "o": [
+   "500 years old",
+   "1,500 years old",
+   "1,000 years old"
+  ],
+  "a": 1,
+  "script": "Welcome everyone to our walking tour today! As we stand here looking at these old stone walls, you can really feel the rich history all around us. People often ask me how long this place has been here. Well, local experts and historians have finally agreed on the exact timeline. They say this city is 1,500 years old. Take your time looking around and enjoy your walk!",
+  "id": "l1_0227",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0227.m4a"
+ },
+ {
+  "q": "What time will the woman arrive home?",
+  "vi": "Cô sẽ về nhà khoảng 9 giờ tối.",
+  "o": [
+   "10:00 PM",
+   "8:00 PM",
+   "9:00 PM"
+  ],
+  "a": 2,
+  "script": "Hi sweetie! I am just calling to let you know that I am still really busy with some paperwork here at the office, so I am going to be running a bit late tonight. Make sure you find something to eat for yourself and go ahead and cook dinner, okay? I should be finished and back home around 9 o'clock. See you soon!",
+  "id": "l1_0228",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0228.m4a"
+ },
+ {
+  "q": "When did they decide to meet?",
+  "vi": "Họ thống nhất gặp lúc 9 giờ sáng Chủ nhật.",
+  "o": [
+   "7 AM on Friday",
+   "9 AM on Sunday",
+   "9 AM on Saturday"
+  ],
+  "a": 1,
+  "script": "Meeting at 7:00 AM on Friday was too early for us, and we were busy with a family commitment on Saturday at 9:00 AM. We finally agreed to meet at 9:00 AM on Sunday. We'll wait outside the station and grab breakfast nearby. I will text you before leaving home to ensure the trains are running on schedule.",
+  "id": "l1_0229",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0229.m4a"
+ },
+ {
+  "q": "How long does it take to get to the station?",
+  "vi": "Tàu đến ga sau khoảng 20 phút; 15 phút là chặng tiếp theo.",
+  "o": [
+   "25 minutes",
+   "20 minutes",
+   "15 minutes"
+  ],
+  "a": 1,
+  "script": "Attention please, passengers travelling to the city centre. Your train will arrive at Riverside Station in approximately twenty minutes. After arriving at the station, you will need to continue your journey for another fifteen minutes to reach your final destination in the city centre. Please remain seated and listen for further announcements.",
+  "id": "l1_0230",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0230.m4a"
+ },
+ {
+  "q": "A saleswoman is talking to a customer about a house. What is not original?",
+  "vi": "Đồ nội thất đã được thay mới, còn sàn và kiến trúc nguyên bản.",
+  "o": [
+   "Floors",
+   "Furniture",
+   "Home"
+  ],
+  "a": 1,
+  "script": "Welcome! I'm so glad you are interested in this beautiful property. This house was built in the 1920s and has maintained much of its original charm. The hardwood floors you see here are completely original, and they've been carefully preserved over the years. The same goes for the architecture- those high ceilings and detailed mouldings are a testament to the craftsmanship of that era. However, the furniture you see isn't original. It was replaced a few years ago to give the home a more modern, functional feel. But don't worry, the updates blend well with the classic features, giving you the best of both worlds - historic charm with modern comfort.",
+  "id": "l1_0231",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0231.m4a"
+ },
+ {
+  "q": "Why were some flights cancelled at the airport?",
+  "vi": "Chuyến bay bị hủy vì bảo trì bắt buộc, không phải thời tiết hay thiếu nhân viên.",
+  "o": [
+   "Staff shortages",
+   "Scheduled maintenance",
+   "Bad weather conditions"
+  ],
+  "a": 1,
+  "script": "Attention all passengers, we have an important announcement regarding our schedule updates today. We know many of you were worried about potential cancellations due to the severe storm warnings and bad weather conditions reported earlier this morning. Additionally, with recent staff shortages affecting the industry, some travelers might expect delays in our customer service desks. Our staff is fully operational, and the weather has cleared up nicely. The reason for the flight cancellations announced a few moments ago is strictly due to unexpected, mandatory scheduled maintenance required on several aircraft engines before they are cleared for departure. Thank you for your patience and understanding.",
+  "id": "l1_0232",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0232.m4a"
+ },
+ {
+  "q": "Listen to the announcement. When does the train leave the station?",
+  "vi": "Giờ khởi hành thực tế là 9:15.",
+  "o": [
+   "9:45",
+   "9:15",
+   "9:30"
+  ],
+  "a": 1,
+  "script": "The departure board originally showed 9:30, and 9:45 is the expected arrival time at the next station. The train itself leaves at 9:15 this morning. Passengers should go to Platform Four now and keep their luggage with them. The doors will close one minute before departure, so please do not wait in the café.",
+  "id": "l1_0233",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0233.m4a"
+ },
+ {
+  "q": "A person calls a friend about his new car. What is the price of the small car?",
+  "vi": "Chiếc xe nhỏ có giá 3.250 bảng.",
+  "o": [
+   "3,250 pounds",
+   "4,250 pounds",
+   "3,550 pounds"
+  ],
+  "a": 0,
+  "script": "Hey, I just wanted to tell you about my new car! It's a small one, perfect for my needs. I got it for a great price— only 3,250 pounds! Can you believe it? I was looking at bigger models too, but they were way more expensive, around 3,550 pounds or even 4,250 pounds. I'm really happy with my choice!",
+  "id": "l1_0234",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0234.m4a"
+ },
+ {
+  "q": "When will the meeting start?",
+  "vi": "Cuộc họp bắt đầu sáng thứ Năm; thứ Tư là ngày bay.",
+  "o": [
+   "Thursday morning",
+   "Friday morning",
+   "Wednesday morning"
+  ],
+  "a": 0,
+  "script": "Hey, the meeting will start on Thursday morning, so please book a flight for me on Wednesday. I would be glad if you could also arrange a ticket for me to fly back after the meeting.",
+  "id": "l1_0235",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0235.m4a"
+ },
+ {
+  "q": "What time do they meet?",
+  "vi": "Hai người hẹn lúc 6:30 tối; Jake có thể đến lúc 7:30.",
+  "o": [
+   "9.30 pm",
+   "7.30 pm",
+   "6.30 pm"
+  ],
+  "a": 2,
+  "script": "Hey Alex, it's me. Just wanted to remind you about our plan for tonight. We're meeting at 6:30 PM, so try not to be late! I know you usually finish work around 6, so that should give you enough time to get there. If anything changes, just let me know. Oh, and by the way, Jake might join us a bit later, around 7:30 or so. Alright, see you soon!",
+  "id": "l1_0236",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0236.m4a"
+ },
+ {
+  "q": "Why did he return to the shop?",
+  "vi": "Anh quay lại để đổi áo sơ mi vì tay áo có vết bẩn.",
+  "o": [
+   "Buying a skirt",
+   "Exchanging a dress",
+   "Exchanging a shirt"
+  ],
+  "a": 2,
+  "script": "I came back to the shop to exchange a shirt. The dress I bought is fine, but I noticed a mark on the shirt's sleeve once I got home. I would like to swap it for a clean one in the same style instead of getting a refund, as the color and size are exactly what I wanted.",
+  "id": "l1_0237",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0237.m4a"
+ },
+ {
+  "q": "Two friends are talking about their weekend plans. What are they going to do together?",
+  "vi": "Hai người vẫn sẽ cùng tham gia lớp tập thể dục hằng tuần.",
+  "o": [
+   "Have dinner",
+   "Work out",
+   "Watch a film"
+  ],
+  "a": 1,
+  "script": "Man: There's a new Batman film out this weekend. Did you want to go to the cinema to watch it on Sunday at 9 p.m.?",
+  "id": "l1_0238",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0238.m4a"
+ },
+ {
+  "q": "Listen to the speaker talking about their weekly schedule. When is the meeting scheduled?",
+  "vi": "Cuộc họp được chuyển sang chiều thứ Tư.",
+  "o": [
+   "Friday evening",
+   "Wednesday afternoon",
+   "Monday morning"
+  ],
+  "a": 1,
+  "script": "This week is pretty busy, but the most important thing is the meeting on Wednesday afternoon. We usually have it on Monday, but this time we had to change the day. Wednesday works better because everyone is free. I have a lot to prepare before then, so I'll spend Tuesday getting everything ready. It's a big meeting, and we need to finalize some plans. I'm just glad it's not on Friday, or I'd be too tired!",
+  "id": "l1_0239",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0239.m4a"
+ },
+ {
+  "q": "Listen to a nutrition expert. What time is the best for children to eat fruit?",
+  "vi": "Theo lời người nói trong bài, thời điểm tốt nhất là buổi sáng.",
+  "o": [
+   "In the morning",
+   "In the evening",
+   "In the afternoon"
+  ],
+  "a": 0,
+  "script": "Hello, everyone! I'm here to talk about nutrition and how important it is for our health. Eating fruits is very beneficial, especially for children. Fruits have vitamins and minerals that help kids grow strong and stay healthy. The best time for children to eat fruit is in the morning. This gives them energy for the day ahead. You can add fruit to breakfast, like in a smoothie or with yogurt. It's a delicious and healthy way to start the day! So, let's encourage our kids to eat more fruit in the morning! Thank you!",
+  "id": "l1_0240",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0240.m4a"
+ },
+ {
+  "q": "Samia is going to meet her friend. What time are they going to meet?",
+  "vi": "Samia đề nghị đổi giờ hẹn sang 10 giờ.",
+  "o": [
+   "9:30",
+   "9:00",
+   "10:00"
+  ],
+  "a": 2,
+  "script": "Woman: Hey! I was thinking about our meet-up. We planned to meet at 9:30, but I just realized I have a class that finishes at 9:00, so I might not make it in time. How about we meet at 10:00 instead? That should give me enough time to get there. Does that work for you?",
+  "id": "l1_0241",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0241.m4a"
+ },
+ {
+  "q": "How long did the man stay in India?",
+  "vi": "Anh thực tế ở Ấn Độ hai tuần, không kéo dài thêm.",
+  "o": [
+   "Two weeks",
+   "One week",
+   "Three weeks"
+  ],
+  "a": 0,
+  "script": "People often ask me about my trip to India and how long I actually stayed there. I spent two weeks traveling across the country. Many people told me that you actually need three weeks to fully explore and see everything properly. I really thought about staying one more week, but in the end, I decided to stick to my original plan because it was more affordable and fit my budget.",
+  "id": "l1_0242",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0242.m4a"
+ },
+ {
+  "q": "Lalia is talking to her friend about her upcoming trip. How much does she think the bus fare will be?",
+  "vi": "Cô nghĩ vé xe buýt giá 2,5 bảng; tàu điện ngầm là 4,5 bảng.",
+  "o": [
+   "£4.5",
+   "£2.5",
+   "£3"
+  ],
+  "a": 1,
+  "script": "Woman: Hey, I'm really excited about my trip to the city tomorrow! I was just thinking about how I'll get there. Do you know how much the bus fare is? I think I heard it's £2.5. That sounds pretty reasonable! If I take the subway, that'll be just £4.5. I love how affordable public transport can be. I'll definitely need to have some change ready. By the way, do you know what time the bus leaves? I want to make sure I don't miss it!",
+  "id": "l1_0243",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0243.m4a"
+ },
+ {
+  "q": "Listen to a woman giving advice on saving money. What advice does she give to save money?",
+  "vi": "Cô nhấn mạnh sử dụng phương tiện công cộng để tiết kiệm xăng và phí đỗ xe.",
+  "o": [
+   "Put money into the bank",
+   "Buy in bulk",
+   "Use the public transport"
+  ],
+  "a": 2,
+  "script": "You want to save some money, right? Well, there are a few things you can do. One idea is to buy in bulk, so you pay less for each item. But the best tip I have is to use public transport instead of driving. It really helps to cut down on gas and parking costs. You could also put some money into the bank to save for later, but start with public transport- it's a big help!",
+  "id": "l1_0244",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0244.m4a"
+ },
+ {
+  "q": "Lisa asks Heather to pick something up at the shop. What does she ask for?",
+  "vi": "Lisa hết chuối để làm bánh pancake và nhờ mua một nải chuối.",
+  "o": [
+   "Berries",
+   "Chocolate bar",
+   "Bananas"
+  ],
+  "a": 2,
+  "script": "Hey Heather, I hope you get this message while you're still at the grocery store. Uh, I decided to make some banana pancakes this morning after finishing my berry smoothie and I seem to have run out of them. Do you mind picking me up a bunch? And please do not bring home any more chocolate? I am on a diet.",
+  "id": "l1_0245",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0245.m4a"
+ },
+ {
+  "q": "A woman is talking about her vacation. What is the relationship between the speaker and Lisa?",
+  "vi": "Hai người là bạn thân, không phải mẹ con.",
+  "o": [
+   "Teacher and student",
+   "Best friends",
+   "Mother and daughter"
+  ],
+  "a": 1,
+  "script": "I just got back from an amazing vacation with Lisa! We've been friends for years, and this trip really brought us closer. I can't imagine going with anyone else. Some people think we look like mother and daughter because we care for each other so much, but it's really just best friends hanging out!",
+  "id": "l1_0246",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0246.m4a"
+ },
+ {
+  "q": "What type of location does the speaker enjoy living in most?",
+  "vi": "Người nói thích sống ở thành phố vì gần các tiện ích.",
+  "o": [
+   "The city",
+   "The countryside",
+   "The suburbs"
+  ],
+  "a": 0,
+  "script": "Although the countryside is quiet and suburbs offer more family space, I prefer living in the city. I love being near my workplace, stores, theaters, and public transport, so I don't need a car. City streets can be loud, but having all these services close by is worth more to me than perfect silence.",
+  "id": "l1_0247",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0247.m4a"
+ },
+ {
+  "q": "The woman is walking into a local store. How much are the cleaning products?",
+  "vi": "Giá khuyến mãi hôm nay là 1,50 bảng.",
+  "o": [
+   "Three pounds fifty",
+   "One pound fifty",
+   "Two pounds fifty"
+  ],
+  "a": 1,
+  "script": "As I walk into the store, I notice that the cleaning products are on sale. They're usually a bit more expensive, but today they're only one pound fifty. I was expecting to pay three pounds fifty, so it's a nice surprise. I grab a few items since I know I'll need them later. It's a small store, but the deals are always good here. Time to check out!",
+  "id": "l1_0248",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0248.m4a"
+ },
+ {
+  "q": "What time does the speaker decide to get up?",
+  "vi": "Người nói cuối cùng chọn thức dậy lúc 7 giờ sáng.",
+  "o": [
+   "6:00 AM",
+   "8:00 AM",
+   "7:00 AM"
+  ],
+  "a": 2,
+  "script": "I used to get up at 8 a.m., but I didn't have enough time to get ready before going to work. So, I started getting up at 6 a.m. However, I felt really tired during the day. In the end, I decided to get up at 7 a.m. instead. It gives me enough time to get ready, and I don't feel as tired. I think it's a good routine for me.",
+  "id": "l1_0249",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0249.m4a"
+ },
+ {
+  "q": "Listen to a student explaining the project. Why did the students do the experiment on the tree?",
+  "vi": "Mục tiêu chính là nghiên cứu ảnh hưởng của ô nhiễm lên cây.",
+  "o": [
+   "To study the effects of pollution",
+   "To measure the speed of the plant's growth",
+   "To observe how trees absorb water"
+  ],
+  "a": 0,
+  "script": "We checked the tree's growth and how its roots take in water, but those were just extra details. Our main goal was to study how pollution affects trees. We compared leaves from trees by a busy road to those from a cleaner area, tracking changes in their color, growth, and damage over several weeks.",
+  "id": "l1_0250",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0250.m4a"
+ },
+ {
+  "q": "What did she advise for people who lack motivation at work?",
+  "vi": "Cô khuyên xin chuyển sang chi nhánh khác trong cùng công ty.",
+  "o": [
+   "Ask for a salary increase",
+   "Request a transfer",
+   "Quit the job"
+  ],
+  "a": 1,
+  "script": "Many people feel unhappy at work, and often, they think a higher salary or less work will fix it. But that's not always the solution. Sometimes, the problem is the work environment. A change of place can help improve how we feel at work. However, looking for a new job can be stressful and take time. One option is to ask for a transfer to another branch within the same company. This can offer the same benefits as getting a new job, without the challenges of starting over somewhere new.",
+  "id": "l1_0251",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l1_0251.m4a"
+ }
 ]
