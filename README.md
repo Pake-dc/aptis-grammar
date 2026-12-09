@@ -1,26 +1,37 @@
-# Aptis Grammar
+# Aptis Mỗi Ngày
 
-Web app luyện ngữ pháp: 25 câu, 3 lựa chọn, chấm điểm và giải thích. Máy tính làm máy chủ, điện thoại mở bằng trình duyệt.
+Web app luyện thi Aptis ESOL General: Đọc, Nghe, Viết, Nói, Ngữ pháp. Thi thử có
+đếm giờ, chấm điểm, xếp bậc CEFR. Ưu tiên điện thoại (PWA, Add to Home Screen).
 
-## Chạy
-1. Cài Python 3.8 trở lên.
-2. Windows: bấm đúp `start.bat`. macOS/Linux: `./start.sh`.
-3. Điện thoại cùng Wi-Fi mở địa chỉ `http://<IP>:8000` hiện trong cửa sổ.
+## Chạy thử (dev)
+```
+npm install
+npm run dev
+```
 
-Không mở được trên điện thoại: cho phép Python qua tường lửa (mạng Private), tắt VPN, không dùng Wi-Fi khách.
-Máy chủ không có mật khẩu: chỉ chạy ở mạng nhà, không mở cổng ra Internet.
+## Build & chạy bản build qua mạng LAN (không cần Internet)
+```
+npm run build
+python3 server.py       # hoặc start.sh / start.bat
+```
+Điện thoại cùng Wi-Fi mở địa chỉ hiện trong cửa sổ terminal.
+
+## Deploy
+Push lên nhánh `main` → GitHub Actions (`.github/workflows/pages.yml`) tự build
+và deploy lên GitHub Pages: https://pake-dc.github.io/aptis-grammar/
 
 ## Cấu trúc
-- `public/index.html`: giao diện và logic
-- `public/questions.js`: 670 câu (600 ngân hàng, 70 từ 16 đề)
-- `server.py`: máy chủ
-- `tools/check_data.py`: kiểm tra dữ liệu
-- `SPEC.md`: yêu cầu và việc làm tiếp; `CLAUDE.md`, `AGENTS.md`: hướng dẫn cho AI
+- `src/`: mã nguồn React + TypeScript (App, Runner, QuestionBody, scoring, storage…)
+- `public/data/*.json`: dữ liệu câu hỏi theo từng kỹ năng; `public/data/audio/`: file nghe
+- `public/data/images/`: ảnh đề Viết/Nói
+- `tools/check_data.py`: kiểm tra dữ liệu (đủ trường, không trùng `id`)
+- `tools/gen_audio.py`: tạo giọng đọc cho Nghe P2/P3 bằng giọng hệ thống macOS (miễn phí)
+- `../HANDOFF.md`: hiện trạng dữ liệu, phần còn thiếu
+- `../AI_VIBE_CODE_STANDARD.md`: chuẩn điều phối AI cho dự án
+- `../Source de thi/`: nơi cập nhật file đề gốc, quét vào app khi có lệnh
+- `CLAUDE.md`, `AGENTS.md`: hướng dẫn cho AI khi sửa code trong thư mục này
 
-## Lưu ý nội dung
-- Đáp án 70 câu từ 16 đề do Claude giải, đề gốc không có đáp án. Một số câu gốc đã được sửa lỗi nhỏ.
-- Đề 12 và 13 không dùng vì file gốc không còn 3 lựa chọn.
-- Phần lớn câu từ 16 đề nằm ở Reading Part 1, thiên về từ vựng hơn ngữ pháp.
-- Đáp án 600 câu lấy theo tài liệu gốc, chưa được kiểm tra lại từng câu. Câu có `flag: true` (tài liệu tự ghi là mơ hồ) không được đưa vào đề.
-- Ẩn gợi ý trong ngoặc có thể làm một số câu có hơn một đáp án hợp lý; tắt tùy chọn này nếu gặp.
-- Điểm và câu sai lưu trong trình duyệt của từng thiết bị.
+## Lưu ý dữ liệu
+- Không tự bịa đáp án/lời thoại/đề khi thiếu nguồn — xem mục 8 của `../HANDOFF.md`.
+- Lịch sử làm bài lưu theo `id` câu hỏi trong `localStorage` (khóa `aptis_v2`,
+  `aptis_active_v1`) — không đổi `id` đã phát hành.
