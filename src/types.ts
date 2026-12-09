@@ -165,6 +165,8 @@ export interface UserState {
   hist: HistoryEntry[];
   done: Record<string, 1>;
   ratio: number;
+  /** Vị trí hiển thị (0=A,1=B,2=C) của đáp án đúng ở lần làm gần nhất, theo id câu hỏi. */
+  lastPos?: Record<string, number>;
 }
 
 export interface ActiveSession {

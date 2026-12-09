@@ -1,4 +1,8 @@
-# Đặc tả
+> **Đã lỗi thời (2026-12-09):** mô tả app bản đầu (25 câu, khóa `aptis-g`,
+> định dạng `questions.js`). App hiện tại đã lớn hơn nhiều (đủ Đọc/Nghe/Viết/
+> Nói/Ngữ pháp, thi thử, Vite/React). Xem `../HANDOFF.md` cho đặc tả hiện hành.
+
+# Đặc tả (lịch sử — bản đầu, chỉ còn Ngữ pháp)
 
 ## Đã có
 - Đề 25 câu, 15 phút, tỉ lệ đề/ngân hàng chọn được (mặc định 10/15)

@@ -197,6 +197,20 @@ export function shuf<T>(arr: T[]): T[] {
   return a;
 }
 
+/** Xáo vị trí hiển thị các lựa chọn (trả về mảng ord: ord[vị trí hiển thị] = chỉ số gốc).
+ * Tránh lặp lại đúng vị trí chữ cái của đáp án đúng so với lần làm trước đó. */
+export function shuffleOpt(n: number, correctIdx: number, prevPos?: number): number[] {
+  let ord = shuf([...Array(n).keys()]);
+  if (prevPos !== undefined) {
+    let tries = 0;
+    while (ord.indexOf(correctIdx) === prevPos && tries < 8) {
+      ord = shuf([...Array(n).keys()]);
+      tries++;
+    }
+  }
+  return ord;
+}
+
 export function norm(s: string): string {
   return s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
 }

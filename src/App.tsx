@@ -13,6 +13,7 @@ import {
   PART_META,
   pickFromPool,
   shuf,
+  shuffleOpt,
   SKILL_LIST,
   SKILL_NAMES,
   type MockConfig,
@@ -28,7 +29,9 @@ import {
   today,
 } from './storage';
 import type {
+  GrammarItem,
   HistoryEntry,
+  ListeningP1Item,
   PartCode,
   RunItem,
   RunSection,
@@ -112,13 +115,27 @@ export const App: React.FC = () => {
   ) => {
     const firstSec = secs[0];
     const now = Date.now();
+    const lastPos = { ...(state.lastPos || {}) };
     const preparedSecs = secs.map((s) => ({
       ...s,
-      items: s.items.map((it) => ({
-        ...it,
-        ord: it.t === 'r2' && !it.ord ? shuf([0, 1, 2, 3, 4]) : it.ord,
-      })),
+      items: s.items.map((it) => {
+        if (it.t === 'r2') {
+          return { ...it, ord: it.ord || shuf([0, 1, 2, 3, 4]) };
+        }
+        if ((it.t === 'g' || it.t === 'l1') && !it.ord) {
+          const d = it.d as GrammarItem | ListeningP1Item;
+          const ord = shuffleOpt(d.o.length, d.a, lastPos[d.id]);
+          lastPos[d.id] = ord.indexOf(d.a);
+          return { ...it, ord };
+        }
+        return it;
+      }),
     }));
+    if (Object.keys(lastPos).length) {
+      const nextState = { ...state, lastPos };
+      setState(nextState);
+      saveState(nextState);
+    }
     const nextRun: RunState = {
       name,
       secs: preparedSecs,

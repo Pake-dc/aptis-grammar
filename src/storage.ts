@@ -9,7 +9,7 @@ export function today(): string {
 }
 
 export function loadState(): UserState {
-  const def: UserState = { hist: [], done: {}, ratio: 30 };
+  const def: UserState = { hist: [], done: {}, ratio: 30, lastPos: {} };
   try {
     const raw = localStorage.getItem(STATE_KEY);
     if (raw) {

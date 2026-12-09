@@ -1,3 +1,8 @@
+> **Đã lỗi thời (2026-12-09):** phần phân vai SA/BA/Dev chung cho mọi dự án nay
+> nằm ở `../AI_VIBE_CODE_STANDARD.md` (dùng bản đó). File này giữ lại để tham
+> khảo lịch sử; mô tả kiến trúc "HTML/JS thuần, khóa `aptis-g`" bên dưới **không
+> còn đúng** — xem `CLAUDE.md` và `../HANDOFF.md` cho kiến trúc Vite/React hiện tại.
+
 # Phân vai & Mẫu chia lệnh dự án Aptis Grammar
 
 Tài liệu này quy định vai trò và các mẫu câu lệnh để điều phối 3 AI trong dự án **Aptis Grammar** (ưu tiên chạy đơn giản trên máy tính và làm bài mượt trên **iPhone 15 Pro Max** theo chuẩn Aptis).

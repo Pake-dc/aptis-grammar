@@ -174,6 +174,7 @@ export const QuestionBody: React.FC<{
 
   if (t === 'g' || t === 'l1') {
     const d = it.d as GrammarItem | ListeningP1Item;
+    const ord = it.ord && it.ord.length === d.o.length ? it.ord : d.o.map((_, idx) => idx);
     return (
       <>
         <div className="card">
@@ -188,26 +189,26 @@ export const QuestionBody: React.FC<{
             onPlayCount={onPlayCount}
           />
         )}
-        {d.o.map((label, j) => {
+        {ord.map((origIdx, pos) => {
           const cls = rev
-            ? j === d.a
+            ? origIdx === d.a
               ? 'ok'
-              : it.a[0] === j
+              : it.a[0] === origIdx
                 ? 'no'
                 : ''
-            : it.a[0] === j
+            : it.a[0] === origIdx
               ? 'sel'
               : '';
           return (
             <button
-              key={j}
+              key={origIdx}
               type="button"
               className={`opt ${cls}`}
               disabled={rev}
-              onClick={() => onAnswer('0', j)}
+              onClick={() => onAnswer('0', origIdx)}
             >
-              <b>{'ABCD'[j]}</b>
-              <span>{label}</span>
+              <b>{'ABCD'[pos]}</b>
+              <span>{d.o[origIdx]}</span>
             </button>
           );
         })}
