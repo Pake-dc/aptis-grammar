@@ -2,6 +2,7 @@ import type {
   AnyItemData,
   ExamBundle,
   HotTopics,
+  ListeningP1Item,
   PartCode,
   SkillCode,
   WritingSpeakingTask,
@@ -265,9 +266,21 @@ export async function getTopics(t: PartCode): Promise<TopicGroup[]> {
     return [...seen.entries()].map(([n, items]) => ({ n, items }));
   }
   if (t === 'l1') {
+    const withAudio = all.filter((d) => Boolean((d as ListeningP1Item).audio));
+    const noAudio = all.filter((d) => !(d as ListeningP1Item).audio);
     const groups: TopicGroup[] = [];
-    for (let i = 0; i < all.length; i += 13) {
-      groups.push({ n: `Bộ câu hỏi ${groups.length + 1}`, items: all.slice(i, i + 13) });
+    for (let i = 0; i < withAudio.length; i += 13) {
+      groups.push({
+        n: `🔊 Có audio · Bộ ${groups.length + 1}`,
+        items: withAudio.slice(i, i + 13),
+      });
+    }
+    const audioGroups = groups.length;
+    for (let i = 0; i < noAudio.length; i += 13) {
+      groups.push({
+        n: `Bộ câu hỏi ${groups.length - audioGroups + 1} (chưa có audio)`,
+        items: noAudio.slice(i, i + 13),
+      });
     }
     return groups;
   }
