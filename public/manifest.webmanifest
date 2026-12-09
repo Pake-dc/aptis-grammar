@@ -1,7 +1,7 @@
 {
-  "name": "Aptis Mỗi Ngày",
-  "short_name": "Aptis",
-  "description": "Luyện thi Aptis ESOL General theo kỹ năng và thi thử có tính giờ",
+  "name": "Ôn Tiếng Anh Mỗi Ngày",
+  "short_name": "Ôn Tiếng Anh",
+  "description": "Luyện tiếng Anh theo kỹ năng và thi thử có tính giờ",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f5f7fb",

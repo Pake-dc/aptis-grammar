@@ -18,7 +18,7 @@ python3 server.py       # hoặc start.sh / start.bat
 
 ## Deploy
 Push lên nhánh `main` → GitHub Actions (`.github/workflows/pages.yml`) tự build
-và deploy lên GitHub Pages: https://pake-dc.github.io/aptis-grammar/
+và deploy lên GitHub Pages: https://pake-dc.github.io/english-everyday-loop/
 
 ## Cấu trúc
 - `src/`: mã nguồn React + TypeScript (App, Runner, QuestionBody, scoring, storage…)
