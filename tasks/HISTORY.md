@@ -7,6 +7,12 @@ thêm dòng mới ở trên cùng.
 
 ---
 
+- **2026-12-10** — BA: nhận góp ý kỹ thuật chi tiết từ chủ dự án về hiệu năng (4 điểm: SW network-first
+  toàn bộ, font chặn render, tải hết JSON 1 kỹ năng khi chỉ cần đếm số lượng, audio 96kbps/44.1kHz quá
+  nặng). Tự xác minh lại từng điểm trong code trước khi ghi spec (không chép nguyên văn không kiểm
+  chứng) — cả 4 điểm đều đúng thực tế, có số đo cụ thể (JSON mỗi kỹ năng 105-332 KB, audio 178 MB tổng,
+  l2_0024.m4a 2.67 MB/87kbps thực đo). Ghi vào `dot6-toi-uu-hieu-nang-tai-trang.md`, nối tiếp task 5,
+  giao Dev (Codex).
 - **2026-12-10** — QC: đối chiếu code Dev (Codex) với task 3/4/5 trước khi deploy. Task 4: PASS, viền
   thêm cho `.btn.alt` đúng hướng, không tác dụng phụ ở 5 chỗ dùng class này. Task 5: đã áp dụng đúng 2
   biện pháp phòng ngừa đã ghi, chưa kết luận lỗi gốc (vẫn chờ chủ dự án xác nhận bước chậm). Task 3: đúng
