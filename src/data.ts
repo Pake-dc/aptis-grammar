@@ -44,10 +44,10 @@ export const PART_META: Record<PartCode, PartMeta> = {
   l2: { k: 'l', n: 'Part 2 · 4 người nói', def: 2, min: 3, hasOwn: true },
   l3: { k: 'l', n: 'Part 3 · Nam, nữ hay cả hai', def: 1, min: 4, hasOwn: true },
   l4: { k: 'l', n: 'Part 4 · Độc thoại', def: 1, min: 5, hasOwn: true },
-  v1: { k: 'v', n: 'Phần 1 · Từ đồng nghĩa', def: 1, min: 2, hasOwn: true },
-  v2: { k: 'v', n: 'Phần 2 · Hoàn thành định nghĩa', def: 1, min: 2, hasOwn: true },
-  v3: { k: 'v', n: 'Phần 3 · Hoàn thành câu', def: 1, min: 2, hasOwn: true },
-  v4: { k: 'v', n: 'Phần 4 · Kết hợp từ', def: 1, min: 2, hasOwn: true },
+  v1: { k: 'v', n: 'Phần 1 · Từ đồng nghĩa', def: 1, min: 3, hasOwn: true },
+  v2: { k: 'v', n: 'Phần 2 · Hoàn thành định nghĩa', def: 1, min: 3, hasOwn: true },
+  v3: { k: 'v', n: 'Phần 3 · Hoàn thành câu', def: 1, min: 3, hasOwn: true },
+  v4: { k: 'v', n: 'Phần 4 · Kết hợp từ', def: 1, min: 3, hasOwn: true },
   w1: { k: 'w', n: 'Part 1 · Trả lời ngắn', def: 1, min: 3, hasReal: true },
   w2: { k: 'w', n: 'Part 2 · Điền form 20–30 từ', def: 1, min: 7, hasReal: true },
   w3: { k: 'w', n: 'Part 3 · Chat 30–40 từ', def: 1, min: 10, hasReal: true },
@@ -57,7 +57,7 @@ export const PART_META: Record<PartCode, PartMeta> = {
   s2: { k: 's', n: 'Part 2 · Tả ảnh', def: 1, min: 3, hasReal: true },
   s3: { k: 's', n: 'Part 3 · So sánh 2 ảnh', def: 1, min: 3, hasReal: true },
   s4: { k: 's', n: 'Part 4 · Chủ đề trừu tượng', def: 1, min: 4, hasReal: true },
-  s5: { k: 's', n: 'Luyện theo chủ đề · Tả ảnh & nêu ý kiến', def: 1, min: 3, hasOwn: true },
+  s5: { k: 's', n: 'Luyện theo chủ đề · Tả ảnh & nêu ý kiến', def: 1, min: 6, hasOwn: true },
 };
 
 export interface MockConfig {
@@ -169,7 +169,9 @@ export async function loadHotTopics(): Promise<HotTopics> {
 
 export async function loadPartData(t: PartCode): Promise<{ own: AnyItemData[]; real: AnyItemData[] }> {
   if (t === 'w5') {
-    return { own: [], real: W5_PLACEHOLDERS };
+    // Chưa có ảnh nguồn cho các bài này — không đưa vào danh sách để tránh mở
+    // một đề thiếu ảnh. Bổ sung lại khi có ảnh đã được duyệt.
+    return { own: [], real: W5_PLACEHOLDERS.filter((x) => x.img.length > 0) };
   }
   const file = PART_FILE[t];
   if (file) {
@@ -262,7 +264,7 @@ export function titleOf(t: PartCode, d: AnyItemData, exams: ExamBundle[] = []): 
   const qs = ws.x.filter(
     (l) => /\?|^Q\d/.test(l) && !/describe (the|this|a|2|two)? ?(picture|photo)/i.test(l)
   );
-  return (qs[0] || `Đề ${ws.n}`).replace(/^Q\d\.?\s*/, '');
+  return (qs[0] || `Đề ${ws.n}`).replace(/^Q\d[.:]?\s*/, '');
 }
 
 export interface TopicGroup {

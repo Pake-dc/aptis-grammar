@@ -612,8 +612,8 @@ export const App: React.FC = () => {
 
   return (
     <>
-      <FontSizeControl />
       <main id="app">
+        <FontSizeControl />
         {run ? (
           run.done ? (
             <ResultView

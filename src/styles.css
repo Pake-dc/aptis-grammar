@@ -492,8 +492,8 @@ nav.bottom-nav button[aria-current="true"] b {
 
 select, input[type="text"], input[type="number"], textarea {
   width: 100%;
-  background: var(--bg);
-  border: 2px solid transparent;
+  background: var(--card);
+  border: 2px solid var(--line);
   border-radius: 0.9rem;
   padding: 0.8rem 0.9rem;
   font-size: 1rem;
@@ -617,6 +617,13 @@ img.pic {
 .hero .row {
   position: relative;
   z-index: 1;
+  flex-wrap: wrap;
+  row-gap: 0.4rem;
+}
+
+.hero .row > span:last-child {
+  flex: 1 1 100%;
+  text-align: right;
 }
 
 .hero .m, .hero small {
@@ -909,19 +916,18 @@ details.ts p {
 }
 
 /* ---------- nút chỉnh cỡ chữ ---------- */
+/* Nằm trong luồng nội dung (không fixed) để không bao giờ che chữ/nút khi cuộn. */
 .fontctl {
-  position: fixed;
-  right: 0.5rem;
-  bottom: calc(5.4rem + var(--sb));
-  z-index: 15;
   display: flex;
   align-items: center;
+  justify-content: flex-end;
   gap: 0.2rem;
-  background: var(--glass);
-  -webkit-backdrop-filter: blur(16px) saturate(1.4);
-  backdrop-filter: blur(16px) saturate(1.4);
+  margin-bottom: 0.625rem;
+  background: var(--card);
   border-radius: 99px;
   padding: 0.25rem;
+  width: fit-content;
+  margin-left: auto;
   box-shadow: var(--sh);
   border: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
 }

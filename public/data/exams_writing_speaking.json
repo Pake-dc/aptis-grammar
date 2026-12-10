@@ -1,1738 +1,1737 @@
 [
-  {
-    "n": 1,
-    "s": {
-      "1": {
-        "x": [
-          "What did you do yesterday?",
-          "Please tell me about your friends.",
-          "Please tell me about your favorite film."
-        ],
-        "img": [],
-        "id": "s1_ex01",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "d",
-          "What kind of things do you enjoy reading?",
-          "Why do people enjoy reading books?"
-        ],
-        "img": [
-          "images/de01_s2_1.jpg"
-        ],
-        "id": "s2_ex01",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "What are some benefits of shopping in these 2 places?",
-          "Where do you think people will shop in the future?"
-        ],
-        "img": [
-          "images/de01_s3_1.jpg"
-        ],
-        "id": "s3_ex01",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions.",
-          "Begin speaking when you hear this sound. Look at the photograph.",
-          "Tell me about a time when you tried hard to achieve something",
-          "How do you feel when you succeed?",
-          "How can people be encouraged to achieve hard things?"
-        ],
-        "img": [],
-        "id": "s4_ex01",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "w": {
-      "1": {
-        "x": [
-          "You want to join a debate club. You have 5 messages from a member of the club. Write short",
-          "answers (1-5 words) to each message. Recommended time: 3 minutes.",
-          "Example: How are you? I'm fine, thanks.",
-          "What is your favorite time of the year?",
-          "What is your favorite sport?",
-          "Where do you wanna go on holiday?",
-          "What is the weather today?",
-          "What do you like to do in the evening?"
-        ],
-        "img": [],
-        "id": "w1_ex01",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "You are a new member of the debate club. Fill in the form. Write in sentences. Use 20-30 words.",
-          "Recommended time: 7 minutes.",
-          "What do you usually talk about with your friends?"
-        ],
-        "img": [],
-        "id": "w2_ex01",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "You are communicating with other members of the debate club in the chat room. Reply to their",
-          "questions. Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes",
-          "Q1: Sajed: Nowadays there are many ways to follow news. What do you do to know about world Issues? (bạn làm gì để biết về các vấn đề trên thế giới?)",
-          "Q2: Jo: I am going to have a debate in front of 50 people. I am wondering about how to make a good impression, do you have any advice for me?",
-          "Q3: Chris: Before making a decision, people should think about two sides of the argument. Do you agree? Why or why not?"
-        ],
-        "img": [],
-        "id": "w3_ex01",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "You are a member of the debate club. You received this email from the club's manager.",
-          "Dear Member,",
-          "I want more people to join our club. But many young people think that debating is not their thing. Do you have any ideas? What are the benefits of debating topical issues and public speaking? Can you give 2 most important benefits and tell me why they are important? I will publish your ideas on our website.",
-          "Bests,",
-          "Club Manager.",
-          "Email 1: Write an email to your friend. Write about your feelings and what you think the club should do about the situation. Write about 50 words. Recommended time: 10 minutes.",
-          "Email 2: Write an email to the president of the club. Write about your feelings and what you think the club should do about the situation. Write 120-150 words. Recommended time: 20 minutes."
-        ],
-        "img": [],
-        "id": "w4_ex01",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "id": "ex_01",
+ {
+  "n": 1,
+  "s": {
+   "1": {
+    "x": [
+     "What did you do yesterday?",
+     "Please tell me about your friends.",
+     "Please tell me about your favorite film."
+    ],
+    "img": [],
+    "id": "s1_ex01",
     "source": "real",
     "status": "ready"
+   },
+   "2": {
+    "x": [
+     "What kind of things do you enjoy reading?",
+     "Why do people enjoy reading books?"
+    ],
+    "img": [
+     "images/de01_s2_1.jpg"
+    ],
+    "id": "s2_ex01",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "What are some benefits of shopping in these 2 places?",
+     "Where do you think people will shop in the future?"
+    ],
+    "img": [
+     "images/de01_s3_1.jpg"
+    ],
+    "id": "s3_ex01",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions.",
+     "Begin speaking when you hear this sound. Look at the photograph.",
+     "Tell me about a time when you tried hard to achieve something",
+     "How do you feel when you succeed?",
+     "How can people be encouraged to achieve hard things?"
+    ],
+    "img": [],
+    "id": "s4_ex01",
+    "source": "real",
+    "status": "ready"
+   }
   },
-  {
-    "n": 2,
-    "s": {
-      "1": {
-        "x": [
-          "In this part, I am going to ask you three short questions about yourself and your interests. You will have 30 seconds to reply to each question.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Please tell me about your favorite place.",
-          "Q2 Please tell me about your favorite film star.",
-          "Q3 Please tell me about the last time you saw an advertisement."
-        ],
-        "img": [],
-        "id": "s1_ex02",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe this picture",
-          "Q2 What do you eat for breakfast?",
-          "Q3 Do you think people should eat breakfast?"
-        ],
-        "img": [
-          "images/de02_s2_1.jpg"
-        ],
-        "id": "s2_ex02",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe 2 pictures",
-          "Q2 What are the attractions of the two pictures?",
-          "Q3 What is the appeal of growing plants and doing gardening?"
-        ],
-        "img": [
-          "images/de02_s3_1.jpg"
-        ],
-        "id": "s3_ex02",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "Q1 Describe a time when you visited someone.",
-          "Q2 What do you think about having unexpected visitors?",
-          "Q3 Some people like to live in small communities, while others like to live in big cities. What is your opinion?"
-        ],
-        "img": [],
-        "id": "s4_ex02",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "w": {
-      "1": {
-        "x": [
-          "You want to join a Computer club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message.",
-          "Recommended time: 3 minutes.",
-          "Example: How are you? I'm fine, thanks.",
-          "Q1 What is your favourite colour?",
-          "Q2 What is your favourite time of the year?",
-          "Q3 What is your favourite time of the year?",
-          "Q4 What do you like to do in the evening?",
-          "Q5 What is the weather like today?"
-        ],
-        "img": [],
-        "id": "w1_ex02",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "You are a new member of the Computer club. Fill in the form. Write in sentences. Use 20-30 words.",
-          "Recommended time: 7 minutes.",
-          "When and where do you usually use a computer?"
-        ],
-        "img": [],
-        "id": "w2_ex02",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "You are communicating with other members of the club in the chat room. Reply to their questions.",
-          "Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
-          "A. Kim: I love new technology. Can you please tell me about the last time you used computer to do something?",
-          "B. Marco: My grandmother doesn't know anything about computers? How can she learn about them? What should she do?",
-          "C. Sylvia: Young people spend too much time using computers. Some say it is not good for them. What is your opinion?"
-        ],
-        "img": [],
-        "id": "w3_ex02",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "You are a member of the Computer Club. You received this email from the club's manager.",
-          "Dear members,",
-          "We are making some changes to the website because we want more people to join us. As you know, the website at the moment is very simple and we would be interested to hear some ideas about ways to make it more attractive and why you think it would attract more visitors.",
-          "Bests,",
-          "Club Manager.",
-          "Write an email to your friend, who is also a member of this club. Tell your friend about your opinion and why. Write about 50 words",
-          "Write an email to the manager of the club. Tell the manager about your opinion and why. Write about 120-150 words."
-        ],
-        "img": [],
-        "id": "w4_ex02",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "id": "ex_02",
+  "w": {
+   "1": {
+    "x": [
+     "You want to join a debate club. You have 5 messages from a member of the club. Write short",
+     "answers (1-5 words) to each message. Recommended time: 3 minutes.",
+     "Example: How are you? I'm fine, thanks.",
+     "What is your favorite time of the year?",
+     "What is your favorite sport?",
+     "Where do you wanna go on holiday?",
+     "What is the weather today?",
+     "What do you like to do in the evening?"
+    ],
+    "img": [],
+    "id": "w1_ex01",
     "source": "real",
     "status": "ready"
+   },
+   "2": {
+    "x": [
+     "You are a new member of the debate club. Fill in the form. Write in sentences. Use 20-30 words.",
+     "Recommended time: 7 minutes.",
+     "What do you usually talk about with your friends?"
+    ],
+    "img": [],
+    "id": "w2_ex01",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "You are communicating with other members of the debate club in the chat room. Reply to their",
+     "questions. Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes",
+     "Q1: Sajed: Nowadays there are many ways to follow news. What do you do to know about world Issues? (bạn làm gì để biết về các vấn đề trên thế giới?)",
+     "Q2: Jo: I am going to have a debate in front of 50 people. I am wondering about how to make a good impression, do you have any advice for me?",
+     "Q3: Chris: Before making a decision, people should think about two sides of the argument. Do you agree? Why or why not?"
+    ],
+    "img": [],
+    "id": "w3_ex01",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "You are a member of the debate club. You received this email from the club's manager.",
+     "Dear Member,",
+     "I want more people to join our club. But many young people think that debating is not their thing. Do you have any ideas? What are the benefits of debating topical issues and public speaking? Can you give 2 most important benefits and tell me why they are important? I will publish your ideas on our website.",
+     "Bests,",
+     "Club Manager.",
+     "Email 1: Write an email to your friend. Write about your feelings and what you think the club should do about the situation. Write about 50 words. Recommended time: 10 minutes.",
+     "Email 2: Write an email to the president of the club. Write about your feelings and what you think the club should do about the situation. Write 120-150 words. Recommended time: 20 minutes."
+    ],
+    "img": [],
+    "id": "w4_ex01",
+    "source": "real",
+    "status": "ready"
+   }
   },
-  {
-    "n": 3,
-    "s": {
-      "1": {
-        "x": [
-          "Q1 Please tell me about your typical day.",
-          "Q2 What sports do people play in your country?",
-          "Q3 Please tell me about your favorite place."
-        ],
-        "img": [],
-        "id": "s1_ex03",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe this picture",
-          "Q2 Tell me a time when you felt tired.",
-          "Q3 How important is it for you to sleep?"
-        ],
-        "img": [
-          "images/de03_s2_1.jpg"
-        ],
-        "id": "s2_ex03",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe 2 pictures",
-          "Q2 What are these attractions of these activities",
-          "Q3 Playing games is for children, not for adults. What do you think?"
-        ],
-        "img": [
-          "images/de03_s3_1.jpg"
-        ],
-        "id": "s3_ex03",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions.",
-          "Begin speaking when you hear this sound. Look at the photograph.",
-          "Q1 Describe a time when you learn something new.",
-          "Q2 How do you feel when you learn something new?",
-          "Q3 It is never too old to learn new things? Do you agree or disagree? What do you think?"
-        ],
-        "img": [],
-        "id": "s4_ex03",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "w": {
-      "1": {
-        "x": [
-          "You want to join a fitness club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message. Recommended time: 3 minutes.",
-          "Example How are you? I'm fine, thanks.",
-          "Q1 How are you?",
-          "Q2 Which is your favorite season?",
-          "Q3 What is the weather like today?",
-          "Q4 What is your favorite sport?",
-          "Q5 What do you do on the weekend?"
-        ],
-        "img": [],
-        "id": "w1_ex03",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "You are a new member of the fitness club. Fill in the form. Write in sentences. Use 20-30 words. Recommended time: 7 minutes.",
-          "Tell me about a time when you had to run somewhere."
-        ],
-        "img": [],
-        "id": "w2_ex03",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "You are communicating with other members of the club in the chat room. Reply to their questions. Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
-          "Person A: Tell me something you do to keep fit.",
-          "Person B: Do you prefer getting up in the morning to go for a run?",
-          "Person C: Technology makes our lives easier, therefore we are too lazy to do physical exercises. What is your opinion?"
-        ],
-        "img": [],
-        "id": "w3_ex03",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "You are a member of the travel club. You have received this email from the club:",
-          "Dear members,",
-          "The club equipment is too old and needs to be replaced. The club plans to organize a sponsor event to raise",
-          "money or increase the membership fee ) by 50%. What are your opinions and suggestions?",
-          "Bests,",
-          "Club Manager.",
-          "Write an email to your friend. Write about your feelings and what you think the club should do about the situation. Write about 50 words. Recommended time: 10 minutes.",
-          "Write an email to the president of the club. Write about your feelings and what you think the club should do about the situation. Write 120-150 words. Recommended time: 20 minutes.a"
-        ],
-        "img": [],
-        "id": "w4_ex03",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "id": "ex_03",
+  "id": "ex_01",
+  "source": "real",
+  "status": "ready"
+ },
+ {
+  "n": 2,
+  "s": {
+   "1": {
+    "x": [
+     "In this part, I am going to ask you three short questions about yourself and your interests. You will have 30 seconds to reply to each question.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Please tell me about your favorite place.",
+     "Q2 Please tell me about your favorite film star.",
+     "Q3 Please tell me about the last time you saw an advertisement."
+    ],
+    "img": [],
+    "id": "s1_ex02",
     "source": "real",
     "status": "ready"
+   },
+   "2": {
+    "x": [
+     "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe this picture",
+     "Q2 What do you eat for breakfast?",
+     "Q3 Do you think people should eat breakfast?"
+    ],
+    "img": [
+     "images/de02_s2_1.jpg"
+    ],
+    "id": "s2_ex02",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe 2 pictures",
+     "Q2 What are the attractions of the two pictures?",
+     "Q3 What is the appeal of growing plants and doing gardening?"
+    ],
+    "img": [
+     "images/de02_s3_1.jpg"
+    ],
+    "id": "s3_ex02",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "Q1 Describe a time when you visited someone.",
+     "Q2 What do you think about having unexpected visitors?",
+     "Q3 Some people like to live in small communities, while others like to live in big cities. What is your opinion?"
+    ],
+    "img": [],
+    "id": "s4_ex02",
+    "source": "real",
+    "status": "ready"
+   }
   },
-  {
-    "n": 4,
-    "s": {
-      "1": {
-        "x": [
-          "Q1. Please tell me about the last thing you saw on the television.",
-          "Q2. Please tell me about your favorite film star.",
-          "Q3. Please tell me about a famous place."
-        ],
-        "img": [],
-        "id": "s1_ex04",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "Q1. Describe the picture",
-          "Q2. Tell me about a time when you were in a crowded place.",
-          "Q3. What do most people don’t like in a crowded place?"
-        ],
-        "img": [
-          "images/de04_s2_1.jpg"
-        ],
-        "id": "s2_ex04",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "Q1 Describe 2 pictures",
-          "Q2. What is your favorite sport?",
-          "Q3 What are the differences/ benefits of indoor and outdoor activities?"
-        ],
-        "img": [
-          "images/de04_s3_1.jpg"
-        ],
-        "id": "s3_ex04",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "Prompt",
-          "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions.",
-          "Begin speaking when you hear this sound. Look at the photograph.",
-          "Describe a time you went to an amusement park.",
-          "How do you feel when going to these places?",
-          "Ride at amusement parks are scary. Why do most people take part in these activities?"
-        ],
-        "img": [],
-        "id": "s4_ex04",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "w": {
-      "1": {
-        "x": [
-          "You want to join a Technology club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message. Recommended time: 3 minutes.",
-          "Example: How are you? I'm fine, thanks.",
-          "Q1 What is your job?",
-          "Q2 What is your favorite color?",
-          "Q3 What is your favorite food?",
-          "Q4 What do you usually do in the morning?",
-          "Q5 Where did you go last night?"
-        ],
-        "img": [],
-        "id": "w1_ex04",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "You are a new member of the Technology club. Fill in the form. Write in sentences. Use 20-30 words.",
-          "Recommended time: 7 minutes.",
-          "What do you usually use a computer for?"
-        ],
-        "img": [],
-        "id": "w2_ex04",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "You are communicating with other members of the club in the chat room. Reply to their questions. Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
-          "A: Have you ever had a bad experience with technology?",
-          "B: Which do you prefer: watching films online or going to the cinema?",
-          "C: Improvement in Technology has made life become easier. What do you think?"
-        ],
-        "img": [],
-        "id": "w3_ex04",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "You are a member of the Technology Club. You received this email from the club's manager.",
-          "“Dear member,",
-          "Members are active online by posting and commenting on posts. However, some members are commenting negative (tiêu cực) things about others. The postings on our system are anonymous (hệ thống ẩn danh) so we are thinking about changing the system to identify (định danh) who comments. What do you think? Do you have any alternative method? Provide your suggestions and reasons.",
-          "From the manager.”",
-          "Write an email to your friend who is also a member to talk about your suggestions.",
-          "Write an email to your manager about your suggestions and reasons."
-        ],
-        "img": [],
-        "id": "w4_ex04",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "id": "ex_04",
+  "w": {
+   "1": {
+    "x": [
+     "You want to join a Computer club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message.",
+     "Recommended time: 3 minutes.",
+     "Example: How are you? I'm fine, thanks.",
+     "Q1 What is your favourite colour?",
+     "Q2 What is your favourite time of the year?",
+     "Q3 What is your favourite time of the year?",
+     "Q4 What do you like to do in the evening?",
+     "Q5 What is the weather like today?"
+    ],
+    "img": [],
+    "id": "w1_ex02",
     "source": "real",
     "status": "ready"
+   },
+   "2": {
+    "x": [
+     "You are a new member of the Computer club. Fill in the form. Write in sentences. Use 20-30 words.",
+     "Recommended time: 7 minutes.",
+     "When and where do you usually use a computer?"
+    ],
+    "img": [],
+    "id": "w2_ex02",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "You are communicating with other members of the club in the chat room. Reply to their questions.",
+     "Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
+     "A. Kim: I love new technology. Can you please tell me about the last time you used computer to do something?",
+     "B. Marco: My grandmother doesn't know anything about computers? How can she learn about them? What should she do?",
+     "C. Sylvia: Young people spend too much time using computers. Some say it is not good for them. What is your opinion?"
+    ],
+    "img": [],
+    "id": "w3_ex02",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "You are a member of the Computer Club. You received this email from the club's manager.",
+     "Dear members,",
+     "We are making some changes to the website because we want more people to join us. As you know, the website at the moment is very simple and we would be interested to hear some ideas about ways to make it more attractive and why you think it would attract more visitors.",
+     "Bests,",
+     "Club Manager.",
+     "Write an email to your friend, who is also a member of this club. Tell your friend about your opinion and why. Write about 50 words",
+     "Write an email to the manager of the club. Tell the manager about your opinion and why. Write about 120-150 words."
+    ],
+    "img": [],
+    "id": "w4_ex02",
+    "source": "real",
+    "status": "ready"
+   }
   },
-  {
-    "n": 5,
-    "s": {
-      "1": {
-        "x": [
-          "Q1 Please tell me about the last time you visited friends.",
-          "Q2 Tell me about the last time you went to the cinema.",
-          "Q3 Describe a typical meal in your country."
-        ],
-        "img": [],
-        "id": "s1_ex05",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe this picture",
-          "Q2 When was the last time you visit a new place?",
-          "Q3 Why do people like to visit new places?"
-        ],
-        "img": [
-          "images/de05_s2_1.jpg"
-        ],
-        "id": "s2_ex05",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe 2 pictures",
-          "Q2 Which do you prefer? Why?",
-          "Q3 What are the characteristics that make a good resort?"
-        ],
-        "img": [
-          "images/de05_s3_1.jpg"
-        ],
-        "id": "s3_ex05",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "When was the last time someone helped you?",
-          "How did you feel?",
-          "How to encourage people to cooperate?"
-        ],
-        "img": [],
-        "id": "s4_ex05",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "w": {
-      "1": {
-        "x": [
-          "You want to join an Art club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message. Recommended time: 3 minutes.",
-          "Q1 What do you like doing with your friend?",
-          "Q2 Which sport do you like to play the most?",
-          "Q3 What did you do last night?",
-          "Q4 Do you like shopping?",
-          "Q5 What is your job?"
-        ],
-        "img": [],
-        "id": "w1_ex05",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "You are a new member of an Art club. Fill in the form. Write in sentences. Use 20-30 words.",
-          "Tell me about a painting or photo you like"
-        ],
-        "img": [],
-        "id": "w2_ex05",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "You are a member of the art club. You are talking to three other members in the art club chat room. Use 30 - 40 words.",
-          "A: I kept a painting for a long time. Tell me a thing that you have had for a long time.",
-          "B: I would like to learn painting, but I have not found an effective way. Should I take a course",
-          "at my local college? Please, give me some advice.",
-          "C: Street art, where people paint on buildings, is becoming popular. However, some people",
-          "criticize that it is bad. What is your opinion?"
-        ],
-        "img": [],
-        "id": "w3_ex05",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "You are a member of an art club. You received this email from the club.",
-          "Dear all members,",
-          "The Art Club is organising a talk to the public to attract more attention. We are going to invite an artist to give a talk to the members. As a member of our club, could you give us an artist to join our talk and what topic should they share to gain more attention? We would like to have more young and elderly members.",
-          "Bests,",
-          "Club Manager.",
-          "Write an email to your friend - also a member of the club. (50 words)",
-          "Write an email to the organiser of the plan. (120-150 words)"
-        ],
-        "img": [],
-        "id": "w4_ex05",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "id": "ex_05",
+  "id": "ex_02",
+  "source": "real",
+  "status": "ready"
+ },
+ {
+  "n": 3,
+  "s": {
+   "1": {
+    "x": [
+     "Q1 Please tell me about your typical day.",
+     "Q2 What sports do people play in your country?",
+     "Q3 Please tell me about your favorite place."
+    ],
+    "img": [],
+    "id": "s1_ex03",
     "source": "real",
     "status": "ready"
+   },
+   "2": {
+    "x": [
+     "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe this picture",
+     "Q2 Tell me a time when you felt tired.",
+     "Q3 How important is it for you to sleep?"
+    ],
+    "img": [
+     "images/de03_s2_1.jpg"
+    ],
+    "id": "s2_ex03",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe 2 pictures",
+     "Q2 What are these attractions of these activities",
+     "Q3 Playing games is for children, not for adults. What do you think?"
+    ],
+    "img": [
+     "images/de03_s3_1.jpg"
+    ],
+    "id": "s3_ex03",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions.",
+     "Begin speaking when you hear this sound. Look at the photograph.",
+     "Q1 Describe a time when you learn something new.",
+     "Q2 How do you feel when you learn something new?",
+     "Q3 It is never too old to learn new things? Do you agree or disagree? What do you think?"
+    ],
+    "img": [],
+    "id": "s4_ex03",
+    "source": "real",
+    "status": "ready"
+   }
   },
-  {
-    "n": 6,
-    "s": {
-      "1": {
-        "x": [
-          "Q1. What is the best way to travel in your country?",
-          "Q2. Please tell me about your journey here today",
-          "Q3. What do you like to do with your friends?"
-        ],
-        "img": [],
-        "id": "s1_ex06",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "Q1 Describe the picture",
-          "Q2 What is your experience of using a computer?",
-          "Q3 Technology makes our life easier. Do you agree or disagree?"
-        ],
-        "img": [
-          "images/de06_s2_1.jpg"
-        ],
-        "id": "s2_ex06",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "Q1 Describe 2 picturesjkfvfvv",
-          "Q2 What are the attractions of these sports?",
-          "Q3 Which key factors can influence the popularity of sports?"
-        ],
-        "img": [
-          "images/de06_s3_1.jpg"
-        ],
-        "id": "s3_ex06",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "Prompt",
-          "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions.",
-          "Begin speaking when you hear this sound. Look at the photograph.",
-          "Describe a time you saw an impressive work of art.",
-          "How did you feel?",
-          "Is it impossible to teach children to be creative? Do you agree?"
-        ],
-        "img": [],
-        "id": "s4_ex06",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "w": {
-      "2": {
-        "x": [
-          "You are a new member of a Television club. Fill in the form. Write in sentences. Use 20 - 30 words.",
-          "When do you watch TV? What do you usually watch?"
-        ],
-        "img": [],
-        "id": "w2_ex06",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "You are talking to other members of the club in the chat room. Talk to them using sentences. Use 30 - 40 words per answer.",
-          "A: I usually sit on a comfortable chair and eat something while watching TV. How do you relax when watching TV?",
-          "B: Which do you prefer: watch alone or with others?",
-          "C: Children shouldn't watch too much TV. Do you think so?"
-        ],
-        "img": [],
-        "id": "w3_ex06",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "You are a member of the Television club. You received this email from the club's manager.",
-          "Dear member,’",
-          "The Television Club is going to hold an annual meeting.",
-          "Recommend when and where to hold.",
-          "The manager,",
-          "Write an email to your friend, who is also a member of the group. Tell your friend about how you feel about the situation and what should be done. 50 words.",
-          "Write an email to the manager of the club. Tell the manager about your opinion. 120 - 150 words."
-        ],
-        "img": [],
-        "id": "w4_ex06",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "id": "ex_06",
+  "w": {
+   "1": {
+    "x": [
+     "You want to join a fitness club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message. Recommended time: 3 minutes.",
+     "Example How are you? I'm fine, thanks.",
+     "Q1 How are you?",
+     "Q2 Which is your favorite season?",
+     "Q3 What is the weather like today?",
+     "Q4 What is your favorite sport?",
+     "Q5 What do you do on the weekend?"
+    ],
+    "img": [],
+    "id": "w1_ex03",
     "source": "real",
     "status": "ready"
+   },
+   "2": {
+    "x": [
+     "You are a new member of the fitness club. Fill in the form. Write in sentences. Use 20-30 words. Recommended time: 7 minutes.",
+     "Tell me about a time when you had to run somewhere."
+    ],
+    "img": [],
+    "id": "w2_ex03",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "You are communicating with other members of the club in the chat room. Reply to their questions. Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
+     "Person A: Tell me something you do to keep fit.",
+     "Person B: Do you prefer getting up in the morning to go for a run?",
+     "Person C: Technology makes our lives easier, therefore we are too lazy to do physical exercises. What is your opinion?"
+    ],
+    "img": [],
+    "id": "w3_ex03",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "You are a member of the travel club. You have received this email from the club:",
+     "Dear members,",
+     "The club equipment is too old and needs to be replaced. The club plans to organize a sponsor event to raise",
+     "money or increase the membership fee ) by 50%. What are your opinions and suggestions?",
+     "Bests,",
+     "Club Manager.",
+     "Write an email to your friend. Write about your feelings and what you think the club should do about the situation. Write about 50 words. Recommended time: 10 minutes.",
+     "Write an email to the president of the club. Write about your feelings and what you think the club should do about the situation. Write 120-150 words. Recommended time: 20 minutes.a"
+    ],
+    "img": [],
+    "id": "w4_ex03",
+    "source": "real",
+    "status": "ready"
+   }
   },
-  {
-    "n": 7,
-    "s": {
-      "1": {
-        "x": [
-          "Q1 What activities do you usually do with your friends?",
-          "Q2 Tell me about your hobby.",
-          "Q3 Describe something you are planning to do in the future."
-        ],
-        "img": [],
-        "id": "s1_ex07",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe this picture",
-          "Q2 What was the last time you were in a car",
-          "Q3 How can people pass time on a long travel?"
-        ],
-        "img": [
-          "images/de07_s2_1.jpg"
-        ],
-        "id": "s2_ex07",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe 2 pictures",
-          "Q2 What are the difficulties of both sports?",
-          "Q3 Why some people prefer team sports than individual sports?"
-        ],
-        "img": [
-          "images/de07_s3_1.jpg"
-        ],
-        "id": "s3_ex07",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions.",
-          "Begin speaking when you hear this sound. Look at the photograph.",
-          "Describe a time you were very busy",
-          "How do you feel when you are busy?",
-          "If people work less, will their lives become better?"
-        ],
-        "img": [],
-        "id": "s4_ex07",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "w": {
-      "1": {
-        "x": [
-          "You want to join a Food club. You have 5 messages from a member of the club. Write short",
-          "answers (1-5 words) to each message. Recommended time: 3 minutes.",
-          "Example How are you? I'm fine, thanks.",
-          "Q1 What is your favorite animal?",
-          "Q2 Where did you go last night?",
-          "Q3 What is your favorite time of year?",
-          "Q4 What is your job?",
-          "Q5 What is your favorite subject in high school?"
-        ],
-        "img": [],
-        "id": "w1_ex07",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "You are a new member of the Food club. Fill in the form. Write in sentences. Use 20-30 words. Recommended time: 7 minutes.",
-          "When and where do you usually eat meals?"
-        ],
-        "img": [],
-        "id": "w2_ex07",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "You are communicating with other members of the club in the chat room. Reply to their questions.",
-          "Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
-          "A: Tell me about a time you eat a nice meal?",
-          "B: Tell me about a place to eat local food? What food?",
-          "C: People are likely to eat more and more fast food. It is unhealthy and they should eat less.",
-          "PART 4You are a member of the Computer Club. You received this email from the club's manager.",
-          "Dear members,",
-          "We are planning a series of meetings on Wednesday, we need volunteers to have a short talk about food. What will you talk about? Why do you think it is interesting?",
-          "Q1 Write an email to your friend, who is also a member of this club. Tell your friend about your opinion and why. Write about 50 words",
-          "Q2 Write an email to the manager of the club. Tell the manager about your opinion and why. Write about 120-150 words."
-        ],
-        "img": [],
-        "id": "w3_ex07",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "id": "ex_07",
+  "id": "ex_03",
+  "source": "real",
+  "status": "ready"
+ },
+ {
+  "n": 4,
+  "s": {
+   "1": {
+    "x": [
+     "Q1. Please tell me about the last thing you saw on the television.",
+     "Q2. Please tell me about your favorite film star.",
+     "Q3. Please tell me about a famous place."
+    ],
+    "img": [],
+    "id": "s1_ex04",
     "source": "real",
     "status": "ready"
+   },
+   "2": {
+    "x": [
+     "Q1. Describe the picture",
+     "Q2. Tell me about a time when you were in a crowded place.",
+     "Q3. What do most people don’t like in a crowded place?"
+    ],
+    "img": [
+     "images/de04_s2_1.jpg"
+    ],
+    "id": "s2_ex04",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "Q1 Describe 2 pictures",
+     "Q2. What is your favorite sport?",
+     "Q3 What are the differences/ benefits of indoor and outdoor activities?"
+    ],
+    "img": [
+     "images/de04_s3_1.jpg"
+    ],
+    "id": "s3_ex04",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "Prompt",
+     "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions.",
+     "Begin speaking when you hear this sound. Look at the photograph.",
+     "Describe a time you went to an amusement park.",
+     "How do you feel when going to these places?",
+     "Ride at amusement parks are scary. Why do most people take part in these activities?"
+    ],
+    "img": [],
+    "id": "s4_ex04",
+    "source": "real",
+    "status": "ready"
+   }
   },
-  {
-    "n": 8,
-    "s": {
-      "1": {
-        "x": [
-          "Q1. Describe this room",
-          "Q2. Please tell me about the last time you went to the cinema",
-          "Q3. What are you wearing today?"
-        ],
-        "img": [],
-        "id": "s1_ex08",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "Q1. Describe this picture",
-          "Q2. Tell me about a time when you use a public transport.",
-          "Q3. Do you think we should use public transport more? Why and why not?"
-        ],
-        "img": [
-          "images/de08_s2_1.jpg"
-        ],
-        "id": "s2_ex08",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "Q1. Tell me what you see in the two pictures",
-          "Q2. What are the benefits of these 2 activities?",
-          "Q3. It is easier to learn when we enjoy doing it. What do you think?"
-        ],
-        "img": [
-          "images/de08_s3_1.jpg"
-        ],
-        "id": "s3_ex08",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "Tell me about a time when you couldn't buy the thing that you want?",
-          "How did you feel at that time?",
-          "Material possession alone cannot make people happy. Do you agree/ disagree?"
-        ],
-        "img": [],
-        "id": "s4_ex08",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "w": {},
-    "id": "ex_08",
+  "w": {
+   "1": {
+    "x": [
+     "You want to join a Technology club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message. Recommended time: 3 minutes.",
+     "Example: How are you? I'm fine, thanks.",
+     "Q1 What is your job?",
+     "Q2 What is your favorite color?",
+     "Q3 What is your favorite food?",
+     "Q4 What do you usually do in the morning?",
+     "Q5 Where did you go last night?"
+    ],
+    "img": [],
+    "id": "w1_ex04",
     "source": "real",
     "status": "ready"
+   },
+   "2": {
+    "x": [
+     "You are a new member of the Technology club. Fill in the form. Write in sentences. Use 20-30 words.",
+     "Recommended time: 7 minutes.",
+     "What do you usually use a computer for?"
+    ],
+    "img": [],
+    "id": "w2_ex04",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "You are communicating with other members of the club in the chat room. Reply to their questions. Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
+     "A: Have you ever had a bad experience with technology?",
+     "B: Which do you prefer: watching films online or going to the cinema?",
+     "C: Improvement in Technology has made life become easier. What do you think?"
+    ],
+    "img": [],
+    "id": "w3_ex04",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "You are a member of the Technology Club. You received this email from the club's manager.",
+     "“Dear member,",
+     "Members are active online by posting and commenting on posts. However, some members are commenting negative (tiêu cực) things about others. The postings on our system are anonymous (hệ thống ẩn danh) so we are thinking about changing the system to identify (định danh) who comments. What do you think? Do you have any alternative method? Provide your suggestions and reasons.",
+     "From the manager.”",
+     "Write an email to your friend who is also a member to talk about your suggestions.",
+     "Write an email to your manager about your suggestions and reasons."
+    ],
+    "img": [],
+    "id": "w4_ex04",
+    "source": "real",
+    "status": "ready"
+   }
   },
-  {
-    "n": 9,
-    "s": {
-      "1": {
-        "x": [
-          "Q1: What did you do last night?",
-          "Q2: What is your favorite season?",
-          "Q3: What is your favorite movie star?"
-        ],
-        "img": [],
-        "id": "s1_ex09",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "Q1: Describe this picture",
-          "Q2: Tell me about the last time you went shopping for clothes",
-          "Q3: Why do some people dislike going shopping for clothes?"
-        ],
-        "img": [
-          "images/de09_s2_1.jpg"
-        ],
-        "id": "s2_ex09",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "Q1: Describe these pictures",
-          "Q2: What are the attractions of visiting 2 places?",
-          "Q3: What are the benefits of being alone from time to time?"
-        ],
-        "img": [
-          "images/de09_s3_1.jpg"
-        ],
-        "id": "s3_ex09",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "Q1. What are the different ways you use the Internet?",
-          "Q2. How do you feel when you use the Internet?",
-          "Q3. Some people say that the Internet has a bad impact on our lives. What do you think?"
-        ],
-        "img": [],
-        "id": "s4_ex09",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "w": {
-      "1": {
-        "x": [
-          "Q1: What is your favorite color?",
-          "Q2 Where did you go last night?",
-          "Q3: What do you do on the weekend?",
-          "Q4: What is the most popular sport in your country?",
-          "Q5: What is your favorite food?"
-        ],
-        "img": [],
-        "id": "w1_ex09",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "Tell us about the last time you had to run somewhere."
-        ],
-        "img": [],
-        "id": "w2_ex09",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "A: How did you hear about the Health club?",
-          "B: What do you want to achieve when joining the club?",
-          "C: Do you have any opinions about the facilities in the gym?"
-        ],
-        "img": [],
-        "id": "w3_ex09",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "Dear Member,",
-          "The club's instructors will be absent for the next 2 weeks. You can still use the club's equipment, but there won't be any instructor support. Please kindly understand this situation.",
-          "Q1: Write an email to your friend. Tell your friend about your feelings and opinions. 50 words.",
-          "Q2: Write an email to the manager of the club. Tell the manager about your feelings and suggestions. 120 - 150 words."
-        ],
-        "img": [],
-        "id": "w4_ex09",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "id": "ex_09",
+  "id": "ex_04",
+  "source": "real",
+  "status": "ready"
+ },
+ {
+  "n": 5,
+  "s": {
+   "1": {
+    "x": [
+     "Q1 Please tell me about the last time you visited friends.",
+     "Q2 Tell me about the last time you went to the cinema.",
+     "Q3 Describe a typical meal in your country."
+    ],
+    "img": [],
+    "id": "s1_ex05",
     "source": "real",
     "status": "ready"
+   },
+   "2": {
+    "x": [
+     "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe this picture",
+     "Q2 When was the last time you visit a new place?",
+     "Q3 Why do people like to visit new places?"
+    ],
+    "img": [
+     "images/de05_s2_1.jpg"
+    ],
+    "id": "s2_ex05",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe 2 pictures",
+     "Q2 Which do you prefer? Why?",
+     "Q3 What are the characteristics that make a good resort?"
+    ],
+    "img": [
+     "images/de05_s3_1.jpg"
+    ],
+    "id": "s3_ex05",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "When was the last time someone helped you?",
+     "How did you feel?",
+     "How to encourage people to cooperate?"
+    ],
+    "img": [],
+    "id": "s4_ex05",
+    "source": "real",
+    "status": "ready"
+   }
   },
-  {
-    "n": 10,
-    "s": {
-      "1": {
-        "x": [
-          "In this part, I am going to ask you three short questions about yourself and your interests. You will have 30 seconds to reply to each question.",
-          "Begin speaking when you hear this sound.",
-          "Q1 What is the best way to travel in your country?",
-          "Q2 What do people in your country like to read?",
-          "Q3 Describe your journey here today."
-        ],
-        "img": [],
-        "id": "s1_ex10",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe this picture",
-          "Q2 Tell about a time when you went somewhere in a car",
-          "Q3 Do you think people should learn to drive? Why and why not?"
-        ],
-        "img": [
-          "images/de10_s2_1.jpg"
-        ],
-        "id": "s2_ex10",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe 2 pictures",
-          "Q2 Which one do you prefer?",
-          "Q3 What are the benefits of listening to music?"
-        ],
-        "img": [
-          "images/de10_s3_1.jpg"
-        ],
-        "id": "s3_ex10",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions.",
-          "Begin speaking when you hear this sound. Look at the photograph.",
-          "Tell me about a time you read a good book",
-          "How do you feel when you read a book for pleasure?",
-          "Some people love watching films more than reading books. What do you think?"
-        ],
-        "img": [],
-        "id": "s4_ex10",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "w": {
-      "1": {
-        "x": [
-          "You want to join the Science club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message. Recommended time: 3 minutes.",
-          "Q1 What is your job?",
-          "Q2 Where did you go last night?",
-          "Q3 Where did you go last night?",
-          "Q4 What is your favorite color?",
-          "Q5 What do you like to do in the evening?"
-        ],
-        "img": [],
-        "id": "w1_ex10",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "You want to join the Science club. Fill in the form. Write in sentences. Use 20 - 30 words. Recommended time: 7 minutes.",
-          "When and where do you usually read science books?"
-        ],
-        "img": [],
-        "id": "w2_ex10",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "You are communicating with other members of the club in the chat room. Reply to their questions. Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
-          "A: I have been interested in science since I was a child because I was lucky when I had a wonderful teacher. How about you? What do you remember about studying science at school?",
-          "B: my friends like watching scientific programmes while I prefer to read science books. How about you? Which do you prefer to do?",
-          "C: Some people think technology has a negative effect on our lives. What do you think?"
-        ],
-        "img": [],
-        "id": "w3_ex10",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "You are a member of the Science club. You received this email from the club's manager.",
-          "Dear member,",
-          "Next month, our club will hold a science exhibition for the public in our local area. What kinds of things do you think we should include? How can we encourage both adults and children to come in? Should we charge an entry fee or give customers for free?",
-          "Write an e-mail to your friend. Write about your feelings and what you are planning to do. Write 50 words.",
-          "Write an e-mail to the manager of the club. Write about your feelings and what you would like to do. Write 120-150 words."
-        ],
-        "img": [],
-        "id": "w4_ex10",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "id": "ex_10",
+  "w": {
+   "1": {
+    "x": [
+     "You want to join an Art club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message. Recommended time: 3 minutes.",
+     "Q1 What do you like doing with your friend?",
+     "Q2 Which sport do you like to play the most?",
+     "Q3 What did you do last night?",
+     "Q4 Do you like shopping?",
+     "Q5 What is your job?"
+    ],
+    "img": [],
+    "id": "w1_ex05",
     "source": "real",
     "status": "ready"
+   },
+   "2": {
+    "x": [
+     "You are a new member of an Art club. Fill in the form. Write in sentences. Use 20-30 words.",
+     "Tell me about a painting or photo you like"
+    ],
+    "img": [],
+    "id": "w2_ex05",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "You are a member of the art club. You are talking to three other members in the art club chat room. Use 30 - 40 words.",
+     "A: I kept a painting for a long time. Tell me a thing that you have had for a long time.",
+     "B: I would like to learn painting, but I have not found an effective way. Should I take a course",
+     "at my local college? Please, give me some advice.",
+     "C: Street art, where people paint on buildings, is becoming popular. However, some people",
+     "criticize that it is bad. What is your opinion?"
+    ],
+    "img": [],
+    "id": "w3_ex05",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "You are a member of an art club. You received this email from the club.",
+     "Dear all members,",
+     "The Art Club is organising a talk to the public to attract more attention. We are going to invite an artist to give a talk to the members. As a member of our club, could you give us an artist to join our talk and what topic should they share to gain more attention? We would like to have more young and elderly members.",
+     "Bests,",
+     "Club Manager.",
+     "Write an email to your friend - also a member of the club. (50 words)",
+     "Write an email to the organiser of the plan. (120-150 words)"
+    ],
+    "img": [],
+    "id": "w4_ex05",
+    "source": "real",
+    "status": "ready"
+   }
   },
-  {
-    "n": 11,
-    "s": {
-      "1": {
-        "x": [
-          "In this part, I am going to ask you three short questions about yourself and your interests. You will have 30 seconds to reply to each question.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Please tell me about your family",
-          "Q2 Please tell me about the last time you visited friends.",
-          "Q3 Please tell me about your first school"
-        ],
-        "img": [],
-        "id": "s1_ex11",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe this picture",
-          "Q2 When was the last time you went to work?",
-          "Q3 Why is it important for people to enjoy working?"
-        ],
-        "img": [
-          "images/de11_s2_1.jpg"
-        ],
-        "id": "s2_ex11",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe 2 pictures",
-          "Q2 What are the differences between buying in the two places?",
-          "Q3 What are the attractions of buying expensive things?"
-        ],
-        "img": [
-          "images/de11_s3_1.jpg"
-        ],
-        "id": "s3_ex11",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes t answer all three questions.",
-          "Begin speaking when you hear this sound. Look at the photograph.",
-          "Talk about a time when you asked a question.",
-          "Is it easy to ask a question?",
-          "Some subjects are more difficult for many people. What do you think?"
-        ],
-        "img": [],
-        "id": "s4_ex11",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "w": {
-      "1": {
-        "x": [
-          "You want to join a cooking club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message. Recommended time: 3 minutes.",
-          "Q1 What do you like to do in the evening?",
-          "Q2 What is your favorite hobby?",
-          "Q3 What is your favorite sport?",
-          "Q4 What is your job?",
-          "Q5 What is your favorite color?"
-        ],
-        "img": [],
-        "id": "w1_ex11",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "You are a new member of the cooking club. Fill in the form. Write in sentences. Use 20-30 words. Recommended time: 7 minutes.",
-          "What do you usually eat for breakfast and when do you eat it?"
-        ],
-        "img": [],
-        "id": "w2_ex11",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "You are communicating with other members of the club in the chat room. Reply to their questions. Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
-          "Person A: What do you do when you don't have much time to cook?",
-          "Person B: What do you prefer? Buy at some small local shops or supermarkets?",
-          "Person C: Cooking is an important skill for children to study at school. What do you think?"
-        ],
-        "img": [],
-        "id": "w3_ex11",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "You are a member of a Cooking Club. You received this e-mail from the club.",
-          "Dear members,",
-          "A recent report states that young people in their 20s do not cook at home. We want to encourage more people to learn cooking. What advice would you give to those who have never cooked before but want to start, and what is the best way to convey this advice?",
-          "Bests,",
-          "Club Manager.",
-          "Write an email to your friend. Write about your feelings and what you think the club should do about the situation. Write about 50 words. Recommended time: 10 minutes.",
-          "Write an email to the president of the club. Write about your feelings and what you think the club should do about the situation. Write 120-150 words. Recommended time: 20 minutes."
-        ],
-        "img": [],
-        "id": "w4_ex11",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "id": "ex_11",
+  "id": "ex_05",
+  "source": "real",
+  "status": "ready"
+ },
+ {
+  "n": 6,
+  "s": {
+   "1": {
+    "x": [
+     "Q1. What is the best way to travel in your country?",
+     "Q2. Please tell me about your journey here today",
+     "Q3. What do you like to do with your friends?"
+    ],
+    "img": [],
+    "id": "s1_ex06",
     "source": "real",
     "status": "ready"
+   },
+   "2": {
+    "x": [
+     "Q1 Describe the picture",
+     "Q2 What is your experience of using a computer?",
+     "Q3 Technology makes our life easier. Do you agree or disagree?"
+    ],
+    "img": [
+     "images/de06_s2_1.jpg"
+    ],
+    "id": "s2_ex06",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "Q1 Describe 2 picturesjkfvfvv",
+     "Q2 What are the attractions of these sports?",
+     "Q3 Which key factors can influence the popularity of sports?"
+    ],
+    "img": [
+     "images/de06_s3_1.jpg"
+    ],
+    "id": "s3_ex06",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "Prompt",
+     "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions.",
+     "Begin speaking when you hear this sound. Look at the photograph.",
+     "Describe a time you saw an impressive work of art.",
+     "How did you feel?",
+     "Is it impossible to teach children to be creative? Do you agree?"
+    ],
+    "img": [],
+    "id": "s4_ex06",
+    "source": "real",
+    "status": "ready"
+   }
   },
-  {
-    "n": 12,
-    "s": {
-      "1": {
-        "x": [
-          "In this part, I am going to ask you three short questions about yourself and your interests. You will have 30 seconds to reply to each question.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Please tell me about your family",
-          "Q2 Please tell me about the last time you visited friends.",
-          "Q3 Please tell me about your first school."
-        ],
-        "img": [],
-        "id": "s1_ex12",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe this picture",
-          "Q2 How do you usually find out about the news?",
-          "Q3 Why is it important to read about the news everyday?"
-        ],
-        "img": [
-          "images/de12_s2_1.jpg"
-        ],
-        "id": "s2_ex12",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe 2 pictures",
-          "Q2 Do you prefer recording memories by picture or by words? Why?",
-          "Q3 Why do people like taking photos with their mobile phones?"
-        ],
-        "img": [
-          "images/de12_s3_1.jpg"
-        ],
-        "id": "s3_ex12",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions.",
-          "Begin speaking when you hear this sound. Look at the photograph.",
-          "Q1 Tell me about a time you were with someone older or younger than you.",
-          "Q2 How do you feel in the situation?",
-          "Q3 How do you think different generations can learn from each other?"
-        ],
-        "img": [],
-        "id": "s4_ex12",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "w": {
-      "1": {
-        "x": [
-          "You want to join a music club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message. Recommended time: 3 minutes.",
-          "Q1 What is the weather like today?",
-          "Q2 What are you wearing today?",
-          "Q3 What is your favorite kind of music?",
-          "Q4 Which sport is the most popular in your country?",
-          "Q5 What do you like doing with your friend?"
-        ],
-        "img": [],
-        "id": "w1_ex12",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "You are a new member of the music club. Fill in the form. Write in sentences. Use 20-30 words. Recommended time: 7 minutes.",
-          "Tell us about the last time you went to a museum."
-        ],
-        "img": [],
-        "id": "w2_ex12",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "You are communicating with other members of the club in the chat room. Reply to their questions. Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
-          "A: I went to the museum at school. How was the time when you visited the museum when you were  child?",
-          "B: I want to take my children to a museum but I don't know which, the History Museum or Sports Museum. Can you give me advice?",
-          "C: Some museums have added technologies like computer screens in their museum and this attracts more visitors. Why?"
-        ],
-        "img": [],
-        "id": "w3_ex12",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "You are a member of the travel club. You have received this email from the club.",
-          "Dear members,",
-          "The museums are free of charge but next year museums will require tickets and this might decrease visitors.",
-          "What do you think? Make suggestions and explain.",
-          "Bests,",
-          "Club Manager.",
-          "Write an email to your friend. Write about your feelings and what you think the club should do about the situation. Write about 50 words. Recommended time: 10 minutes.",
-          "Write an email to the president of the club. Write about your feelings and what you think the club should do about the situation. Write 120-150 words. Recommended time: 20 minutes."
-        ],
-        "img": [],
-        "id": "w4_ex12",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "id": "ex_12",
+  "w": {
+   "2": {
+    "x": [
+     "You are a new member of a Television club. Fill in the form. Write in sentences. Use 20 - 30 words.",
+     "When do you watch TV? What do you usually watch?"
+    ],
+    "img": [],
+    "id": "w2_ex06",
     "source": "real",
     "status": "ready"
+   },
+   "3": {
+    "x": [
+     "You are talking to other members of the club in the chat room. Talk to them using sentences. Use 30 - 40 words per answer.",
+     "A: I usually sit on a comfortable chair and eat something while watching TV. How do you relax when watching TV?",
+     "B: Which do you prefer: watch alone or with others?",
+     "C: Children shouldn't watch too much TV. Do you think so?"
+    ],
+    "img": [],
+    "id": "w3_ex06",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "You are a member of the Television club. You received this email from the club's manager.",
+     "Dear member,’",
+     "The Television Club is going to hold an annual meeting.",
+     "Recommend when and where to hold.",
+     "The manager,",
+     "Write an email to your friend, who is also a member of the group. Tell your friend about how you feel about the situation and what should be done. 50 words.",
+     "Write an email to the manager of the club. Tell the manager about your opinion. 120 - 150 words."
+    ],
+    "img": [],
+    "id": "w4_ex06",
+    "source": "real",
+    "status": "ready"
+   }
   },
-  {
-    "n": 13,
-    "s": {
-      "1": {
-        "x": [
-          "In this part, I am going to ask you three short questions about yourself and your interests. You will have 30 seconds to reply to each question.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Please tell me about your journey here today",
-          "Q2 Please tell me about your friends.",
-          "Q3 Please tell me about your favorite time of year."
-        ],
-        "img": [],
-        "id": "s1_ex13",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe this picture",
-          "Q2 When and where do you meet your friends?",
-          "Q3 Why do some people have many friends?"
-        ],
-        "img": [
-          "images/de13_s2_1.jpg"
-        ],
-        "id": "s2_ex13",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe 2 pictures",
-          "Q2 What are the appeals of these 2 ways of eating?",
-          "Q3 Is it important to choose what to eat?"
-        ],
-        "img": [
-          "images/de13_s3_1.jpg"
-        ],
-        "id": "s3_ex13",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions.",
-          "Begin speaking when you hear this sound. Look at the photograph.",
-          "Tell me about a time you spent surrounded by nature.",
-          "How do you feel at that time?",
-          "How can people be encouraged to protect and preserve nature?"
-        ],
-        "img": [],
-        "id": "s4_ex13",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "w": {
-      "1": {
-        "x": [
-          "You want to join a power fitness club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message. Recommended time: 3 minutes.",
-          "Q1 Which sport do you like to play the most?",
-          "Q2 What did you do last night?",
-          "Q3 What do you do on the weekend?",
-          "Q4 Do you we shopping",
-          "Q5 What do you usually do in the morning?"
-        ],
-        "img": [],
-        "id": "w1_ex13",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "You are a new member of the power fitness club. Fill in the form. Write in sentences. Use 20-30 words. Recommended time: 7 minutes.",
-          "What do you want to do and when are you free to exercise?"
-        ],
-        "img": [],
-        "id": "w2_ex13",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "You are communicating with other members of the club in the chat room. Reply to their questions. Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
-          "Amy: Hi. Welcome to the club. I joined because I love sports and I want to try out as many as",
-          "possible. Why did you join?",
-          "Philip: I am very busy and I don't have a lot of time to keep fit. Can you give me some advice?",
-          "Steve: More and more people are becoming interested in keeping fit. What do you think the reason for this is?"
-        ],
-        "img": [],
-        "id": "w3_ex13",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "Dear Member,",
-          "Unfortunately in order to cut costs we are forced to reduce the facilities that we can offer our members. Some members have suggested that we close the club shop, where we sell sports equipment. Another suggestion is to close the cafe selling sandwiches and soft drinks. We would be interested to hear what you think. Please write to the manager with your suggestion and your reason for suggesting it.",
-          "Bests,",
-          "Club Manager.",
-          "Q1: Write an email to your friend. Tell your friend what the club should do and why. Write about 50 words.",
-          "Q2: Write an email to the manager of the club. Say what you think the club should do and why. Write about 120-150 words."
-        ],
-        "img": [],
-        "id": "w4_ex13",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "id": "ex_13",
+  "id": "ex_06",
+  "source": "real",
+  "status": "ready"
+ },
+ {
+  "n": 7,
+  "s": {
+   "1": {
+    "x": [
+     "Q1 What activities do you usually do with your friends?",
+     "Q2 Tell me about your hobby.",
+     "Q3 Describe something you are planning to do in the future."
+    ],
+    "img": [],
+    "id": "s1_ex07",
     "source": "real",
     "status": "ready"
+   },
+   "2": {
+    "x": [
+     "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe this picture",
+     "Q2 What was the last time you were in a car",
+     "Q3 How can people pass time on a long travel?"
+    ],
+    "img": [
+     "images/de07_s2_1.jpg"
+    ],
+    "id": "s2_ex07",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe 2 pictures",
+     "Q2 What are the difficulties of both sports?",
+     "Q3 Why some people prefer team sports than individual sports?"
+    ],
+    "img": [
+     "images/de07_s3_1.jpg"
+    ],
+    "id": "s3_ex07",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions.",
+     "Begin speaking when you hear this sound. Look at the photograph.",
+     "Describe a time you were very busy",
+     "How do you feel when you are busy?",
+     "If people work less, will their lives become better?"
+    ],
+    "img": [],
+    "id": "s4_ex07",
+    "source": "real",
+    "status": "ready"
+   }
   },
-  {
-    "n": 14,
-    "s": {
-      "1": {
-        "x": [
-          "In this part, I am going to ask you three short questions about yourself and your interests. You will have 30 seconds to reply to each question.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe a typical meal in your country.",
-          "Q2 What do people in your country like to read?",
-          "Q3 Please tell me about your favorite time of year."
-        ],
-        "img": [],
-        "id": "s1_ex14",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response. Begin speaking when you hear this sound.",
-          "Q1 Describe this picture",
-          "Q2 When was the last time you had meals with your family?",
-          "Q3 Why is it important to have family meals together?"
-        ],
-        "img": [
-          "images/de14_s2_1.jpg"
-        ],
-        "id": "s2_ex14",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe 2 pictures",
-          "Q2 What is the difference between these kinds of travel?",
-          "Q3 What are the benefits of traveling by train?"
-        ],
-        "img": [
-          "images/de14_s3_1.jpg"
-        ],
-        "id": "s3_ex14",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions. Begin speaking when you hear this sound. Look at the photograph.",
-          "Describe a time when you have to do something you don't want to?",
-          "How do you feel when it ends?",
-          "How do people motivate themselves to do things that they don't like?"
-        ],
-        "img": [],
-        "id": "s4_ex14",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "w": {
-      "1": {
-        "x": [
-          "You want to join a photography club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message. Recommended time: 3 minutes.",
-          "Q1 Do you like shopping?",
-          "Q2 What do you usually do in the morning?",
-          "Q3 What is your favorite animal?",
-          "Q4 Where did you go last night?",
-          "Q5 What is your favorite time of year?"
-        ],
-        "img": [],
-        "id": "w1_ex14",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "You are a new member of the photography club. Fill in the form. Write in sentences. Use 20-30 words. Recommended time: 7 minutes.",
-          "When and where do you like taking photographs?"
-        ],
-        "img": [],
-        "id": "w2_ex14",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "You are communicating with other members of the club in the chat room. Reply to their questions. Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
-          "Sajed: My favorite family photograph is a picture of me when I was a child. Can you tell me about one of your family photos?",
-          "Jo: I enjoy taking photos of people, especially if they are doing something active. What kind of photographs do you like taking and why?",
-          "Chris: People are always taking photos of themselves with their phones these days. Do you think this is a good thing? Why or why not?"
-        ],
-        "img": [],
-        "id": "w3_ex14",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "You are a member of the photography club. You received this email from the club's manager.",
-          "Dear Member,",
-          "As you know, every year we hold a competition for the best photograph from our members. In the past we have had just one single category. This year we are thinking about having separate categories for men and women and another category for people under 16. Before we make any changes, we would like to hear from you. What do you think of the proposed change? Please do not forget to tell us the reason for your opinion.",
-          "Bests,",
-          "Club Manager.",
-          "Write an email to your friend. Write about your feelings and what you think the club should do about the situation. Write about 50 words. Recommended time: 10 minutes.",
-          "Write an email to the president of the club. Write about your feelings and what you think the club should do about the situation. Write 120-150 words. Recommended time: 20 minutes."
-        ],
-        "img": [],
-        "id": "w4_ex14",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "id": "ex_14",
+  "w": {
+   "1": {
+    "x": [
+     "You want to join a Food club. You have 5 messages from a member of the club. Write short",
+     "answers (1-5 words) to each message. Recommended time: 3 minutes.",
+     "Example How are you? I'm fine, thanks.",
+     "Q1 What is your favorite animal?",
+     "Q2 Where did you go last night?",
+     "Q3 What is your favorite time of year?",
+     "Q4 What is your job?",
+     "Q5 What is your favorite subject in high school?"
+    ],
+    "img": [],
+    "id": "w1_ex07",
     "source": "real",
     "status": "ready"
+   },
+   "2": {
+    "x": [
+     "You are a new member of the Food club. Fill in the form. Write in sentences. Use 20-30 words. Recommended time: 7 minutes.",
+     "When and where do you usually eat meals?"
+    ],
+    "img": [],
+    "id": "w2_ex07",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "You are communicating with other members of the club in the chat room. Reply to their questions.",
+     "Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
+     "A: Tell me about a time you eat a nice meal?",
+     "B: Tell me about a place to eat local food? What food?",
+     "C: People are likely to eat more and more fast food. It is unhealthy and they should eat less.",
+     "PART 4You are a member of the Computer Club. You received this email from the club's manager.",
+     "Dear members,",
+     "We are planning a series of meetings on Wednesday, we need volunteers to have a short talk about food. What will you talk about? Why do you think it is interesting?",
+     "Q1 Write an email to your friend, who is also a member of this club. Tell your friend about your opinion and why. Write about 50 words",
+     "Q2 Write an email to the manager of the club. Tell the manager about your opinion and why. Write about 120-150 words."
+    ],
+    "img": [],
+    "id": "w3_ex07",
+    "source": "real",
+    "status": "ready"
+   }
   },
-  {
-    "n": 15,
-    "s": {
-      "1": {
-        "x": [
-          "Question 1: Please tell me about the last time you saw an advertisement .",
-          "Question 2: What sports do people like in your country?",
-          "Question 3: What is the best way to travel around your country?"
-        ],
-        "img": [],
-        "id": "s1_ex15",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "Question 1: Describe the picture:",
-          "Question 2:  Tell me about a time when you shopped in a small local market.",
-          "Question 3: Why do people love shopping on the Internet?"
-        ],
-        "img": [
-          "images/de15_s2_1.jpg"
-        ],
-        "id": "s2_ex15",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "Question 1: Describe 2 pictures:",
-          "Question 2: Which food do you prefer?",
-          "Question 3: Why do people like to eat different types of food?"
-        ],
-        "img": [
-          "images/de15_s3_1.jpg"
-        ],
-        "id": "s3_ex15",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "Question 1: A time you watched or played an extreme sports",
-          "Question 2: How do you feel when you played extreme sports",
-          "Question 3: Only adults are allowed to play extreme sports. What do you think about it?"
-        ],
-        "img": [],
-        "id": "s4_ex15",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "w": {
-      "1": {
-        "x": [
-          "Question 1: Which sport is the most popular in your country?",
-          "Question 2: What do you like doing with your friends?",
-          "Question 3: Which sport do you like to play the most?",
-          "Question 4: What did you do last night?",
-          "Question 5: What do you do on the weekend?"
-        ],
-        "img": [],
-        "id": "w1_ex15",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "Person A: Tell me about your favourite time and place to read a book?",
-          "Person B: I bought a book as a gift for my friend but I don't know what kind of book he likes. Can you give me some advice?",
-          "Person C: In the future, nobody reads traditional books as everything is on the computer. What do you think about this?"
-        ],
-        "img": [],
-        "id": "w3_ex15",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "Dear member,",
-          "Our club wants to organize an event for the public by inviting a famous author as a speaker. What kind of author do you suggest? What topic should the speaker speak on? I am writing to ask all members for their suggestions. Please send me your ideas in an email.",
-          "The manager,",
-          "Question 1: Write an email to your friend, who is also a member of the group. (50 words)",
-          "Question 2:"
-        ],
-        "img": [],
-        "id": "w4_ex15",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "id": "ex_15",
+  "id": "ex_07",
+  "source": "real",
+  "status": "ready"
+ },
+ {
+  "n": 8,
+  "s": {
+   "1": {
+    "x": [
+     "Q1. Describe this room",
+     "Q2. Please tell me about the last time you went to the cinema",
+     "Q3. What are you wearing today?"
+    ],
+    "img": [],
+    "id": "s1_ex08",
     "source": "real",
     "status": "ready"
+   },
+   "2": {
+    "x": [
+     "Q1. Describe this picture",
+     "Q2. Tell me about a time when you use a public transport.",
+     "Q3. Do you think we should use public transport more? Why and why not?"
+    ],
+    "img": [
+     "images/de08_s2_1.jpg"
+    ],
+    "id": "s2_ex08",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "Q1. Tell me what you see in the two pictures",
+     "Q2. What are the benefits of these 2 activities?",
+     "Q3. It is easier to learn when we enjoy doing it. What do you think?"
+    ],
+    "img": [
+     "images/de08_s3_1.jpg"
+    ],
+    "id": "s3_ex08",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "Tell me about a time when you couldn't buy the thing that you want?",
+     "How did you feel at that time?",
+     "Material possession alone cannot make people happy. Do you agree/ disagree?"
+    ],
+    "img": [],
+    "id": "s4_ex08",
+    "source": "real",
+    "status": "ready"
+   }
   },
-  {
-    "n": 16,
-    "s": {
-      "1": {
-        "x": [
-          "In this part, I am going to ask you three short questions about yourself and your interests. You will have 30 seconds to reply to each question.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe a typical meal in your country.",
-          "Q2 What do people in your country like to read?",
-          "Q3 Please tell me about your favorite time of year."
-        ],
-        "img": [],
-        "id": "s1_ex16",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response. Begin speaking when you hear this sound.",
-          "Q1 Describe this picture",
-          "Q2 When was the last time you had meals with your family?",
-          "Q3 Why is it important to have family meals together?"
-        ],
-        "img": [
-          "images/de16_s2_1.jpg"
-        ],
-        "id": "s2_ex16",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
-          "Begin speaking when you hear this sound.",
-          "Q1 Describe 2 pictures",
-          "Q2 What is the difference between these kinds of travel?",
-          "Q3 What are the benefits of traveling by train?"
-        ],
-        "img": [
-          "images/de16_s3_1.jpg"
-        ],
-        "id": "s3_ex16",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions. Begin speaking when you hear this sound. Look at the photograph.",
-          "Describe a time when you have to do something you don't want to?",
-          "How do you feel when it ends?",
-          "How do people motivate themselves to do things that they don't like?"
-        ],
-        "img": [],
-        "id": "s4_ex16",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "w": {
-      "1": {
-        "x": [
-          "You want to join a photography club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message. Recommended time: 3 minutes.",
-          "Q1 Do you like shopping?",
-          "Q2 What do you usually do in the morning?",
-          "Q3 What is your favorite animal?",
-          "Q4 Where did you go last night?",
-          "Q5 What is your favorite time of year?"
-        ],
-        "img": [],
-        "id": "w1_ex16",
-        "source": "real",
-        "status": "ready"
-      },
-      "2": {
-        "x": [
-          "You are a new member of the photography club. Fill in the form. Write in sentences. Use 20-30 words. Recommended time: 7 minutes.",
-          "When and where do you like taking photographs?"
-        ],
-        "img": [],
-        "id": "w2_ex16",
-        "source": "real",
-        "status": "ready"
-      },
-      "3": {
-        "x": [
-          "You are communicating with other members of the club in the chat room. Reply to their questions. Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
-          "Sajed: My favorite family photograph is a picture of me when I was a child. Can you tell me about one of your family photos?",
-          "Jo: I enjoy taking photos of people, especially if they are doing something active. What kind of photographs do you like taking and why?",
-          "Chris: People are always taking photos of themselves with their phones these days. Do you think this is a good thing? Why or why not?"
-        ],
-        "img": [],
-        "id": "w3_ex16",
-        "source": "real",
-        "status": "ready"
-      },
-      "4": {
-        "x": [
-          "You are a member of the photography club. You received this email from the club's manager.",
-          "Dear Member,",
-          "As you know, every year we hold a competition for the best photograph from our members. In the past we have had just one single category. This year we are thinking about having separate categories for men and women and another category for people under 16. Before we make any changes, we would like to hear from you. What do you think of the proposed change? Please do not forget to tell us the reason for your opinion.",
-          "Bests,",
-          "Club Manager.",
-          "Write an email to your friend. Write about your feelings and what you think the club should do about the situation. Write about 50 words. Recommended time: 10 minutes.",
-          "Write an email to the president of the club. Write about your feelings and what you think the club should do about the situation. Write 120-150 words. Recommended time: 20 minutes."
-        ],
-        "img": [],
-        "id": "w4_ex16",
-        "source": "real",
-        "status": "ready"
-      }
-    },
-    "id": "ex_16",
+  "w": {},
+  "id": "ex_08",
+  "source": "real",
+  "status": "ready"
+ },
+ {
+  "n": 9,
+  "s": {
+   "1": {
+    "x": [
+     "Q1: What did you do last night?",
+     "Q2: What is your favorite season?",
+     "Q3: What is your favorite movie star?"
+    ],
+    "img": [],
+    "id": "s1_ex09",
     "source": "real",
     "status": "ready"
-  }
+   },
+   "2": {
+    "x": [
+     "Q1: Describe this picture",
+     "Q2: Tell me about the last time you went shopping for clothes",
+     "Q3: Why do some people dislike going shopping for clothes?"
+    ],
+    "img": [
+     "images/de09_s2_1.jpg"
+    ],
+    "id": "s2_ex09",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "Q1: Describe these pictures",
+     "Q2: What are the attractions of visiting 2 places?",
+     "Q3: What are the benefits of being alone from time to time?"
+    ],
+    "img": [
+     "images/de09_s3_1.jpg"
+    ],
+    "id": "s3_ex09",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "Q1. What are the different ways you use the Internet?",
+     "Q2. How do you feel when you use the Internet?",
+     "Q3. Some people say that the Internet has a bad impact on our lives. What do you think?"
+    ],
+    "img": [],
+    "id": "s4_ex09",
+    "source": "real",
+    "status": "ready"
+   }
+  },
+  "w": {
+   "1": {
+    "x": [
+     "Q1: What is your favorite color?",
+     "Q2 Where did you go last night?",
+     "Q3: What do you do on the weekend?",
+     "Q4: What is the most popular sport in your country?",
+     "Q5: What is your favorite food?"
+    ],
+    "img": [],
+    "id": "w1_ex09",
+    "source": "real",
+    "status": "ready"
+   },
+   "2": {
+    "x": [
+     "Tell us about the last time you had to run somewhere."
+    ],
+    "img": [],
+    "id": "w2_ex09",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "A: How did you hear about the Health club?",
+     "B: What do you want to achieve when joining the club?",
+     "C: Do you have any opinions about the facilities in the gym?"
+    ],
+    "img": [],
+    "id": "w3_ex09",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "Dear Member,",
+     "The club's instructors will be absent for the next 2 weeks. You can still use the club's equipment, but there won't be any instructor support. Please kindly understand this situation.",
+     "Q1: Write an email to your friend. Tell your friend about your feelings and opinions. 50 words.",
+     "Q2: Write an email to the manager of the club. Tell the manager about your feelings and suggestions. 120 - 150 words."
+    ],
+    "img": [],
+    "id": "w4_ex09",
+    "source": "real",
+    "status": "ready"
+   }
+  },
+  "id": "ex_09",
+  "source": "real",
+  "status": "ready"
+ },
+ {
+  "n": 10,
+  "s": {
+   "1": {
+    "x": [
+     "In this part, I am going to ask you three short questions about yourself and your interests. You will have 30 seconds to reply to each question.",
+     "Begin speaking when you hear this sound.",
+     "Q1 What is the best way to travel in your country?",
+     "Q2 What do people in your country like to read?",
+     "Q3 Describe your journey here today."
+    ],
+    "img": [],
+    "id": "s1_ex10",
+    "source": "real",
+    "status": "ready"
+   },
+   "2": {
+    "x": [
+     "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe this picture",
+     "Q2 Tell about a time when you went somewhere in a car",
+     "Q3 Do you think people should learn to drive? Why and why not?"
+    ],
+    "img": [
+     "images/de10_s2_1.jpg"
+    ],
+    "id": "s2_ex10",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe 2 pictures",
+     "Q2 Which one do you prefer?",
+     "Q3 What are the benefits of listening to music?"
+    ],
+    "img": [
+     "images/de10_s3_1.jpg"
+    ],
+    "id": "s3_ex10",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions.",
+     "Begin speaking when you hear this sound. Look at the photograph.",
+     "Tell me about a time you read a good book",
+     "How do you feel when you read a book for pleasure?",
+     "Some people love watching films more than reading books. What do you think?"
+    ],
+    "img": [],
+    "id": "s4_ex10",
+    "source": "real",
+    "status": "ready"
+   }
+  },
+  "w": {
+   "1": {
+    "x": [
+     "You want to join the Science club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message. Recommended time: 3 minutes.",
+     "Q1 What is your job?",
+     "Q2 Where did you go last night?",
+     "Q3 Where did you go last night?",
+     "Q4 What is your favorite color?",
+     "Q5 What do you like to do in the evening?"
+    ],
+    "img": [],
+    "id": "w1_ex10",
+    "source": "real",
+    "status": "ready"
+   },
+   "2": {
+    "x": [
+     "You want to join the Science club. Fill in the form. Write in sentences. Use 20 - 30 words. Recommended time: 7 minutes.",
+     "When and where do you usually read science books?"
+    ],
+    "img": [],
+    "id": "w2_ex10",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "You are communicating with other members of the club in the chat room. Reply to their questions. Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
+     "A: I have been interested in science since I was a child because I was lucky when I had a wonderful teacher. How about you? What do you remember about studying science at school?",
+     "B: my friends like watching scientific programmes while I prefer to read science books. How about you? Which do you prefer to do?",
+     "C: Some people think technology has a negative effect on our lives. What do you think?"
+    ],
+    "img": [],
+    "id": "w3_ex10",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "You are a member of the Science club. You received this email from the club's manager.",
+     "Dear member,",
+     "Next month, our club will hold a science exhibition for the public in our local area. What kinds of things do you think we should include? How can we encourage both adults and children to come in? Should we charge an entry fee or give customers for free?",
+     "Write an e-mail to your friend. Write about your feelings and what you are planning to do. Write 50 words.",
+     "Write an e-mail to the manager of the club. Write about your feelings and what you would like to do. Write 120-150 words."
+    ],
+    "img": [],
+    "id": "w4_ex10",
+    "source": "real",
+    "status": "ready"
+   }
+  },
+  "id": "ex_10",
+  "source": "real",
+  "status": "ready"
+ },
+ {
+  "n": 11,
+  "s": {
+   "1": {
+    "x": [
+     "In this part, I am going to ask you three short questions about yourself and your interests. You will have 30 seconds to reply to each question.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Please tell me about your family",
+     "Q2 Please tell me about the last time you visited friends.",
+     "Q3 Please tell me about your first school"
+    ],
+    "img": [],
+    "id": "s1_ex11",
+    "source": "real",
+    "status": "ready"
+   },
+   "2": {
+    "x": [
+     "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe this picture",
+     "Q2 When was the last time you went to work?",
+     "Q3 Why is it important for people to enjoy working?"
+    ],
+    "img": [
+     "images/de11_s2_1.jpg"
+    ],
+    "id": "s2_ex11",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe 2 pictures",
+     "Q2 What are the differences between buying in the two places?",
+     "Q3 What are the attractions of buying expensive things?"
+    ],
+    "img": [
+     "images/de11_s3_1.jpg"
+    ],
+    "id": "s3_ex11",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes t answer all three questions.",
+     "Begin speaking when you hear this sound. Look at the photograph.",
+     "Talk about a time when you asked a question.",
+     "Is it easy to ask a question?",
+     "Some subjects are more difficult for many people. What do you think?"
+    ],
+    "img": [],
+    "id": "s4_ex11",
+    "source": "real",
+    "status": "ready"
+   }
+  },
+  "w": {
+   "1": {
+    "x": [
+     "You want to join a cooking club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message. Recommended time: 3 minutes.",
+     "Q1 What do you like to do in the evening?",
+     "Q2 What is your favorite hobby?",
+     "Q3 What is your favorite sport?",
+     "Q4 What is your job?",
+     "Q5 What is your favorite color?"
+    ],
+    "img": [],
+    "id": "w1_ex11",
+    "source": "real",
+    "status": "ready"
+   },
+   "2": {
+    "x": [
+     "You are a new member of the cooking club. Fill in the form. Write in sentences. Use 20-30 words. Recommended time: 7 minutes.",
+     "What do you usually eat for breakfast and when do you eat it?"
+    ],
+    "img": [],
+    "id": "w2_ex11",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "You are communicating with other members of the club in the chat room. Reply to their questions. Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
+     "Person A: What do you do when you don't have much time to cook?",
+     "Person B: What do you prefer? Buy at some small local shops or supermarkets?",
+     "Person C: Cooking is an important skill for children to study at school. What do you think?"
+    ],
+    "img": [],
+    "id": "w3_ex11",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "You are a member of a Cooking Club. You received this e-mail from the club.",
+     "Dear members,",
+     "A recent report states that young people in their 20s do not cook at home. We want to encourage more people to learn cooking. What advice would you give to those who have never cooked before but want to start, and what is the best way to convey this advice?",
+     "Bests,",
+     "Club Manager.",
+     "Write an email to your friend. Write about your feelings and what you think the club should do about the situation. Write about 50 words. Recommended time: 10 minutes.",
+     "Write an email to the president of the club. Write about your feelings and what you think the club should do about the situation. Write 120-150 words. Recommended time: 20 minutes."
+    ],
+    "img": [],
+    "id": "w4_ex11",
+    "source": "real",
+    "status": "ready"
+   }
+  },
+  "id": "ex_11",
+  "source": "real",
+  "status": "ready"
+ },
+ {
+  "n": 12,
+  "s": {
+   "1": {
+    "x": [
+     "In this part, I am going to ask you three short questions about yourself and your interests. You will have 30 seconds to reply to each question.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Please tell me about your family",
+     "Q2 Please tell me about the last time you visited friends.",
+     "Q3 Please tell me about your first school."
+    ],
+    "img": [],
+    "id": "s1_ex12",
+    "source": "real",
+    "status": "ready"
+   },
+   "2": {
+    "x": [
+     "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe this picture",
+     "Q2 How do you usually find out about the news?",
+     "Q3 Why is it important to read about the news everyday?"
+    ],
+    "img": [
+     "images/de12_s2_1.jpg"
+    ],
+    "id": "s2_ex12",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe 2 pictures",
+     "Q2 Do you prefer recording memories by picture or by words? Why?",
+     "Q3 Why do people like taking photos with their mobile phones?"
+    ],
+    "img": [
+     "images/de12_s3_1.jpg"
+    ],
+    "id": "s3_ex12",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions.",
+     "Begin speaking when you hear this sound. Look at the photograph.",
+     "Q1 Tell me about a time you were with someone older or younger than you.",
+     "Q2 How do you feel in the situation?",
+     "Q3 How do you think different generations can learn from each other?"
+    ],
+    "img": [],
+    "id": "s4_ex12",
+    "source": "real",
+    "status": "ready"
+   }
+  },
+  "w": {
+   "1": {
+    "x": [
+     "You want to join a music club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message. Recommended time: 3 minutes.",
+     "Q1 What is the weather like today?",
+     "Q2 What are you wearing today?",
+     "Q3 What is your favorite kind of music?",
+     "Q4 Which sport is the most popular in your country?",
+     "Q5 What do you like doing with your friend?"
+    ],
+    "img": [],
+    "id": "w1_ex12",
+    "source": "real",
+    "status": "ready"
+   },
+   "2": {
+    "x": [
+     "You are a new member of the music club. Fill in the form. Write in sentences. Use 20-30 words. Recommended time: 7 minutes.",
+     "Tell us about the last time you went to a museum."
+    ],
+    "img": [],
+    "id": "w2_ex12",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "You are communicating with other members of the club in the chat room. Reply to their questions. Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
+     "A: I went to the museum at school. How was the time when you visited the museum when you were  child?",
+     "B: I want to take my children to a museum but I don't know which, the History Museum or Sports Museum. Can you give me advice?",
+     "C: Some museums have added technologies like computer screens in their museum and this attracts more visitors. Why?"
+    ],
+    "img": [],
+    "id": "w3_ex12",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "You are a member of the travel club. You have received this email from the club.",
+     "Dear members,",
+     "The museums are free of charge but next year museums will require tickets and this might decrease visitors.",
+     "What do you think? Make suggestions and explain.",
+     "Bests,",
+     "Club Manager.",
+     "Write an email to your friend. Write about your feelings and what you think the club should do about the situation. Write about 50 words. Recommended time: 10 minutes.",
+     "Write an email to the president of the club. Write about your feelings and what you think the club should do about the situation. Write 120-150 words. Recommended time: 20 minutes."
+    ],
+    "img": [],
+    "id": "w4_ex12",
+    "source": "real",
+    "status": "ready"
+   }
+  },
+  "id": "ex_12",
+  "source": "real",
+  "status": "ready"
+ },
+ {
+  "n": 13,
+  "s": {
+   "1": {
+    "x": [
+     "In this part, I am going to ask you three short questions about yourself and your interests. You will have 30 seconds to reply to each question.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Please tell me about your journey here today",
+     "Q2 Please tell me about your friends.",
+     "Q3 Please tell me about your favorite time of year."
+    ],
+    "img": [],
+    "id": "s1_ex13",
+    "source": "real",
+    "status": "ready"
+   },
+   "2": {
+    "x": [
+     "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe this picture",
+     "Q2 When and where do you meet your friends?",
+     "Q3 Why do some people have many friends?"
+    ],
+    "img": [
+     "images/de13_s2_1.jpg"
+    ],
+    "id": "s2_ex13",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe 2 pictures",
+     "Q2 What are the appeals of these 2 ways of eating?",
+     "Q3 Is it important to choose what to eat?"
+    ],
+    "img": [
+     "images/de13_s3_1.jpg"
+    ],
+    "id": "s3_ex13",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions.",
+     "Begin speaking when you hear this sound. Look at the photograph.",
+     "Tell me about a time you spent surrounded by nature.",
+     "How do you feel at that time?",
+     "How can people be encouraged to protect and preserve nature?"
+    ],
+    "img": [],
+    "id": "s4_ex13",
+    "source": "real",
+    "status": "ready"
+   }
+  },
+  "w": {
+   "1": {
+    "x": [
+     "You want to join a power fitness club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message. Recommended time: 3 minutes.",
+     "Q1 Which sport do you like to play the most?",
+     "Q2 What did you do last night?",
+     "Q3 What do you do on the weekend?",
+     "Q4 Do you we shopping",
+     "Q5 What do you usually do in the morning?"
+    ],
+    "img": [],
+    "id": "w1_ex13",
+    "source": "real",
+    "status": "ready"
+   },
+   "2": {
+    "x": [
+     "You are a new member of the power fitness club. Fill in the form. Write in sentences. Use 20-30 words. Recommended time: 7 minutes.",
+     "What do you want to do and when are you free to exercise?"
+    ],
+    "img": [],
+    "id": "w2_ex13",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "You are communicating with other members of the club in the chat room. Reply to their questions. Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
+     "Amy: Hi. Welcome to the club. I joined because I love sports and I want to try out as many as",
+     "possible. Why did you join?",
+     "Philip: I am very busy and I don't have a lot of time to keep fit. Can you give me some advice?",
+     "Steve: More and more people are becoming interested in keeping fit. What do you think the reason for this is?"
+    ],
+    "img": [],
+    "id": "w3_ex13",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "Dear Member,",
+     "Unfortunately in order to cut costs we are forced to reduce the facilities that we can offer our members. Some members have suggested that we close the club shop, where we sell sports equipment. Another suggestion is to close the cafe selling sandwiches and soft drinks. We would be interested to hear what you think. Please write to the manager with your suggestion and your reason for suggesting it.",
+     "Bests,",
+     "Club Manager.",
+     "Q1: Write an email to your friend. Tell your friend what the club should do and why. Write about 50 words.",
+     "Q2: Write an email to the manager of the club. Say what you think the club should do and why. Write about 120-150 words."
+    ],
+    "img": [],
+    "id": "w4_ex13",
+    "source": "real",
+    "status": "ready"
+   }
+  },
+  "id": "ex_13",
+  "source": "real",
+  "status": "ready"
+ },
+ {
+  "n": 14,
+  "s": {
+   "1": {
+    "x": [
+     "In this part, I am going to ask you three short questions about yourself and your interests. You will have 30 seconds to reply to each question.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe a typical meal in your country.",
+     "Q2 What do people in your country like to read?",
+     "Q3 Please tell me about your favorite time of year."
+    ],
+    "img": [],
+    "id": "s1_ex14",
+    "source": "real",
+    "status": "ready"
+   },
+   "2": {
+    "x": [
+     "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response. Begin speaking when you hear this sound.",
+     "Q1 Describe this picture",
+     "Q2 When was the last time you had meals with your family?",
+     "Q3 Why is it important to have family meals together?"
+    ],
+    "img": [
+     "images/de14_s2_1.jpg"
+    ],
+    "id": "s2_ex14",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe 2 pictures",
+     "Q2 What is the difference between these kinds of travel?",
+     "Q3 What are the benefits of traveling by train?"
+    ],
+    "img": [
+     "images/de14_s3_1.jpg"
+    ],
+    "id": "s3_ex14",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions. Begin speaking when you hear this sound. Look at the photograph.",
+     "Describe a time when you have to do something you don't want to?",
+     "How do you feel when it ends?",
+     "How do people motivate themselves to do things that they don't like?"
+    ],
+    "img": [],
+    "id": "s4_ex14",
+    "source": "real",
+    "status": "ready"
+   }
+  },
+  "w": {
+   "1": {
+    "x": [
+     "You want to join a photography club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message. Recommended time: 3 minutes.",
+     "Q1 Do you like shopping?",
+     "Q2 What do you usually do in the morning?",
+     "Q3 What is your favorite animal?",
+     "Q4 Where did you go last night?",
+     "Q5 What is your favorite time of year?"
+    ],
+    "img": [],
+    "id": "w1_ex14",
+    "source": "real",
+    "status": "ready"
+   },
+   "2": {
+    "x": [
+     "You are a new member of the photography club. Fill in the form. Write in sentences. Use 20-30 words. Recommended time: 7 minutes.",
+     "When and where do you like taking photographs?"
+    ],
+    "img": [],
+    "id": "w2_ex14",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "You are communicating with other members of the club in the chat room. Reply to their questions. Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
+     "Sajed: My favorite family photograph is a picture of me when I was a child. Can you tell me about one of your family photos?",
+     "Jo: I enjoy taking photos of people, especially if they are doing something active. What kind of photographs do you like taking and why?",
+     "Chris: People are always taking photos of themselves with their phones these days. Do you think this is a good thing? Why or why not?"
+    ],
+    "img": [],
+    "id": "w3_ex14",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "You are a member of the photography club. You received this email from the club's manager.",
+     "Dear Member,",
+     "As you know, every year we hold a competition for the best photograph from our members. In the past we have had just one single category. This year we are thinking about having separate categories for men and women and another category for people under 16. Before we make any changes, we would like to hear from you. What do you think of the proposed change? Please do not forget to tell us the reason for your opinion.",
+     "Bests,",
+     "Club Manager.",
+     "Write an email to your friend. Write about your feelings and what you think the club should do about the situation. Write about 50 words. Recommended time: 10 minutes.",
+     "Write an email to the president of the club. Write about your feelings and what you think the club should do about the situation. Write 120-150 words. Recommended time: 20 minutes."
+    ],
+    "img": [],
+    "id": "w4_ex14",
+    "source": "real",
+    "status": "ready"
+   }
+  },
+  "id": "ex_14",
+  "source": "real",
+  "status": "ready"
+ },
+ {
+  "n": 15,
+  "s": {
+   "1": {
+    "x": [
+     "Question 1: Please tell me about the last time you saw an advertisement .",
+     "Question 2: What sports do people like in your country?",
+     "Question 3: What is the best way to travel around your country?"
+    ],
+    "img": [],
+    "id": "s1_ex15",
+    "source": "real",
+    "status": "ready"
+   },
+   "2": {
+    "x": [
+     "Question 1: Describe the picture:",
+     "Question 2:  Tell me about a time when you shopped in a small local market.",
+     "Question 3: Why do people love shopping on the Internet?"
+    ],
+    "img": [
+     "images/de15_s2_1.jpg"
+    ],
+    "id": "s2_ex15",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "Question 1: Describe 2 pictures:",
+     "Question 2: Which food do you prefer?",
+     "Question 3: Why do people like to eat different types of food?"
+    ],
+    "img": [
+     "images/de15_s3_1.jpg"
+    ],
+    "id": "s3_ex15",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "Question 1: A time you watched or played an extreme sports",
+     "Question 2: How do you feel when you played extreme sports",
+     "Question 3: Only adults are allowed to play extreme sports. What do you think about it?"
+    ],
+    "img": [],
+    "id": "s4_ex15",
+    "source": "real",
+    "status": "ready"
+   }
+  },
+  "w": {
+   "1": {
+    "x": [
+     "Question 1: Which sport is the most popular in your country?",
+     "Question 2: What do you like doing with your friends?",
+     "Question 3: Which sport do you like to play the most?",
+     "Question 4: What did you do last night?",
+     "Question 5: What do you do on the weekend?"
+    ],
+    "img": [],
+    "id": "w1_ex15",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "Person A: Tell me about your favourite time and place to read a book?",
+     "Person B: I bought a book as a gift for my friend but I don't know what kind of book he likes. Can you give me some advice?",
+     "Person C: In the future, nobody reads traditional books as everything is on the computer. What do you think about this?"
+    ],
+    "img": [],
+    "id": "w3_ex15",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "Dear member,",
+     "Our club wants to organize an event for the public by inviting a famous author as a speaker. What kind of author do you suggest? What topic should the speaker speak on? I am writing to ask all members for their suggestions. Please send me your ideas in an email.",
+     "The manager,",
+     "Question 1: Write an email to your friend, who is also a member of the group. (50 words)",
+     "Question 2:"
+    ],
+    "img": [],
+    "id": "w4_ex15",
+    "source": "real",
+    "status": "ready"
+   }
+  },
+  "id": "ex_15",
+  "source": "real",
+  "status": "ready"
+ },
+ {
+  "n": 16,
+  "s": {
+   "1": {
+    "x": [
+     "In this part, I am going to ask you three short questions about yourself and your interests. You will have 30 seconds to reply to each question.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe a typical meal in your country.",
+     "Q2 What do people in your country like to read?",
+     "Q3 Please tell me about your favorite time of year."
+    ],
+    "img": [],
+    "id": "s1_ex16",
+    "source": "real",
+    "status": "ready"
+   },
+   "2": {
+    "x": [
+     "In this part, I'm going to ask you to describe a picture. Then I will ask you two questions about it. You will have 45 seconds for each response. Begin speaking when you hear this sound.",
+     "Q1 Describe this picture",
+     "Q2 When was the last time you had meals with your family?",
+     "Q3 Why is it important to have family meals together?"
+    ],
+    "img": [
+     "images/de16_s2_1.jpg"
+    ],
+    "id": "s2_ex16",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "In this part, I'm going to ask you to compare two pictures, and I will then ask you two questions about them. You will have 45 seconds for each response.",
+     "Begin speaking when you hear this sound.",
+     "Q1 Describe 2 pictures",
+     "Q2 What is the difference between these kinds of travel?",
+     "Q3 What are the benefits of traveling by train?"
+    ],
+    "img": [
+     "images/de16_s3_1.jpg"
+    ],
+    "id": "s3_ex16",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "In this part, I'm going to show you a picture and ask you three questions. You will have one minute to think about your answers before you start speaking. You will have two minutes to answer all three questions. Begin speaking when you hear this sound. Look at the photograph.",
+     "Describe a time when you have to do something you don't want to?",
+     "How do you feel when it ends?",
+     "How do people motivate themselves to do things that they don't like?"
+    ],
+    "img": [],
+    "id": "s4_ex16",
+    "source": "real",
+    "status": "ready"
+   }
+  },
+  "w": {
+   "1": {
+    "x": [
+     "You want to join a photography club. You have 5 messages from a member of the club. Write short answers (1-5 words) to each message. Recommended time: 3 minutes.",
+     "Q1 Do you like shopping?",
+     "Q2 What do you usually do in the morning?",
+     "Q3 What is your favorite animal?",
+     "Q4 Where did you go last night?",
+     "Q5 What is your favorite time of year?"
+    ],
+    "img": [],
+    "id": "w1_ex16",
+    "source": "real",
+    "status": "ready"
+   },
+   "2": {
+    "x": [
+     "You are a new member of the photography club. Fill in the form. Write in sentences. Use 20-30 words. Recommended time: 7 minutes.",
+     "When and where do you like taking photographs?"
+    ],
+    "img": [],
+    "id": "w2_ex16",
+    "source": "real",
+    "status": "ready"
+   },
+   "3": {
+    "x": [
+     "You are communicating with other members of the club in the chat room. Reply to their questions. Write in sentences. Use 30-40 words per answer. Recommended time: 10 minutes.",
+     "Sajed: My favorite family photograph is a picture of me when I was a child. Can you tell me about one of your family photos?",
+     "Jo: I enjoy taking photos of people, especially if they are doing something active. What kind of photographs do you like taking and why?",
+     "Chris: People are always taking photos of themselves with their phones these days. Do you think this is a good thing? Why or why not?"
+    ],
+    "img": [],
+    "id": "w3_ex16",
+    "source": "real",
+    "status": "ready"
+   },
+   "4": {
+    "x": [
+     "You are a member of the photography club. You received this email from the club's manager.",
+     "Dear Member,",
+     "As you know, every year we hold a competition for the best photograph from our members. In the past we have had just one single category. This year we are thinking about having separate categories for men and women and another category for people under 16. Before we make any changes, we would like to hear from you. What do you think of the proposed change? Please do not forget to tell us the reason for your opinion.",
+     "Bests,",
+     "Club Manager.",
+     "Write an email to your friend. Write about your feelings and what you think the club should do about the situation. Write about 50 words. Recommended time: 10 minutes.",
+     "Write an email to the president of the club. Write about your feelings and what you think the club should do about the situation. Write 120-150 words. Recommended time: 20 minutes."
+    ],
+    "img": [],
+    "id": "w4_ex16",
+    "source": "real",
+    "status": "ready"
+   }
+  },
+  "id": "ex_16",
+  "source": "real",
+  "status": "ready"
+ }
 ]

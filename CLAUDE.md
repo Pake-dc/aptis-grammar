@@ -12,5 +12,11 @@
   `../Source de thi/` — chỉ quét/cập nhật vào app khi được yêu cầu rõ ràng.
 - Sửa dữ liệu xong phải chạy `python3 tools/check_data.py` và `npm run build`.
 - Không tự bịa đáp án/lời thoại/đề; thiếu thì để trống, báo lại chủ dự án.
-- Audio luyện nghe: tạo bằng `tools/gen_audio.py` (giọng hệ thống, miễn phí);
-  giọng người thật/TTS trả phí thì bỏ vào `../Voice luyen nghe/` chờ xử lý.
+- Audio luyện nghe/nói: **chuẩn duy nhất là `tools/gen_audio.py` dùng edge-tts**
+  (Microsoft Edge Neural TTS, qua `.venv/bin/python tools/gen_audio.py`), giọng
+  chính `en-GB-SoniaNeural`, tốc độ chậm hơn ~12% (`RATE = "-12%"`) cho dễ nghe.
+  Không dùng lệnh `say` của macOS nữa (giọng rè, không chỉnh tốc độ mượt được).
+  Mọi bài nghe/câu hỏi nói mới đều phải tự sinh audio từ transcript/script đã
+  có trong JSON bằng script này — không có file ghi âm sẵn, không tự bịa
+  transcript. Giọng người thật thu sẵn (nếu có) thì bỏ vào
+  `../Voice luyen nghe/` chờ xử lý riêng.

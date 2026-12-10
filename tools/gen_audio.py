@@ -1,55 +1,70 @@
 #!/usr/bin/env python3
-"""Tạo audio/{id}.m4a cho listening_p2.json và listening_p3.json bằng giọng hệ thống macOS (say) + ffmpeg.
-Cần: macOS (lệnh `say`), ffmpeg (`brew install ffmpeg`). Không cần API, không mất phí.
-Chạy lại chỉ khi lời thoại trong 2 file JSON trên thay đổi: python3 tools/gen_audio.py
+"""Tạo audio/{id}.m4a cho các bài nghe (listening_p1-4.json) và câu hỏi Speaking Part 2
+(speaking_p2_topics.json) bằng giọng Microsoft Edge Neural TTS (edge-tts) + ffmpeg.
+
+Chuẩn âm thanh duy nhất của dự án — không dùng lệnh `say` của macOS nữa (giọng rè, không
+chỉnh được tốc độ mượt). Mọi bài nghe mới sau này đều tạo audio bằng script này, từ đúng
+transcript/script đã có trong JSON (không tự bịa transcript).
+
+Cần: `pip install edge-tts` (đã có trong .venv), ffmpeg (`brew install ffmpeg`). Miễn phí,
+không cần API key.
+
+Chạy lại khi transcript/script trong các file JSON dưới đây thay đổi:
+  ./.venv/bin/python tools/gen_audio.py
 """
+import asyncio
 import json
 import pathlib
 import subprocess
 import tempfile
+
+import edge_tts
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "public" / "data"
 AUDIO_DIR = DATA / "audio"
 AUDIO_DIR.mkdir(parents=True, exist_ok=True)
 
-# Giọng hệ thống macOS, English (UK). Đổi tên giọng ở đây nếu muốn chất lượng khác
-# (xem danh sách bằng `say -v '?' | grep en_GB`).
-VOICE_MAN = "Daniel"
-VOICE_WOMAN = "Shelley (Tiếng Anh (Vương quốc Anh))"
-VOICES_P2 = [
-    "Daniel",
-    "Shelley (Tiếng Anh (Vương quốc Anh))",
-    "Reed (Tiếng Anh (Vương quốc Anh))",
-    "Sandy (Tiếng Anh (Vương quốc Anh))",
+# Giọng Edge Neural (en-GB), rõ và tự nhiên hơn giọng hệ thống macOS.
+VOICE_MAIN = "en-GB-SoniaNeural"  # giọng chính, dùng cho bài 1 người nói
+VOICE_MAN = "en-GB-RyanNeural"
+VOICE_WOMAN = "en-GB-SoniaNeural"
+VOICES_4 = [
+    "en-GB-SoniaNeural",
+    "en-GB-RyanNeural",
+    "en-GB-LibbyNeural",
+    "en-GB-ThomasNeural",
 ]
-RATE = 165  # words per minute, vừa phải cho luyện nghe
+RATE = "-12%"  # chậm hơn tốc độ bình thường ~12%, dễ nghe khi luyện tập
+CONCURRENCY = 12
+
+semaphore = asyncio.Semaphore(CONCURRENCY)
 
 
-def say_to_aiff(text: str, voice: str, out_path: pathlib.Path) -> None:
-    subprocess.run(
-        ["say", "-v", voice, "-r", str(RATE), "-o", str(out_path), text],
-        check=True,
-        capture_output=True,
-    )
+async def tts_to_mp3(text: str, voice: str, out_path: pathlib.Path) -> None:
+    async with semaphore:
+        comm = edge_tts.Communicate(text, voice, rate=RATE)
+        await comm.save(str(out_path))
 
 
-def build_item_audio(lines: list[tuple[str, str]], out_path: pathlib.Path) -> None:
+async def build_item_audio(lines: list[tuple[str, str]], out_path: pathlib.Path) -> None:
     """lines: list of (voice, text). Ghép các dòng, nghỉ 600ms giữa người nói."""
     with tempfile.TemporaryDirectory() as tmp:
         tmp = pathlib.Path(tmp)
+        mp3s = [tmp / f"line_{i}.mp3" for i in range(len(lines))]
+        await asyncio.gather(
+            *[tts_to_mp3(text, voice, mp3s[i]) for i, (voice, text) in enumerate(lines)]
+        )
         concat_list = tmp / "list.txt"
         parts = []
-        for i, (voice, text) in enumerate(lines):
-            aiff = tmp / f"line_{i}.aiff"
-            say_to_aiff(text, voice, aiff)
+        for i, mp3 in enumerate(mp3s):
             wav = tmp / f"line_{i}.wav"
             subprocess.run(
-                ["ffmpeg", "-y", "-i", str(aiff), "-ar", "44100", "-ac", "1", str(wav)],
+                ["ffmpeg", "-y", "-i", str(mp3), "-ar", "44100", "-ac", "1", str(wav)],
                 check=True, capture_output=True,
             )
             parts.append(wav)
-            if i < len(lines) - 1:
+            if i < len(mp3s) - 1:
                 silence = tmp / f"sil_{i}.wav"
                 subprocess.run(
                     ["ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono",
@@ -67,45 +82,84 @@ def build_item_audio(lines: list[tuple[str, str]], out_path: pathlib.Path) -> No
         )
 
 
-def process_p2():
-    p = DATA / "listening_p2.json"
+async def build_and_log(tag: str, lines: list[tuple[str, str]], out: pathlib.Path) -> None:
+    await build_item_audio(lines, out)
+    print(tag, "->", out.name)
+
+
+async def process_p1():
+    p = DATA / "listening_p1.json"
     items = json.loads(p.read_text(encoding="utf-8"))
+    tasks = []
     for item in items:
-        lines = [(VOICES_P2[i % 4], f"Person {'ABCD'[i]}. {sp}") for i, sp in enumerate(item["sp"])]
+        if not item.get("script"):
+            continue
         out = AUDIO_DIR / f"{item['id']}.m4a"
-        print("l2:", item["id"], "->", out.name)
-        build_item_audio(lines, out)
+        tasks.append(build_and_log("l1: " + item["id"], [(VOICE_MAIN, item["script"])], out))
         item["audio"] = f"audio/{item['id']}.m4a"
+    await asyncio.gather(*tasks)
     p.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def process_p3():
+async def process_p2():
+    p = DATA / "listening_p2.json"
+    items = json.loads(p.read_text(encoding="utf-8"))
+    tasks = []
+    for item in items:
+        lines = [(VOICES_4[i % 4], f"Person {'ABCD'[i]}. {sp}") for i, sp in enumerate(item["sp"])]
+        out = AUDIO_DIR / f"{item['id']}.m4a"
+        tasks.append(build_and_log("l2: " + item["id"], lines, out))
+        item["audio"] = f"audio/{item['id']}.m4a"
+    await asyncio.gather(*tasks)
+    p.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+async def process_p3():
     p = DATA / "listening_p3.json"
     items = json.loads(p.read_text(encoding="utf-8"))
+    tasks = []
     for item in items:
         lines = [(VOICE_MAN if who == "M" else VOICE_WOMAN, text) for who, text in item["d"]]
         out = AUDIO_DIR / f"{item['id']}.m4a"
-        print("l3:", item["id"], "->", out.name)
-        build_item_audio(lines, out)
+        tasks.append(build_and_log("l3: " + item["id"], lines, out))
         item["audio"] = f"audio/{item['id']}.m4a"
+    await asyncio.gather(*tasks)
     p.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-def process_p4():
+async def process_p4():
     p = DATA / "listening_p4.json"
     items = json.loads(p.read_text(encoding="utf-8"))
-    for idx, item in enumerate(items):
-        voice = VOICES_P2[idx % 4]
-        lines = [(voice, item["script"])]
+    tasks = []
+    for item in items:
         out = AUDIO_DIR / f"{item['id']}.m4a"
-        print("l4:", item["id"], "->", out.name)
-        build_item_audio(lines, out)
+        tasks.append(build_and_log("l4: " + item["id"], [(VOICE_MAIN, item["script"])], out))
         item["audio"] = f"audio/{item['id']}.m4a"
+    await asyncio.gather(*tasks)
     p.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+async def process_s5():
+    p = DATA / "speaking_p2_topics.json"
+    items = json.loads(p.read_text(encoding="utf-8"))
+    tasks = []
+    for item in items:
+        for i, q in enumerate(item["q"], start=1):
+            out = AUDIO_DIR / f"{item['id']}_c{i}.m4a"
+            tasks.append(build_and_log("s5: " + out.name, [(VOICE_MAIN, q["q"])], out))
+            q["audio"] = f"audio/{item['id']}_c{i}.m4a"
+    await asyncio.gather(*tasks)
+    p.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+async def main():
+    await process_p1()
+    await process_p2()
+    await process_p3()
+    await process_p4()
+    await process_s5()
+    print("Xong.")
 
 
 if __name__ == "__main__":
-    process_p2()
-    process_p3()
-    process_p4()
-    print("Xong.")
+    asyncio.run(main())

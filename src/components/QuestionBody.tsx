@@ -478,12 +478,12 @@ export const QuestionBody: React.FC<{
                   ))}
                 </p>
               ) : (
-                <div className="row" style={{ marginBottom: 8, alignItems: 'center' }}>
-                  <span className="grow">
+                <>
+                  <p style={{ marginBottom: 8 }}>
                     {i + 1}. {q.q} {t === 'v4' ? '+' : t === 'v1' ? '=' : ''}
-                  </span>
+                  </p>
                   {select}
-                </div>
+                </>
               )}
               {rev && val !== q.a ? (
                 <div className="why">
