@@ -1,4 +1,4 @@
-export type SkillCode = 'g' | 'r' | 'l' | 'w' | 's';
+export type SkillCode = 'g' | 'r' | 'l' | 'w' | 's' | 'v';
 export type PartCode =
   | 'g'
   | 'r1'
@@ -8,6 +8,10 @@ export type PartCode =
   | 'l2'
   | 'l3'
   | 'l4'
+  | 'v1'
+  | 'v2'
+  | 'v3'
+  | 'v4'
   | 'w1'
   | 'w2'
   | 'w3'
@@ -16,7 +20,8 @@ export type PartCode =
   | 's1'
   | 's2'
   | 's3'
-  | 's4';
+  | 's4'
+  | 's5';
 
 export interface BaseMeta {
   id: string;
@@ -73,6 +78,7 @@ export interface ListeningP1Item extends BaseMeta {
   a: 0 | 1 | 2;
   script?: string;
   audio?: string;
+  e?: string;
 }
 
 export interface ListeningP2Sub {
@@ -113,6 +119,36 @@ export interface ListeningP4Item extends BaseMeta {
   q: ListeningP4Sub[];
 }
 
+export interface VocabSub {
+  q: string;
+  a: number;
+  e?: string;
+}
+
+export interface VocabItem extends BaseMeta {
+  t: 'v1' | 'v2' | 'v3' | 'v4';
+  n: number;
+  instr: string;
+  example?: string;
+  o: string[];
+  q: VocabSub[];
+}
+
+export interface SpeakingTopicSub {
+  q: string;
+  starter: string;
+  sample: string;
+  audio?: string;
+}
+
+export interface SpeakingTopicItem extends BaseMeta {
+  t: 's5';
+  n: number;
+  topic: string;
+  img: string[];
+  q: SpeakingTopicSub[];
+}
+
 export interface WritingSpeakingTask extends BaseMeta {
   n: number;
   x: string[];
@@ -135,6 +171,8 @@ export type AnyItemData =
   | ListeningP2Item
   | ListeningP3Item
   | ListeningP4Item
+  | VocabItem
+  | SpeakingTopicItem
   | WritingSpeakingTask;
 
 export interface HotTopics {

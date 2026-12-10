@@ -1,0 +1,942 @@
+[
+ {
+  "id": "v2_01",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 1,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "develop",
+   "examine",
+   "require",
+   "create",
+   "suggest",
+   "discover",
+   "manage",
+   "observe",
+   "imagine",
+   "provide"
+  ],
+  "q": [
+   {
+    "q": "To make something new exist or happen",
+    "a": 3,
+    "e": "'Create' nghĩa là tạo ra, sáng tạo. (Định nghĩa: Làm cho một cái gì đó mới tồn tại hoặc xảy ra.)"
+   },
+   {
+    "q": "To find something for the first time",
+    "a": 5,
+    "e": "'Discover' nghĩa là khám phá, phát hiện. (Định nghĩa: Tìm thấy một cái gì đó lần đầu tiên.)"
+   },
+   {
+    "q": "To look at something carefully and thoroughly",
+    "a": 1,
+    "e": "'Examine' nghĩa là kiểm tra, xem xét. (Định nghĩa: Nhìn vào một cái gì đó một cách cẩn thận và kỹ lưỡng.)"
+   },
+   {
+    "q": "To be in charge of something or to succeed in doing something",
+    "a": 6,
+    "e": "'Manage' nghĩa là quản lý, điều hành hoặc xoay sở. (Định nghĩa: Chịu trách nhiệm về một cái gì đó hoặc thành công trong việc làm điều gì đó.)"
+   },
+   {
+    "q": "To give something to someone or make it available for them to use",
+    "a": 9,
+    "e": "'Provide' nghĩa là cung cấp. (Định nghĩa: Đưa một cái gì đó cho ai đó hoặc làm cho nó có sẵn để họ sử dụng.)"
+   }
+  ]
+ },
+ {
+  "id": "v2_02",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 2,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "propose",
+   "design",
+   "interpret",
+   "assess",
+   "respond",
+   "develop",
+   "support",
+   "conduct",
+   "present",
+   "organize"
+  ],
+  "q": [
+   {
+    "q": "To grow or cause to grow and become more advanced",
+    "a": 5,
+    "e": "'Develop' nghĩa là phát triển hoặc làm cho cái gì đó phát triển. (Định nghĩa: Phát triển hoặc làm cho phát triển và trở nên tiên tiến hơn.)"
+   },
+   {
+    "q": "To evaluate or estimate the nature, ability, or quality of",
+    "a": 3,
+    "e": "'Assess' nghĩa là đánh giá hoặc định giá. (Định nghĩa: Đánh giá hoặc ước tính bản chất, khả năng hoặc chất lượng của.)"
+   },
+   {
+    "q": "To plan and make a drawing or model of something",
+    "a": 1,
+    "e": "'Design' nghĩa là thiết kế. (Định nghĩa: Lên kế hoạch và vẽ hoặc tạo mô hình của một cái gì đó.)"
+   },
+   {
+    "q": "To arrange or put into a systematic order",
+    "a": 9,
+    "e": "'Organize' nghĩa là tổ chức, sắp xếp. (Định nghĩa: Sắp xếp hoặc đưa vào một trật tự có hệ thống.)"
+   },
+   {
+    "q": "To carry out or perform (a specific activity or process)",
+    "a": 7,
+    "e": "'Conduct' nghĩa là tiến hành hoặc thực hiện. (Định nghĩa: Tiến hành hoặc thực hiện (một hoạt động hoặc quá trình cụ thể).)"
+   }
+  ]
+ },
+ {
+  "id": "v2_03",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 3,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "enhance",
+   "reveal",
+   "sustain",
+   "consult",
+   "clarify",
+   "deduce",
+   "motivate",
+   "observe",
+   "resolve",
+   "navigate"
+  ],
+  "q": [
+   {
+    "q": "To provide someone with a reason for doing something",
+    "a": 6,
+    "e": "'Motivate' nghĩa là tạo động lực, thúc đẩy. (Định nghĩa: Cung cấp cho ai đó một lý do để làm điều gì đó.)"
+   },
+   {
+    "q": "To seek advice or information from someone",
+    "a": 3,
+    "e": "'Consult' nghĩa là tham khảo, hỏi ý kiến. (Định nghĩa: Tìm kiếm lời khuyên hoặc thông tin từ ai đó.)"
+   },
+   {
+    "q": "To make something known or visible",
+    "a": 1,
+    "e": "'Reveal' nghĩa là tiết lộ, làm lộ ra. (Định nghĩa: Làm cho điều gì đó được biết đến hoặc nhìn thấy.)"
+   },
+   {
+    "q": "To find a solution to a problem or difficulty",
+    "a": 8,
+    "e": "'Resolve' nghĩa là giải quyết, kiên quyết làm gì. (Định nghĩa: Tìm ra giải pháp cho một vấn đề hoặc khó khăn.)"
+   },
+   {
+    "q": "To plan and direct the course of a ship, aircraft, or other form of transport, or to find one's way",
+    "a": 9,
+    "e": "'Navigate' nghĩa là điều hướng, định vị, đi lại. (Định nghĩa: Lên kế hoạch và chỉ đạo hành trình của tàu, máy bay... hoặc tìm đường đi của một người.)"
+   }
+  ]
+ },
+ {
+  "id": "v2_04",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 4,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "interpret",
+   "enhance",
+   "deduce",
+   "grasp",
+   "clarify",
+   "evaluate",
+   "reflect",
+   "connect",
+   "unite",
+   "convey"
+  ],
+  "q": [
+   {
+    "q": "To understand something completely",
+    "a": 3,
+    "e": "'Grasp' nghĩa là nắm bắt, hiểu rõ. (Định nghĩa: Hiểu một cái gì đó hoàn toàn.)"
+   },
+   {
+    "q": "To carefully examine something in order to make a decision",
+    "a": 5,
+    "e": "'Evaluate' nghĩa là đánh giá. (Định nghĩa: Xem xét cẩn thận một cái gì đó để đưa ra quyết định.)"
+   },
+   {
+    "q": "To link or establish communication between two or more things",
+    "a": 7,
+    "e": "'Connect' nghĩa là kết nối. (Định nghĩa: Liên kết hoặc thiết lập giao tiếp giữa hai hoặc nhiều thứ.)"
+   },
+   {
+    "q": "To communicate or transport a message, idea, or feeling to someone",
+    "a": 9,
+    "e": "'Convey' nghĩa là truyền đạt. (Định nghĩa: Truyền đạt hoặc vận chuyển một thông điệp, ý tưởng hoặc cảm giác đến ai đó.)"
+   },
+   {
+    "q": "To make something better or more effective",
+    "a": 1,
+    "e": "'Enhance' nghĩa là nâng cao, cải thiện. (Định nghĩa: Làm cho một cái gì đó tốt hơn hoặc hiệu quả hơn.)"
+   }
+  ]
+ },
+ {
+  "id": "v2_05",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 5,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "maintain",
+   "distribute",
+   "suggest",
+   "expand",
+   "receive",
+   "protect",
+   "participate",
+   "reduce",
+   "discuss",
+   "support"
+  ],
+  "q": [
+   {
+    "q": "To become or make larger or more extensive",
+    "a": 3,
+    "e": "'Expand' nghĩa là mở rộng, phát triển. (Định nghĩa: Trở nên hoặc làm cho lớn hơn hoặc rộng lớn hơn.)"
+   },
+   {
+    "q": "To talk about something with another person or a group",
+    "a": 8,
+    "e": "'Discuss' nghĩa là thảo luận. (Định nghĩa: Nói về điều gì đó với người khác hoặc một nhóm.)"
+   },
+   {
+    "q": "To hold up or to give help or encouragement to",
+    "a": 9,
+    "e": "'Support' nghĩa là hỗ trợ, ủng hộ. (Định nghĩa: Nâng đỡ hoặc cung cấp sự giúp đỡ hoặc động viên cho.)"
+   },
+   {
+    "q": "To take part in an activity or event",
+    "a": 6,
+    "e": "'Participate' nghĩa là tham gia. (Định nghĩa: Tham gia vào một hoạt động hoặc sự kiện.)"
+   },
+   {
+    "q": "To give out or spread something around to several people or places",
+    "a": 1,
+    "e": "'Distribute' nghĩa là phân phát, phân phối. (Định nghĩa: Cung cấp hoặc lan truyền một cái gì đó xung quanh cho nhiều người hoặc nhiều nơi.)"
+   }
+  ]
+ },
+ {
+  "id": "v2_06",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 6,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "imagine",
+   "communicate",
+   "suggest",
+   "investigate",
+   "achieve",
+   "explore",
+   "perform",
+   "summarize",
+   "persuade",
+   "comply"
+  ],
+  "q": [
+   {
+    "q": "To exchange information or ideas with others",
+    "a": 1,
+    "e": "'Communicate' nghĩa là giao tiếp, trao đổi thông tin. (Định nghĩa: Trao đổi thông tin hoặc ý tưởng với người khác.)"
+   },
+   {
+    "q": "To carry out or fulfill a duty or action",
+    "a": 6,
+    "e": "'Perform' nghĩa là thực hiện, trình diễn. (Định nghĩa: Thực hiện hoặc hoàn thành một nhiệm vụ hoặc hành động.)"
+   },
+   {
+    "q": "To find out facts systematically or to examine a crime",
+    "a": 3,
+    "e": "'Investigate' nghĩa là điều tra, tìm hiểu. (Định nghĩa: Tìm ra sự thật một cách có hệ thống hoặc để kiểm tra một vụ phạm tội.)"
+   },
+   {
+    "q": "To state briefly the main points of something",
+    "a": 7,
+    "e": "'Summarize' nghĩa là tóm tắt. (Định nghĩa: Trình bày ngắn gọn những điểm chính của một cái gì đó.)"
+   },
+   {
+    "q": "To successfully reach or obtain a desired result or goal",
+    "a": 4,
+    "e": "'Achieve' nghĩa là đạt được, giành được. (Định nghĩa: Đạt được thành công hoặc đạt được một kết quả hoặc mục tiêu mong muốn.)"
+   }
+  ]
+ },
+ {
+  "id": "v2_07",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 7,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "select",
+   "begin",
+   "improve",
+   "speak",
+   "build",
+   "travel",
+   "understand",
+   "end",
+   "explain",
+   "listen"
+  ],
+  "q": [
+   {
+    "q": "To form or construct something",
+    "a": 4,
+    "e": "'Build' nghĩa là xây dựng hoặc tạo ra. (Định nghĩa: Tạo thành hoặc xây dựng một cái gì đó.)"
+   },
+   {
+    "q": "To comprehend or perceive the meaning of something",
+    "a": 6,
+    "e": "'Understand' nghĩa là hiểu, nắm bắt được. (Định nghĩa: Hiểu hoặc nhận thức được ý nghĩa của một cái gì đó.)"
+   },
+   {
+    "q": "To choose someone or something from a group",
+    "a": 0,
+    "e": "'Select' nghĩa là chọn lựa, lựa chọn. (Định nghĩa: Chọn ai đó hoặc một cái gì đó từ một nhóm.)"
+   },
+   {
+    "q": "To make something better",
+    "a": 2,
+    "e": "'Improve' nghĩa là cải thiện, làm cho tốt hơn. (Định nghĩa: Làm cho một cái gì đó tốt hơn.)"
+   },
+   {
+    "q": "To make something clear or easy to understand by describing or giving information about it",
+    "a": 8,
+    "e": "'Explain' nghĩa là giải thích, làm rõ. (Định nghĩa: Làm cho một cái gì đó rõ ràng hoặc dễ hiểu bằng cách mô tả hoặc cung cấp thông tin về nó.)"
+   }
+  ]
+ },
+ {
+  "id": "v2_08",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 8,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "collect",
+   "persuade",
+   "imagine",
+   "explore",
+   "reduce",
+   "succeed",
+   "observe",
+   "prepare",
+   "contain",
+   "propose"
+  ],
+  "q": [
+   {
+    "q": "To make something ready for use or for a specific purpose",
+    "a": 7,
+    "e": "'Prepare' nghĩa là chuẩn bị, làm cho sẵn sàng. (Định nghĩa: Làm cho một cái gì đó sẵn sàng để sử dụng hoặc cho một mục đích cụ thể.)"
+   },
+   {
+    "q": "To watch carefully, especially with attention to details or a purpose",
+    "a": 6,
+    "e": "'Observe' nghĩa là quan sát, theo dõi. (Định nghĩa: Xem xét cẩn thận, đặc biệt là chú ý đến các chi tiết hoặc một mục đích.)"
+   },
+   {
+    "q": "To make something less in amount, size, or intensity",
+    "a": 4,
+    "e": "'Reduce' nghĩa là giảm bớt, làm nhỏ lại. (Định nghĩa: Làm cho một cái gì đó ít hơn về số lượng, kích thước hoặc cường độ.)"
+   },
+   {
+    "q": "To form a mental image or concept of something not present or not yet real",
+    "a": 2,
+    "e": "'Imagine' nghĩa là tưởng tượng, hình dung. (Định nghĩa: Hình thành một hình ảnh tinh thần hoặc khái niệm về một cái gì đó không hiện diện hoặc chưa có thật.)"
+   },
+   {
+    "q": "To cause someone to do something through reasoning or argument",
+    "a": 1,
+    "e": "'Persuade' nghĩa là thuyết phục. (Định nghĩa: Khiến ai đó làm điều gì đó thông qua lý luận hoặc tranh luận.)"
+   }
+  ]
+ },
+ {
+  "id": "v2_09",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 9,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "publish",
+   "request",
+   "remove",
+   "attend",
+   "mention",
+   "gather",
+   "receive",
+   "propose",
+   "share",
+   "require"
+  ],
+  "q": [
+   {
+    "q": "To give a portion of something to another or others",
+    "a": 8,
+    "e": "'Share' nghĩa là chia sẻ, phân phát. (Định nghĩa: Cung cấp một phần của một cái gì đó cho người khác hoặc những người khác.)"
+   },
+   {
+    "q": "To be present at an event or meeting",
+    "a": 3,
+    "e": "'Attend' nghĩa là tham dự, có mặt. (Định nghĩa: Có mặt tại một sự kiện hoặc cuộc họp.)"
+   },
+   {
+    "q": "To put forward an idea or plan for consideration",
+    "a": 7,
+    "e": "'Propose' nghĩa là đề xuất, kiến nghị. (Định nghĩa: Đưa ra một ý tưởng hoặc kế hoạch để xem xét.)"
+   },
+   {
+    "q": "To ask for something formally or politely",
+    "a": 1,
+    "e": "'Request' nghĩa là yêu cầu, đề nghị. (Định nghĩa: Yêu cầu một cái gì đó một cách chính thức hoặc lịch sự.)"
+   },
+   {
+    "q": "To come together or bring things together",
+    "a": 5,
+    "e": "'Gather' nghĩa là tập hợp, thu gom. (Định nghĩa: Tập trung lại hoặc mang nhiều thứ lại với nhau.)"
+   }
+  ]
+ },
+ {
+  "id": "v2_10",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 10,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "whisper",
+   "delay",
+   "curiosity",
+   "collect",
+   "journey",
+   "praise",
+   "wander",
+   "courage",
+   "glance",
+   "reply"
+  ],
+  "q": [
+   {
+    "q": "To give an answer to a question or letter",
+    "a": 9,
+    "e": "'Reply' nghĩa là trả lời. (Định nghĩa: Đưa ra câu trả lời cho một câu hỏi hoặc lá thư.)"
+   },
+   {
+    "q": "To gather together a group of things or people",
+    "a": 3,
+    "e": "'Collect' nghĩa là thu thập, sưu tầm. (Định nghĩa: Tập hợp một nhóm đồ vật hoặc người lại với nhau.)"
+   },
+   {
+    "q": "An act of traveling from one place to another, usually over a long distance",
+    "a": 4,
+    "e": "'Journey' nghĩa là chuyến đi, cuộc hành trình. (Định nghĩa: Một hành động di chuyển từ nơi này sang nơi khác, thường là trên một quãng đường dài.)"
+   },
+   {
+    "q": "To express warm approval or admiration of",
+    "a": 5,
+    "e": "'Praise' nghĩa là khen ngợi, tán dương. (Định nghĩa: Bày tỏ sự tán thành hoặc ngưỡng mộ nồng nhiệt đối với.)"
+   },
+   {
+    "q": "To make someone or something late or to postpone",
+    "a": 1,
+    "e": "'Delay' nghĩa là trì hoãn. (Định nghĩa: Làm cho ai đó hoặc một cái gì đó bị muộn hoặc trì hoãn.)"
+   }
+  ]
+ },
+ {
+  "id": "v2_11",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 11,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "halt",
+   "cherish",
+   "depart",
+   "merge",
+   "revere",
+   "discard",
+   "commence",
+   "furnish",
+   "pursue",
+   "scatter"
+  ],
+  "q": [
+   {
+    "q": "To leave a place, especially to start a journey",
+    "a": 2,
+    "e": "'Depart' nghĩa là rời đi, khởi hành. (Định nghĩa: Rời khỏi một nơi, đặc biệt là để bắt đầu một cuộc hành trình.)"
+   },
+   {
+    "q": "To begin something",
+    "a": 6,
+    "e": "'Commence' nghĩa là bắt đầu. (Định nghĩa: Bắt đầu một cái gì đó.)"
+   },
+   {
+    "q": "To stop moving or doing something",
+    "a": 0,
+    "e": "'Halt' nghĩa là dừng lại. (Định nghĩa: Ngừng di chuyển hoặc làm điều gì đó.)"
+   },
+   {
+    "q": "To provide a house or room with furniture and other fittings",
+    "a": 7,
+    "e": "'Furnish' nghĩa là trang bị, cung cấp. (Định nghĩa: Cung cấp đồ nội thất và các phụ kiện khác cho một ngôi nhà hoặc căn phòng.)"
+   },
+   {
+    "q": "To follow or chase someone or something",
+    "a": 8,
+    "e": "'Pursue' nghĩa là theo đuổi. (Định nghĩa: Đi theo hoặc đuổi theo ai đó hoặc một cái gì đó.)"
+   }
+  ]
+ },
+ {
+  "id": "v2_12",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 12,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "start",
+   "display",
+   "listen",
+   "obtain",
+   "watch",
+   "mention",
+   "speak",
+   "assist",
+   "finish",
+   "form"
+  ],
+  "q": [
+   {
+    "q": "To get something by effort or request",
+    "a": 3,
+    "e": "'Obtain' nghĩa là đạt được hoặc có được thứ gì đó. (Định nghĩa: Có được một cái gì đó bằng nỗ lực hoặc yêu cầu.)"
+   },
+   {
+    "q": "To give shape to something",
+    "a": 9,
+    "e": "'Form' nghĩa là tạo hình hoặc hình thành. (Định nghĩa: Tạo hình dạng cho một cái gì đó.)"
+   },
+   {
+    "q": "To help someone",
+    "a": 7,
+    "e": "'Assist' nghĩa là hỗ trợ hoặc giúp đỡ. (Định nghĩa: Giúp đỡ ai đó.)"
+   },
+   {
+    "q": "To show something publicly",
+    "a": 1,
+    "e": "'Display' nghĩa là trưng bày hoặc hiển thị. (Định nghĩa: Hiển thị một cái gì đó một cách công khai.)"
+   },
+   {
+    "q": "To refer to or speak about something briefly",
+    "a": 5,
+    "e": "'Mention' nghĩa là đề cập đến. (Định nghĩa: Đề cập đến hoặc nói về một cái gì đó một cách ngắn gọn.)"
+   }
+  ]
+ },
+ {
+  "id": "v2_13",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 13,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "sleep",
+   "teach",
+   "read",
+   "enter",
+   "drink",
+   "listen",
+   "drive",
+   "exit",
+   "think",
+   "learn"
+  ],
+  "q": [
+   {
+    "q": "To come or go into a place",
+    "a": 3,
+    "e": "'Enter' nghĩa là đi vào, bước vào. (Định nghĩa: Đến hoặc đi vào một nơi.)"
+   },
+   {
+    "q": "To go out of a place",
+    "a": 7,
+    "e": "'Exit' nghĩa là đi ra, thoát ra. (Định nghĩa: Đi ra khỏi một nơi.)"
+   },
+   {
+    "q": "To give attention to sound",
+    "a": 5,
+    "e": "'Listen' nghĩa là lắng nghe. (Định nghĩa: Chú ý đến âm thanh.)"
+   },
+   {
+    "q": "To give instruction or impart knowledge to",
+    "a": 1,
+    "e": "'Teach' nghĩa là dạy, giảng dạy. (Định nghĩa: Cung cấp hướng dẫn hoặc truyền đạt kiến thức cho.)"
+   },
+   {
+    "q": "To gain knowledge or skill by study, experience, or being taught",
+    "a": 9,
+    "e": "'Learn' nghĩa là học, tiếp thu. (Định nghĩa: Có được kiến thức hoặc kỹ năng thông qua học tập, kinh nghiệm hoặc được dạy.)"
+   }
+  ]
+ },
+ {
+  "id": "v2_14",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 14,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "adapt",
+   "verify",
+   "conclude",
+   "define",
+   "generate",
+   "initiate",
+   "consume",
+   "identify",
+   "preserve",
+   "comply"
+  ],
+  "q": [
+   {
+    "q": "To begin or start a process or action",
+    "a": 5,
+    "e": "'Initiate' nghĩa là bắt đầu, khởi xướng. (Định nghĩa: Bắt đầu hoặc khởi động một quá trình hoặc hành động.)"
+   },
+   {
+    "q": "To eat, drink, or use something up",
+    "a": 6,
+    "e": "'Consume' nghĩa là tiêu thụ. (Định nghĩa: Ăn, uống hoặc sử dụng hết một cái gì đó.)"
+   },
+   {
+    "q": "To produce or create something",
+    "a": 4,
+    "e": "'Generate' nghĩa là tạo ra, phát sinh. (Định nghĩa: Sản xuất hoặc tạo ra một cái gì đó.)"
+   },
+   {
+    "q": "To bring something to an end or finish",
+    "a": 2,
+    "e": "'Conclude' nghĩa là kết luận, chấm dứt. (Định nghĩa: Đưa một cái gì đó đến hồi kết hoặc hoàn thành.)"
+   },
+   {
+    "q": "To recognize or establish the identity of something",
+    "a": 7,
+    "e": "'Identify' nghĩa là nhận dạng, xác định. (Định nghĩa: Nhận ra hoặc thiết lập danh tính của một cái gì đó.)"
+   }
+  ]
+ },
+ {
+  "id": "v2_15",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 15,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "recede",
+   "flourish",
+   "speak",
+   "abandon",
+   "witness",
+   "perceive",
+   "assemble",
+   "fabricate",
+   "reject",
+   "wander"
+  ],
+  "q": [
+   {
+    "q": "To utter words or articulate sounds",
+    "a": 2,
+    "e": "'Speak' nghĩa là nói, phát biểu. (Định nghĩa: Thốt ra từ ngữ hoặc phát âm thanh.)"
+   },
+   {
+    "q": "To bring or gather together in one place",
+    "a": 6,
+    "e": "'Assemble' nghĩa là tập hợp, lắp ráp. (Định nghĩa: Mang hoặc tập hợp lại với nhau ở một nơi.)"
+   },
+   {
+    "q": "To walk or move in a leisurely or aimless way",
+    "a": 9,
+    "e": "'Wander' nghĩa là đi lang thang, đi dạo. (Định nghĩa: Đi bộ hoặc di chuyển một cách nhàn nhã hoặc không mục đích.)"
+   },
+   {
+    "q": "To dismiss as inadequate, unacceptable, or faulty",
+    "a": 8,
+    "e": "'Reject' nghĩa là từ chối, bác bỏ. (Định nghĩa: Loại bỏ vì không đầy đủ, không thể chấp nhận hoặc bị lỗi.)"
+   },
+   {
+    "q": "To see an event, typically a crime or accident, take place",
+    "a": 4,
+    "e": "'Witness' nghĩa là chứng kiến, làm chứng. (Định nghĩa: Nhìn thấy một sự kiện, thường là tội phạm hoặc tai nạn, xảy ra.)"
+   }
+  ]
+ },
+ {
+  "id": "v2_16",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 16,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "control",
+   "receive",
+   "generate",
+   "repair",
+   "accept",
+   "finish",
+   "establish",
+   "plan",
+   "travel",
+   "operate"
+  ],
+  "q": [
+   {
+    "q": "To be given or handed something without any action on your part",
+    "a": 1,
+    "e": "'Receive' nghĩa là nhận, tiếp nhận. (Định nghĩa: Được trao hoặc đưa cho một cái gì đó mà không cần bất kỳ hành động nào từ phía bạn.)"
+   },
+   {
+    "q": "To willingly agree to take or approve something that is offered",
+    "a": 4,
+    "e": "'Accept' nghĩa là chấp nhận. (Định nghĩa: Sẵn lòng đồng ý nhận hoặc chấp thuận một cái gì đó được cung cấp.)"
+   },
+   {
+    "q": "To bring to an end; complete",
+    "a": 5,
+    "e": "'Finish' nghĩa là hoàn thành, kết thúc. (Định nghĩa: Đưa đến hồi kết; hoàn thành.)"
+   },
+   {
+    "q": "To go from one place to another, especially over a long distance",
+    "a": 8,
+    "e": "'Travel' nghĩa là đi lại, du lịch. (Định nghĩa: Đi từ nơi này sang nơi khác, đặc biệt là trên một quãng đường dài.)"
+   },
+   {
+    "q": "To restore something to a good condition after damage",
+    "a": 3,
+    "e": "'Repair' nghĩa là sửa chữa. (Định nghĩa: Khôi phục một cái gì đó về trạng thái tốt sau khi bị hư hại.)"
+   }
+  ]
+ },
+ {
+  "id": "v2_17",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 17,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "anticipate",
+   "restore",
+   "devote",
+   "comply",
+   "capture",
+   "relate",
+   "confirm",
+   "inspect",
+   "retain",
+   "preserve"
+  ],
+  "q": [
+   {
+    "q": "To give all or most of one's time or resources to a person or activity",
+    "a": 2,
+    "e": "'Devote' nghĩa là cống hiến, dành trọn. (Định nghĩa: Dành tất cả hoặc hầu hết thời gian hoặc nguồn lực của một người cho một người hoặc hoạt động.)"
+   },
+   {
+    "q": "To make or show a connection between (things)",
+    "a": 5,
+    "e": "'Relate' nghĩa là liên hệ, liên quan. (Định nghĩa: Tạo ra hoặc chỉ ra mối liên hệ giữa (các sự vật).)"
+   },
+   {
+    "q": "To look at (something) closely, typically to assess its condition or suitability",
+    "a": 7,
+    "e": "'Inspect' nghĩa là kiểm tra, thanh tra. (Định nghĩa: Nhìn vào (một cái gì đó) một cách chặt chẽ, thường là để đánh giá tình trạng hoặc sự phù hợp của nó.)"
+   },
+   {
+    "q": "To take into one's possession or control by force",
+    "a": 4,
+    "e": "'Capture' nghĩa là bắt giữ, chiếm lấy. (Định nghĩa: Chiếm đoạt hoặc kiểm soát bằng vũ lực.)"
+   },
+   {
+    "q": "To maintain (something) in its original or existing state",
+    "a": 9,
+    "e": "'Preserve' nghĩa là bảo tồn, giữ gìn. (Định nghĩa: Duy trì (một cái gì đó) ở trạng thái ban đầu hoặc hiện tại của nó.)"
+   }
+  ]
+ },
+ {
+  "id": "v2_18",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 18,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "figure",
+   "board",
+   "cottage",
+   "army",
+   "desk",
+   "crowd",
+   "carpet",
+   "character",
+   "case",
+   "example"
+  ],
+  "q": [
+   {
+    "q": "A large organized group of soldiers trained for war and defense",
+    "a": 3,
+    "e": "'Army' nghĩa là quân đội. (Định nghĩa: Một nhóm lớn có tổ chức gồm những người lính được huấn luyện cho chiến tranh và phòng thủ.)"
+   },
+   {
+    "q": "A covering for floors is called a/an",
+    "a": 6,
+    "e": "'Carpet' nghĩa là tấm thảm. (Định nghĩa: Một vật che phủ cho sàn nhà được gọi là thảm.)"
+   },
+   {
+    "q": "A type of house in the country is called a/an",
+    "a": 2,
+    "e": "'Cottage' nghĩa là nhà tranh, nhà nhỏ ở nông thôn. (Định nghĩa: Một loại nhà ở nông thôn được gọi là nhà tranh.)"
+   },
+   {
+    "q": "A large group of people together is called a/an",
+    "a": 5,
+    "e": "'Crowd' nghĩa là đám đông. (Định nghĩa: Một nhóm lớn người tụ tập cùng nhau được gọi là đám đông.)"
+   },
+   {
+    "q": "A type of table used for work is called a/an",
+    "a": 4,
+    "e": "'Desk' nghĩa là bàn làm việc. (Định nghĩa: Một loại bàn được sử dụng để làm việc được gọi là bàn làm việc.)"
+   }
+  ]
+ },
+ {
+  "id": "v2_19",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 19,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "dialogue",
+   "citizen",
+   "explore",
+   "glimpse",
+   "predict",
+   "interpret",
+   "sustain",
+   "advocate",
+   "narrate",
+   "depict"
+  ],
+  "q": [
+   {
+    "q": "To say or estimate that a specified thing will happen in the future",
+    "a": 4,
+    "e": "'Predict' nghĩa là dự đoán. (Định nghĩa: Nói hoặc ước tính rằng một điều cụ thể sẽ xảy ra trong tương lai.)"
+   },
+   {
+    "q": "To cause or allow something to continue for a period of time",
+    "a": 6,
+    "e": "'Sustain' nghĩa là duy trì. (Định nghĩa: Gây ra hoặc cho phép một cái gì đó tiếp tục trong một khoảng thời gian.)"
+   },
+   {
+    "q": "To explain the meaning of (information, words, or actions)",
+    "a": 5,
+    "e": "'Interpret' nghĩa là phiên dịch hoặc giải thích. (Định nghĩa: Giải thích ý nghĩa của (thông tin, từ ngữ hoặc hành động).)"
+   },
+   {
+    "q": "To tell a story or give an account of something",
+    "a": 8,
+    "e": "'Narrate' nghĩa là kể chuyện, tường thuật. (Định nghĩa: Kể một câu chuyện hoặc tường thuật về một cái gì đó.)"
+   },
+   {
+    "q": "To show or illustrate something in a painting, drawing, or photograph",
+    "a": 9,
+    "e": "'Depict' nghĩa là miêu tả. (Định nghĩa: Hiển thị hoặc minh họa một cái gì đó trong một bức tranh, bản vẽ hoặc bức ảnh.)"
+   }
+  ]
+ },
+ {
+  "id": "v2_20",
+  "source": "own",
+  "status": "ready",
+  "t": "v2",
+  "n": 20,
+  "instr": "Complete each definition using a word from the drop-down list.",
+  "o": [
+   "establish",
+   "acquire",
+   "distribute",
+   "maintain",
+   "overcome",
+   "implement",
+   "negotiate",
+   "prioritize",
+   "analyze",
+   "innovate"
+  ],
+  "q": [
+   {
+    "q": "To get or obtain something",
+    "a": 1,
+    "e": "'Acquire' nghĩa là thu được, có được. (Định nghĩa: Có được hoặc đạt được một cái gì đó.)"
+   },
+   {
+    "q": "To set up or create something",
+    "a": 0,
+    "e": "'Establish' nghĩa là thiết lập, thành lập. (Định nghĩa: Thiết lập hoặc tạo ra một cái gì đó.)"
+   },
+   {
+    "q": "To arrange items or tasks in order of importance",
+    "a": 7,
+    "e": "'Prioritize' nghĩa là ưu tiên. (Định nghĩa: Sắp xếp các mục hoặc nhiệm vụ theo thứ tự quan trọng.)"
+   },
+   {
+    "q": "To put a decision, plan, or agreement into effect",
+    "a": 5,
+    "e": "'Implement' nghĩa là thực hiện, triển khai. (Định nghĩa: Đưa một quyết định, kế hoạch hoặc thỏa thuận vào hiệu lực.)"
+   },
+   {
+    "q": "To examine something in detail, typically for purposes of explanation and interpretation",
+    "a": 8,
+    "e": "'Analyze' nghĩa là phân tích. (Định nghĩa: Kiểm tra một cái gì đó một cách chi tiết, thường là cho mục đích giải thích và diễn giải.)"
+   }
+  ]
+ }
+]

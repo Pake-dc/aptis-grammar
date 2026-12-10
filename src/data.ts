@@ -14,6 +14,7 @@ export const SKILL_NAMES: Record<SkillCode, string> = {
   l: 'Nghe',
   w: 'Viết',
   s: 'Nói',
+  v: 'Từ vựng',
 };
 
 export const SKILL_LIST: Array<{ k: SkillCode; n: string; d: string; c: string }> = [
@@ -22,6 +23,7 @@ export const SKILL_LIST: Array<{ k: SkillCode; n: string; d: string; c: string }
   { k: 'w', n: 'Viết', d: 'Phát triển kỹ năng viết', c: '#3fa877' },
   { k: 's', n: 'Nói', d: 'Chuẩn bị cho phần thi nói', c: '#d9534f' },
   { k: 'g', n: 'Ngữ pháp', d: 'Bài tập từ cơ bản đến nâng cao', c: '#4a78e6' },
+  { k: 'v', n: 'Từ vựng', d: 'Từ và nghĩa theo chủ đề', c: '#c77d1e' },
 ];
 
 export interface PartMeta {
@@ -42,6 +44,10 @@ export const PART_META: Record<PartCode, PartMeta> = {
   l2: { k: 'l', n: 'Part 2 · 4 người nói', def: 2, min: 3, hasOwn: true },
   l3: { k: 'l', n: 'Part 3 · Nam, nữ hay cả hai', def: 1, min: 4, hasOwn: true },
   l4: { k: 'l', n: 'Part 4 · Độc thoại', def: 1, min: 5, hasOwn: true },
+  v1: { k: 'v', n: 'Phần 1 · Từ đồng nghĩa', def: 1, min: 2, hasOwn: true },
+  v2: { k: 'v', n: 'Phần 2 · Hoàn thành định nghĩa', def: 1, min: 2, hasOwn: true },
+  v3: { k: 'v', n: 'Phần 3 · Hoàn thành câu', def: 1, min: 2, hasOwn: true },
+  v4: { k: 'v', n: 'Phần 4 · Kết hợp từ', def: 1, min: 2, hasOwn: true },
   w1: { k: 'w', n: 'Part 1 · Trả lời ngắn', def: 1, min: 3, hasReal: true },
   w2: { k: 'w', n: 'Part 2 · Điền form 20–30 từ', def: 1, min: 7, hasReal: true },
   w3: { k: 'w', n: 'Part 3 · Chat 30–40 từ', def: 1, min: 10, hasReal: true },
@@ -51,6 +57,7 @@ export const PART_META: Record<PartCode, PartMeta> = {
   s2: { k: 's', n: 'Part 2 · Tả ảnh', def: 1, min: 3, hasReal: true },
   s3: { k: 's', n: 'Part 3 · So sánh 2 ảnh', def: 1, min: 3, hasReal: true },
   s4: { k: 's', n: 'Part 4 · Chủ đề trừu tượng', def: 1, min: 4, hasReal: true },
+  s5: { k: 's', n: 'Luyện theo chủ đề · Tả ảnh & nêu ý kiến', def: 1, min: 3, hasOwn: true },
 };
 
 export interface MockConfig {
@@ -145,6 +152,11 @@ const PART_FILE: Partial<Record<PartCode, string>> = {
   l2: 'listening_p2.json',
   l3: 'listening_p3.json',
   l4: 'listening_p4.json',
+  v1: 'vocab_v1.json',
+  v2: 'vocab_v2.json',
+  v3: 'vocab_v3.json',
+  v4: 'vocab_v4.json',
+  s5: 'speaking_p2_topics.json',
 };
 
 export async function loadExams(): Promise<ExamBundle[]> {
@@ -235,6 +247,10 @@ export function titleOf(t: PartCode, d: AnyItemData, exams: ExamBundle[] = []): 
       .replace(/[.\s]+$/, '')
       .replace(/^./, (c) => c.toUpperCase());
   }
+  if (t === 'v1' || t === 'v2' || t === 'v3' || t === 'v4') {
+    return `Bài ${(d as { n: number }).n}`;
+  }
+  if (t === 's5') return (d as { topic: string }).topic;
   if (t === 'w5') return `Bài hình ${(d as WritingSpeakingTask).n}`;
   const ws = d as WritingSpeakingTask;
   if (PART_META[t].k === 'w') {

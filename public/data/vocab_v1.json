@@ -1,0 +1,962 @@
+[
+ {
+  "id": "v1_01",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 1,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "connect",
+   "examine",
+   "talk",
+   "push",
+   "choose",
+   "receive",
+   "begin",
+   "tell",
+   "read",
+   "get"
+  ],
+  "q": [
+   {
+    "q": "commence",
+    "a": 6,
+    "e": "Bắt đầu hoặc khởi đầu."
+   },
+   {
+    "q": "acquire",
+    "a": 9,
+    "e": "Thu được hoặc có được; get cũng có nghĩa nhận được."
+   },
+   {
+    "q": "select",
+    "a": 4,
+    "e": "Lựa chọn hoặc chọn ra; cùng chỉ hành động đưa ra quyết định."
+   },
+   {
+    "q": "peruse",
+    "a": 8,
+    "e": "Đọc kỹ hoặc nghiên cứu; read nghĩa là đọc, gần nghĩa trong ngữ cảnh xem xét tài liệu."
+   },
+   {
+    "q": "narrate",
+    "a": 7,
+    "e": "Kể lại hoặc thuật lại câu chuyện, thông tin."
+   }
+  ]
+ },
+ {
+  "id": "v1_02",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 2,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "build",
+   "inquire",
+   "create",
+   "get",
+   "travel",
+   "assist",
+   "discover",
+   "permit",
+   "comprehend",
+   "scatter"
+  ],
+  "q": [
+   {
+    "q": "understand",
+    "a": 8,
+    "e": "Hiểu rõ, nắm bắt được nội dung."
+   },
+   {
+    "q": "ask",
+    "a": 1,
+    "e": "Hỏi, tìm hiểu thông tin."
+   },
+   {
+    "q": "help",
+    "a": 5,
+    "e": "Giúp đỡ, hỗ trợ ai đó."
+   },
+   {
+    "q": "allow",
+    "a": 7,
+    "e": "Cho phép hoặc cấp phép."
+   },
+   {
+    "q": "obtain",
+    "a": 3,
+    "e": "Đạt được, thu được hoặc nhận được."
+   }
+  ]
+ },
+ {
+  "id": "v1_03",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 3,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "hope",
+   "reply",
+   "gather",
+   "travel",
+   "make",
+   "look",
+   "attempt",
+   "find",
+   "suggest",
+   "leave"
+  ],
+  "q": [
+   {
+    "q": "fabricate",
+    "a": 4,
+    "e": "Chế tạo, sản xuất hoặc tạo ra."
+   },
+   {
+    "q": "exit",
+    "a": 9,
+    "e": "Rời khỏi, rời đi (động từ)."
+   },
+   {
+    "q": "respond",
+    "a": 1,
+    "e": "Phản hồi, đáp lại, trả lời."
+   },
+   {
+    "q": "gaze",
+    "a": 5,
+    "e": "Nhìn, quan sát; gaze mang sắc thái nhìn chăm chú."
+   },
+   {
+    "q": "try",
+    "a": 6,
+    "e": "Thử, cố gắng thực hiện điều gì đó."
+   }
+  ]
+ },
+ {
+  "id": "v1_04",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 4,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "find",
+   "journey",
+   "appear",
+   "talk",
+   "modify",
+   "plan",
+   "use",
+   "create",
+   "leave",
+   "end"
+  ],
+  "q": [
+   {
+    "q": "emerge",
+    "a": 2,
+    "e": "Xuất hiện, nổi lên, hiện ra."
+   },
+   {
+    "q": "amend",
+    "a": 4,
+    "e": "Sửa đổi, bổ sung hoặc điều chỉnh để cải thiện."
+   },
+   {
+    "q": "depart",
+    "a": 8,
+    "e": "Rời đi, khởi hành."
+   },
+   {
+    "q": "terminate",
+    "a": 9,
+    "e": "Chấm dứt hoặc kết thúc một quá trình."
+   },
+   {
+    "q": "utilize",
+    "a": 6,
+    "e": "Tận dụng hoặc sử dụng; use là động từ chung."
+   }
+  ]
+ },
+ {
+  "id": "v1_05",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 5,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "make",
+   "push",
+   "donate",
+   "run",
+   "view",
+   "stroll",
+   "rush",
+   "finish",
+   "provide",
+   "grip"
+  ],
+  "q": [
+   {
+    "q": "give",
+    "a": 2,
+    "e": "Cho hoặc tặng; donate thường chỉ hiến tặng, quyên góp."
+   },
+   {
+    "q": "create",
+    "a": 0,
+    "e": "Tạo ra, sáng tạo hoặc làm ra."
+   },
+   {
+    "q": "walk",
+    "a": 5,
+    "e": "Đi bộ; stroll là đi dạo thư thái."
+   },
+   {
+    "q": "end",
+    "a": 7,
+    "e": "Kết thúc hoặc hoàn thành một hoạt động."
+   },
+   {
+    "q": "see",
+    "a": 4,
+    "e": "Nhìn thấy, quan sát hoặc ngắm nhìn."
+   }
+  ]
+ },
+ {
+  "id": "v1_06",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 6,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "predict",
+   "join",
+   "manage",
+   "finish",
+   "explore",
+   "declare",
+   "design",
+   "allow",
+   "suggest",
+   "obtain"
+  ],
+  "q": [
+   {
+    "q": "connect",
+    "a": 1,
+    "e": "'Connect' (kết nối) và 'join' (tham gia, nối vào) có ý nghĩa tương đồng khi nói về việc liên kết hai hoặc nhiều thứ lại với nhau."
+   },
+   {
+    "q": "state",
+    "a": 5,
+    "e": "'State' nghĩa là tuyên bố, phát biểu chính thức. 'Declare' cũng có nghĩa là tuyên bố, công bố. Cả hai đều chỉ hành động trình bày thông tin một cách trang trọng."
+   },
+   {
+    "q": "permit",
+    "a": 7,
+    "e": "'Permit' (cho phép) và 'allow' (cho phép) là hai từ đồng nghĩa, đều chỉ việc chấp thuận hoặc cấp quyền làm điều gì đó."
+   },
+   {
+    "q": "complete",
+    "a": 3,
+    "e": "'Complete' (hoàn thành) và 'finish' (kết thúc, hoàn tất) đều mang ý nghĩa là làm xong một công việc hay nhiệm vụ."
+   },
+   {
+    "q": "receive",
+    "a": 9,
+    "e": "'Receive' nghĩa là nhận được, tiếp nhận. 'Obtain' cũng có nghĩa là đạt được, thu được. Cả hai đều chỉ hành động có được một thứ gì đó."
+   }
+  ]
+ },
+ {
+  "id": "v1_07",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 7,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "repair",
+   "dwelling",
+   "discover",
+   "present",
+   "travel",
+   "build",
+   "purchase",
+   "imagine",
+   "drive",
+   "listen"
+  ],
+  "q": [
+   {
+    "q": "buy",
+    "a": 6,
+    "e": "'Buy' (mua) và 'purchase' (mua, sắm) là hai từ đồng nghĩa, thường được dùng để chỉ hành động trao đổi tiền lấy hàng hóa hoặc dịch vụ."
+   },
+   {
+    "q": "house",
+    "a": 1,
+    "e": "'House' nghĩa là ngôi nhà, nơi ở. 'Dwelling' cũng có nghĩa là nơi cư trú, chỗ ở. Cả hai đều chỉ một cấu trúc dùng để sinh sống."
+   },
+   {
+    "q": "mend",
+    "a": 0,
+    "e": "'Mend' (sửa chữa, vá) và 'repair' (khắc phục, sửa chữa) đều có nghĩa là đưa một vật bị hỏng trở lại trạng thái tốt hoặc hoạt động được."
+   },
+   {
+    "q": "journey",
+    "a": 4,
+    "e": "'Journey' (chuyến đi, hành trình) là một danh từ chỉ hành trình, trong khi 'travel' (du lịch, đi lại) là động từ chỉ hành động di chuyển. Tuy nhiên, 'travel' cũng có thể là danh từ ('travels' - những chuyến đi), và chúng liên quan chặt chẽ đến khái niệm di chuyển từ nơi này sang nơi khác."
+   },
+   {
+    "q": "gift",
+    "a": 3,
+    "e": "'Gift' (món quà) và 'present' (món quà) là hai từ đồng nghĩa hoàn hảo, đều chỉ vật được tặng cho ai đó."
+   }
+  ]
+ },
+ {
+  "id": "v1_08",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 8,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "gather",
+   "aid",
+   "perform",
+   "stop",
+   "destroy",
+   "examine",
+   "build",
+   "listen",
+   "offer",
+   "arrive"
+  ],
+  "q": [
+   {
+    "q": "cease",
+    "a": 3,
+    "e": "'Cease' nghĩa là ngừng hoặc chấm dứt, 'stop' cũng có nghĩa tương tự. Hai từ này đồng nghĩa với nhau."
+   },
+   {
+    "q": "inspect",
+    "a": 5,
+    "e": "'Inspect' nghĩa là kiểm tra kỹ lưỡng, 'examine' cũng có nghĩa là xem xét hoặc kiểm tra chi tiết. Chúng đồng nghĩa trong nhiều ngữ cảnh."
+   },
+   {
+    "q": "present",
+    "a": 8,
+    "e": "'Present' (động từ) nghĩa là dâng tặng hoặc trình bày, 'offer' cũng có nghĩa là đề nghị hoặc tặng. Hai từ này có thể thay thế cho nhau."
+   },
+   {
+    "q": "construct",
+    "a": 6,
+    "e": "'Construct' nghĩa là xây dựng, 'build' cũng có nghĩa là dựng lên hoặc tạo ra. Đây là các từ đồng nghĩa."
+   },
+   {
+    "q": "assist",
+    "a": 1,
+    "e": "'Assist' nghĩa là hỗ trợ hoặc giúp đỡ, 'aid' cũng có nghĩa là giúp sức hoặc cứu trợ. Chúng là từ đồng nghĩa."
+   }
+  ]
+ },
+ {
+  "id": "v1_09",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 9,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "listen",
+   "wish",
+   "discover",
+   "plan",
+   "erect",
+   "talk",
+   "develop",
+   "understand",
+   "move",
+   "imagine"
+  ],
+  "q": [
+   {
+    "q": "go",
+    "a": 8,
+    "e": "'Go' nghĩa là đi, 'move' nghĩa là di chuyển. Trong nhiều ngữ cảnh, hai từ này có thể thay thế cho nhau."
+   },
+   {
+    "q": "speak",
+    "a": 5,
+    "e": "'Speak' nghĩa là nói, 'talk' cũng nghĩa là nói chuyện. Cả hai đều chỉ hành động dùng lời nói để giao tiếp."
+   },
+   {
+    "q": "find",
+    "a": 2,
+    "e": "'Find' nghĩa là tìm thấy, 'discover' nghĩa là khám phá ra hoặc tìm ra. Chúng là từ đồng nghĩa trong ngữ cảnh tìm kiếm."
+   },
+   {
+    "q": "build",
+    "a": 4,
+    "e": "'Build' nghĩa là xây dựng, 'erect' cũng có nghĩa là dựng lên hoặc xây dựng. Chúng là từ đồng nghĩa."
+   },
+   {
+    "q": "desire",
+    "a": 1,
+    "e": "'Desire' nghĩa là mong muốn, 'wish' cũng có nghĩa là ước muốn hoặc mong muốn. Đây là từ đồng nghĩa."
+   }
+  ]
+ },
+ {
+  "id": "v1_10",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 10,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "work",
+   "rest",
+   "display",
+   "question",
+   "run",
+   "begin",
+   "plan",
+   "guide",
+   "answer",
+   "eat"
+  ],
+  "q": [
+   {
+    "q": "start",
+    "a": 5,
+    "e": "'Start' (bắt đầu) và 'begin' (khởi đầu) là hai động từ đồng nghĩa, thường được dùng thay thế cho nhau."
+   },
+   {
+    "q": "inquire",
+    "a": 3,
+    "e": "'Inquire' (hỏi, điều tra) và 'question' (hỏi, chất vấn) đều là động từ dùng để tìm kiếm thông tin."
+   },
+   {
+    "q": "show",
+    "a": 2,
+    "e": "'Show' (chỉ ra, trưng bày) và 'display' (trưng bày, thể hiện) đều là động từ chỉ hành động phô bày thứ gì đó."
+   },
+   {
+    "q": "job",
+    "a": 0,
+    "e": "'Job' (công việc) và 'work' (việc làm) là hai danh từ đồng nghĩa, chỉ một nhiệm vụ hoặc nghề nghiệp."
+   },
+   {
+    "q": "relax",
+    "a": 1,
+    "e": "'Relax' nghĩa là thư giãn, nghỉ ngơi. 'Rest' cũng có nghĩa là nghỉ ngơi, ngơi nghỉ. Cả hai đều chỉ trạng thái ngừng hoạt động để hồi phục."
+   }
+  ]
+ },
+ {
+  "id": "v1_11",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 11,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "imagine",
+   "teach",
+   "ready",
+   "travel",
+   "hear",
+   "discover",
+   "sleep",
+   "eat",
+   "watch",
+   "applaud"
+  ],
+  "q": [
+   {
+    "q": "detect",
+    "a": 5,
+    "e": "'Detect' nghĩa là phát hiện, nhận ra. 'Discover' cũng có nghĩa là khám phá, phát hiện ra. Cả hai từ đều chỉ hành động tìm ra hoặc nhận biết điều gì đó."
+   },
+   {
+    "q": "observe",
+    "a": 8,
+    "e": "'Observe' nghĩa là quan sát, theo dõi. 'Watch' cũng có nghĩa là nhìn hoặc theo dõi một cách tập trung, làm cho chúng đồng nghĩa trong nhiều tình huống."
+   },
+   {
+    "q": "prepare",
+    "a": 2,
+    "e": "'Prepare' nghĩa là chuẩn bị, sẵn sàng. 'Ready' (động từ) cũng có nghĩa là chuẩn bị sẵn sàng cho điều gì đó. Chúng là từ đồng nghĩa."
+   },
+   {
+    "q": "consume",
+    "a": 7,
+    "e": "'Consume' nghĩa là tiêu thụ, ăn uống. 'Eat' đặc biệt chỉ hành động ăn, và 'consume' thường bao hàm 'eat' khi nói về thức ăn."
+   },
+   {
+    "q": "praise",
+    "a": 9,
+    "e": "'Praise' nghĩa là khen ngợi, tán dương. 'Applaud' nghĩa là vỗ tay tán thưởng, thường là một hình thức biểu đạt sự khen ngợi."
+   }
+  ]
+ },
+ {
+  "id": "v1_12",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 12,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "destroy",
+   "comprehend",
+   "read",
+   "join",
+   "collect",
+   "travel",
+   "insert",
+   "answer",
+   "bend",
+   "finish"
+  ],
+  "q": [
+   {
+    "q": "gather",
+    "a": 4,
+    "e": "'Gather' có nghĩa là tập hợp hoặc thu thập, và 'collect' cũng mang nghĩa tương tự là gom lại hoặc sưu tầm."
+   },
+   {
+    "q": "reply",
+    "a": 7,
+    "e": "'Reply' nghĩa là trả lời hoặc hồi đáp, đồng nghĩa với 'answer' cũng có nghĩa là trả lời."
+   },
+   {
+    "q": "connect",
+    "a": 3,
+    "e": "'Connect' nghĩa là kết nối, liên kết. 'Join' cũng có nghĩa là nối lại, kết hợp. Cả hai đều chỉ hành động liên kết các thứ lại với nhau."
+   },
+   {
+    "q": "conclude",
+    "a": 9,
+    "e": "'Conclude' nghĩa là kết thúc, hoàn tất. 'Finish' cũng có nghĩa là hoàn thành, kết thúc. Cả hai đều chỉ hành động đưa một việc gì đó đến hồi kết."
+   },
+   {
+    "q": "grasp",
+    "a": 1,
+    "e": "'Grasp' trong ngữ cảnh hiểu biết nghĩa là nắm bắt, hiểu rõ, tương tự như 'comprehend' cũng có nghĩa là thấu hiểu, lĩnh hội."
+   }
+  ]
+ },
+ {
+  "id": "v1_13",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 13,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "examine",
+   "respond",
+   "create",
+   "help",
+   "journey",
+   "obtain",
+   "exit",
+   "develop",
+   "inquire",
+   "connect"
+  ],
+  "q": [
+   {
+    "q": "leave",
+    "a": 6,
+    "e": "Cả 'leave' và 'exit' đều mang nghĩa rời khỏi một nơi nào đó."
+   },
+   {
+    "q": "aid",
+    "a": 3,
+    "e": "'Aid' và 'help' là những từ đồng nghĩa, chỉ hành động hỗ trợ hoặc giúp đỡ ai đó."
+   },
+   {
+    "q": "make",
+    "a": 2,
+    "e": "'Make' và 'create' đều có nghĩa là tạo ra hoặc sản xuất ra một thứ gì đó."
+   },
+   {
+    "q": "check",
+    "a": 0,
+    "e": "Khi bạn 'check' hoặc 'examine' một cái gì đó, bạn đang kiểm tra nó một cách cẩn thận để tìm lỗi hoặc thông tin."
+   },
+   {
+    "q": "query",
+    "a": 8,
+    "e": "Cả 'query' và 'inquire' đều có nghĩa là hỏi hoặc đặt câu hỏi để tìm kiếm thông tin."
+   }
+  ]
+ },
+ {
+  "id": "v1_14",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 14,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "report",
+   "manage",
+   "alter",
+   "use",
+   "dwell",
+   "examine",
+   "stop",
+   "perform",
+   "issue",
+   "choose"
+  ],
+  "q": [
+   {
+    "q": "reside",
+    "a": 4,
+    "e": "'Reside' và 'dwell' đều có nghĩa là sinh sống hoặc ở tại một nơi nào đó."
+   },
+   {
+    "q": "execute",
+    "a": 7,
+    "e": "'Execute' nghĩa là thực hiện, thi hành. 'Perform' cũng có nghĩa là thực hiện, làm. Cả hai đều chỉ hành động hoàn thành một công việc."
+   },
+   {
+    "q": "opt",
+    "a": 9,
+    "e": "'Opt' là lựa chọn, 'choose' cũng là lựa chọn. Chúng là các từ đồng nghĩa."
+   },
+   {
+    "q": "employ",
+    "a": 3,
+    "e": "'Employ' (trong ngữ cảnh sử dụng một cái gì đó) và 'use' đều có nghĩa là sử dụng hoặc tận dụng."
+   },
+   {
+    "q": "desist",
+    "a": 6,
+    "e": "'Desist' nghĩa là ngừng hoặc chấm dứt một hành động, đồng nghĩa với 'stop'."
+   }
+  ]
+ },
+ {
+  "id": "v1_15",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 15,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "explore",
+   "perform",
+   "live",
+   "struggle",
+   "reveal",
+   "imagine",
+   "consider",
+   "share",
+   "examine",
+   "treasure"
+  ],
+  "q": [
+   {
+    "q": "dwell",
+    "a": 2,
+    "e": "'Dwell' và 'live' đều có nghĩa là sinh sống hoặc cư trú tại một nơi nào đó. Chúng là từ đồng nghĩa."
+   },
+   {
+    "q": "distribute",
+    "a": 7,
+    "e": "'Distribute' nghĩa là phân phát, phân phối; 'share' nghĩa là chia sẻ, phân chia. Trong ngữ cảnh phân chia cho nhiều người, chúng là đồng nghĩa."
+   },
+   {
+    "q": "disclose",
+    "a": 4,
+    "e": "'Disclose' nghĩa là tiết lộ, công khai một thông tin bí mật; 'reveal' cũng có nghĩa là tiết lộ, bộc lộ ra điều gì. Đây là từ đồng nghĩa."
+   },
+   {
+    "q": "cherish",
+    "a": 9,
+    "e": "'Cherish' nghĩa là trân trọng, ấp ủ; 'treasure' cũng có nghĩa là trân trọng, coi như báu vật. Chúng là từ đồng nghĩa thể hiện sự quý trọng."
+   },
+   {
+    "q": "ponder",
+    "a": 6,
+    "e": "'Ponder' nghĩa là suy ngẫm, cân nhắc kỹ lưỡng; 'consider' cũng nghĩa là xem xét, cân nhắc. Chúng là từ đồng nghĩa trong việc suy nghĩ sâu sắc về một vấn đề."
+   }
+  ]
+ },
+ {
+  "id": "v1_16",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 16,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "shout",
+   "uncover",
+   "design",
+   "reflect",
+   "trip",
+   "arrive",
+   "offer",
+   "repair",
+   "allow",
+   "enter"
+  ],
+  "q": [
+   {
+    "q": "discover",
+    "a": 1,
+    "e": "Discover nghĩa là khám phá; uncover là khám phá hoặc phát hiện điều bị che giấu."
+   },
+   {
+    "q": "let",
+    "a": 8,
+    "e": "Let và allow đều nghĩa là cho phép hoặc chấp thuận."
+   },
+   {
+    "q": "fix",
+    "a": 7,
+    "e": "Fix và repair đều nghĩa là sửa chữa, khắc phục vật bị hỏng."
+   },
+   {
+    "q": "travel",
+    "a": 4,
+    "e": "Travel và trip gần nghĩa trong ngữ cảnh danh từ liên quan đến chuyến đi, hành trình."
+   },
+   {
+    "q": "contemplate",
+    "a": 3,
+    "e": "Contemplate và reflect đều chỉ suy ngẫm, suy nghĩ sâu sắc."
+   }
+  ]
+ },
+ {
+  "id": "v1_17",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 17,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "collect",
+   "undertake",
+   "solve",
+   "disperse",
+   "analyze",
+   "investigate",
+   "uncover",
+   "merge",
+   "obstruct",
+   "undertaking"
+  ],
+  "q": [
+   {
+    "q": "explore",
+    "a": 5,
+    "e": "Explore là khám phá, tìm hiểu kỹ; investigate là điều tra, tìm hiểu sâu để phát hiện sự thật."
+   },
+   {
+    "q": "assemble",
+    "a": 0,
+    "e": "Assemble là tập hợp, lắp ráp; collect là thu thập, gom lại."
+   },
+   {
+    "q": "reveal",
+    "a": 6,
+    "e": "Reveal là tiết lộ; uncover là phát hiện hoặc làm lộ ra điều bị giấu."
+   },
+   {
+    "q": "resolve",
+    "a": 2,
+    "e": "Resolve và solve đều chỉ giải quyết vấn đề, tìm cách khắc phục khó khăn."
+   },
+   {
+    "q": "venture",
+    "a": 9,
+    "e": "Venture là dự án hoặc hoạt động kinh doanh mạo hiểm; undertaking là công việc hoặc dự án được đảm nhận."
+   }
+  ]
+ },
+ {
+  "id": "v1_18",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 18,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "system",
+   "imagine",
+   "impede",
+   "require",
+   "expose",
+   "future",
+   "develop",
+   "mistake",
+   "tiredness",
+   "support"
+  ],
+  "q": [
+   {
+    "q": "demand",
+    "a": 3,
+    "e": "Demand là yêu cầu mạnh mẽ; require là yêu cầu, đòi hỏi điều cần thiết."
+   },
+   {
+    "q": "error",
+    "a": 7,
+    "e": "Error và mistake đều chỉ lỗi sai hoặc sự nhầm lẫn."
+   },
+   {
+    "q": "fatigue",
+    "a": 8,
+    "e": "Fatigue là sự mệt mỏi cùng cực; tiredness là trạng thái mệt mỏi chung."
+   },
+   {
+    "q": "uncover",
+    "a": 4,
+    "e": "Uncover là khám phá hoặc tiết lộ; expose là phơi bày, để lộ."
+   },
+   {
+    "q": "hinder",
+    "a": 2,
+    "e": "Hinder và impede đều chỉ cản trở hoặc gây khó khăn cho sự tiến triển."
+   }
+  ]
+ },
+ {
+  "id": "v1_19",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 19,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "choose",
+   "allow",
+   "journey",
+   "understand",
+   "consume",
+   "walk",
+   "reveal",
+   "fix",
+   "buy",
+   "assemble"
+  ],
+  "q": [
+   {
+    "q": "repair",
+    "a": 7,
+    "e": "Repair và fix đều nghĩa là sửa chữa."
+   },
+   {
+    "q": "comprehend",
+    "a": 3,
+    "e": "Comprehend và understand đều nghĩa là hiểu, nắm bắt."
+   },
+   {
+    "q": "stroll",
+    "a": 5,
+    "e": "Stroll là đi dạo; walk là đi bộ hoặc đi dạo."
+   },
+   {
+    "q": "purchase",
+    "a": 8,
+    "e": "Purchase và buy đều nghĩa là mua."
+   },
+   {
+    "q": "authorize",
+    "a": 1,
+    "e": "Authorize là ủy quyền hoặc cho phép; allow là cho phép."
+   }
+  ]
+ },
+ {
+  "id": "v1_20",
+  "source": "own",
+  "status": "ready",
+  "t": "v1",
+  "n": 20,
+  "instr": "Select a word from each drop-down list on the right that has the same or a very similar meaning to each word on the left.",
+  "example": "big = large",
+  "o": [
+   "read",
+   "eat",
+   "halt",
+   "teach",
+   "run",
+   "gaze",
+   "sleep",
+   "obtain",
+   "write",
+   "start"
+  ],
+  "q": [
+   {
+    "q": "educate",
+    "a": 3,
+    "e": "Educate là giáo dục, đào tạo; teach là dạy học, truyền đạt kiến thức."
+   },
+   {
+    "q": "stop",
+    "a": 2,
+    "e": "Stop và halt đều chỉ dừng lại, ngừng di chuyển."
+   },
+   {
+    "q": "begin",
+    "a": 9,
+    "e": "Begin và start đều chỉ sự bắt đầu của hành động hoặc sự kiện."
+   },
+   {
+    "q": "look",
+    "a": 5,
+    "e": "Look là nhìn; gaze là nhìn chăm chú hoặc nhìn lâu."
+   },
+   {
+    "q": "get",
+    "a": 7,
+    "e": "Get và obtain gần nghĩa khi chỉ nhận được, thu được hoặc đạt được."
+   }
+  ]
+ }
+]

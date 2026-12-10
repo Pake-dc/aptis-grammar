@@ -3617,5 +3617,185 @@
   "source": "own",
   "status": "ready",
   "audio": "audio/l1_0251.m4a"
+ },
+ {
+  "id": "l1_0252",
+  "source": "own",
+  "status": "ready",
+  "q": "How is he going to travel?",
+  "o": [
+   "by motorbike",
+   "by train",
+   "by taxi"
+  ],
+  "a": 1,
+  "script": "Hello everyone, I want to share my plans for the holiday. This year, I'm going to travel to the city for a few days. I'm very excited because I love exploring new places. I plan to visit some interesting museums and try different foods at local restaurants. The best part is that I will travel by train, which is fun and also very cheap. I will leave early in the morning to enjoy the day. I can't wait to see all the sights and take lots of pictures. It will be an amazing holiday.",
+  "e": "Người nói xác nhận sẽ đi bằng tàu hỏa: “I will travel by train.”",
+  "audio": "audio/l1_0252.m4a"
+ },
+ {
+  "id": "l1_0253",
+  "source": "own",
+  "status": "ready",
+  "q": "Listen to a man talking. What is not working?",
+  "o": [
+   "The Wi-Fi",
+   "The computer",
+   "The printer"
+  ],
+  "a": 1,
+  "script": "The Wi-Fi works because my phone connects fine, and the printer finished a test page earlier. The computer, however, is broken. It turns on for a few seconds, then shuts off before loading. I've checked the cables and the power outlet. I'll borrow a colleague's computer while I wait for a technician to arrive this afternoon.",
+  "e": "Wi-Fi và máy in vẫn hoạt động; máy tính bị hỏng và tự tắt.",
+  "audio": "audio/l1_0253.m4a"
+ },
+ {
+  "id": "l1_0254",
+  "source": "own",
+  "status": "ready",
+  "q": "Listen to a radio man talking about a new popular song. Which is the most attractive part of the song?",
+  "o": [
+   "The rhythm",
+   "The words",
+   "The melody"
+  ],
+  "a": 1,
+  "script": "Good evening, listeners. Today, I want to talk about a new song that's quickly becoming popular. You're my everything. The tune is really catchy, and it makes you want to dance right away. The instruments used are simple, but create a great rhythm. However, the most attractive part of all is the words. The lyrics tell a beautiful story that everyone can relate to. It's no wonder so many people are loving this song. If you haven't heard it yet, make sure to give it a listen soon.",
+  "e": "Người dẫn chương trình nói điểm hấp dẫn nhất của bài hát là lời ca.",
+  "audio": "audio/l1_0254.m4a"
+ },
+ {
+  "id": "l1_0255",
+  "source": "own",
+  "status": "ready",
+  "q": "A woman is talking about her job. How is being an artist different from other jobs?",
+  "o": [
+   "She works from 9 to 5",
+   "She works at irregular hours",
+   "She doesn't work on weekends"
+  ],
+  "a": 1,
+  "script": "Hello, my name is Sarah, and I’m an artist. I paint pictures of nature, like trees, rivers, and animals. I love using bright colors to make my art happy and full of life. My job is very fun, but I work irregular hours, sometimes late at night or on weekends. When I have inspiration, I paint for many hours without a break. I sell my paintings in galleries and online, and it makes me really happy when people like my work. Creating art is the best job for me!",
+  "e": "Cô ấy làm việc vào giờ giấc không cố định, đôi khi cả tối muộn hoặc cuối tuần.",
+  "audio": "audio/l1_0255.m4a"
+ },
+ {
+  "id": "l1_0256",
+  "source": "own",
+  "status": "ready",
+  "q": "David is in an interview. What was his last job?",
+  "o": [
+   "An engineer",
+   "An electrician",
+   "A teacher"
+  ],
+  "a": 1,
+  "script": "I studied engineering in school, but after graduation, I decided to pursue a different path. I found a teaching position that was very rewarding, as I enjoyed sharing knowledge with students. However, I eventually transitioned to working as an electrician, which has allowed me to apply my technical skills in a hands-on way. This job has been a great fit for me.",
+  "e": "Công việc được nhắc đến sau cùng là thợ điện.",
+  "audio": "audio/l1_0256.m4a"
+ },
+ {
+  "id": "l1_0257",
+  "source": "own",
+  "status": "ready",
+  "q": "A girl phones her friend while waiting somewhere. Where is she?",
+  "o": [
+   "The train station",
+   "The bank",
+   "The town hall"
+  ],
+  "a": 2,
+  "script": "Hi, I've already arrived. I got off the bus a few minutes ago and stopped at the bank to withdraw some cash, so please don't wait for me at the train station. I have already crossed the square. I am standing in front of the large, old building where we registered for the local event last month. There are some stairs at the front and a clock above the door. I will wait here until you get here.",
+  "e": "Suy luận từ tòa nhà cổ nơi đăng ký sự kiện địa phương; đáp án theo đề là tòa thị chính.",
+  "audio": "audio/l1_0257.m4a"
+ },
+ {
+  "id": "l1_0258",
+  "source": "own",
+  "status": "ready",
+  "q": "The man is talking about his key. Where did he find the key?",
+  "o": [
+   "In the front door",
+   "In his car",
+   "In the bedroom"
+  ],
+  "a": 0,
+  "script": "The other day I went out, and when I returned, I couldn't find my house key. I searched my car but didn't see it anywhere. I thought I had left it in the bedroom. After standing outside for an hour, I suddenly spotted it under the mat at the front door. What a relief that was!",
+  "e": "Anh tìm thấy chìa khóa dưới thảm trước cửa chính.",
+  "audio": "audio/l1_0258.m4a"
+ },
+ {
+  "id": "l1_0259",
+  "source": "own",
+  "status": "ready",
+  "q": "A finance expert is giving advice to young people. What shouldn't they do?",
+  "o": [
+   "Save for emergencies",
+   "Ask for more money",
+   "Spend too much on clothes."
+  ],
+  "a": 1,
+  "script": "Managing money is very important for everyone. I always make sure to plan my spending carefully, like saving some for emergencies and not buying things I don't need. It's easy to lose control if you don't keep track of your budget. Young people, especially, need to be careful about borrowing money. Many ask for loans from the bank, but that creates debt. It's better to avoid borrowing too much and focus on saving instead.",
+  "e": "Chuyên gia nhấn mạnh tránh vay quá nhiều; B là đáp án theo đề.",
+  "audio": "audio/l1_0259.m4a"
+ },
+ {
+  "id": "l1_0260",
+  "source": "own",
+  "status": "ready",
+  "q": "A student is talking about housing. Where does he live now?",
+  "o": [
+   "In a small village",
+   "In a town hall",
+   "In an apartment"
+  ],
+  "a": 1,
+  "script": "Hi, I'm Jack, and I want to talk about where I live. Right now, I'm staying in a town hall near my university. It's a nice place, and I've met a lot of other students here. Before this, I used to live with my parents in a small village. It was quiet, but I needed to be closer to school. Soon, I'll move to an apartment nearby with a few friends. I think it'll be fun to share a place with them. I'm excited about the change!",
+  "e": "Theo transcript, hiện Jack ở town hall; căn hộ là kế hoạch tương lai.",
+  "audio": "audio/l1_0260.m4a"
+ },
+ {
+  "id": "l1_0261",
+  "source": "own",
+  "status": "ready",
+  "q": "A man wants to buy a new house. What is his biggest problem?",
+  "o": [
+   "Getting the financing",
+   "Persuading his family",
+   "Finding the right house"
+  ],
+  "a": 1,
+  "script": "I've been having a tough time lately. I really want to move abroad for a new job, but my family isn't on board with it. They're worried about me leaving and don't understand why I want to go so far away. I've tried to explain all the benefits, but they just don't seem to get it. It's really frustrating because I want their support, but it feels like I'm not getting through to them.",
+  "e": "Khó khăn là thuyết phục gia đình; bối cảnh transcript không khớp hoàn toàn với câu hỏi mua nhà.",
+  "audio": "audio/l1_0261.m4a"
+ },
+ {
+  "id": "l1_0262",
+  "source": "own",
+  "status": "ready",
+  "q": "What does the man decide to buy for his wife?",
+  "o": [
+   "A dress for an event",
+   "Informal clothes for casual wear",
+   "A suit for the office"
+  ],
+  "a": 2,
+  "script": "Man: Hello, I am looking to buy a nice gift for my wife. She actually bought some lovely dresses here at your store last year and really loved them. Shop assistant: That is wonderful to hear! If she likes our style, I can suggest taking a look at our casual clothes collection up on the second floor. Man: No, she doesn't really need casual wear right now. She needs something more formal that she can wear to her office. Shop assistant: Ah, in that case, a tailored suit would probably be your best option. We have our newest professional collection displayed right up on the third floor.",
+  "e": "Bộ suit công sở phù hợp với nhu cầu của người vợ; transcript chưa có lời xác nhận mua.",
+  "audio": "audio/l1_0262.m4a"
+ },
+ {
+  "id": "l1_0263",
+  "source": "own",
+  "status": "ready",
+  "q": "Lucy is calling her friend. What is her sister like?",
+  "o": [
+   "She is very different from Lucy",
+   "They have similar characters",
+   "She is taller than Lucy"
+  ],
+  "a": 1,
+  "script": "Hi Emma, it's Lucy. I hope you're doing well! I need a small favor from you today. Could you pick up my sister after school? She'll be standing at the school gate at 3 P.M. She looks just like me, so you'll recognize her easily. I have a meeting, and I won't make it in time. Thank you so much! Let me know if that's okay with you.",
+  "e": "Transcript chỉ nói ngoại hình giống nhau, không xác nhận tính cách giống nhau. B là đáp án nguồn, cần đối chiếu.",
+  "audio": "audio/l1_0263.m4a"
  }
 ]

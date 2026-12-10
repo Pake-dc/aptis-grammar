@@ -81,6 +81,31 @@ def main():
             assert sub.get("q") and isinstance(sub.get("o"), list) and len(sub["o"]) == 3, f"{item['id']}[{j}]: cần 3 lựa chọn"
             assert sub.get("a") in (0, 1, 2), f"{item['id']}[{j}]: đáp án không hợp lệ"
 
+    vocab = {}
+    for vk in ("v1", "v2", "v3", "v4"):
+        vd = load(f"vocab_{vk}.json")
+        vocab[vk] = vd
+        for idx, item in enumerate(vd):
+            check_meta(item, f"vocab_{vk}[{idx}]")
+            assert item.get("t") == vk and item.get("instr"), f"{item['id']}: thiếu t hoặc instr"
+            assert isinstance(item.get("o"), list) and len(item["o"]) == 10, f"{item['id']}: cần 10 lựa chọn"
+            assert isinstance(item.get("q"), list) and len(item["q"]) == 5, f"{item['id']}: cần 5 câu"
+            for j, sub in enumerate(item["q"]):
+                assert sub.get("q") and isinstance(sub.get("a"), int) and 0 <= sub["a"] < 10, f"{item['id']}[{j}]: đáp án không hợp lệ"
+
+    s5 = load("speaking_p2_topics.json")
+    for idx, item in enumerate(s5):
+        check_meta(item, f"s5[{idx}]")
+        assert item.get("t") == "s5" and item.get("topic"), f"{item['id']}: thiếu t hoặc topic"
+        assert isinstance(item.get("img"), list), f"{item['id']}: thiếu img"
+        for img in item.get("img", []):
+            assert (DATA / img).exists(), f"{item['id']}: thiếu ảnh {img}"
+        assert isinstance(item.get("q"), list) and len(item["q"]) == 3, f"{item['id']}: cần 3 câu"
+        for j, sub in enumerate(item["q"]):
+            assert sub.get("q") and sub.get("starter") and sub.get("sample"), f"{item['id']}[{j}]: thiếu nội dung"
+            if sub.get("audio"):
+                assert (DATA / sub["audio"]).exists(), f"{item['id']}[{j}]: thiếu audio {sub['audio']}"
+
     ex = load("exams_writing_speaking.json")
     for idx, e in enumerate(ex):
         check_meta(e, f"exams[{idx}]")
@@ -98,7 +123,9 @@ def main():
     print(
         f"OK: {len(all_ids)} id duy nhất | "
         f"g={len(g)}, r1={len(r1)}, r2={len(r2)}, r3={len(r3)}, "
-        f"l1={len(l1)}, l2={len(l2)}, l3={len(l3)}, l4={len(l4)}, ex={len(ex)}"
+        f"l1={len(l1)}, l2={len(l2)}, l3={len(l3)}, l4={len(l4)}, "
+        f"v1={len(vocab['v1'])}, v2={len(vocab['v2'])}, v3={len(vocab['v3'])}, v4={len(vocab['v4'])}, "
+        f"s5={len(s5)}, ex={len(ex)}"
     )
 
 

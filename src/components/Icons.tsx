@@ -7,6 +7,7 @@ const ICON_PATHS: Record<SkillCode, string> = {
   w: 'M4 6h12M4 11h8M4 16h5M13 19l1-4 5-5 3 3-5 5z',
   s: 'M12 3a3 3 0 00-3 3v5a3 3 0 006 0V6a3 3 0 00-3-3zM5 11a7 7 0 0014 0M12 18v3',
   g: 'M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5',
+  v: 'M4 4h8v16l-4-2-4 2V4zM12 4h8v16l-4-2-4 2V4z',
 };
 
 const shade = (hex: string, factor: number) => {

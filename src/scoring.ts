@@ -52,7 +52,7 @@ export function total(h: HistoryEntry): { v: number | undefined; max: number; wa
     const v = h.sc[ks[0]];
     return { v, max: 50, wait: v == null };
   }
-  const four = ks.filter((k) => k !== 'g');
+  const four = ks.filter((k) => k !== 'g' && k !== 'v');
   return {
     v: four.reduce((a, k) => a + (h.sc[k] || 0), 0),
     max: four.length * 50,
@@ -62,7 +62,7 @@ export function total(h: HistoryEntry): { v: number | undefined; max: number; wa
 
 export function rank(h: HistoryEntry): string | null {
   const ks = [...new Set([...(Object.keys(h.sc) as SkillCode[]), ...(h.pend || [])])].filter(
-    (k) => k !== 'g'
+    (k) => k !== 'g' && k !== 'v'
   );
   if (!ks.length || ks.some((k) => h.sc[k] == null) || (ks.length > 1 && ks.length < 4)) {
     return null;
@@ -73,7 +73,7 @@ export function rank(h: HistoryEntry): string | null {
 }
 
 export function onlyG(h: HistoryEntry): boolean {
-  return !h.pend?.length && Object.keys(h.sc).join() === 'g';
+  return !h.pend?.length && Object.keys(h.sc).every((k) => k === 'g' || k === 'v');
 }
 
 export function words(s: string): number {

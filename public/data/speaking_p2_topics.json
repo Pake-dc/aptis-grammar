@@ -1,0 +1,498 @@
+[
+ {
+  "id": "s5_bai01_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 1,
+  "topic": "Bố con đá bóng",
+  "img": [
+   "images/speaking_p2/bai01.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture",
+    "starter": "In the picture, I can see a man who is playing football happily with his little son on the grass...",
+    "sample": "This picture was taken in a large back garden, on a patch of grass in front of some thick green bushes. In it, I can see a young father and his little son who are playing football together. The father is bending down, reaching towards the black and white football, and the toddler is walking straight towards it. He is wearing a dark baseball cap and an oversized black T-shirt, and the little boy has a woolly beanie hat and brown corduroy dungarees. If I were there, I would probably join in and play football with them.",
+    "audio": "audio/s5_bai01_v1_c1.m4a"
+   },
+   {
+    "q": "What are the benefits of outdoor activities?",
+    "starter": "Honestly, it is mostly about fitness.",
+    "sample": "Honestly, it is mostly about fitness. Running around works your body harder than sitting at a desk all day. After our Saturday football game at the small pitch behind my building in Thu Duc, I sleep better and feel less restless. It is also how I have made most of my friends, since you play alongside someone a few times and they stop being a stranger. And it barely costs anything, since the park or public pitch is free most of the time. That routine keeps my energy up and gives me an actual reason to leave the house.",
+    "audio": "audio/s5_bai01_v1_c2.m4a"
+   },
+   {
+    "q": "Why do many people like outdoor activities?",
+    "starter": "Not everybody does, of course, since plenty of people here avoid the afternoon heat completely.",
+    "sample": "Not everybody does, of course, since plenty of people here avoid the afternoon heat completely. For the rest of us it comes down to escaping a routine that happens indoors. In Tao Dan Park on a Sunday morning, hundreds of retired people are stretching and dancing well before six o'clock. The badminton nets go up along the pavement, and the coffee sellers put out their stools underneath the trees. Weekends are when the parks are unrecognisable. And it costs almost nothing at all, which matters here.",
+    "audio": "audio/s5_bai01_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai02_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 2,
+  "topic": "Hành khách trên xe khách đường dài",
+  "img": [
+   "images/speaking_p2/bai02.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe this picture.",
+    "starter": "In the picture, I can see a group of six young friends who are travelling together on a bus.",
+    "sample": "This picture was taken on an ordinary bus, probably on a cloudy afternoon in the countryside. In it, I can see six young friends who are sitting on both sides of the aisle and talking to each other. On the left, a man in a green jacket and a woman with a backpack on her lap are laughing, while on the right, a girl in a grey hoodie is chatting with three friends, one of whom is looking at her phone. There are yellow poles and handrails everywhere, and at the front I can see the driver and the road ahead through the big windscreen. What strikes me most is how cheerful and relaxed the whole group looks.",
+    "audio": "audio/s5_bai02_v1_c1.m4a"
+   },
+   {
+    "q": "Do you travel with a group? Why or why not?",
+    "starter": "Every summer my university friends and I organise a trip together, usually five or six of us.",
+    "sample": "Yes, quite often. Every summer my university friends and I organise a trip together, usually five or six of us. Last July we took a sleeper bus from Hanoi to Sa Pa, and we spent the whole journey playing cards and sharing snacks. Travelling in a group is cheaper, because we can share hotel rooms and taxis, and it is much more fun than travelling alone. However, it can be difficult to agree on plans, so we always choose one person to be the leader and make the final decisions.",
+    "audio": "audio/s5_bai02_v1_c2.m4a"
+   },
+   {
+    "q": "What are the benefits of traveling with a group?",
+    "starter": "The clearest benefit is that everything becomes cheaper the moment you divide it.",
+    "sample": "The clearest benefit is that everything becomes cheaper the moment you divide it. Nine of us travelled north for three days last year and hired one van between us, which came to less than a single train ticket each, and the guesthouse gave us two enormous rooms instead of three tiny ones. That particular trip would simply never have happened for a single one of us travelling alone. Somebody else also handles the booking. It falls apart if one person in the group decides absolutely everything.",
+    "audio": "audio/s5_bai02_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai03_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 3,
+  "topic": "Cô gái ngồi trên du thuyền ngắm biển",
+  "img": [
+   "images/speaking_p2/bai03.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture",
+    "starter": "In the picture, I can see a woman who is sitting quietly alone on the front deck of a small...",
+    "sample": "This picture was taken out at sea, on the front deck of a small white motor boat. In it, I can see a young woman who is sitting alone near the metal railing. She is resting one hand on the deck, looking out across the calm turquoise water. She has her back to the camera, so we cannot see her face, and she is wearing a pale blue summer dress. Further away, I can also see a distant city skyline, a long bridge and a lighthouse. If I were there, I would probably simply enjoy the peaceful view.",
+    "audio": "audio/s5_bai03_v1_c1.m4a"
+   },
+   {
+    "q": "Tell us about the last time you went to the sea.",
+    "starter": "April was the last occasion, on a two day departmental excursion to Mui Ne.",
+    "sample": "April was the last occasion, on a two day departmental excursion to Mui Ne. We were on the white sand dunes before half past five in the morning, sliding down them on sheets of plastic while the wind continually filled my shoes with cold sand and the sky turned orange behind the fishing boats. Afterwards I swam for about an hour, ate grilled squid at a plastic table beside the water and slept the entire journey home. My camera never came out of the bag. I keep promising myself I will return.",
+    "audio": "audio/s5_bai03_v1_c2.m4a"
+   },
+   {
+    "q": "Why do some people dislike going to the sea?",
+    "starter": "Fear of deep water explains most of it, since swimming is still not taught in many primary schools.",
+    "sample": "Fear of deep water explains most of it, since swimming is still not taught in many primary schools. My mother is the clearest example: she came to Nha Trang with us, sat under a rented umbrella for four solid hours and complained about sand in the towels, in the food and eventually in the car. Sunburn puts a surprising number of people off as well. A beach holiday also means a long journey for most families. Anyone who grew up on the coast feels completely differently.",
+    "audio": "audio/s5_bai03_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai04_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 4,
+  "topic": "Gia đình ngồi trong xe ô tô",
+  "img": [
+   "images/speaking_p2/bai04.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe this picture.",
+    "starter": "In the picture, I can see a family of three who are sitting together in a car, with the father...",
+    "sample": "This picture was taken outside, through the open window of a dark grey family car. In it, I can see a family of three who are sitting in the front seats. They are all smiling straight at the camera, as if a relative has just asked them to pose. The father has one hand on the steering wheel, and the mother is holding their baby on her lap. She has long curly hair and a black leather jacket, and the baby is wearing a pale blue coat. What strikes me most is how proud the parents obviously look.",
+    "audio": "audio/s5_bai04_v1_c1.m4a"
+   },
+   {
+    "q": "Why should people learn to drive?",
+    "starter": "I think people should learn to drive because it makes their lives much more convenient and independent.",
+    "sample": "I think people should learn to drive because it makes their lives much more convenient and independent. For example, my father learnt to drive two years ago, and now our family can visit my grandparents in Thai Binh every month without waiting for crowded buses. Driving is also very useful in emergencies, like when someone needs to go to hospital at night. In addition, many jobs nowadays require a driving licence. Of course, in big cities like Hanoi, traffic jams are terrible, so a car isn't always faster than a motorbike.",
+    "audio": "audio/s5_bai04_v1_c2.m4a"
+   },
+   {
+    "q": "What are the benefits of learning to drive?",
+    "starter": "I think learning to drive has many benefits.",
+    "sample": "I think learning to drive has many benefits. First, it gives people more freedom, because they can travel whenever and wherever they want. Second, it can help them find a better job, especially jobs like sales or delivery. Learning to drive also teaches people to be patient and responsible, because they have to follow traffic rules and think about other road users. My cousin was quite careless before, but after her driving course, she became much more careful, even when she rides her motorbike. I think that is a very positive change.",
+    "audio": "audio/s5_bai04_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai05_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 5,
+  "topic": "Nhiều người đi bộ qua đường",
+  "img": [
+   "images/speaking_p2/bai05.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture",
+    "starter": "In the picture, I can see a man who is walking across a wide, busy street together with many other...",
+    "sample": "This picture was taken at a wide crossing in a European city on a cold, grey day. In it, I can see about twenty people who are crossing the road together. Most of them have their backs to the camera, walking away from us, and a few are coming the other way. They are all wearing thick coats and hoodies, and many are carrying backpacks or shopping bags. On the right, I can also make out a red traffic light and a street sign that says Legnicka. The whole scene gives me a feeling of a busy weekday.",
+    "audio": "audio/s5_bai05_v1_c1.m4a"
+   },
+   {
+    "q": "Tell me about the last time you crossed the street.",
+    "starter": "The last time was yesterday evening, when I crossed Nguyen Trai Street to buy a banh mi on the other...",
+    "sample": "The last time was yesterday evening, when I crossed Nguyen Trai Street to buy a banh mi on the other side. It was rush hour, so there were hundreds of motorbikes and no traffic lights nearby. I waited for about two minutes, then raised my hand and walked slowly and steadily, because if you stop suddenly, drivers can't guess where you are going. A delivery driver almost hit me, but he stopped just in time. When I reached the other side, my heart was beating fast, but the banh mi was delicious.",
+    "audio": "audio/s5_bai05_v1_c2.m4a"
+   },
+   {
+    "q": "Why are some people scared of crossing the street?",
+    "starter": "I think many people are scared because the traffic in big cities is very busy and drivers often don't follow...",
+    "sample": "I think many people are scared because the traffic in big cities is very busy and drivers often don't follow the rules. In Vietnam, motorbikes sometimes go through red lights or drive on the pavement, so pedestrians never feel completely safe. Foreign tourists are especially frightened, because they are not used to so many vehicles at once. Elderly people and children also find it hard, since they cannot walk quickly. My grandmother always waits for someone to help her cross, even at a zebra crossing. Better traffic lights and stricter fines would help a lot.",
+    "audio": "audio/s5_bai05_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai06_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 6,
+  "topic": "Rạp chiếu phim",
+  "img": [
+   "images/speaking_p2/bai06.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture",
+    "starter": "In the picture, I can see four friends who are watching a film together in a cinema.",
+    "sample": "This picture was taken inside a dark cinema, probably during an evening show. In it, I can see two young men and two young women who are sitting in a row of red velvet seats. The two women in the middle are sharing a big striped bucket of popcorn, while the man on the right is laughing loudly at the screen. The man on the left is wearing a grey hoodie and holding a drink, and the man on the right has a black jacket. Behind them, the rest of the seats are completely empty. What strikes me most is how much they are enjoying the film.",
+    "audio": "audio/s5_bai06_v1_c1.m4a"
+   },
+   {
+    "q": "Tell me about the last time you went to the cinema.",
+    "starter": "The last time was two weeks ago, when I went to the CGV cinema in Vincom Ba Trieu with three...",
+    "sample": "The last time was two weeks ago, when I went to the CGV cinema in Vincom Ba Trieu with three friends from university. We watched a Vietnamese comedy about a family running a small restaurant. We bought a big bucket of caramel popcorn and four drinks, which cost almost as much as the tickets. The film was really funny, and the whole cinema was laughing at the end. After the film, we went for hotpot nearby and talked about our favourite scenes. It was a great way to relax after a busy week.",
+    "audio": "audio/s5_bai06_v1_c2.m4a"
+   },
+   {
+    "q": "Why do people like watching films?",
+    "starter": "I think people enjoy watching films because they are a great way to relax and escape from everyday stress.",
+    "sample": "I think people enjoy watching films because they are a great way to relax and escape from everyday stress. A good film can make us laugh, cry or think about life in a new way. Watching films at the cinema is also a popular social activity, because friends and couples can share the experience together. In addition, films help us learn about other cultures and even improve our English. I personally started watching American films with subtitles in high school, and that really helped my listening skills.",
+    "audio": "audio/s5_bai06_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai06_v2",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 6,
+  "topic": "Rạp chiếu phim",
+  "img": [
+   "images/speaking_p2/bai06.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe this picture.",
+    "starter": "In the picture, I can see four friends who are watching a film together in a cinema.",
+    "sample": "This picture was taken inside a dark cinema, probably during an evening show. In it, I can see two young men and two young women who are sitting in a row of red velvet seats. The two women in the middle are sharing a big striped bucket of popcorn, while the man on the right is laughing loudly at the screen. The man on the left is wearing a grey hoodie and holding a drink, and the man on the right has a black jacket. Behind them, the rest of the seats are completely empty. What strikes me most is how much they are enjoying the film.",
+    "audio": "audio/s5_bai06_v2_c1.m4a"
+   },
+   {
+    "q": "Do you like watching films?",
+    "starter": "Yes, I really love watching films, especially comedies and animated films.",
+    "sample": "Yes, I really love watching films, especially comedies and animated films. On weekdays I usually watch something online for an hour before going to bed, because it helps me relax after work. At least once a month, I go to the cinema with my friends, mainly when there is a new Vietnamese comedy or a big superhero film. I prefer the cinema because the big screen and the sound make the experience much more exciting, and of course we always share a big bucket of popcorn.",
+    "audio": "audio/s5_bai06_v2_c2.m4a"
+   },
+   {
+    "q": "Why do people like watching films?",
+    "starter": "There are many reasons why films are so popular.",
+    "sample": "There are many reasons why films are so popular. First, they are a cheap and easy way to escape from stress and forget about problems for a couple of hours. Second, a good story can make us feel strong emotions, like joy, fear or sadness, which is quite exciting. Films also bring people together, because families and friends can watch them and talk about them afterwards. Finally, many films teach us something, for example about history or other cultures. My father learnt a lot about World War Two just from watching films.",
+    "audio": "audio/s5_bai06_v2_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai07_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 7,
+  "topic": "Bố con ăn sáng",
+  "img": [
+   "images/speaking_p2/bai07.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture?",
+    "starter": "In the picture, I can see a man who is having a big breakfast together with his young daughter...",
+    "sample": "This picture was taken in a spacious dining room during a family breakfast. In it, I can see a father and his young daughter who are sitting comfortably at a wooden table. He is laughing, holding a small glass of orange juice, and she is drinking hers beside him. He has a shaved head and a short beard, and he is wearing a black and white cotton T-shirt. On the table, I can also see ham, cheese, little pastries and a plate of croissants. What strikes me most is how much food they have prepared for two people.",
+    "audio": "audio/s5_bai07_v1_c1.m4a"
+   },
+   {
+    "q": "What do you usually eat for breakfast?",
+    "starter": "I have breakfast at home six mornings out of seven, always before seven o'clock.",
+    "sample": "I have breakfast at home six mornings out of seven, always before seven o'clock. Most mornings it is a bowl of hot noodles with spring onion, a generous spoon of chilli oil and a squeeze of lime, from the stall at the entrance of my alley in Go Vap. If the queue is enormous I order banh cuon instead, delicate rice sheets with minced pork, fried shallots and a saucer of warm fish sauce. Occasionally my mother makes some sticky rice. I have eaten roughly the same thing since secondary school.",
+    "audio": "audio/s5_bai07_v1_c2.m4a"
+   },
+   {
+    "q": "Is it important to eat a good breakfast? Why?",
+    "starter": "Yes, and I would call it the one meal students here genuinely cannot afford to miss.",
+    "sample": "Yes, and I would call it the one meal students here genuinely cannot afford to miss. You can see it in my own classroom: the people who arrive with nothing inside them have obviously stopped listening by the second period, and one girl fainted during a physical education lesson last November. There is a second point too, because eating early establishes the rhythm of the entire day. None of that helps if the meal is only sweet bread and condensed milk. My father has never once left the house without eating.",
+    "audio": "audio/s5_bai07_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai07_v2",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 7,
+  "topic": "Bố con ăn sáng",
+  "img": [
+   "images/speaking_p2/bai07.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe this picture.",
+    "starter": "In the picture, I can see a man who is having a big breakfast together with his young daughter...",
+    "sample": "This picture was taken in a spacious dining room during a family breakfast. In it, I can see a father and his young daughter who are sitting comfortably at a wooden table. He is laughing, holding a small glass of orange juice, and she is drinking hers beside him. He has a shaved head and a short beard, and he is wearing a black and white cotton T-shirt. On the table, I can also see ham, cheese, little pastries and a plate of croissants. What strikes me most is how much food they have prepared for two people.",
+    "audio": "audio/s5_bai07_v2_c1.m4a"
+   },
+   {
+    "q": "Tell me about the last time you had breakfast.",
+    "starter": "This morning I had breakfast at a small street stall near my office in Cau Giay.",
+    "sample": "This morning I had breakfast at a small street stall near my office in Cau Giay. I ordered a bowl of beef pho with extra herbs and a glass of iced tea, and it cost only forty thousand dong. I sat on a tiny plastic stool next to two construction workers, and we chatted about the rain. It took me just fifteen minutes, but it kept me full until lunch. To be honest, on busy days I often skip breakfast, so I felt quite proud of myself today.",
+    "audio": "audio/s5_bai07_v2_c2.m4a"
+   },
+   {
+    "q": "Why is it important to eat breakfast?",
+    "starter": "I think breakfast is the most important meal because it gives us energy for the whole morning.",
+    "sample": "I think breakfast is the most important meal because it gives us energy for the whole morning. When I skip it, I usually feel tired and can't concentrate in meetings by ten o'clock. My younger brother, who is in grade nine, used to go to school without eating, and his teacher told my mother he often fell asleep in class. Now my mother makes him sticky rice or bread with eggs every day, and his marks have improved. A good breakfast also stops us from eating unhealthy snacks later.",
+    "audio": "audio/s5_bai07_v2_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai08_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 8,
+  "topic": "Du lịch bằng tàu hỏa (Train Travel)",
+  "img": [
+   "images/speaking_p2/bai08.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture",
+    "starter": "In the picture, I can see two young women who are travelling together by train.",
+    "sample": "This picture was taken on a modern passenger train, on a bright sunny day. In it, I can see two young women who are sitting side by side at a small table next to the window. The one with long dark hair is gazing at the countryside, while her friend is holding a paper cup of coffee and smiling. She is wearing a mustard sweater, and her friend has short brown hair and a denim jacket. Above them, there are backpacks on the luggage rack, and green hills are passing by outside. What strikes me most is how peaceful and comfortable the journey looks.",
+    "audio": "audio/s5_bai08_v1_c1.m4a"
+   },
+   {
+    "q": "Tell me about the last time you travelled with your friends or family.",
+    "starter": "The last time was in June, when my family took the overnight train from Hanoi to Hue for a three-day...",
+    "sample": "The last time was in June, when my family took the overnight train from Hanoi to Hue for a three-day holiday. My parents, my sister and I shared a small four-bed cabin, and we played cards and ate dried squid until midnight. In Hue, we visited the Imperial City, took a dragon boat on the Perfume River and tried bun bo Hue at a famous stall near Dong Ba market. It was really hot, about thirty-eight degrees, but it was the first trip together in years, so everyone was happy.",
+    "audio": "audio/s5_bai08_v1_c2.m4a"
+   },
+   {
+    "q": "Why do many people like travelling?",
+    "starter": "I think people love travelling because it gives them a break from their busy daily routine.",
+    "sample": "I think people love travelling because it gives them a break from their busy daily routine. Most office workers spend the whole week sitting in traffic and in front of computers, so a trip to the beach or the mountains helps them relax and feel fresh again. Travelling also lets us try new food, see different cultures and meet interesting people. When I went to Da Lat with my friends last year, we stayed in a homestay run by a friendly old couple, and I still remember their delicious artichoke tea.",
+    "audio": "audio/s5_bai08_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai09_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 9,
+  "topic": "Cặp đôi cùng dọn dẹp nhà cửa",
+  "img": [
+   "images/speaking_p2/bai09.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture.",
+    "starter": "In the picture, I can see a young couple who are sitting on the floor of their living room after...",
+    "sample": "This picture was taken in a bright living room, probably on a weekend afternoon. In it, I can see a young couple who are sitting on the wooden floor, laughing at each other after cleaning the whole room. The woman is still holding a cloth in her yellow rubber gloves, while the man leans back on one hand and smiles. She is wearing a light blue T-shirt and a headscarf, and he has a grey T-shirt with a dark apron. Next to them, there are a broom, a mop and a bucket of soapy water. What strikes me most is how happy they look, even though they must be tired.",
+    "audio": "audio/s5_bai09_v1_c1.m4a"
+   },
+   {
+    "q": "Do you like tidying up your home?",
+    "starter": "To be honest, I do not enjoy it very much, but I love the result.",
+    "sample": "To be honest, I do not enjoy it very much, but I love the result. Every Sunday morning I spend about an hour tidying my small rented room in Cau Giay: I fold the clothes piled on my chair, wipe the desk and sweep the floor. While I clean, I put on a podcast, so the time passes faster. When I finish, the room looks twice as big and I can finally find my keys and charger. My roommate is the opposite; she loves cleaning and even organises her books by colour.",
+    "audio": "audio/s5_bai09_v1_c2.m4a"
+   },
+   {
+    "q": "Is it important to tidy up your home? Why?",
+    "starter": "Yes, I think it is very important, for both health and mood.",
+    "sample": "Yes, I think it is very important, for both health and mood. In Hanoi the dust is terrible, so if you do not wipe the floor for a week, your feet turn black and people with allergies start sneezing. A tidy home also saves time, because you do not waste ten minutes every morning looking for things. My mother always says that a messy house makes a messy mind, and I agree: when my desk is clear, I study much better. Of course, it does not need to be perfect, just clean enough to feel comfortable.",
+    "audio": "audio/s5_bai09_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai10_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 10,
+  "topic": "Cặp đôi đóng đinh treo tranh trang trí nhà",
+  "img": [
+   "images/speaking_p2/bai10.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture.",
+    "starter": "In the picture, I can see a young couple who are hanging a picture on the wall in their living...",
+    "sample": "This picture was taken in a bright living room, probably on a weekend afternoon. In it, I can see a young couple who are hanging a framed painting of green hills and a lake on a white wall. The man is holding the frame with one hand and hammering a nail into the wall with the other, while the woman stands behind him, smiling and pointing to show where it should go. He is wearing a grey T-shirt and jeans, and she has a light yellow sweater and white trousers. Behind them, there are a beige sofa, a tall potted plant and a small shelf with two vases. What strikes me most is how well they work together as a team.",
+    "audio": "audio/s5_bai10_v1_c1.m4a"
+   },
+   {
+    "q": "When was the last time you decorated your room?",
+    "starter": "I redecorated my room at the end of the summer, once my brother moved out and the space finally became...",
+    "sample": "I redecorated my room at the end of the summer, once my brother moved out and the space finally became mine. I painted three of the walls a pale green and left the one behind the bed white, which makes the room feel much wider than it really is. I moved my desk under the window for the natural light, put up two long shelves for my books, and hung a string of tiny lights along the curtain rail. The heavy old curtains went straight in the bin. It is the first bedroom that genuinely looks like mine.",
+    "audio": "audio/s5_bai10_v1_c2.m4a"
+   },
+   {
+    "q": "Why do people like to change the look of their homes?",
+    "starter": "For most people here it comes down to a room slowly stopping being theirs.",
+    "sample": "For most people here it comes down to a room slowly stopping being theirs. In my building in District Seven you can watch it happening: three apartments on my floor were repainted in the same month last year, and one neighbour tore out an entire wall of dark wooden cupboards that had stood there since before she was actually born. She now has a white kitchen that she keeps showing to every visitor who comes. It is also the one change a family can finish over a weekend. None of that applies to a rented room.",
+    "audio": "audio/s5_bai10_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai10_v2",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 10,
+  "topic": "Cặp đôi đóng đinh treo tranh trang trí nhà",
+  "img": [
+   "images/speaking_p2/bai10.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe this picture.",
+    "starter": "In the picture, I can see a young couple who are hanging a picture on the wall in their living...",
+    "sample": "This picture was taken in a bright living room, probably on a weekend afternoon. In it, I can see a young couple who are hanging a framed painting of green hills and a lake on a white wall. The man is holding the frame with one hand and hammering a nail into the wall with the other, while the woman stands behind him, smiling and pointing to show where it should go. He is wearing a grey T-shirt and jeans, and she has a light yellow sweater and white trousers. Behind them, there are a beige sofa, a tall potted plant and a small shelf with two vases. What strikes me most is how well they work together as a team.",
+    "audio": "audio/s5_bai10_v2_c1.m4a"
+   },
+   {
+    "q": "How often do you change things in your home? Why?",
+    "starter": "Not very often, maybe once or twice a year.",
+    "sample": "Not very often, maybe once or twice a year. Usually I move the furniture in my bedroom before Tet, because it feels like a fresh start for the new year. Last January I moved my desk next to the window so that I could get more natural light while studying, and I put up some new posters. I don't change things more often because it takes a lot of time and I am quite busy with work. But every time I do it, my room feels new and I feel more motivated.",
+    "audio": "audio/s5_bai10_v2_c2.m4a"
+   },
+   {
+    "q": "Why do people like to change their homes?",
+    "starter": "I think people like changing their homes because they get bored of seeing the same things every day.",
+    "sample": "I think people like changing their homes because they get bored of seeing the same things every day. A new sofa, new curtains or even a different colour on the walls can make a home feel fresh and exciting again. Changes are also sometimes necessary, for example when a family has a new baby or when children grow up and need their own rooms. Besides, decorating is a way to show your personality. My sister repaints her room every two years because her taste keeps changing.",
+    "audio": "audio/s5_bai10_v2_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai11_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 11,
+  "topic": "Cô gái chọn hàng giữa các kệ siêu thị",
+  "img": [
+   "images/speaking_p2/bai11.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture.",
+    "starter": "In the picture, I can see a woman who is choosing fresh fruit at a busy supermarket.",
+    "sample": "This picture was taken in the fruit section of a large supermarket. Most of the frame is taken up by shelves of lemons, pears, apples, oranges and pineapples. In front of them, I can see a woman in her thirties who is leaning over the display. She is picking up a pomegranate, looking at it closely before she decides. She has long dark hair tied back, and she is wearing a bright pink top with blue jeans. There is nobody else around her at all. If I were there, I would probably struggle to choose too.",
+    "audio": "audio/s5_bai11_v1_c1.m4a"
+   },
+   {
+    "q": "Tell me about a time you shopped in a small local market.",
+    "starter": "I went to Ba Chieu market yesterday morning together with my mother, before the heat arrived.",
+    "sample": "I went to Ba Chieu market yesterday morning together with my mother, before the heat arrived. She buys fish from one particular seller and nobody else, so we waited while a woman scaled an entire snakehead on a wooden board, and then we worked slowly along the vegetable rows for morning glory, herbs I could not identify and a bag of small green mangoes. The prawn seller dropped a handful of spring onions in. Nothing had a label anywhere on it. We were home by seven.",
+    "audio": "audio/s5_bai11_v1_c2.m4a"
+   },
+   {
+    "q": "Do you think people should shop online? Why?",
+    "starter": "I think online shopping is fine for many things, but people should be careful.",
+    "sample": "I think online shopping is fine for many things, but people should be careful. It saves a lot of time: my sister orders rice, shampoo and even vegetables on her phone, and they arrive the same day. It is also easy to compare prices between shops. However, you cannot touch or try the product, so clothes and shoes often do not fit, and returning them is annoying. There are also fake products on some websites. So my answer is yes for daily items, but for expensive things I still prefer to see them in a real shop first.",
+    "audio": "audio/s5_bai11_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai11_v2",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 11,
+  "topic": "Cô gái chọn hàng giữa các kệ siêu thị",
+  "img": [
+   "images/speaking_p2/bai11.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe this picture.",
+    "starter": "In the picture, I can see a woman who is choosing fresh fruit at a busy supermarket.",
+    "sample": "This picture was taken in the fruit section of a large supermarket. Most of the frame is taken up by shelves of lemons, pears, apples, oranges and pineapples. In front of them, I can see a woman in her thirties who is leaning over the display. She is picking up a pomegranate, looking at it closely before she decides. She has long dark hair tied back, and she is wearing a bright pink top with blue jeans. There is nobody else around her at all. If I were there, I would probably struggle to choose too.",
+    "audio": "audio/s5_bai11_v2_c1.m4a"
+   },
+   {
+    "q": "When was the last time you went shopping?",
+    "starter": "The last time was last Sunday afternoon, when I went to the Aeon Mall in Long Bien with my sister.",
+    "sample": "The last time was last Sunday afternoon, when I went to the Aeon Mall in Long Bien with my sister. We wanted to buy a birthday present for our mother, so we spent nearly an hour walking around the clothes shops. In the end, we chose a light blue silk scarf, which cost about four hundred thousand dong. After that, we went to the supermarket on the ground floor to buy fruit, milk and some snacks for the week. My feet hurt a little, but it was a nice afternoon together.",
+    "audio": "audio/s5_bai11_v2_c2.m4a"
+   },
+   {
+    "q": "Do you think shopping is necessary? Why?",
+    "starter": "Yes, I think shopping is necessary, but only when we buy things we really need.",
+    "sample": "Yes, I think shopping is necessary, but only when we buy things we really need. Everyone has to buy food, clothes and household items, so we can't avoid it. Shopping can also be a good way to relax and spend time with friends or family. However, many young people today shop too much, especially online, because apps keep showing them discounts. My roommate buys new clothes almost every week, and at the end of the month she often has no money left. So I believe we should plan before we shop.",
+    "audio": "audio/s5_bai11_v2_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai12_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 12,
+  "topic": "Nhân viên làm việc trong văn phòng không vách ngăn",
+  "img": [
+   "images/speaking_p2/bai12.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture.",
+    "starter": "In the picture, I can see a group of office workers who are working at computers in a large open-plan...",
+    "sample": "This picture was taken in a bright, modern open-plan office, probably in the morning. In it, I can see several office workers who are sitting along two long rows of white desks, each in front of a computer screen. Most of them are typing and concentrating on their work, while a man in a blue shirt at the front and a woman with a ponytail in the back row are talking on the phone. They are all wearing smart casual clothes. Behind them, there are huge windows with lots of green plants on the windowsill. What strikes me most is how focused and well organised everyone looks.",
+    "audio": "audio/s5_bai12_v1_c1.m4a"
+   },
+   {
+    "q": "When was the last time you went to work?",
+    "starter": "This morning, and I left the apartment at twenty to seven purely to avoid the traffic.",
+    "sample": "This morning, and I left the apartment at twenty to seven purely to avoid the traffic. The road was already three lanes deep at the Hang Xanh flyover, so I came off early and travelled the long way through the back streets past the wet market, which adds two kilometres but keeps me moving continuously. I was already at my desk with a coffee by half past seven. The office air conditioning was still completely off. Leaving early is the one part of the day I actually control.",
+    "audio": "audio/s5_bai12_v1_c2.m4a"
+   },
+   {
+    "q": "Why is it important for people to enjoy working?",
+    "starter": "Because we are awake at work for more hours than we are at home.",
+    "sample": "Because we are awake at work for more hours than we are at home. My uncle is the clearest example: he left a bank in the middle of a career for a small carpentry workshop in Thu Duc, and he now talks about wood at every family dinner until somebody eventually changes the subject. He looks ten years younger now than he did behind that bank counter. Unhappy staff also leave, and training a replacement always takes months. Nobody enjoys every single part of a job.",
+    "audio": "audio/s5_bai12_v1_c3.m4a"
+   }
+  ]
+ }
+]

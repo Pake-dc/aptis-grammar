@@ -12,6 +12,8 @@ import type {
   ReadingP2Item,
   ReadingP3Item,
   RunItem,
+  SpeakingTopicItem,
+  VocabItem,
   WritingSpeakingTask,
 } from '../types';
 
@@ -431,6 +433,71 @@ export const QuestionBody: React.FC<{
     );
   }
 
+  if (t === 'v1' || t === 'v2' || t === 'v3' || t === 'v4') {
+    const d = it.d as VocabItem;
+    return (
+      <>
+        <div className="card">
+          <p>{d.instr}</p>
+          {d.example ? (
+            <p className="m">
+              Example: <b>{d.example}</b>
+            </p>
+          ) : null}
+        </div>
+        {d.q.map((q, i) => {
+          const val = it.a[i];
+          const cls = rev ? (val === q.a ? 'ok' : 'no') : '';
+          const select = (
+            <select
+              className={cls}
+              disabled={rev}
+              value={val === undefined ? '' : String(val)}
+              onChange={(e) =>
+                onAnswer(String(i), e.target.value === '' ? undefined : Number(e.target.value))
+              }
+            >
+              <option value="">Chọn…</option>
+              {d.o.map((optLabel, j) => (
+                <option key={j} value={j}>
+                  {optLabel}
+                </option>
+              ))}
+            </select>
+          );
+          return (
+            <div className="card" key={i}>
+              {t === 'v3' ? (
+                <p style={{ marginBottom: 8 }}>
+                  {i + 1}.{' '}
+                  {q.q.split('___').map((part, pi) => (
+                    <React.Fragment key={pi}>
+                      {part}
+                      {pi === 0 ? select : null}
+                    </React.Fragment>
+                  ))}
+                </p>
+              ) : (
+                <div className="row" style={{ marginBottom: 8, alignItems: 'center' }}>
+                  <span className="grow">
+                    {i + 1}. {q.q} {t === 'v4' ? '+' : t === 'v1' ? '=' : ''}
+                  </span>
+                  {select}
+                </div>
+              )}
+              {rev && val !== q.a ? (
+                <div className="why">
+                  Đáp án: <b>{d.o[q.a]}</b>
+                </div>
+              ) : null}
+              {rev && q.e ? <div className="m">{q.e}</div> : null}
+            </div>
+          );
+        })}
+      </>
+    );
+  }
+
   if (t === 'l2' || t === 'l3') {
     const d = it.d as ListeningP2Item | ListeningP3Item;
     const labels =
@@ -478,6 +545,47 @@ export const QuestionBody: React.FC<{
           );
         })}
         {rev ? <TranscriptBox it={it} /> : null}
+      </>
+    );
+  }
+
+  if (t === 's5') {
+    const d = it.d as SpeakingTopicItem;
+    return (
+      <>
+        <div className="card">
+          <span className="tag">Bài {d.n}</span>
+          <b style={{ display: 'block', marginTop: 6 }}>{d.topic}</b>
+          {d.img.map((src, idx) => (
+            <img key={idx} className="pic" src={`./data/${src}`} alt={d.topic} />
+          ))}
+        </div>
+        {d.q.map((q, i) => (
+          <div className="card" key={i}>
+            <b className="q">
+              Câu {i + 1}/3: {q.q}
+            </b>
+            {q.audio ? (
+              <audio
+                controls
+                src={`./data/${q.audio}`}
+                style={{ width: '100%', marginTop: 8 }}
+              />
+            ) : null}
+            <p className="m" style={{ marginTop: 8 }}>
+              Gợi ý mở đầu: {q.starter}
+            </p>
+            <details>
+              <summary>Câu trả lời mẫu</summary>
+              <p>{q.sample}</p>
+            </details>
+          </div>
+        ))}
+        <SpeakingTimer prep={0} speak={45} />
+        <div className="why">
+          Luyện nói theo câu hỏi, ghi âm bằng điện thoại nếu muốn nghe lại, so với câu trả lời
+          mẫu để tự chấm.
+        </div>
       </>
     );
   }

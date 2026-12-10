@@ -1,0 +1,942 @@
+[
+ {
+  "id": "v3_01",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 1,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "erratic",
+   "lucid",
+   "fertile",
+   "gregarious",
+   "obsolete",
+   "spry",
+   "venerable",
+   "succinct",
+   "lavish",
+   "astute"
+  ],
+  "q": [
+   {
+    "q": "The soil in this valley is incredibly ___, allowing for abundant crops each year.",
+    "a": 2,
+    "e": "'Fertile' nghĩa là màu mỡ. Câu này nghĩa là: Đất ở thung lũng này cực kỳ màu mỡ, cho phép thu hoạch mùa màng dồi dào mỗi năm."
+   },
+   {
+    "q": "She made an ___ observation about the company's financial strategy.",
+    "a": 9,
+    "e": "'Astute' nghĩa là sắc sảo, tinh ranh. Câu này nghĩa là: Cô ấy đã đưa ra một nhận xét sắc sảo về chiến lược tài chính của công ty."
+   },
+   {
+    "q": "The wedding reception was a ___ affair, with hundreds of guests and extravagant decorations.",
+    "a": 8,
+    "e": "'Lavish' nghĩa là xa hoa, phung phí. Câu này nghĩa là: Tiệc cưới là một sự kiện xa hoa, với hàng trăm khách mời và trang trí lộng lẫy."
+   },
+   {
+    "q": "Many old technologies become ___ quickly with the rapid pace of innovation.",
+    "a": 4,
+    "e": "'Obsolete' nghĩa là lỗi thời, lạc hậu. Câu này nghĩa là: Nhiều công nghệ cũ nhanh chóng trở nên lỗi thời với tốc độ đổi mới nhanh chóng."
+   },
+   {
+    "q": "Being a highly ___ person, he enjoys spending his evenings with friends and family.",
+    "a": 3,
+    "e": "'Gregarious' nghĩa là hòa đồng, thích giao du. Câu này nghĩa là: Là một người rất hòa đồng, anh ấy thích dành buổi tối với bạn bè và gia đình."
+   }
+  ]
+ },
+ {
+  "id": "v3_02",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 2,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "rustic",
+   "calm",
+   "dormant",
+   "potent",
+   "lucid",
+   "vague",
+   "brief",
+   "ardent",
+   "candid",
+   "stable"
+  ],
+  "q": [
+   {
+    "q": "Despite the storm, the ocean remained surprisingly ___.",
+    "a": 1,
+    "e": "'Calm' nghĩa là bình tĩnh, yên lặng. Câu này nghĩa là: Mặc dù có bão, biển vẫn yên lặng một cách đáng ngạc nhiên."
+   },
+   {
+    "q": "The professor gave a ___ overview of the topic before diving into details.",
+    "a": 6,
+    "e": "'Brief' nghĩa là ngắn gọn. Câu này nghĩa là: Giáo sư đã đưa ra một cái nhìn tổng quan ngắn gọn về chủ đề trước khi đi sâu vào chi tiết."
+   },
+   {
+    "q": "After the renovations, the old house felt much more ___ and secure.",
+    "a": 9,
+    "e": "'Stable' nghĩa là ổn định, vững chắc. Câu này nghĩa là: Sau khi cải tạo, ngôi nhà cũ cảm thấy vững chắc và an toàn hơn nhiều."
+   },
+   {
+    "q": "His explanation was so ___ that nobody understood what he meant.",
+    "a": 5,
+    "e": "'Vague' nghĩa là mơ hồ, không rõ ràng. Câu này nghĩa là: Lời giải thích của anh ấy quá mơ hồ đến nỗi không ai hiểu anh ấy muốn nói gì."
+   },
+   {
+    "q": "The new medicine is incredibly ___, with immediate effects on the patient.",
+    "a": 3,
+    "e": "'Potent' nghĩa là mạnh mẽ, có hiệu lực cao. Câu này nghĩa là: Loại thuốc mới này cực kỳ mạnh, có tác dụng tức thì đối với bệnh nhân."
+   }
+  ]
+ },
+ {
+  "id": "v3_03",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 3,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "hide",
+   "improve",
+   "unsafe",
+   "rewarding",
+   "discover",
+   "change",
+   "imagine",
+   "protect",
+   "achieve",
+   "support"
+  ],
+  "q": [
+   {
+    "q": "She decided to ___ her career and start her own business.",
+    "a": 5,
+    "e": "'Change' nghĩa là thay đổi. Câu này nghĩa là: Cô ấy quyết định thay đổi sự nghiệp và bắt đầu công việc kinh doanh của riêng mình."
+   },
+   {
+    "q": "The old bridge was deemed ___ and needed immediate repairs.",
+    "a": 2,
+    "e": "'Unsafe' nghĩa là không an toàn. Câu này nghĩa là: Cây cầu cũ được coi là không an toàn và cần được sửa chữa ngay lập tức."
+   },
+   {
+    "q": "Despite the bad weather, they managed to ___ their goal.",
+    "a": 8,
+    "e": "'Achieve' nghĩa là đạt được. Câu này nghĩa là: Mặc dù thời tiết xấu, họ vẫn xoay sở để đạt được mục tiêu của mình."
+   },
+   {
+    "q": "He tried to ___ the truth from his parents.",
+    "a": 0,
+    "e": "'Hide' nghĩa là giấu. Câu này nghĩa là: Anh ấy cố gắng giấu sự thật khỏi cha mẹ mình."
+   },
+   {
+    "q": "Learning a new language can be a ___ experience.",
+    "a": 3,
+    "e": "'Rewarding' nghĩa là đáng giá, bổ ích. Câu này nghĩa là: Học một ngôn ngữ mới có thể là một trải nghiệm bổ ích."
+   }
+  ]
+ },
+ {
+  "id": "v3_04",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 4,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "humble",
+   "swift",
+   "eager",
+   "unique",
+   "gentle",
+   "loyal",
+   "brave",
+   "tough",
+   "bright",
+   "urban"
+  ],
+  "q": [
+   {
+    "q": "The runner was incredibly ___ and finished the race in record time.",
+    "a": 1,
+    "e": "'Swift' nghĩa là nhanh nhẹn, mau lẹ. Câu này nghĩa là: Vận động viên đó cực kỳ nhanh nhẹn và đã hoàn thành cuộc đua trong thời gian kỷ lục."
+   },
+   {
+    "q": "A ___ friend will always stand by you, no matter what.",
+    "a": 5,
+    "e": "'Loyal' nghĩa là trung thành. Câu này nghĩa là: Một người bạn trung thành sẽ luôn ở bên bạn, bất kể điều gì."
+   },
+   {
+    "q": "Life in an ___ environment often means faster pace and more opportunities.",
+    "a": 9,
+    "e": "'Urban' nghĩa là thuộc về đô thị, thành phố. Câu này nghĩa là: Cuộc sống trong môi trường đô thị thường có nhịp độ nhanh hơn và nhiều cơ hội hơn."
+   },
+   {
+    "q": "Despite his success, he remained ___ and never boasted about his achievements.",
+    "a": 0,
+    "e": "'Humble' nghĩa là khiêm tốn. Câu này nghĩa là: Mặc dù thành công, anh ấy vẫn giữ sự khiêm tốn và không bao giờ khoe khoang về thành tích của mình."
+   },
+   {
+    "q": "Each person's fingerprint is ___ and cannot be replicated.",
+    "a": 3,
+    "e": "'Unique' nghĩa là độc đáo, duy nhất. Câu này nghĩa là: Dấu vân tay của mỗi người là độc đáo và không thể sao chép được."
+   }
+  ]
+ },
+ {
+  "id": "v3_05",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 5,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "terrible",
+   "blissful",
+   "eager",
+   "innocent",
+   "shallow",
+   "ferocious",
+   "polite",
+   "awkward",
+   "brilliant",
+   "gloomy"
+  ],
+  "q": [
+   {
+    "q": "The children were very ___ to open their presents on Christmas morning.",
+    "a": 2,
+    "e": "'Eager' nghĩa là háo hức, mong muốn. Câu này nghĩa là: Bọn trẻ rất háo hức mở quà vào sáng Giáng sinh."
+   },
+   {
+    "q": "It's important to be ___ and respectful when speaking to elders.",
+    "a": 6,
+    "e": "'Polite' nghĩa là lịch sự. Câu này nghĩa là: Điều quan trọng là phải lịch sự và tôn trọng khi nói chuyện với người lớn tuổi."
+   },
+   {
+    "q": "The weather was rather ___ today, with dark clouds and a cold wind.",
+    "a": 9,
+    "e": "'Gloomy' nghĩa là âm đạm, u ám. Câu này nghĩa là: Thời tiết hôm nay khá âm đạm, với mây đen và gió lạnh."
+   },
+   {
+    "q": "I had a ___ headache after working on the computer all day.",
+    "a": 0,
+    "e": "'Terrible' nghĩa là kinh khủng, tồi tệ. Câu này nghĩa là: Tôi bị đau đầu kinh khủng sau khi làm việc trên máy tính cả ngày."
+   },
+   {
+    "q": "Be careful when you cross the river; some parts are deep, but others are quite ___.",
+    "a": 4,
+    "e": "'Shallow' nghĩa là nông. Câu này nghĩa là: Hãy cẩn thận khi bạn băng qua sông; một số đoạn sâu, nhưng những đoạn khác thì khá nông."
+   }
+  ]
+ },
+ {
+  "id": "v3_06",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 6,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "gentle",
+   "authentic",
+   "prominent",
+   "glorious",
+   "intense",
+   "devoted",
+   "frequent",
+   "modest",
+   "courteous",
+   "idyllic"
+  ],
+  "q": [
+   {
+    "q": "She is a very ___ mother who always puts her children first.",
+    "a": 5,
+    "e": "'Devoted' nghĩa là tận tụy, hết lòng. Câu này nghĩa là: Cô ấy là một người mẹ rất tận tụy, luôn đặt con cái lên hàng đầu."
+   },
+   {
+    "q": "The restaurant serves ___ Italian pizza, made with traditional recipes.",
+    "a": 1,
+    "e": "'Authentic' nghĩa là chân thực, đích thực. Câu này nghĩa là: Nhà hàng phục vụ pizza Ý đích thực, được làm theo công thức truyền thống."
+   },
+   {
+    "q": "They chose an ___ spot for their picnic, surrounded by lush greenery.",
+    "a": 9,
+    "e": "'Idyllic' nghĩa là bình dị, nên thơ. Câu này nghĩa là: Họ chọn một địa điểm lý tưởng, nên thơ cho buổi dã ngoại, được bao quanh bởi cây xanh tươi tốt."
+   },
+   {
+    "q": "The hotel staff were incredibly ___, always greeting guests with a smile.",
+    "a": 8,
+    "e": "'Courteous' nghĩa là lịch sự, nhã nhặn. Câu này nghĩa là: Nhân viên khách sạn cực kỳ lịch sự, luôn chào đón khách với nụ cười."
+   },
+   {
+    "q": "He is a ___ figure in the scientific community, known for his groundbreaking research.",
+    "a": 2,
+    "e": "'Prominent' nghĩa là nổi bật, quan trọng. Câu này nghĩa là: Anh ấy là một nhân vật nổi bật trong cộng đồng khoa học, nổi tiếng với nghiên cứu đột phá của mình."
+   }
+  ]
+ },
+ {
+  "id": "v3_07",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 7,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "disperse",
+   "imminent",
+   "thrive",
+   "commence",
+   "deduce",
+   "pivotal",
+   "vanish",
+   "eloquent",
+   "discreet",
+   "scramble"
+  ],
+  "q": [
+   {
+    "q": "Many small businesses struggle to ___ in the current economic climate.",
+    "a": 2,
+    "e": "'Thrive' nghĩa là phát triển mạnh, thịnh vượng. Câu này nghĩa là: Nhiều doanh nghiệp nhỏ đang gặp khó khăn để phát triển trong tình hình kinh tế hiện tại."
+   },
+   {
+    "q": "She was very ___ when discussing her colleague's personal issues, careful not to share too much.",
+    "a": 8,
+    "e": "'Discreet' nghĩa là kín đáo, thận trọng. Câu này nghĩa là: Cô ấy rất kín đáo khi thảo luận về vấn đề cá nhân của đồng nghiệp, cẩn thận không chia sẻ quá nhiều."
+   },
+   {
+    "q": "His ___ speech moved the audience to tears.",
+    "a": 7,
+    "e": "'Eloquent' nghĩa là hùng biện, có khả năng nói năng lưu loát và thuyết phục. Câu này nghĩa là: Bài phát biểu hùng biện của anh ấy đã làm khán giả xúc động đến rơi nước mắt."
+   },
+   {
+    "q": "The storm warnings indicated that severe weather was ___.",
+    "a": 1,
+    "e": "'Imminent' nghĩa là sắp xảy ra, sắp đến. Câu này nghĩa là: Cảnh báo bão cho thấy thời tiết khắc nghiệt sắp xảy ra."
+   },
+   {
+    "q": "Her decision was ___ in determining the success of the project.",
+    "a": 5,
+    "e": "'Pivotal' nghĩa là then chốt, trung tâm, cực kỳ quan trọng. Câu này nghĩa là: Quyết định của cô ấy là then chốt trong việc xác định sự thành công của dự án."
+   }
+  ]
+ },
+ {
+  "id": "v3_08",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 8,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "hasty",
+   "ardent",
+   "meager",
+   "dreary",
+   "stale",
+   "glossy",
+   "intense",
+   "lurid",
+   "nimble",
+   "crisp"
+  ],
+  "q": [
+   {
+    "q": "The competition for the scholarship was extremely ___ this year.",
+    "a": 6,
+    "e": "'Intense' nghĩa là mãnh liệt, dữ dội. Câu này nghĩa là: Cuộc cạnh tranh giành học bổng năm nay cực kỳ gay gắt."
+   },
+   {
+    "q": "The bread has gone ___ overnight; we should probably throw it out.",
+    "a": 4,
+    "e": "'Stale' nghĩa là ôi thiu, cũ, không còn tươi. Câu này nghĩa là: Bánh mì đã bị ôi thiu qua đêm; chúng ta có lẽ nên vứt nó đi."
+   },
+   {
+    "q": "His ___ defense of the local wildlife sanctuary earned him respect in the community.",
+    "a": 1,
+    "e": "'Ardent' nghĩa là nhiệt thành, say mê. Câu này nghĩa là: Sự bảo vệ nhiệt thành của anh ấy đối với khu bảo tồn động vật hoang dã địa phương đã giúp anh ấy có được sự tôn trọng trong cộng đồng."
+   },
+   {
+    "q": "Despite her age, she remains surprisingly ___ on her feet, dancing with ease.",
+    "a": 8,
+    "e": "'Nimble' nghĩa là nhanh nhẹn, lanh lợi. Câu này nghĩa là: Mặc dù đã lớn tuổi, cô ấy vẫn giữ được sự nhanh nhẹn đáng ngạc nhiên, nhảy múa một cách dễ dàng."
+   },
+   {
+    "q": "The weather was cold and ___ throughout the weekend, keeping everyone indoors.",
+    "a": 3,
+    "e": "'Dreary' nghĩa là âm đạm, buồn tẻ. Câu này nghĩa là: Thời tiết lạnh lẽo và âm đạm suốt cuối tuần, khiến mọi người ở trong nhà."
+   }
+  ]
+ },
+ {
+  "id": "v3_09",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 9,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "acquire",
+   "benefit",
+   "compulsory",
+   "contemporary",
+   "dedicate",
+   "neglect",
+   "distinct",
+   "diverse",
+   "dominate",
+   "dramatic"
+  ],
+  "q": [
+   {
+    "q": "Students are required to ___ a new language in secondary school.",
+    "a": 0,
+    "e": "'Acquire' nghĩa là tiếp thu, học được. Câu này nghĩa là: Học sinh được yêu cầu học một ngôn ngữ mới ở trường cấp hai."
+   },
+   {
+    "q": "Many people believe that exercise will ___ their health.",
+    "a": 1,
+    "e": "'Benefit' nghĩa là mang lại lợi ích. Câu này nghĩa là: Nhiều người tin rằng tập thể dục sẽ có lợi cho sức khỏe của họ."
+   },
+   {
+    "q": "In many countries, education is ___ for children up to a certain age.",
+    "a": 2,
+    "e": "'Compulsory' nghĩa là bắt buộc. Câu này nghĩa là: Ở nhiều quốc gia, giáo dục là bắt buộc đối với trẻ em đến một độ tuổi nhất định."
+   },
+   {
+    "q": "The gallery features a collection of ___ art, reflecting current trends.",
+    "a": 3,
+    "e": "'Contemporary' nghĩa là đương đại. Câu này nghĩa là: Phòng trưng bày trưng bày một bộ sưu tập nghệ thuật đương đại, phản ánh các xu hướng hiện tại."
+   },
+   {
+    "q": "She decided to ___ her life to helping others in need.",
+    "a": 4,
+    "e": "'Dedicate' nghĩa là cống hiến. Câu này nghĩa là: Cô ấy quyết định cống hiến cuộc đời mình để giúp đỡ những người khó khăn."
+   }
+  ]
+ },
+ {
+  "id": "v3_10",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 10,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "profound",
+   "fragile",
+   "diligent",
+   "spacious",
+   "courageous",
+   "vibrant",
+   "modest",
+   "innovative",
+   "diverse",
+   "resilient"
+  ],
+  "q": [
+   {
+    "q": "It takes a truly ___ person to stand up for what they believe in.",
+    "a": 4,
+    "e": "'Courageous' nghĩa là dũng cảm, can đảm. Câu này nghĩa là: Cần một người thực sự dũng cảm để bảo vệ những gì họ tin tưởng."
+   },
+   {
+    "q": "The city is known for its ___ culture, with people from over 50 different countries.",
+    "a": 8,
+    "e": "'Diverse' nghĩa là đa dạng. Câu này nghĩa là: Thành phố này nổi tiếng với nền văn hóa đa dạng, với người dân đến từ hơn 50 quốc gia khác nhau."
+   },
+   {
+    "q": "The antique vase was so ___ that she handled it with extreme care.",
+    "a": 1,
+    "e": "'Fragile' nghĩa là dễ vỡ, mong manh. Câu này nghĩa là: Chiếc bình cổ rất mong manh đến nỗi cô ấy phải cầm nó cực kỳ cẩn thận."
+   },
+   {
+    "q": "The company is always looking for ___ ways to improve its products.",
+    "a": 7,
+    "e": "'Innovative' nghĩa là đổi mới, sáng tạo. Câu này nghĩa là: Công ty luôn tìm kiếm những cách đổi mới để cải thiện sản phẩm của mình."
+   },
+   {
+    "q": "We're looking for a more ___ apartment, as our current one is quite small.",
+    "a": 3,
+    "e": "'Spacious' nghĩa là rộng rãi, có nhiều không gian. Câu này nghĩa là: Chúng tôi đang tìm một căn hộ rộng rãi hơn, vì căn hiện tại khá nhỏ."
+   }
+  ]
+ },
+ {
+  "id": "v3_11",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 11,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "subtle",
+   "arduous",
+   "fluent",
+   "lucid",
+   "vibrant",
+   "resilient",
+   "ardent",
+   "profound",
+   "meticulous",
+   "ample"
+  ],
+  "q": [
+   {
+    "q": "Learning a new language can be challenging, but becoming ___ opens up many opportunities.",
+    "a": 2,
+    "e": "'Fluent' nghĩa là trôi chảy. Câu này nghĩa là: Học một ngôn ngữ mới có thể khó khăn, nhưng trở nên trôi chảy mở ra nhiều cơ hội."
+   },
+   {
+    "q": "The city market is always a ___ place, full of colors and sounds.",
+    "a": 4,
+    "e": "'Vibrant' nghĩa là sôi động, rực rỡ. Câu này nghĩa là: Chợ thành phố luôn là một nơi sôi động, đầy màu sắc và âm thanh."
+   },
+   {
+    "q": "The speaker delivered a ___ speech that moved the entire audience.",
+    "a": 7,
+    "e": "'Profound' nghĩa là sâu sắc, uyên thâm. Câu này nghĩa là: Người diễn thuyết đã có một bài phát biểu sâu sắc, lay động toàn bộ khán giả."
+   },
+   {
+    "q": "Despite facing many setbacks, her spirit remained ___.",
+    "a": 5,
+    "e": "'Resilient' nghĩa là kiên cường, có khả năng phục hồi. Câu này nghĩa là: Mặc dù đối mặt với nhiều thất bại, tinh thần của cô ấy vẫn kiên cường."
+   },
+   {
+    "q": "The artist used a ___ blend of colors, almost imperceptible to the untrained eye.",
+    "a": 0,
+    "e": "'Subtle' nghĩa là tinh tế, khó nhận ra. Câu này nghĩa là: Người nghệ sĩ đã sử dụng một sự pha trộn màu sắc tinh tế, gần như không thể nhận ra đối với mắt thường."
+   }
+  ]
+ },
+ {
+  "id": "v3_12",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 12,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "serene",
+   "perilous",
+   "meticulous",
+   "spontaneous",
+   "concise",
+   "diligent",
+   "arduous",
+   "impeccable",
+   "fragrant",
+   "vivid"
+  ],
+  "q": [
+   {
+    "q": "She is a very ___ student, always completing her assignments on time and studying hard.",
+    "a": 5,
+    "e": "'Diligent' nghĩa là siêng năng, cần cù. Câu này nghĩa là: Cô ấy là một học sinh rất siêng năng, luôn hoàn thành bài tập đúng hạn và học hành chăm chỉ."
+   },
+   {
+    "q": "The architect was incredibly ___ in his design, paying attention to every small detail.",
+    "a": 2,
+    "e": "'Meticulous' nghĩa là tỉ mỉ, kỹ lưỡng. Câu này nghĩa là: Kiến trúc sư cực kỳ tỉ mỉ trong thiết kế của mình, chú ý đến từng chi tiết nhỏ nhất."
+   },
+   {
+    "q": "Climbing Mount Everest is an ___ task, requiring extreme physical and mental endurance.",
+    "a": 6,
+    "e": "'Arduous' nghĩa là khó khăn, gian nan. Câu này nghĩa là: Leo núi Everest là một nhiệm vụ gian nan, đòi hỏi sức bền thể chất và tinh thần cực độ."
+   },
+   {
+    "q": "His performance was ___; not a single mistake was made throughout the concert.",
+    "a": 7,
+    "e": "'Impeccable' nghĩa là hoàn hảo, không tỳ vết. Câu này nghĩa là: Màn trình diễn của anh ấy hoàn hảo, không một lỗi lầm nào được mắc phải trong suốt buổi hòa nhạc."
+   },
+   {
+    "q": "The lake looked so ___ and peaceful in the early morning light.",
+    "a": 0,
+    "e": "'Serene' nghĩa là thanh bình, tĩnh lặng. Câu này nghĩa là: Hồ nước trông thật thanh bình và yên ả trong ánh sáng ban mai."
+   }
+  ]
+ },
+ {
+  "id": "v3_13",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 13,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "vulnerable",
+   "eloquent",
+   "curious",
+   "transparent",
+   "benevolent",
+   "pragmatic",
+   "generous",
+   "ultimate",
+   "precise",
+   "candid"
+  ],
+  "q": [
+   {
+    "q": "She is always very ___ with her time and money.",
+    "a": 6,
+    "e": "'Generous' nghĩa là hào phóng. Câu này nghĩa là: Cô ấy luôn rất hào phóng với thời gian và tiền bạc của mình."
+   },
+   {
+    "q": "He was ___ to know what his friends had been doing.",
+    "a": 2,
+    "e": "'Curious' nghĩa là tò mò. Câu này nghĩa là: Anh ấy tò mò muốn biết bạn bè mình đã làm gì."
+   },
+   {
+    "q": "Young children are especially ___ to common infections.",
+    "a": 0,
+    "e": "'Vulnerable' nghĩa là dễ bị tổn thương. Câu này nghĩa là: Trẻ nhỏ đặc biệt dễ bị tổn thương trước các bệnh nhiễm trùng thông thường."
+   },
+   {
+    "q": "Winning the championship was the ___ goal for the team.",
+    "a": 7,
+    "e": "'Ultimate' nghĩa là cuối cùng, tối hậu. Câu này nghĩa là: Giành chức vô địch là mục tiêu cuối cùng của đội."
+   },
+   {
+    "q": "The glass is completely ___, allowing you to see through.",
+    "a": 3,
+    "e": "'Transparent' nghĩa là trong suốt. Câu này nghĩa là: Chiếc ly hoàn toàn trong suốt, cho phép bạn nhìn xuyên qua."
+   }
+  ]
+ },
+ {
+  "id": "v3_14",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 14,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "venerable",
+   "perilous",
+   "precarious",
+   "exquisite",
+   "fragrant",
+   "dilapidated",
+   "ubiquitous",
+   "turbulent",
+   "plausible",
+   "benevolent"
+  ],
+  "q": [
+   {
+    "q": "The old house stood on the hill, looking ___ and neglected.",
+    "a": 5,
+    "e": "'Dilapidated' nghĩa là đổ nát, trong tình trạng hư hỏng. Câu này nghĩa là: Ngôi nhà cũ đứng trên đồi, trông đổ nát và bị bỏ hoang."
+   },
+   {
+    "q": "She was known for her ___ nature, always helping those in need.",
+    "a": 9,
+    "e": "'Benevolent' nghĩa là nhân từ, tốt bụng. Câu này nghĩa là: Cô ấy nổi tiếng với bản tính nhân từ, luôn giúp đỡ những người gặp khó khăn."
+   },
+   {
+    "q": "The artwork was truly ___, showing incredible detail and craftsmanship.",
+    "a": 3,
+    "e": "'Exquisite' nghĩa là tinh xảo, đẹp tuyệt vời. Câu này nghĩa là: Tác phẩm nghệ thuật thực sự tinh xảo, thể hiện chi tiết và tay nghề đáng kinh ngạc."
+   },
+   {
+    "q": "Climbing the mountain during the storm was a ___ journey.",
+    "a": 1,
+    "e": "'Perilous' nghĩa là nguy hiểm, hiểm nghèo. Câu này nghĩa là: Leo núi trong bão là một hành trình nguy hiểm."
+   },
+   {
+    "q": "In today's digital age, smartphones have become truly ___.",
+    "a": 6,
+    "e": "'Ubiquitous' nghĩa là phổ biến, có mặt ở khắp mọi nơi. Câu này nghĩa là: Trong thời đại kỹ thuật số ngày nay, điện thoại thông minh đã trở nên thực sự phổ biến."
+   }
+  ]
+ },
+ {
+  "id": "v3_15",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 15,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "perceive",
+   "constrain",
+   "adapt",
+   "enhance",
+   "disrupt",
+   "prioritize",
+   "integrate",
+   "interpret",
+   "overcome",
+   "facilitate"
+  ],
+  "q": [
+   {
+    "q": "Adding extra lighting can greatly ___ the beauty of the garden.",
+    "a": 3,
+    "e": "'Enhance' nghĩa là nâng cao, làm tăng thêm. Câu này nghĩa là: Việc thêm đèn chiếu sáng có thể làm tăng thêm đáng kể vẻ đẹp của khu vườn."
+   },
+   {
+    "q": "The sudden storm threatened to ___ the outdoor concert.",
+    "a": 4,
+    "e": "'Disrupt' nghĩa là làm gián đoạn, phá vỡ. Câu này nghĩa là: Cơn bão bất ngờ đe dọa làm gián đoạn buổi hòa nhạc ngoài trời."
+   },
+   {
+    "q": "She worked hard to ___ her fear of public speaking.",
+    "a": 8,
+    "e": "'Overcome' nghĩa là vượt qua. Câu này nghĩa là: Cô ấy đã cố gắng rất nhiều để vượt qua nỗi sợ nói trước công chúng."
+   },
+   {
+    "q": "It's important to ___ your tasks to manage your time effectively.",
+    "a": 5,
+    "e": "'Prioritize' nghĩa là ưu tiên. Câu này nghĩa là: Điều quan trọng là phải ưu tiên các công việc của bạn để quản lý thời gian hiệu quả."
+   },
+   {
+    "q": "Birds often ___ to their environment by changing their migratory patterns.",
+    "a": 2,
+    "e": "'Adapt' nghĩa là thích nghi. Câu này nghĩa là: Chim thường thích nghi với môi trường của chúng bằng cách thay đổi các kiểu di cư."
+   }
+  ]
+ },
+ {
+  "id": "v3_16",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 16,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "hasty",
+   "scarce",
+   "lucid",
+   "reputable",
+   "brief",
+   "familiar",
+   "obscure",
+   "genuine",
+   "vast",
+   "crucial"
+  ],
+  "q": [
+   {
+    "q": "Are you ___ with the new software update?",
+    "a": 5,
+    "e": "'Familiar' nghĩa là quen thuộc. Câu này hỏi: Bạn có quen thuộc với bản cập nhật phần mềm mới không?"
+   },
+   {
+    "q": "It's ___ to follow the safety guidelines at all times.",
+    "a": 9,
+    "e": "'Crucial' nghĩa là cực kỳ quan trọng, thiết yếu. Câu này nghĩa là: Việc tuân thủ các hướng dẫn an toàn mọi lúc là cực kỳ quan trọng."
+   },
+   {
+    "q": "Water resources are becoming increasingly ___ in many parts of the world.",
+    "a": 1,
+    "e": "'Scarce' nghĩa là khan hiếm. Câu này nghĩa là: Tài nguyên nước ngày càng trở nên khan hiếm ở nhiều nơi trên thế giới."
+   },
+   {
+    "q": "We only work with ___ suppliers who guarantee quality.",
+    "a": 3,
+    "e": "'Reputable' nghĩa là có uy tín, danh tiếng tốt. Câu này nghĩa là: Chúng tôi chỉ làm việc với các nhà cung cấp có uy tín, đảm bảo chất lượng."
+   },
+   {
+    "q": "The desert stretched out before them, a ___ expanse of sand.",
+    "a": 8,
+    "e": "'Vast' nghĩa là rộng lớn, bao la. Câu này nghĩa là: Sa mạc trải dài trước mặt họ, một không gian cát bao la."
+   }
+  ]
+ },
+ {
+  "id": "v3_17",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 17,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "skeptical",
+   "courteous",
+   "flexible",
+   "unanimous",
+   "isolated",
+   "optimistic",
+   "obscure",
+   "genuine",
+   "precarious",
+   "ambitious"
+  ],
+  "q": [
+   {
+    "q": "Our working hours are very ___, allowing us to adjust our schedule.",
+    "a": 2,
+    "e": "'Flexible' nghĩa là linh hoạt. Câu này nghĩa là: Giờ làm việc của chúng tôi rất linh hoạt, cho phép chúng tôi điều chỉnh lịch trình."
+   },
+   {
+    "q": "The village was quite ___, with no major roads leading to it.",
+    "a": 4,
+    "e": "'Isolated' nghĩa là bị cô lập, hẻo lánh. Câu này nghĩa là: Ngôi làng khá hẻo lánh, không có đường lớn dẫn đến đó."
+   },
+   {
+    "q": "He found himself in a ___ situation, with no money and no job.",
+    "a": 8,
+    "e": "'Precarious' nghĩa là bấp bênh, không chắc chắn. Câu này nghĩa là: Anh ấy thấy mình trong một tình thế bấp bênh, không tiền bạc và không việc làm."
+   },
+   {
+    "q": "Despite the challenges, she remained ___ about the future.",
+    "a": 5,
+    "e": "'Optimistic' nghĩa là lạc quan. Câu này nghĩa là: Mặc dù có nhiều thách thức, cô ấy vẫn lạc quan về tương lai."
+   },
+   {
+    "q": "She's very ___ and determined to succeed in her career.",
+    "a": 9,
+    "e": "'Ambitious' nghĩa là tham vọng. Câu này nghĩa là: Cô ấy rất tham vọng và quyết tâm thành công trong sự nghiệp của mình."
+   }
+  ]
+ },
+ {
+  "id": "v3_18",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 18,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "hazy",
+   "rustic",
+   "concise",
+   "ardent",
+   "bland",
+   "genuine",
+   "stale",
+   "vivid",
+   "meager",
+   "placid"
+  ],
+  "q": [
+   {
+    "q": "The chef was criticized for serving a rather ___ dish.",
+    "a": 4,
+    "e": "'Bland' nghĩa là nhạt nhẽo, vô vị. Câu này nghĩa là: Đầu bếp bị chỉ trích vì phục vụ một món ăn khá nhạt nhẽo."
+   },
+   {
+    "q": "Please make your report as ___ as possible, sticking only to the key facts.",
+    "a": 2,
+    "e": "'Concise' nghĩa là ngắn gọn, súc tích. Câu này nghĩa là: Vui lòng làm báo cáo của bạn ngắn gọn nhất có thể, chỉ tập trung vào các sự kiện chính."
+   },
+   {
+    "q": "She has a very ___ imagination, always coming up with creative ideas.",
+    "a": 7,
+    "e": "'Vivid' nghĩa là sống động, rõ ràng. Câu này nghĩa là: Cô ấy có một trí tưởng tượng rất sống động, luôn nghĩ ra những ý tưởng sáng tạo."
+   },
+   {
+    "q": "The details of his childhood are a bit ___ in his memory.",
+    "a": 0,
+    "e": "'Hazy' nghĩa là mờ mịt, không rõ ràng. Câu này nghĩa là: Các chi tiết về thời thơ ấu của anh ấy hơi mờ mịt trong ký ức anh ấy."
+   },
+   {
+    "q": "He expressed his ___ regret for the mistake he had made.",
+    "a": 5,
+    "e": "'Genuine' nghĩa là chân thật, thành thật. Câu này nghĩa là: Anh ấy bày tỏ sự hối tiếc chân thành về sai lầm mình đã mắc phải."
+   }
+  ]
+ },
+ {
+  "id": "v3_19",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 19,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "superb",
+   "hesitant",
+   "modest",
+   "cautious",
+   "distinct",
+   "spontaneous",
+   "adequate",
+   "reluctant",
+   "temporary",
+   "numerous"
+  ],
+  "q": [
+   {
+    "q": "You should be very ___ when walking alone at night.",
+    "a": 3,
+    "e": "'Cautious' nghĩa là cẩn trọng, thận trọng. Câu này nghĩa là: Bạn nên rất cẩn trọng khi đi bộ một mình vào ban đêm."
+   },
+   {
+    "q": "She seemed ___ at first, pausing for a moment before finally giving her answer.",
+    "a": 1,
+    "e": "'Hesitant' nghĩa là ngần ngại, do dự. Câu này nghĩa là: Cô ấy có vẻ ngần ngại lúc đầu, dừng lại một lát trước khi cuối cùng đưa ra câu trả lời."
+   },
+   {
+    "q": "He was ___ to admit his mistake, even though it was clear he was wrong.",
+    "a": 7,
+    "e": "'Reluctant' nghĩa là miễn cưỡng, bất đắc dĩ. Câu này nghĩa là: Anh ấy miễn cưỡng thừa nhận lỗi lầm của mình, mặc dù rõ ràng là anh ấy đã sai."
+   },
+   {
+    "q": "There are ___ opportunities for young graduates in this booming industry.",
+    "a": 9,
+    "e": "'Numerous' nghĩa là nhiều, vô số. Câu này nghĩa là: Có vô số cơ hội cho các sinh viên mới tốt nghiệp trong ngành công nghiệp đang phát triển này."
+   },
+   {
+    "q": "Their decision to take a road trip was completely ___, made on a whim.",
+    "a": 5,
+    "e": "'Spontaneous' nghĩa là tự phát, bộc phát. Câu này nghĩa là: Quyết định đi du lịch bằng ô tô của họ hoàn toàn là tự phát, được đưa ra một cách tùy hứng."
+   }
+  ]
+ },
+ {
+  "id": "v3_20",
+  "source": "own",
+  "status": "ready",
+  "t": "v3",
+  "n": 20,
+  "instr": "Complete each sentence using a word from each drop-down list.",
+  "o": [
+   "effective",
+   "efficient",
+   "essential",
+   "enthusiastic",
+   "enormous",
+   "fragile",
+   "frequent",
+   "generous",
+   "gradual",
+   "hostile"
+  ],
+  "q": [
+   {
+    "q": "The new medicine proved very ___ in treating the illness.",
+    "a": 0,
+    "e": "'Effective' nghĩa là hiệu quả. Câu này nghĩa là: Thuốc mới đã chứng minh rất hiệu quả trong việc điều trị bệnh."
+   },
+   {
+    "q": "We need to find a more ___ way to manage our resources.",
+    "a": 1,
+    "e": "'Efficient' nghĩa là hiệu quả (về mặt năng suất, tiết kiệm). Câu này nghĩa là: Chúng ta cần tìm một cách hiệu quả hơn để quản lý tài nguyên của mình."
+   },
+   {
+    "q": "Getting enough sleep is ___ for good health.",
+    "a": 2,
+    "e": "'Essential' nghĩa là thiết yếu, cần thiết. Câu này nghĩa là: Ngủ đủ giấc là thiết yếu cho sức khỏe tốt."
+   },
+   {
+    "q": "She's always been an ___ supporter of environmental causes.",
+    "a": 3,
+    "e": "'Enthusiastic' nghĩa là nhiệt tình, hăng hái. Câu này nghĩa là: Cô ấy luôn là một người ủng hộ nhiệt tình cho các vấn đề môi trường."
+   },
+   {
+    "q": "The company made an ___ profit last quarter.",
+    "a": 4,
+    "e": "'Enormous' nghĩa là khổng lồ, to lớn. Câu này nghĩa là: Công ty đã tạo ra lợi nhuận khổng lồ vào quý trước."
+   }
+  ]
+ }
+]

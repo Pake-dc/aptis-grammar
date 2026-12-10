@@ -1,0 +1,962 @@
+[
+ {
+  "id": "v4_01",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 1,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "care",
+   "footprint",
+   "gap",
+   "cut",
+   "drain",
+   "tactic",
+   "ridge",
+   "dome",
+   "strain",
+   "pebble"
+  ],
+  "q": [
+   {
+    "q": "child",
+    "a": 0,
+    "e": "'Child care' nghĩa là chăm sóc trẻ em."
+   },
+   {
+    "q": "carbon",
+    "a": 1,
+    "e": "'Carbon footprint' nghĩa là dấu chân carbon."
+   },
+   {
+    "q": "gender",
+    "a": 2,
+    "e": "'Gender gap' nghĩa là khoảng cách giới tính."
+   },
+   {
+    "q": "crew",
+    "a": 3,
+    "e": "'Crew cut' nghĩa là kiểu tóc cắt ngắn."
+   },
+   {
+    "q": "brain",
+    "a": 4,
+    "e": "'Brain drain' nghĩa là chảy máu chất xám."
+   }
+  ]
+ },
+ {
+  "id": "v4_02",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 2,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "reef",
+   "hour",
+   "dome",
+   "card",
+   "gap",
+   "rate",
+   "tag",
+   "ridge",
+   "vessel",
+   "pebble"
+  ],
+  "q": [
+   {
+    "q": "exchange",
+    "a": 5,
+    "e": "'Exchange rate' nghĩa là tỷ giá hối đoái."
+   },
+   {
+    "q": "price",
+    "a": 6,
+    "e": "'Price tag' nghĩa là nhãn giá."
+   },
+   {
+    "q": "loyalty",
+    "a": 3,
+    "e": "'Loyalty card' nghĩa là thẻ khách hàng thân thiết."
+   },
+   {
+    "q": "generation",
+    "a": 4,
+    "e": "'Generation gap' nghĩa là khoảng cách thế hệ."
+   },
+   {
+    "q": "rush",
+    "a": 1,
+    "e": "'Rush hour' nghĩa là giờ cao điểm."
+   }
+  ]
+ },
+ {
+  "id": "v4_03",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 3,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "ridge",
+   "jam",
+   "chain",
+   "food",
+   "reef",
+   "penalty",
+   "goods",
+   "bill",
+   "dome",
+   "pebble"
+  ],
+  "q": [
+   {
+    "q": "traffic",
+    "a": 1,
+    "e": "'Traffic jam' nghĩa là kẹt xe."
+   },
+   {
+    "q": "junk",
+    "a": 3,
+    "e": "'Junk food' nghĩa là đồ ăn vặt."
+   },
+   {
+    "q": "death",
+    "a": 5,
+    "e": "'Death penalty' nghĩa là án tử hình."
+   },
+   {
+    "q": "consumer",
+    "a": 6,
+    "e": "'Consumer goods' nghĩa là hàng tiêu dùng."
+   },
+   {
+    "q": "energy",
+    "a": 7,
+    "e": "'Energy bill' nghĩa là hóa đơn năng lượng."
+   }
+  ]
+ },
+ {
+  "id": "v4_04",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 4,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "figure",
+   "reef",
+   "season",
+   "dome",
+   "conference",
+   "paper",
+   "pledge",
+   "share",
+   "vessel",
+   "ridge"
+  ],
+  "q": [
+   {
+    "q": "press",
+    "a": 4,
+    "e": "'Press conference' nghĩa là cuộc họp báo."
+   },
+   {
+    "q": "sales",
+    "a": 0,
+    "e": "'Sales figure' nghĩa là số liệu bán hàng."
+   },
+   {
+    "q": "market",
+    "a": 7,
+    "e": "'Market share' nghĩa là thị phần."
+   },
+   {
+    "q": "research",
+    "a": 5,
+    "e": "'Research paper' nghĩa là bài nghiên cứu."
+   },
+   {
+    "q": "holiday",
+    "a": 2,
+    "e": "'Holiday season' nghĩa là mùa lễ hội."
+   }
+  ]
+ },
+ {
+  "id": "v4_05",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 5,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "campaign",
+   "reef",
+   "supply",
+   "period",
+   "dome",
+   "talks",
+   "ridge",
+   "time",
+   "vessel",
+   "pebble"
+  ],
+  "q": [
+   {
+    "q": "oxygen",
+    "a": 2,
+    "e": "'Oxygen supply' nghĩa là nguồn cung cấp oxy."
+   },
+   {
+    "q": "coalition",
+    "a": 5,
+    "e": "'Coalition talks' nghĩa là các cuộc đàm phán liên minh."
+   },
+   {
+    "q": "prime",
+    "a": 7,
+    "e": "'Prime time' nghĩa là giờ vàng."
+   },
+   {
+    "q": "probation",
+    "a": 3,
+    "e": "'Probation period' nghĩa là thời gian thử việc."
+   },
+   {
+    "q": "smear",
+    "a": 0,
+    "e": "'Smear campaign' nghĩa là chiến dịch bôi nhọ."
+   }
+  ]
+ },
+ {
+  "id": "v4_06",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 6,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "reef",
+   "money",
+   "jelly",
+   "dome",
+   "flow",
+   "ridge",
+   "tree",
+   "vessel",
+   "pebble",
+   "service"
+  ],
+  "q": [
+   {
+    "q": "cash",
+    "a": 4,
+    "e": "'Cash flow' nghĩa là dòng tiền."
+   },
+   {
+    "q": "petroleum",
+    "a": 2,
+    "e": "'Petroleum jelly' nghĩa là sáp dầu khoáng (vaseline)."
+   },
+   {
+    "q": "customer",
+    "a": 9,
+    "e": "'Customer service' nghĩa là dịch vụ khách hàng."
+   },
+   {
+    "q": "family",
+    "a": 6,
+    "e": "'Family tree' nghĩa là cây gia phả."
+   },
+   {
+    "q": "pocket",
+    "a": 1,
+    "e": "'Pocket money' nghĩa là tiền tiêu vặt."
+   }
+  ]
+ },
+ {
+  "id": "v4_07",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 7,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "reef",
+   "ground",
+   "operation",
+   "dome",
+   "holiday",
+   "estate",
+   "poll",
+   "ridge",
+   "vessel",
+   "pebble"
+  ],
+  "q": [
+   {
+    "q": "housing",
+    "a": 5,
+    "e": "'Housing estate' nghĩa là khu dân cư."
+   },
+   {
+    "q": "rescue",
+    "a": 2,
+    "e": "'Rescue operation' nghĩa là chiến dịch giải cứu."
+   },
+   {
+    "q": "training",
+    "a": 1,
+    "e": "'Training ground' nghĩa là sân tập."
+   },
+   {
+    "q": "opinion",
+    "a": 6,
+    "e": "'Opinion poll' nghĩa là cuộc thăm dò ý kiến."
+   },
+   {
+    "q": "package",
+    "a": 4,
+    "e": "'Package holiday' nghĩa là kỳ nghỉ trọn gói."
+   }
+  ]
+ },
+ {
+  "id": "v4_08",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 8,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "reef",
+   "pressure",
+   "crisis",
+   "return",
+   "rights",
+   "path",
+   "poisoning",
+   "dome",
+   "ridge",
+   "pebble"
+  ],
+  "q": [
+   {
+    "q": "peer",
+    "a": 1,
+    "e": "'Peer pressure' nghĩa là áp lực đồng trang lứa."
+   },
+   {
+    "q": "career",
+    "a": 5,
+    "e": "'Career path' nghĩa là lộ trình sự nghiệp."
+   },
+   {
+    "q": "midlife",
+    "a": 2,
+    "e": "'Midlife crisis' nghĩa là khủng hoảng tuổi trung niên."
+   },
+   {
+    "q": "food",
+    "a": 6,
+    "e": "'Food poisoning' nghĩa là ngộ độc thực phẩm."
+   },
+   {
+    "q": "tax",
+    "a": 3,
+    "e": "'Tax return' nghĩa là tờ khai thuế."
+   }
+  ]
+ },
+ {
+  "id": "v4_09",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 9,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "engineer",
+   "bench",
+   "stadium",
+   "mineral",
+   "agency",
+   "forecast",
+   "player",
+   "trophy",
+   "game",
+   "lane"
+  ],
+  "q": [
+   {
+    "q": "weather",
+    "a": 5,
+    "e": "'Weather forecast' nghĩa là dự báo thời tiết."
+   },
+   {
+    "q": "travel",
+    "a": 4,
+    "e": "'Travel agency' nghĩa là công ty du lịch."
+   },
+   {
+    "q": "software",
+    "a": 0,
+    "e": "'Software engineer' nghĩa là kỹ sư phần mềm."
+   },
+   {
+    "q": "board",
+    "a": 8,
+    "e": "'Board game' nghĩa là trò chơi cờ bàn."
+   },
+   {
+    "q": "sports",
+    "a": 2,
+    "e": "'Sports stadium' nghĩa là sân vận động thể thao."
+   }
+  ]
+ },
+ {
+  "id": "v4_10",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 10,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "theft",
+   "line",
+   "group",
+   "reef",
+   "statement",
+   "council",
+   "center",
+   "ribbon",
+   "wall",
+   "dome"
+  ],
+  "q": [
+   {
+    "q": "nerve",
+    "a": 6,
+    "e": "'Nerve center' nghĩa là trung tâm điều khiển hoặc đầu não."
+   },
+   {
+    "q": "blanket",
+    "a": 4,
+    "e": "'Blanket statement' nghĩa là một tuyên bố chung chung hoặc bao quát tất cả."
+   },
+   {
+    "q": "pressure",
+    "a": 2,
+    "e": "'Pressure group' nghĩa là nhóm gây áp lực."
+   },
+   {
+    "q": "security",
+    "a": 5,
+    "e": "'Security council' nghĩa là hội đồng bảo an."
+   },
+   {
+    "q": "identity",
+    "a": 0,
+    "e": "'Identity theft' nghĩa là trộm cắp danh tính."
+   }
+  ]
+ },
+ {
+  "id": "v4_11",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 11,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "cup",
+   "reef",
+   "party",
+   "dome",
+   "exchange",
+   "account",
+   "ridge",
+   "call",
+   "vessel",
+   "pebble"
+  ],
+  "q": [
+   {
+    "q": "bank",
+    "a": 5,
+    "e": "'Bank account' nghĩa là tài khoản ngân hàng."
+   },
+   {
+    "q": "garden",
+    "a": 2,
+    "e": "'Garden party' nghĩa là tiệc ngoài vườn."
+   },
+   {
+    "q": "phone",
+    "a": 7,
+    "e": "'Phone call' nghĩa là cuộc gọi điện thoại."
+   },
+   {
+    "q": "world",
+    "a": 0,
+    "e": "'World Cup' nghĩa là Cúp thế giới."
+   },
+   {
+    "q": "stock",
+    "a": 4,
+    "e": "'Stock exchange' nghĩa là sở giao dịch chứng khoán."
+   }
+  ]
+ },
+ {
+  "id": "v4_12",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 12,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "loan",
+   "reef",
+   "dome",
+   "fiction",
+   "ridge",
+   "year",
+   "statement",
+   "vessel",
+   "union",
+   "pebble"
+  ],
+  "q": [
+   {
+    "q": "light",
+    "a": 5,
+    "e": "'Light year' nghĩa là đơn vị đo khoảng cách trong vũ trụ (năm ánh sáng)."
+   },
+   {
+    "q": "trade",
+    "a": 8,
+    "e": "'Trade union' nghĩa là công đoàn."
+   },
+   {
+    "q": "policy",
+    "a": 6,
+    "e": "'Policy statement' nghĩa là tuyên bố chính sách."
+   },
+   {
+    "q": "science",
+    "a": 3,
+    "e": "'Science fiction' nghĩa là khoa học viễn tưởng."
+   },
+   {
+    "q": "car",
+    "a": 0,
+    "e": "'Car loan' nghĩa là khoản vay mua xe."
+   }
+  ]
+ },
+ {
+  "id": "v4_13",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 13,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "chip",
+   "reef",
+   "island",
+   "dome",
+   "degree",
+   "pilot",
+   "ridge",
+   "utensil",
+   "vessel",
+   "pebble"
+  ],
+  "q": [
+   {
+    "q": "airline",
+    "a": 5,
+    "e": "'Airline pilot' nghĩa là phi công hãng hàng không."
+   },
+   {
+    "q": "business",
+    "a": 4,
+    "e": "'Business degree' nghĩa là bằng cấp kinh doanh."
+   },
+   {
+    "q": "computer",
+    "a": 0,
+    "e": "'Computer chip' nghĩa là chip máy tính."
+   },
+   {
+    "q": "kitchen",
+    "a": 7,
+    "e": "'Kitchen utensil' nghĩa là dụng cụ nhà bếp."
+   },
+   {
+    "q": "desert",
+    "a": 2,
+    "e": "'Desert island' nghĩa là hòn đảo hoang vắng."
+   }
+  ]
+ },
+ {
+  "id": "v4_14",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 14,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "disposal",
+   "agency",
+   "point",
+   "network",
+   "union",
+   "relief",
+   "summit",
+   "officer",
+   "service",
+   "director"
+  ],
+  "q": [
+   {
+    "q": "bullet",
+    "a": 2,
+    "e": "'Bullet point' nghĩa là gạch đầu dòng."
+   },
+   {
+    "q": "parole",
+    "a": 7,
+    "e": "'Parole officer' nghĩa là nhân viên quản chế."
+   },
+   {
+    "q": "labour",
+    "a": 4,
+    "e": "'Labour union' nghĩa là công đoàn lao động."
+   },
+   {
+    "q": "famine",
+    "a": 5,
+    "e": "'Famine relief' nghĩa là cứu trợ nạn đói."
+   },
+   {
+    "q": "waste",
+    "a": 0,
+    "e": "'Waste disposal' nghĩa là xử lý chất thải."
+   }
+  ]
+ },
+ {
+  "id": "v4_15",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 15,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "box",
+   "dome",
+   "force",
+   "sign",
+   "day",
+   "plant",
+   "hall",
+   "reef",
+   "farm",
+   "shed"
+  ],
+  "q": [
+   {
+    "q": "air",
+    "a": 2,
+    "e": "'Air force' nghĩa là quân chủng không quân."
+   },
+   {
+    "q": "road",
+    "a": 3,
+    "e": "'Road sign' nghĩa là biển báo giao thông."
+   },
+   {
+    "q": "city",
+    "a": 6,
+    "e": "'City hall' nghĩa là tòa thị chính."
+   },
+   {
+    "q": "factory",
+    "a": 8,
+    "e": "'Factory farm' nghĩa là trang trại công nghiệp."
+   },
+   {
+    "q": "field",
+    "a": 4,
+    "e": "'Field day' nghĩa là ngày vui chơi, ngày hoạt động ngoài trời."
+   }
+  ]
+ },
+ {
+  "id": "v4_16",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 16,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "reef",
+   "vehicle",
+   "addict",
+   "dome",
+   "change",
+   "ridge",
+   "control",
+   "vessel",
+   "pebble",
+   "rate"
+  ],
+  "q": [
+   {
+    "q": "drug",
+    "a": 2,
+    "e": "'Drug addict' nghĩa là người nghiện ma túy."
+   },
+   {
+    "q": "career",
+    "a": 4,
+    "e": "'Career change' nghĩa là thay đổi nghề nghiệp."
+   },
+   {
+    "q": "disease",
+    "a": 6,
+    "e": "'Disease control' nghĩa là kiểm soát dịch bệnh."
+   },
+   {
+    "q": "interest",
+    "a": 9,
+    "e": "'Interest rate' nghĩa là lãi suất."
+   },
+   {
+    "q": "motor",
+    "a": 1,
+    "e": "'Motor vehicle' nghĩa là phương tiện cơ giới."
+   }
+  ]
+ },
+ {
+  "id": "v4_17",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 17,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "music",
+   "gate",
+   "rain",
+   "line",
+   "zone",
+   "sheet",
+   "chart",
+   "route",
+   "stream",
+   "band"
+  ],
+  "q": [
+   {
+    "q": "acid",
+    "a": 2,
+    "e": "'Acid rain' nghĩa là mưa axit."
+   },
+   {
+    "q": "balance",
+    "a": 5,
+    "e": "'Balance sheet' nghĩa là bảng cân đối kế toán."
+   },
+   {
+    "q": "chamber",
+    "a": 0,
+    "e": "'Chamber music' nghĩa là nhạc thính phòng."
+   },
+   {
+    "q": "comfort",
+    "a": 4,
+    "e": "'Comfort zone' nghĩa là vùng an toàn."
+   },
+   {
+    "q": "escape",
+    "a": 7,
+    "e": "'Escape route' nghĩa là lối thoát hiểm."
+   }
+  ]
+ },
+ {
+  "id": "v4_18",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 18,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "reef",
+   "kit",
+   "town",
+   "dome",
+   "ridge",
+   "trial",
+   "office",
+   "table",
+   "vessel",
+   "pebble"
+  ],
+  "q": [
+   {
+    "q": "court",
+    "a": 5,
+    "e": "'Court trial' nghĩa là phiên tòa xét xử."
+   },
+   {
+    "q": "ghost",
+    "a": 2,
+    "e": "'Ghost town' nghĩa là thị trấn ma."
+   },
+   {
+    "q": "coffee",
+    "a": 7,
+    "e": "'Coffee table' nghĩa là bàn cà phê."
+   },
+   {
+    "q": "drum",
+    "a": 1,
+    "e": "'Drum kit' nghĩa là bộ trống."
+   },
+   {
+    "q": "post",
+    "a": 6,
+    "e": "'Post office' nghĩa là bưu điện."
+   }
+  ]
+ },
+ {
+  "id": "v4_19",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 19,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "drill",
+   "warrant",
+   "resources",
+   "call",
+   "spot",
+   "desk",
+   "wave",
+   "charge",
+   "delivery",
+   "print"
+  ],
+  "q": [
+   {
+    "q": "beauty",
+    "a": 4,
+    "e": "'Beauty spot' nghĩa là nốt ruồi duyên (trên mặt) hoặc thắng cảnh đẹp."
+   },
+   {
+    "q": "curtain",
+    "a": 3,
+    "e": "'Curtain call' nghĩa là màn chào khán giả (cuối buổi biểu diễn)."
+   },
+   {
+    "q": "fire",
+    "a": 0,
+    "e": "'Fire drill' nghĩa là buổi diễn tập phòng cháy chữa cháy."
+   },
+   {
+    "q": "home",
+    "a": 8,
+    "e": "'Home delivery' nghĩa là giao hàng tận nhà."
+   },
+   {
+    "q": "human",
+    "a": 2,
+    "e": "'Human resources' nghĩa là nguồn nhân lực hoặc phòng nhân sự."
+   }
+  ]
+ },
+ {
+  "id": "v4_20",
+  "source": "own",
+  "status": "ready",
+  "t": "v4",
+  "n": 20,
+  "instr": "Select a word from each drop-down list on the right that is most often used with each word on the left.",
+  "example": "big + house",
+  "o": [
+   "sign",
+   "barrier",
+   "struggle",
+   "wave",
+   "factor",
+   "dome",
+   "clause",
+   "ridge",
+   "vessel",
+   "aid"
+  ],
+  "q": [
+   {
+    "q": "vital",
+    "a": 0,
+    "e": "'Vital sign' nghĩa là dấu hiệu sinh tồn."
+   },
+   {
+    "q": "crash",
+    "a": 1,
+    "e": "'Crash barrier' nghĩa là dải phân cách chống va chạm."
+   },
+   {
+    "q": "risk",
+    "a": 4,
+    "e": "'Risk factor' nghĩa là yếu tố rủi ro."
+   },
+   {
+    "q": "power",
+    "a": 2,
+    "e": "'Power struggle' nghĩa là cuộc đấu tranh quyền lực."
+   },
+   {
+    "q": "crime",
+    "a": 3,
+    "e": "'Crime wave' nghĩa là làn sóng tội phạm."
+   }
+  ]
+ }
+]
