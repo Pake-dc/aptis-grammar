@@ -1,0 +1,32 @@
+# Lịch sử làm việc — Aptis Grammar
+
+Nhật ký theo thời gian (mới nhất lên trên) cho quy trình giao task (SA/BA → Dev/Codex → QC), các lỗi
+phát hiện, và các lần kiểm tra web thật (`pake-dc.github.io/english-everyday-loop`). Khác với
+`TASKS.md` (bảng trạng thái hiện tại của từng task) — file này là log, không sửa lại các dòng cũ, chỉ
+thêm dòng mới ở trên cùng.
+
+---
+
+- **2026-12-10** — Đổi quy ước: chuyển `dot3`–`dot5` từ thư mục con sang file `.md` phẳng trong
+  `tasks/` (giữ nguyên `dot1`, `dot2` dạng thư mục cũ để không vỡ link); tạo file `HISTORY.md` này theo
+  yêu cầu chủ dự án để tách log hoạt động ra khỏi nội dung spec/bug từng task.
+- **2026-12-10** — QC: kiểm tra web thật bằng `curl` sau khi nghe báo "web load rất chậm". Kết quả: lần
+  đo đầu chậm (JS 268 KB ~17s) do `x-cache: MISS` ở CDN GitHub Pages (Fastly), đo lại ngay sau đó chỉ
+  ~0.26s — chưa thấy lỗi hệ thống rõ ràng trong code. Ghi vào `dot5-hieu-nang-tai-trang.md`, đang chờ
+  chủ dự án xác nhận cụ thể "chậm" ở bước nào (mở link lần đầu / chuyển màn hình / bấm nghe audio).
+- **2026-12-10** — QC: phát hiện lỗi nút "Kiểm tra đáp án" (`class btn.alt`) chữ xanh nhạt trên nền
+  xanh rất nhạt, nhìn chìm — từ ảnh chủ dự án gửi (`Ảnh màn hình 2026-12-10 lúc 21.59.10.png`, màn Nghe
+  Part 4). Ghi vào `dot4-qc-nut-kiem-tra-dap-an-mo.md`, giao Dev (Codex), chưa fix.
+- **2026-12-10** — BA: đối chiếu màn làm câu Speaking Part 2 với ảnh web tham khảo
+  (`Source de thi/speaking - mo ta bay to y kien/Ảnh màn hình 2026-12-10 lúc 14.02.53.png`). Phát hiện
+  app chỉ có 1 bản câu trả lời mẫu, tham khảo có 2 bản (B1/B2 trở lên); cũng thiếu 6 tính năng khác
+  (dropdown phiên bản, đếm lượt luyện, lưu bài, tra từ, tự đọc câu hỏi, ghi âm thử). Xem toàn bộ 60 ảnh
+  trong thư mục nguồn — xác nhận ~58 ảnh chỉ là ảnh chủ đề (stock photo) dùng làm hình đề, không có nội
+  dung bản B1. Ghi spec vào `dot3-speaking-p2-ban-mau-2-cap.md`, chưa có nguồn nội dung B1 nên chưa giao
+  Dev code phần đó — cần chủ dự án cung cấp.
+- **2026-12-10** — Đối chiếu tên các phần (`r2`, `l1`-`l4`, `v1`, `w1`-`w4`, `s2`-`s4`) với tên đầu mục
+  thật của aptistrainer.net (17 ảnh chụp màn hình chủ dự án gửi, thư mục `layout tham khao/`) — đổi tên
+  13 phần cho khớp (chi tiết xem lịch sử commit `git log --oneline -- src/data.ts`, không lặp lại ở đây
+  vì đã code trực tiếp từ phiên trước khi áp dụng quy ước BA/QC-only này).
+- **2026-12-10** — Chủ dự án yêu cầu: từ nay Claude Code chỉ giữ vai trò BA/QC (tìm vấn đề, viết spec,
+  báo lỗi), không tự sửa code trực tiếp nữa — dev do Codex đảm nhiệm. Áp dụng từ task `dot3` trở đi.
