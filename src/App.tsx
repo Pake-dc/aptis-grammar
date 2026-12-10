@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { audioCtrl } from './audio';
-import { SkillIcon } from './components/Icons';
+import { FontSizeControl, SkillIcon } from './components/Icons';
 import { ResultView } from './components/ResultView';
 import { Runner } from './components/Runner';
 import {
@@ -43,11 +43,11 @@ import type {
 type Tab = 'home' | 'mock' | 'res';
 
 const PageHeader: React.FC<{ title: string; onBack: () => void }> = ({ title, onBack }) => (
-  <div className="row" style={{ marginBottom: 12 }}>
-    <button type="button" aria-label="Quay lại" style={{ fontSize: 24 }} onClick={onBack}>
+  <div className="top row">
+    <button type="button" aria-label="Quay lại" onClick={onBack}>
       ←
     </button>
-    <h1 style={{ fontSize: 20 }}>{title}</h1>
+    <b className="grow">{title}</b>
   </div>
 );
 
@@ -492,37 +492,40 @@ export const App: React.FC = () => {
           {sk === 'r' ? (
             <div className="card sk m">Phần 4: Đọc hiểu văn bản dài · đang cập nhật</div>
           ) : null}
-          {sk === 'l' ? (
-            <div className="card sk m">Phần 4: Độc thoại · đang cập nhật</div>
-          ) : null}
         </>
       );
     }
 
+    const lastRanked = state.hist.find((h) => rank(h));
     return (
       <>
-        <h1>Kỹ năng</h1>
-        <p className="m" style={{ margin: '6px 0 14px' }}>
-          Chọn kỹ năng bạn muốn luyện
-        </p>
-        {SKILL_LIST.map((s) => (
-          <button
-            key={s.k}
-            type="button"
-            className="card sk"
-            onClick={() => {
-              setSk(s.k);
-              window.scrollTo(0, 0);
-            }}
-          >
-            <SkillIcon k={s.k} color={s.c} />
-            <span className="grow">
-              <b style={{ fontSize: 18 }}>{s.n}</b>
-              <div className="m">{s.d}</div>
-            </span>
-            <span className="m">›</span>
-          </button>
-        ))}
+        <div className="row" style={{ alignItems: 'flex-end', justifyContent: 'space-between' }}>
+          <div>
+            <p className="eyebrow">Aptis ESOL General</p>
+            <h1>Kỹ năng</h1>
+          </div>
+          {lastRanked ? <span className="tag">Bậc gần nhất · {rank(lastRanked)}</span> : null}
+        </div>
+        <p className="sub">Chọn kỹ năng bạn muốn luyện hôm nay.</p>
+        <div className="grid2">
+          {SKILL_LIST.map((s) => (
+            <button
+              key={s.k}
+              type="button"
+              className="card sk"
+              onClick={() => {
+                setSk(s.k);
+                window.scrollTo(0, 0);
+              }}
+            >
+              <SkillIcon k={s.k} color={s.c} />
+              <span className="grow">
+                <b>{s.n}</b>
+                <div className="m">{s.d}</div>
+              </span>
+            </button>
+          ))}
+        </div>
       </>
     );
   };
@@ -605,8 +608,11 @@ export const App: React.FC = () => {
     );
   };
 
+  const tabIndex = (['home', 'mock', 'res'] as const).indexOf(tab);
+
   return (
     <>
+      <FontSizeControl />
       <main id="app">
         {run ? (
           run.done ? (
@@ -654,7 +660,8 @@ export const App: React.FC = () => {
 
       {!run ? (
         <nav className="bottom-nav">
-          <div>
+          <div style={{ '--ix': tabIndex } as React.CSSProperties}>
+            <i className="ind" />
             {(
               [
                 ['home', '◉', 'Kỹ năng'],

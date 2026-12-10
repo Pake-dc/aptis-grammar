@@ -370,5 +370,966 @@
   "source": "own",
   "status": "ready",
   "audio": "audio/l2_0012.m4a"
+ },
+ {
+  "t": "Topic: protect the environment (phiên bản 3)",
+  "sp": [
+   "To protect the environment, I don't drive to work anymore. Instead, I walk when the weather is nice, or I take the bus. It's not only better for the planet, but it also keeps me more active, and I enjoy the fresh air. By not driving, I use less fuel and help reduce air pollution in the city. I think if more people chose to walk or use public transport, we could reduce traffic and make our towns and cities cleaner and healthier for everyone.",
+   "I try to save water every day as a way to protect the environment. For example, I take shorter showers, turn off the tap while brushing my teeth, and use less water when washing dishes. I've also installed special taps and shower heads that use less water but still work well. Water is a limited resource, and many places don't have enough clean water. That's why I think it's important for all of us to be careful and not waste it. Even small actions can make a big difference.",
+   "I try to help the environment by using less electricity at home. I always turn off the lights when I don't need them and make sure my appliances are energy efficient. I've also started unplugging things like chargers when I'm not using them, because they still use power. This helps lower my electricity bill and reduces my impact on the planet. I believe that if everyone made these small changes, we could save a lot of energy and help fight climate change.",
+   "I've decided to shop online as a way to protect the environment. By ordering things online, I don't need to drive to the store, which means I'm using less fuel and producing less pollution. Many companies now offer eco-friendly packaging, and I try to buy from them whenever possible. Also, online deliveries often group items together, which reduces the number of trips made. It's convenient for me, and I feel like I'm doing something good for the environment at the same time."
+  ],
+  "q": [
+   {
+    "q": "Not driving to work",
+    "a": 0
+   },
+   {
+    "q": "Using less water",
+    "a": 1
+   },
+   {
+    "q": "Using less electricity",
+    "a": 2
+   },
+   {
+    "q": "Shopping online",
+    "a": 3
+   }
+  ],
+  "id": "l2_0013",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0013.m4a"
+ },
+ {
+  "t": "Topic: protect the environment (phiên bản 4)",
+  "sp": [
+   "People talk about not driving for groceries, but one of the biggest ways we can protect the environment is by changing what we buy. I only purchase products that are sustainably sourced or made from recycled materials. Every dollar we spend is like casting a vote for the kind of world we want. Choosing eco-friendly products is a way to push back against the waste and pollution from manufacturing. Sure, it might cost a bit more sometimes, but isn't the planet worth it?",
+   "I stopped buying commercial cleaners altogether. Most are filled with harsh chemicals that are terrible for the environment. Even environmentally friendly ones are no better. Now I make my own cleaning solutions. Vinegar, baking soda, and a little lemon juice can handle anything around the house. It's cheaper, safer, and I don't feel like I'm dumping toxins down the drain every time I clean. We don't need a cabinet full of chemicals to keep things tidy.",
+   "It amazes me how much we throw away without thinking. I've started passing on my old clothes and furniture instead of dumping them. I could reuse them, but someone else could really use what we consider junk. It's simple, but it keeps stuff out of landfills and helps people out. The more we share, the less we waste. Why let things rot in a corner when they could have a second life somewhere else? Plus, it's a good reminder that what's old to me could be new to someone else.",
+   "I've started reusing old pots. I was tired of buying plastic wrap and bags every month, just to toss them after one use. You don't realise how much waste you produce until you try cutting it down. Now I use glass jars and old tubs for storing leftovers, and it works just as well. Others reuse old clothes, but I focus on the kitchen. Honestly, it makes me feel a little less guilty about all the plastic in my life. Even this small habit makes a difference."
+  ],
+  "q": [
+   {
+    "q": "Buying environmentally friendly products",
+    "a": 0
+   },
+   {
+    "q": "Not using commercial cleaning products",
+    "a": 1
+   },
+   {
+    "q": "Giving away used items",
+    "a": 2
+   },
+   {
+    "q": "Reusing containers for storing food",
+    "a": 3
+   }
+  ],
+  "id": "l2_0014",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0014.m4a"
+ },
+ {
+  "t": "Topic: protect the environment (phiên bản 5)",
+  "sp": [
+   "I noticed the garden hose was taking the same supply we drink to do a job rain could handle. We installed a barrel beneath the roof gutter, and one storm filled it completely. That supply now waters the vegetables and cleans muddy tools. I like knowing that what comes out of our taps is kept for drinking and cooking. Inside, I take shorter showers and repair dripping taps. People often say shopping online saves resources, but that isn't where I've made my changes. The supply once seemed endless because it always arrived when I turned a handle. Collecting and measuring it changed that attitude.",
+   "The final kilometre to my office used to take longer than the first ten because everyone was searching for parking. I tried the train, then discovered the station was close enough to cycle to. Now the car remains at home Monday to Friday. I arrive without traffic frustration, spend less on fuel, and get some movement before sitting at a desk. I also feel more awake when I start work. People say shopping online saves car trips, but that doesn't help me on my way to the office. One commuting decision solved three problems at once.",
+   "My nearest large supermarket is many kilometres away. I used to make that journey whenever we ran out of one or two things, which was wasteful and expensive. Now the family adds items to a shared digital list, and I place one online delivery order each week. The van already serves several houses on our road, so my separate car trips have almost vanished. I don't pay much attention to buying imported goods. For me, the big change is how the things I buy get to my door. I avoid fast deliveries and combine purchases, making ordering from home the greener option in our situation.",
+   "Our smart meter became an unexpected family game. The children run around checking which light was left on, and I compare today's energy figures with yesterday's. We lowered the heating slightly, stopped running the tumble dryer on sunny days, and replaced two ancient bulbs. The numbers on the screen drop immediately, which makes the effect visible. Some people say not driving to work is the most important change, but that isn't what we watch in our house. What began as a way to reduce bills has turned into a household effort to consume fewer units of power."
+  ],
+  "q": [
+   {
+    "q": "Using less water",
+    "a": 0
+   },
+   {
+    "q": "Not driving to work",
+    "a": 1
+   },
+   {
+    "q": "Shopping online",
+    "a": 2
+   },
+   {
+    "q": "Using less electricity",
+    "a": 3
+   }
+  ],
+  "id": "l2_0015",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0015.m4a"
+ },
+ {
+  "t": "Topic: online shopping (phiên bản 2)",
+  "sp": [
+   "I swear, I don't know how people used to spend hours in malls. You can get lost in there, wandering around, dealing with lines. With online shopping, it's like time stretches out in your favor. I can find what I want in minutes and then I'm done, back to whatever I was doing. No driving, no waiting for the fitting rooms, none of that hassle. Some people say the best thing is that the products are delivered to your door, but that's not why I do it. I'd be happy to go and get them myself. Time is money, right? And online shopping just gives me so much more of it to spend on the things that actually matter to me.",
+   "You know what I love about online shopping? The fact that I don't even need to leave my house. I can be sitting in my pajamas, sipping coffee and boom, whatever I want is on its way. It's like magic, or, well, just modern convenience. No more carrying heavy bags or struggling with parking. The delivery driver brings it right to my doorstep, and all I have to do is click a button. A lot of people shop online because it is cheaper, but I don't really look at the price. Sometimes, I even forget I ordered something, and it's like a little surprise when it shows up. It's almost too easy, almost.",
+   "What really gets me excited is how reasonable the price can be. Like, have you ever compared the prices? Online stores are practically giving stuff away compared to what you'd pay in-store. And the sales, the discount codes? Half the time, I find a deal without even trying. Plus, I can shop around different sites to get the best price without moving an inch. Add in free shipping, and it's a no-brainer. People say there are more choices online, but I don't need lots of choices. I usually know what I want to buy anyway. I mean, why would I go to a store and pay more when I can get it for less, right?",
+   "The selection on the internet, it's insane. You walk into a store and sure, they've got a couple racks of things, but on the internet, it's like you step into the biggest shopping centre in the world. You can find anything, stuff you didn't even know existed. And if one site doesn't have your size or style, there's a hundred more that do. No need to take whatever happens to be on the shelves. It's all there, just waiting for you to find it. People often say internet shopping saves time, but that's not why I do it. I can spend hours looking, and I don't mind, because I like to compare things before I buy. And the niche stuff, that's where the internet really shines."
+  ],
+  "q": [
+   {
+    "q": "It saves time",
+    "a": 0
+   },
+   {
+    "q": "The products are delivered to their door",
+    "a": 1
+   },
+   {
+    "q": "It is cheaper",
+    "a": 2
+   },
+   {
+    "q": "There are more choices",
+    "a": 3
+   }
+  ],
+  "id": "l2_0016",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0016.m4a"
+ },
+ {
+  "t": "Topic: online shopping (phiên bản 3)",
+  "sp": [
+   "The biggest advantage of shopping online for me is the fact that I don't have to leave my house. I love how my orders get delivered straight to my doorstep, especially when I order something heavy or large. It saves me the hassle of carrying things back from the store. I also like how fast the delivery can be, sometimes arriving the very next day. Some people say shopping online is cheaper, but I don't really shop that way to save money. It makes life so much easier, especially when I have a busy week ahead and can't make it to the shops.",
+   "I've always been a bit short on time, especially with my busy work schedule. That's why I prefer shopping online. It really helps me get things done much faster. Instead of spending hours in stores, I can quickly browse through different websites, compare prices, and make my purchase in just a few clicks. Some people shop online because it's cheaper, but I don't mind paying a bit more. It's so convenient, especially when I need something urgently. I can even shop during my lunch break or late at night. It fits perfectly with my lifestyle, and I don't have to worry about rushing to a store before it closes.",
+   "For me, one of the main reasons I shop online is because it's usually more affordable. I've noticed that many online stores offer discounts, and I can often find lower prices than I would in physical shops. Plus, I can compare products easily, making sure I'm getting the best deal. I also don't have to spend money on transportation or parking, which adds up in the long run. People often say there are more choices online, but that isn't really why I use it. It's a great way to stick to my budget while still getting everything I need.",
+   "What I love about shopping online is the incredible variety of products available. When I go to a store, I'm limited to what's in stock, but online, there's so much more to pick from. I can find different brands, styles, and even products that aren't available locally. It's great for finding unique items or sizes that are hard to get. That way, I don't have to take something I don't really like. Lots of people shop online because it saves time, but that isn't the reason for me. I can spend time browsing until I find exactly what I'm looking for without feeling rushed. It gives me the chance to explore all my options."
+  ],
+  "q": [
+   {
+    "q": "The products are delivered to their door",
+    "a": 0
+   },
+   {
+    "q": "It saves time",
+    "a": 1
+   },
+   {
+    "q": "It is cheaper",
+    "a": 2
+   },
+   {
+    "q": "There are more choices",
+    "a": 3
+   }
+  ],
+  "id": "l2_0017",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0017.m4a"
+ },
+ {
+  "t": "Topic: online shopping (phiên bản 4)",
+  "sp": [
+   "People argue that online shopping is terrible for the planet because of all the cardboard waste and delivery truck emissions, saying we should all shop locally to protect the environment. Well, I suppose I'm a bit selfish about that, because that doesn't stop me. Some people shop online because it is cheaper, but I don't really care about the price. My main priority is convenience. Ordering online frees up hours of my weekend I'd otherwise waste driving through traffic and walking down aisles, allowing me to focus completely on my work and hobbies instead.",
+   "People always tell me I'm crazy for spending hours browsing websites just to find one exact item I like. Sure, it does take up a lot of my time, and some think that's a downside. But for me, the real win is the price. Because everything online is generally on sale or discounted compared to high-street shops, I end up spending significantly less cash. I've actually managed to put aside enough money to buy my dream bicycle this year, pocketing nearly an extra hundred dollars a month!",
+   "I used to spend my weekends walking through all the big shopping malls downtown to find what I needed. But these days, physical stores just don't offer enough options for me. When you look online, you get access to such a large variety of items from all over the world. Local shops usually only carry a few popular brands on their shelves, whereas the internet gives you so many styles, colours, and alternatives to browse through. People say shopping online saves time, but that's not why I do it. I don't mind spending hours looking. I just like to see everything before I choose.",
+   "My children tried to teach me how to navigate the internet years ago, and honestly, playing around with computers and clicking on colourful buttons used to be a fun little hobby for an old man like me. But that novelty went away a long time ago. What keeps me hooked on online shopping now is pure convenience. I can order heavy furniture or bulky groceries without ever having to strain my back or lug those massive bags home myself, since everything just arrives right at my front door."
+  ],
+  "q": [
+   {
+    "q": "It saves time",
+    "a": 0
+   },
+   {
+    "q": "It is cheaper",
+    "a": 1
+   },
+   {
+    "q": "There are more choices",
+    "a": 2
+   },
+   {
+    "q": "The products are delivered",
+    "a": 3
+   }
+  ],
+  "id": "l2_0018",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0018.m4a"
+ },
+ {
+  "t": "Topic: listening to music (phiên bản 2)",
+  "sp": [
+   "I've always found music to be the best way to unwind after a long day. I like to put some music on when I feel tired and my head is full of thoughts. It helps me switch off from everything, whether I'm lying on the couch or taking a walk in the park. I usually go for something soft and calm, like acoustic or classical music. It's my way of destressing and escaping from all the noise of everyday life. Some people like listening while studying, but that doesn't work for me. I can't read and follow the music at the same time. I just close my eyes and the music takes me away.",
+   "For me, music is a must when I'm doing my schoolwork. I know some people find it distracting, but I actually concentrate better when there's music playing in the background. I usually pick something without lyrics, like instrumental or electronic music, so it doesn't interrupt my thinking. It keeps me focused and helps me stay motivated when I'm working on long assignments or preparing for exams. I don't really listen to relax, though. For me, music is something that helps me work. It's become part of my routine for school now.",
+   "I've always loved using my voice. So I put on music whenever I feel like practicing my vocals. It's not just about listening for fun. I like to join in with the words and try to improve my voice. Whether it's pop songs or karaoke tracks, I find it really enjoyable and a great way to show how I feel. Sometimes I even record myself to see how I'm doing. Some people like to have music on when they're studying, but that doesn't work for me. I always start to join in and forget my work. It's a fun hobby, and I love exploring new songs and melodies.",
+   "I like to start my day with music as soon as I wake up. It helps me feel energized and ready for whatever lies ahead. As soon as I get out of bed, I turn on my favorite playlist, which is usually full of upbeat, happy songs. It's like my morning ritual, setting the mood for the day and getting me in a good head space. Some people say music helps them relax at night, but I don't really use it for that. Without it, I feel slow and sleepy for a long time after I get up. Music really helps kickstart my mornings in a positive way."
+  ],
+  "q": [
+   {
+    "q": "Listen to music to relax",
+    "a": 0
+   },
+   {
+    "q": "Listen to music while studying",
+    "a": 1
+   },
+   {
+    "q": "Listen to music while singing",
+    "a": 2
+   },
+   {
+    "q": "Listen to music after waking up",
+    "a": 3
+   }
+  ],
+  "id": "l2_0019",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0019.m4a"
+ },
+ {
+  "t": "Topic: listening to music (phiên bản 3)",
+  "sp": [
+   "My daily routine is pretty simple, and I am definitely not used to playing any music when I try to do my coursework, because I find that background noise completely ruins my focus. Instead, the only time I really enjoy putting on my favorite upbeat playlist is right in the early morning while I am moving around the kitchen to make breakfast and get my day started. The fast beat wakes me up and puts me in a good mood. Without it, my mornings feel slow and quiet, and it takes me much longer to feel ready.",
+   "People often think I just listen to music for fun, but it is much more than that. Some people put music on when they're relaxing, but I don't use it to rest. My brother keeps telling me that I have a really nice voice and encourages me to pursue a music career in the future. Because of that, I spend a lot of time working on my vocal exercises and practicing new songs. I play a track and use my voice along with it, again and again. That way, I can hear which notes I need to improve. It's hard work, but I enjoy it, and I feel my voice is getting stronger.",
+   "A lot of people say they listen to tunes just to unwind, but that is not my style at all. I prefer to put my headphones on when I sit down to do my assignments, as it helps me focus deeply on my textbooks. When the room is too quiet, my mind starts to move to other things. With music on, I can stay with my work for a long time and I get more done. I always pick instrumental tracks because if there are any lyrics, I might lose my concentration. I also never listen to anything late at night, since I prefer to spend those hours reading a novel.",
+   "After a long and exhausting day, all I want to do is sit on the sofa and listen to some nice tracks to help me unwind and clear my mind. At that point, my body feels heavy and my head is full of work. The music slows everything down, and after a while I start to feel calm again. It's the part of the day I look forward to most. Just to be clear, I never put on any music early in the morning because I am usually too tired and simply do not have the energy right after getting out of bed."
+  ],
+  "q": [
+   {
+    "q": "After waking up",
+    "a": 0
+   },
+   {
+    "q": "While singing",
+    "a": 1
+   },
+   {
+    "q": "While studying",
+    "a": 2
+   },
+   {
+    "q": "To relax",
+    "a": 3
+   }
+  ],
+  "id": "l2_0020",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0020.m4a"
+ },
+ {
+  "t": "Topic: outdoor activities (phiên bản 2)",
+  "sp": [
+   "When it comes to staying active, I've tried lots of different things, but I found that I get the most out of a good jog. It's a great way to keep my energy levels up, and I enjoy how it clears my mind. I've tried cycling around the city too, but the traffic makes me nervous. I usually jog around the park or along the river near my home. It's not too fast, but it still gets my heart pumping and helps me unwind. I don't need any special equipment, so it's easy to start. I try to fit it into my routine as often as I can, even if it's just for 20 minutes.",
+   "I prefer something more low-key and calming when it comes to exercise. I'm not really into intense activities like running or biking. I've been for a run a few times, but it just left me tired and out of breath. Instead, I find going out on foot to be the perfect balance for me. It allows me to relax while still staying active. I can go at my own speed, and I don't need any special equipment. Whether it's in the park or just around my neighborhood, I try to get my steps in every day. It's also a nice way to clear my head after a long day at work, and I always feel calmer when I get home.",
+   "I've been involved in different sports over the years, but one thing that stands out for me is being in the saddle. There's something about being with horses that feels both calming and exciting. I've tried mountain biking, but it felt too fast and noisy for me. Riding through open fields or along forest paths is an amazing way to stay active. It's not just a workout, but also a chance to connect with animals and nature. I try to go riding whenever I have a free weekend. It's definitely my favorite way to keep fit.",
+   "I've always been drawn to outdoor activities, especially those that get my heart racing. While some of my friends prefer running or hiking, I find nothing more exciting than taking my bike off-road on steep, rocky tracks. I love the challenge of rough terrains and feeling the wind rush by as I go downhill. It's also a great way to explore nature and stay fit. Cycling around the city is popular too, but the busy roads and traffic lights don't excite me at all. I try to hit the trails at least a few times a month because it's such a thrilling experience for me. It's become my go-to form of exercise whenever I have the time."
+  ],
+  "q": [
+   {
+    "q": "Going for a run",
+    "a": 0
+   },
+   {
+    "q": "Walking",
+    "a": 1
+   },
+   {
+    "q": "Horse riding",
+    "a": 2
+   },
+   {
+    "q": "Mountain biking",
+    "a": 3
+   }
+  ],
+  "id": "l2_0021",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0021.m4a"
+ },
+ {
+  "t": "Topic: outdoor activities (phiên bản 3)",
+  "sp": [
+   "The mare I ride is called Pepper, and she knows the route better than I do. We leave the stable, cross a shallow stream, and follow a path through the fields. When we're riding, she remembers every turn of the trail, so I simply let her lead. Cycling is faster and hiking is easier to organise, but neither involves learning to communicate with an animal that has its own mood and opinions. That partnership is what keeps me returning to the riding centre every weekend.",
+   "After my mountain-bike accident, I was reluctant to return to steep trails. I was afraid of falling again. I still missed the views, though, so a friend suggested reaching them on foot. I had doubts at first, but I decided to try the mountain that way. Walking uphill takes longer and lacks the rush of cycling, but I notice wildflowers, old paths, and places I used to race past. The mountains are still part of my weekends; I simply explore them now with boots and a backpack.",
+   "My job keeps me indoors under artificial light, so after work I need movement and open sky. I lace up beside the office and follow a five-kilometre route around the lake. Some days I run; on others I slow down and watch the birds. Cycling around the city is popular with my colleagues, but I'd rather avoid the traffic. I tried joining a gym, but staring at a wall while exercising felt wrong. Running outside clears my head in a way no machine has managed.",
+   "Horse riding looks elegant until a large horse turns its head toward me; then I remember how nervous animals make me. My friends and I prefer machines we can repair ourselves. When something breaks, we fix it together. We load our bikes onto a van, climb forest tracks, and race down muddy slopes. It is demanding, occasionally frightening, and guaranteed to cover us in dirt. That combination is exactly why biking on rough hills appeals to me."
+  ],
+  "q": [
+   {
+    "q": "Horse riding",
+    "a": 0
+   },
+   {
+    "q": "Hiking",
+    "a": 1
+   },
+   {
+    "q": "Going for a run",
+    "a": 2
+   },
+   {
+    "q": "Mountain biking",
+    "a": 3
+   }
+  ],
+  "id": "l2_0022",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0022.m4a"
+ },
+ {
+  "t": "Topic: the place to run (phiên bản 2)",
+  "sp": [
+   "The city gives me new things to see every time I run. I like the busy roads and different buildings around me. Stopping at traffic lights and watching out for people helps me stay alert. Going for a run on the pavements through town is what I love most. Some people say running in the fitness centre is better, but I get bored very quickly on a machine indoors. I also get to find new places in my city this way. The hard ground makes my legs stronger. It can be a bit dangerous with cars, but that's what makes it exciting for me.",
+   "Inside I don't have to worry about it being too hot, cold, or rainy. I can use the treadmill and other machines to mix up my workout. The soft surface of the treadmill is easier on my knees than the road. I like running at the gym best. I've tried running in the street, but the hard ground hurts my legs and the cars make me nervous. I can change how steep or fast the treadmill goes to make it more challenging. The machines tell me how fast my heart is beating and how well I'm doing. And when I'm done, I can take a shower and change right there.",
+   "The track lets me know exactly how far I've gone and helps me set goals. The smooth surface is better for my knees and ankles. There are no bumps or things in the way, so I can focus on my steps. For me, the lanes at the sports ground are the best place to train. People often say a run at the seaside is nicer, but the soft sand makes it hard for me to keep a steady speed. I can easily see how long each lap takes me. That way I know if I'm getting faster. Having other runners around makes me want to try harder. I can train there in almost any weather, which is great.",
+   "The clean air by the sea makes me feel good and helps clear my head. I enjoy feeling the sand under my feet, which helps make my legs stronger. The sound of the waves makes a nice beat for my run. There's nothing better than running along the shore. I've tried running in the street, but the traffic and the noise just don't work for me. Seeing the sun come up or go down while I run is really pretty. It makes me feel calm for the rest of the day. The cool wind from the sea keeps me from getting too hot. And after I'm done, I can jump in the water to cool off."
+  ],
+  "q": [
+   {
+    "q": "In the street",
+    "a": 0
+   },
+   {
+    "q": "In the fitness centre",
+    "a": 1
+   },
+   {
+    "q": "On the running track",
+    "a": 2
+   },
+   {
+    "q": "At the seaside",
+    "a": 3
+   }
+  ],
+  "id": "l2_0023",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0023.m4a"
+ },
+ {
+  "t": "Topic: do exercise (phiên bản 2)",
+  "sp": [
+   "I exercise because I love connecting with people around me and practicing my French skills. Working out in a big group allows me to do both at the same time. Being surrounded by people while I train, especially foreigners, gives me the opportunity to engage in conversations and improve my language skills. It's so exciting to meet people from different backgrounds and cultures while getting fit. Some people say exercise helps them feel more confident, but that's not what it's about for me. We cheer each other on, share our experiences, and sometimes even plan language exchange sessions. It's a win-win situation. I stay healthy and make new friends while sharpening my French. Exercising as part of a team has become my favorite way to socialize and expand my language horizons.",
+   "I must admit, I'm not the biggest fan of working out. While my family enjoys it together, I find it time-consuming. I often struggle to find the motivation to get up and get moving. I know some people exercise to feel less tired, but it just makes me want to sit down. However, I've come to realize the importance of maintaining a healthy lifestyle. So I've started incorporating small bursts of physical activity into my daily routine. Whether it's taking a short walk during my lunch break or doing some stretching before bed, I'm gradually finding ways to make exercise a part of my life without feeling overwhelmed by it. It's all about finding a balance that works for me and prioritizing my health in manageable ways.",
+   "With the demands of work and taking care of my three children, housework can be quite overwhelming. By the end of the day I often have nothing left. That's why I've embraced exercise as a way to get my energy back. When I engage in physical activities like jogging or dancing, it gives me a burst of energy and reduces my fatigue. Some people exercise to relieve stress, but that's not really why I do it. Exercise helps me recharge and stay active all through the day. It's a chance to focus on myself and prioritize what I need. By making exercise a regular part of my routine, I feel more capable of handling the challenges that come my way. I have more time and patience for my children too. It's my secret weapon for combating tiredness and feeling more empowered.",
+   "Exercise has become essential in my life, especially with my demanding and stressful job. The workload can be overwhelming at times, leaving me feeling exhausted. That's why I turn to exercise as a way to unwind and rejuvenate. Whether it's going for a run, practicing yoga, or even just taking a brisk walk, exercise helps me release stress and clear my mind. People think I only do it to relieve stress, but that's not the main reason for me. What matters most is what happens at my desk afterwards. I've noticed that after exercising, I feel more focused, energized, and ready to tackle my work with renewed vigor. I make fewer mistakes and I get my tasks done faster. My boss can see the difference too, and that makes me happy. It's incredible how something as simple as exercise can make me so much better at my job and help my overall performance and health."
+  ],
+  "q": [
+   {
+    "q": "Exercises with other people",
+    "a": 0
+   },
+   {
+    "q": "Is not a big fan of exercising",
+    "a": 1
+   },
+   {
+    "q": "Exercises to feel less tired",
+    "a": 2
+   },
+   {
+    "q": "Exercises to improve work performance",
+    "a": 3
+   }
+  ],
+  "id": "l2_0024",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0024.m4a"
+ },
+ {
+  "t": "Topic: do exercise (phiên bản 3)",
+  "sp": [
+   "Last month, I joined a dance-fitness class only because my neighbour refused to go alone. Neither of us could follow the instructor at first, and we laughed so much that the people behind us started laughing too. Now six of us meet before class, share music, and celebrate whenever someone finally learns a difficult routine. People say you should exercise outdoors every day, but going for a run in the park by myself just doesn't work for me. I rarely notice how hard we're working until the session ends. The company, jokes, and friendly competition are what keep me coming back.",
+   "My sister finishes a workout glowing and cheerful. I finish one looking as though I've missed the last bus in a thunderstorm. Ten minutes into a class, my legs feel heavy; by the end, even climbing the stairs to my flat seems unreasonable. It's not that I hate exercising. I quite like the idea of it. It's what it does to my body. I keep trying because my doctor says movement is important, and I admit I sleep well afterwards. But that famous burst of energy everyone promises? It has never arrived. Exercise simply drains me, and I need a long rest before I feel like myself again.",
+   "At three o'clock, my concentration used to disappear. I'd read the same email again and again, make silly mistakes, and reach for another coffee. A colleague suggested using half my lunch break for a brisk walk, which sounded like a waste of time. After a week, though, I noticed I was finishing reports earlier and handling difficult clients more calmly. I'm not doing it to lose weight, and I don't care what the scales say. I haven't become a fitness enthusiast, but I protect that thirty-minute walk now because the rest of my working day goes so much better.",
+   "People keep offering me new ways to \"discover the joy\" of exercise: swimming, cycling, yoga, even boxing. I've tried enough of them to know the problem isn't the activity. I dislike changing into sports clothes, counting repetitions, sweating, and waking up with sore muscles. Some say exercising with others is more fun, but a group class only means more people watching me suffer. A walk to the bakery is fine because it has a useful destination, but exercising just for the sake of it feels like unpaid work. Give me a novel and a comfortable chair instead."
+  ],
+  "q": [
+   {
+    "q": "Has fun exercising with others",
+    "a": 0
+   },
+   {
+    "q": "Finds exercise tiring",
+    "a": 1
+   },
+   {
+    "q": "Exercises to improve work performance",
+    "a": 2
+   },
+   {
+    "q": "Hates exercising",
+    "a": 3
+   }
+  ],
+  "id": "l2_0025",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0025.m4a"
+ },
+ {
+  "t": "Topic: do exercise (phiên bản 4)",
+  "sp": [
+   "My friends keep trying to get me to join their local football team, or sign up for exercise classes because they think I need to shed a few pounds and lose some weight. But honestly? There is zero chance I will ever step foot in a sports centre. I just really despise physical workouts altogether. Even watching other people run around makes me feel bored and unhappy. I would much rather stay inside at home on a comfortable sofa reading a good book than ever deal with sports.",
+   "Some people tell me that going to the gym is great for helping you focus on your job and get more work done, but that is never why I go. The only reason I keep going to my workout classes is because of the people I go with. We spend the whole time talking, laughing, and making jokes together, so the time just flies by and I completely forget about any hard work. It feels more like meeting up than exercising. Without them, I probably wouldn't go at all.",
+   "To be completely honest with you, I used to really dislike working out, mostly because I didn't have anyone to go with and doing it alone felt pointless. But everything changed after I started running by myself. A lot of people run to lose weight, but that was never my reason. I noticed my stubborn morning headaches completely vanished, and my mind felt so much clearer when I sat down to handle my office paperwork. It turned out to be genuinely useful for my job.",
+   "I just got back from the gym after doing some heavy weight training. People often talk about how working out helps you focus better on your job, but that's not why I go. I don't go there to lose weight either. I only push myself because I know physical activity is good for my health. Still, to be honest, whenever I finish a heavy session, I am completely wiped out and spend the rest of the day just resting on the couch to recover my energy because my body aches so much."
+  ],
+  "q": [
+   {
+    "q": "Hates exercising",
+    "a": 0
+   },
+   {
+    "q": "Has fun exercising with friends",
+    "a": 1
+   },
+   {
+    "q": "Exercises to improve work performance",
+    "a": 2
+   },
+   {
+    "q": "Finds exercise tiring",
+    "a": 3
+   }
+  ],
+  "id": "l2_0026",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0026.m4a"
+ },
+ {
+  "t": "Topic: use the internet (phiên bản 2)",
+  "sp": [
+   "The main reason I use the internet is to stay in touch with the people I'm close to. It's great because I can talk to people who live far away without any problems. Whether it's through social media, video calls, or messaging apps, the internet lets me communicate easily and quickly. Some people love using the internet to complete assignments for online courses, but that's not really for me. Lots of people buy groceries online too, but I still like to go to the shop for my food. I prefer just chatting and staying connected through messages and calls.",
+   "I spend quite a bit of my free time online, mostly because I love seeing movies. The internet makes it so easy to find a wide variety of them, from the latest releases to old classics. I can stream them directly on my laptop or TV without needing to go out and buy DVDs or rent movies. I just pick one and relax. It's the best way to unwind after a long day, and I can see whatever I want, whenever I want. Some people like to listen to the radio, but I don't. I need a story that I can see on the screen.",
+   "For me, the internet is an essential tool for completing my school assignments. I use it to look up information, find articles, and access educational websites that help me understand my subjects better. It's so convenient because I can find everything I need online without having to spend hours in the library. I also use it to download notes and submit my homework. A lot of people use the internet to watch films, but I don't have time for that. It has really made studying more efficient, and I can work from anywhere, whether it's at home or when I'm out.",
+   "Whenever I need to plan a trip or get somewhere, I always use the internet to check transportation details. I can check train schedules, bus routes, and even look up flights. It helps me work out the best way to travel, and I can even buy tickets online. I like how I can get live updates about delays or changes. That way I know when to leave the house. It makes traveling much easier and saves me the hassle of standing in line at stations or airports. Lots of people use the internet to listen to the radio, but I don't. I only use it for travel."
+  ],
+  "q": [
+   {
+    "q": "Communicate with friends",
+    "a": 0
+   },
+   {
+    "q": "Watch films",
+    "a": 1
+   },
+   {
+    "q": "Complete assignments",
+    "a": 2
+   },
+   {
+    "q": "Find transport information",
+    "a": 3
+   }
+  ],
+  "id": "l2_0027",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0027.m4a"
+ },
+ {
+  "t": "Topic: art (phiên bản 2)",
+  "sp": [
+   "Art is how I earn my living, so it comes with structure, deadlines, clients, and goals. I can't just wait until I feel like painting. It's different from personal art because I'm balancing my ideas with what's needed for the project. Sometimes the client wants changes I don't agree with, and I have to accept that. But there's a thrill in that challenge, and seeing the finished work is deeply satisfying. Some people do art as a hobby in their free time, but for me it's never just for fun.",
+   "Art for me is a quiet, personal thing. It's my time to focus inward, away from distractions. I don't need anyone else there. When other people talk around me, I lose my ideas. It's just me and my thoughts. Lots of people see art as a social activity, but working in a group isn't for me. Creating on my own brings a peace where I can explore and say what I feel, just for myself. Nobody is watching, so I don't worry if something goes wrong. Afterwards, I feel ready to be around people again.",
+   "Kids are so fearless with art! They jump in without worrying about mistakes, making everything feel magical. Teaching them is a reminder that creativity should be free and fun. I sometimes forget that when I'm busy, so their energy helps me. They show you that art is as much about play and expression as it is about any rules. Some people prefer doing art alone at home, but I'd find that quite boring. When the kids show me what they've made, I feel proud of them.",
+   "I love when people come together to create something. It's not just about the art itself, but about connecting with each other. Ideas bounce around, and suddenly new ones come to life. Sometimes a small idea from someone else changes my whole plan. Everyone's personality blends into the work, making it feel bigger than anything we could make alone. Some people like to paint alone at home, but that feels too quiet for me. Art becomes a shared experience, bringing us all together. That's why I always look forward to the next time we meet."
+  ],
+  "q": [
+   {
+    "q": "As part of their job",
+    "a": 0
+   },
+   {
+    "q": "Alone",
+    "a": 1
+   },
+   {
+    "q": "With children",
+    "a": 2
+   },
+   {
+    "q": "Social activity",
+    "a": 3
+   }
+  ],
+  "id": "l2_0028",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0028.m4a"
+ },
+ {
+  "t": "Topic: travel to work (phiên bản 2)",
+  "sp": [
+   "Mornings are quiet, and that's how I like it. It's just me, the fresh air, and the city slowly waking up. Some people prefer walking with a friend in the morning, but I don't want to chat that early. I take my time, choosing the paths that are less crowded. I guess you could say it's my way of getting ready for the day. There's no rush, just the steady rhythm of my own footsteps. It's my chance to breathe, to think, to just be by myself. By the time I reach work, I feel like I've had a small adventure all my own.",
+   "There's something oddly comforting about my mornings. It's like this in-between space where I'm not quite at home, not quite at work. I could drive my car, but I don't want to look for a parking space every day. I hop on, find a seat if I'm lucky, and just watch the world go by. You see all kinds of faces, each with their own story, each heading somewhere. It's not glamorous, but it's my little escape. Time to listen to my favorite songs or daydream out the window. By the time I step off, I'm ready to face whatever the day throws at me.",
+   "Mornings are actually my favorite time of day. I get to catch up with my mates, laugh about silly things, and just share a moment before the real day starts. Walking alone might be more peaceful, but I'd find it boring. We're out there together, moving through the city like it's our own little world. It's funny how just chatting and strolling can make you forget about everything else. Sometimes, we even take a longer route just to keep the conversation going. By the time we get to work, I'm already in a good mood, ready for whatever comes my way.",
+   "Every morning, it's just me, behind the wheel, and the open road. There's a kind of freedom in it, you know? I've tried taking the bus, but it just doesn't work for me. I don't like waiting at the stop. I get to decide my route, crank up my favorite tunes, and just go. Traffic can be a pain, sure, but it's worth it for those moments when it's just me and my thoughts. I like having that bit of control, especially before a busy day. Sometimes, I even take the scenic route just to stretch out the time a bit. By the time I park, I'm in my zone, ready to take on whatever comes next."
+  ],
+  "q": [
+   {
+    "q": "Walk alone",
+    "a": 0
+   },
+   {
+    "q": "Travel by bus",
+    "a": 1
+   },
+   {
+    "q": "Walk with a friend",
+    "a": 2
+   },
+   {
+    "q": "Travel by car",
+    "a": 3
+   }
+  ],
+  "id": "l2_0029",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0029.m4a"
+ },
+ {
+  "t": "Topic: studying (phiên bản 3)",
+  "sp": [
+   "I've discovered that the right soundtrack can enhance my study sessions significantly. When I study, having some background songs makes a noticeable difference. Most people say studying in a quiet place is best, but too much silence makes me feel tired. I usually choose soft melodies or instrumental tracks that won't distract me. Songs with words are a problem, because I start to sing along. The right sounds help maintain my energy and make long study sessions feel less tedious. It creates a motivating atmosphere that encourages me to keep pushing through.",
+   "Surprisingly, I find that the hours after dark work best for my learning. People often say studying early in the morning is best, but my brain feels too slow then. The quietness after everyone goes to bed really helps me concentrate. While others are winding down, I feel more alert and inspired. My head feels clear and new ideas come to me easily. Those hours give me a chance to dive deep into my work without interruptions, turning them into my most productive study sessions.",
+   "Finding the right space to work is crucial for effective learning. I usually end up in a silent room at home or a secluded corner in the library. A lot of people like to study with background noise, but I can't do that. Any sound takes my mind away from my books. It's incredible how much I can absorb without distractions. When nobody is around me, I can read for a long time and remember more. This kind of environment really allows me to think deeply and connect with the material I'm learning.",
+   "I've realized that my study environment has a significant impact on my productivity. Changing my study space has really helped me focus better. If I stay in the same room all day, I start to feel bored and slow. Some people study with music to stay awake, but for me the place matters more than the sounds. The library offers a quiet atmosphere that's perfect for serious work, but sometimes, a lively cafe is just what I need for a refreshing change. Being outdoors in a park with fresh air can also clear my mind. Each place keeps my study sessions interesting and engaging."
+  ],
+  "q": [
+   {
+    "q": "With music",
+    "a": 0
+   },
+   {
+    "q": "Late at night",
+    "a": 1
+   },
+   {
+    "q": "In a quiet place",
+    "a": 2
+   },
+   {
+    "q": "In various places",
+    "a": 3
+   }
+  ],
+  "id": "l2_0030",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0030.m4a"
+ },
+ {
+  "t": "Topic: restaurant experiences (phiên bản 1)",
+  "sp": [
+   "My family chose a seafood restaurant near the beach for my dad's birthday. The view was amazing, and the dishes were fresh, especially the grilled fish. However, I was quite shocked when the bill arrived. We didn't order that much, but everything cost more than I expected. I even read the bill again because I thought there was a mistake. Some people complain about slow service in places like that, but we didn't have to wait long at all. The service was fine, but I don't think I'd go back unless it was a very special occasion.",
+   "I had dinner at a small Japanese restaurant yesterday. At first, I couldn't understand the menu because many dishes had unfamiliar names. Luckily, one of the waitresses came over and explained everything patiently. She even suggested a dish without peanuts because I told her I had an allergy. Some people go there because they like the decor, but the room inside was quite plain, and it wasn't special to me. The food was good, but what I appreciated most was how kind and caring the people working there were.",
+   "I went to a new Italian restaurant with my friends last Friday. The place looked lovely, and the waiter recommended the chef's special pasta. It tasted good, but the portion was really small. We also shared a salad and some bread. People told us the prices there were high, but the bill was quite reasonable, so that wasn't the problem. But when I got home, I still had to make myself a sandwich. So, overall, the food was nice, but it definitely wasn't enough for me.",
+   "Last weekend, I went to a restaurant that had live music in the evening. The food was quite ordinary, and honestly, the drinks were a little expensive. The room was nice enough, but I didn't go there because I like the decor. But the singer and the band were fantastic. They played beautifully, and everyone in the restaurant stopped talking just to listen. It felt like a mini concert, and I couldn't find a single mistake in their performance."
+  ],
+  "q": [
+   {
+    "q": "Paid a high price",
+    "a": 0
+   },
+   {
+    "q": "Met the helpful staff",
+    "a": 1
+   },
+   {
+    "q": "Was still hungry after dinner",
+    "a": 2
+   },
+   {
+    "q": "Watched a perfect performance",
+    "a": 3
+   }
+  ],
+  "id": "l2_0031",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0031.m4a"
+ },
+ {
+  "t": "Topic: restaurant experiences (phiên bản 2)",
+  "sp": [
+   "I visited this restaurant with a few friends last Saturday evening. When we walked in, I immediately noticed a large piano near the dining area. I thought it was part of the new decoration, but later I found out that someone was going to play it during dinner. After we finished our food, a musician started playing some beautiful songs. We really enjoyed sitting there and listening to the music. It made the evening much more enjoyable.",
+   "I went to a restaurant last weekend, but I had never read any reviews about it before, so I didn't really know what to expect. The food was good, but the portions were really small, much smaller than I had hoped. The service was quick and very friendly, so I had nothing to complain about there. Even so, I left the table feeling really hungry, so I had to make myself a sandwich when I got back home. I don't think I'll ever go back there again.",
+   "I went to this restaurant with a friend last weekend because we had heard that it was popular. There were many different choices on the menu, but the restaurant was especially famous for its chicken. I wanted to try it, but I was in a hurry and accidentally asked for the wrong thing. Luckily, the food I got was still really tasty and the price wasn't high, so I enjoyed it anyway. However, I'd like to come back another time and try the famous chicken.",
+   "I visited a new restaurant last weekend with my friends. The food was really good, and the atmosphere was relaxing. I feared the service might be slow, but it all came quite quickly. While we were waiting for our meal, I started talking to one of the staff members. She was very friendly and told me about her work at the restaurant. She also mentioned that she had recently received an award for her work there. I thought it was really interesting to hear about her experience."
+  ],
+  "q": [
+   {
+    "q": "Watched a perfect performance",
+    "a": 0
+   },
+   {
+    "q": "Was still hungry after dinner",
+    "a": 1
+   },
+   {
+    "q": "Ordered the wrong dish",
+    "a": 2
+   },
+   {
+    "q": "Met the successful staff member",
+    "a": 3
+   }
+  ],
+  "id": "l2_0032",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0032.m4a"
+ },
+ {
+  "t": "Topic: restaurant experiences (phiên bản 3)",
+  "sp": [
+   "Last night, I tried a new modern restaurant in the city centre. The place looked beautiful, and the food was arranged like a piece of art. The tastes were quite good, but the portions were incredibly small. My main dish was just a tiny piece of chicken with a bit of sauce. After finishing my dessert, my stomach was rumbling. The price was okay, not high, but I left the restaurant feeling completely empty. In fact, I had to buy a burger on my way home because I was hungry.",
+   "I visited a traditional Japanese grill house with my family last weekend. It wasn't just a normal dinner; it was like an exciting show, and I hardly noticed the restaurant's decor. The chef cooked in front of our table. He did amazing tricks, like juggling sharp knives and flipping food into the air. He made a big fire volcano with onions on the hot grill. His movements were fantastic and flawless. The food was delicious, but that performance was the best part of the night.",
+   "My friend and I went to a famous seafood restaurant near the beach to celebrate her birthday. The view of the ocean was amazing, and the fish tasted fresh. However, I got a big shock when the waiter brought the bill. The total was way more than we expected. They added extra costs for the service and even charged a lot for regular water. I nearly complained. The food was nice, but it was not worth that much money. I'll have to save money and cook at home for weeks.",
+   "I had dinner at a popular Italian café last Friday. The restaurant was very crowded, so I thought the service would be slow and stressful. Luckily, the workers there were wonderful. Our waiter was friendly and always smiled when we asked for something. When my dad spilled his soup by mistake, they cleaned it up immediately and brought a new bowl for free. The team were very busy, but they were still patient and helpful. Their great service made our evening feel comfortable and pleasant."
+  ],
+  "q": [
+   {
+    "q": "Was still hungry after dinner",
+    "a": 0
+   },
+   {
+    "q": "Watched a perfect performance",
+    "a": 1
+   },
+   {
+    "q": "Paid a high price",
+    "a": 2
+   },
+   {
+    "q": "Met the helpful staff",
+    "a": 3
+   }
+  ],
+  "id": "l2_0033",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0033.m4a"
+ },
+ {
+  "t": "Topic: new museum in town (phiên bản 1)",
+  "sp": [
+   "I had a really good time at the new museum, although I could not see everything in one visit. Some parts were very crowded, and I missed one special exhibition because I arrived too late. It was a shame, because I'd been looking forward to it. I've heard people say the museum is too small, but I don't agree. I think the museum has a lot to offer, so I would definitely like to go back another day and spend more time there. Next time, I'll try to get there earlier in the day, when it's quieter and easier to walk around.",
+   "I was quite excited to see the new museum in town, but when I arrived, I found it smaller than I expected. There were only a few rooms open to visitors, and some exhibitions were still being prepared. I walked through the main displays, took a few photos, and left after about thirty minutes. There were some screens with modern technology, but I didn't use them, because I wanted to look at the real objects. I thought the museum was interesting, but there was not enough to keep me there for a long time.",
+   "For me, the best thing about the new museum was the modern technology. Instead of just reading information on the walls, visitors could try touch screens, audio guides, and even virtual reality to learn about the exhibits. I'm not very patient with long texts, so this kept me interested the whole time. Learning by doing things is much easier for me than reading. This made the visit much more interesting and enjoyable, especially for young people. Some people say they got lost during the visit, but that didn't happen to me, because the rooms were easy to follow.",
+   "I liked the idea of having a new museum in our town, but my visit was a little frustrating. The building was quite large, and the signs were not very clear. I tried to find the history section, but I ended up walking around the same area several times. It was a bit embarrassing, and after a while I started to feel tired. In the end, I had to ask a staff member for help because I could not find the correct room. She was kind and patient, so I can't say the staff were unhelpful."
+  ],
+  "q": [
+   {
+    "q": "Wants to visit again",
+    "a": 0
+   },
+   {
+    "q": "Finished the visit quickly",
+    "a": 1
+   },
+   {
+    "q": "Enjoyed the use of technology",
+    "a": 2
+   },
+   {
+    "q": "Got lost during the visit",
+    "a": 3
+   }
+  ],
+  "id": "l2_0034",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0034.m4a"
+ },
+ {
+  "t": "Topic: reading books (phiên bản 1)",
+  "sp": [
+   "My parents keep telling me that reading is important, and I agree with them. I sometimes read short stories for school, and I can finish them if I have to. Some of my classmates read before classes start, but I never do that. I prefer to chat with them in the playground. But when I have free time, I'd much rather play basketball or watch videos about sports. Books are okay, but they don't excite me as much as doing something active with my friends. Moving around makes me feel happy and full of energy.",
+   "I actually enjoy books, and I've even got two new ones on my desk right now. Sometimes, I even put one beside my bed, thinking I'll open it before I sleep. But most evenings, I am too tired after homework, football practice, and helping my parents. Reading in the living room after dinner sounds nice, but I never get the chance. Once I sit down, I just want to rest. On weekends, I often plan to open a book, but something else always comes up. So at the moment, I hardly pick up a book at all. It makes me a bit sad, because I miss my stories.",
+   "I used to read a lot on my bed when I was younger, especially before going to sleep. But these days, I don't really read at home anymore because my phone is always next to me. I keep checking my messages, so I can't focus on the story. The only time I read properly is on the bus in the morning. It's quiet at that time, so I can follow the story easily. The journey takes about 30 minutes, so I usually bring a novel with me and read a few pages on the way. It's a good way to start the day.",
+   "Some of my friends read on the train or bus, but I can't do that because it makes me feel a bit sick. I also don't like reading in the living room because the TV is usually on. The noise stops me from thinking about the story. For me, the best place is my bed. It's quiet and comfortable there, so I can focus on every page. I read there almost every night, even if it's only for 10 minutes. It helps me relax and forget about school for a while. Then I usually fall asleep quite easily."
+  ],
+  "q": [
+   {
+    "q": "Prefers another activity",
+    "a": 0
+   },
+   {
+    "q": "Doesn't have time to read",
+    "a": 1
+   },
+   {
+    "q": "Reads when traveling to school",
+    "a": 2
+   },
+   {
+    "q": "Reads on their bed",
+    "a": 3
+   }
+  ],
+  "id": "l2_0035",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0035.m4a"
+ },
+ {
+  "t": "Topic: reading books (phiên bản 2)",
+  "sp": [
+   "At home, my phone always wins. On the school bus, however, the signal disappears through two villages, so I open a book instead. The journey lasts about thirty-five minutes. Long enough for a chapter, short enough that I rarely become tired of it. I keep a paperback in the front pocket of my bag and leave my textbooks elsewhere. People say reading on your bed at night is the most relaxing, but I've tried it and I just fall asleep after a page. Most of my voluntary reading now happens between my stop and the school gates.",
+   "Three unopened novels sit beside my bed, each bought with sincere plans. Then homework runs late, football practice moves to an extra evening, and my younger brother needs help. When I finally lie down, reading two pages feels impossible, because my eyes won't stay open. Weekends are filled with family errands and friends, so there's no real gap there either. People assume I don't like reading books, but that's not it at all. I still like books and keep collecting recommendations; what I lack is a free, awake hour in which to enjoy them.",
+   "I understand why people love novels, and I enjoy a good story when a teacher assigns one. Free time is different. It's not that I don't have time to read; I just choose to spend it another way. I would rather meet friends for basketball, repair my bike, or watch a match. Reading asks me to sit still after a whole day at a desk, which feels like more school, and by then I want to get up and move. Books are not unpleasant; they simply lose whenever I can choose an activity with movement and other people.",
+   "Lots of people read while they're travelling to school, but that's not for me. Reading on transport makes me dizzy, and the living room television interrupts every sentence. My bed solves both problems. I prop up the pillows, use a small lamp, and read until my eyes begin closing. Sometimes that is ten minutes; on holidays it can be two hours. The routine also helps me stop looking at screens before sleep. My bedroom is not the most imaginative location, but it is where books actually get finished."
+  ],
+  "q": [
+   {
+    "q": "Reads when traveling to school",
+    "a": 0
+   },
+   {
+    "q": "Doesn't have time to read",
+    "a": 1
+   },
+   {
+    "q": "Prefers another activity",
+    "a": 2
+   },
+   {
+    "q": "Reads on their bed",
+    "a": 3
+   }
+  ],
+  "id": "l2_0036",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0036.m4a"
+ },
+ {
+  "t": "Topic: reading books (phiên bản 3)",
+  "sp": [
+   "Well, I don't hate books, and I do acknowledge that reading is a good habit. And it isn't that I lack the time for it. However, if you give me a choice on a weekend afternoon, I will almost always choose to go hiking, play video games, or hang out with my friends. I want to go out and spend time with people. Active hobbies just bring me more energy and joy, so I tend to choose those physical and social activities instead of sitting at home with a book.",
+   "I used to be quite a bookworm back when I was a student. During those days, I would spend hours in the library exploring everything from classic literature to science fiction. Some friends loved lying in bed with a book, but I adored being surrounded by books. But after graduating and starting my career, my relationship with books completely changed. Now, I rarely open a book unless it's for work, but I still cherish my memories of all those books when I was younger.",
+   "I actually love books and I have a huge wishlist of titles I want to buy. The problem is my current lifestyle. Between managing a heavy workload at the office, taking night classes, and taking care of my family, my schedule is completely packed from morning till night. By the time I get into bed, I'm exhausted, and I fall asleep quickly. I really wish I could get through more of them, but right now, there are just not enough hours in the day for it.",
+   "To be honest, I've never understood why people enjoy reading so much. Sitting still for hours staring at pages just feels incredibly boring to me. I've tried picking up a few popular novels, but I usually lose interest after the first chapter. Plenty of others love reading in bed before they sleep, but I just switch off the light. I'd much rather watch a movie version or just do something else entirely. Reading is definitely not my thing."
+  ],
+  "q": [
+   {
+    "q": "Prefers other activities over reading books",
+    "a": 0
+   },
+   {
+    "q": "Likes reading books when at school",
+    "a": 1
+   },
+   {
+    "q": "Doesn't have time to read books",
+    "a": 2
+   },
+   {
+    "q": "Doesn't like reading books",
+    "a": 3
+   }
+  ],
+  "id": "l2_0037",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0037.m4a"
+ },
+ {
+  "t": "Topic: shopping habit (phiên bản 1)",
+  "sp": [
+   "I prefer to go with my mates because it's always more enjoyable than going alone. It's nice to have people to chat to between shops. We help each other choose clothes and share opinions about what looks good. They often stop me buying things that don't suit me. After shopping, we sometimes have a drink or snack together, which makes the day even better. Having that company turns shopping into a fun and memorable activity. I always come home in a good mood.",
+   "When I go shopping, I enjoy having control over my own choices. I prefer to go on my own because I can spend as much time as I want looking at things. Some people love shopping with friends, but other people's opinions just confuse me, so I don't do it. There's no need to hurry or follow anyone else's plan. I can leave a shop when I'm ready, not when someone else gets bored. Doing it by myself also helps me focus and avoid unnecessary spending. Nobody can talk me into buying something I don't need. It feels calm and relaxing, which makes the experience better for me.",
+   "I enjoy buying things, especially when there are good discounts and special offers. That's why I usually visit the stores during holidays, when many of them have big sales. I can buy the things I want for much less money. Even though the shops are busy, I love the exciting atmosphere and the chance to find great deals. Some people say buying things in a quiet place is more relaxing, but I don't mind the noise at all. Spending at those times always feels lively and fun for me. I look forward to it every year.",
+   "I usually avoid big, crowded malls because I find them stressful. The noise and the long queues make me tired very quickly. I like smaller stores where there aren't too many people, so I can walk around comfortably and think carefully before buying something. I know lots of people enjoy shopping at a local market, but markets are often loud and busy, so I don't go to them. For me, being somewhere peaceful is the best way to enjoy the experience without feeling rushed or overwhelmed. I spend less money, and I feel happier when I get home."
+  ],
+  "q": [
+   {
+    "q": "Shopping with friends",
+    "a": 0
+   },
+   {
+    "q": "Shopping alone",
+    "a": 1
+   },
+   {
+    "q": "Shopping on holiday",
+    "a": 2
+   },
+   {
+    "q": "Shopping in a quiet place",
+    "a": 3
+   }
+  ],
+  "id": "l2_0038",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0038.m4a"
+ },
+ {
+  "t": "Topic: shopping habit (phiên bản 2)",
+  "sp": [
+   "I once chose products mainly because they were cheap or attractive. Some people still try to save money above everything else, but price is not the main thing for me anymore. Now I also notice how much packaging they use and whether the materials can be recycled. When possible, I choose refillable containers, second-hand clothes, or goods made locally. I am not perfect and still buy imported products sometimes, but I have become more aware that ordinary shopping choices can affect the world beyond my home.",
+   "I used to enjoy browsing different shops, but work now takes up most of my week. When I need groceries or household items, I prepare a list and choose one place where I can buy everything. I know some people buy products as soon as they see them, but I only get what is on my list. I rarely stop to look at displays or compare products for long. If the trip cannot be completed quickly, I normally postpone it or place an order during my lunch break.",
+   "I cannot remember the last time I spent an afternoon inside a shopping center. Some people enjoy spending time in shopping centres, but I find them crowded and tiring. I use several apps to order food, clothes, and household products, usually while I am at home or traveling. Not being able to examine an item first can be inconvenient, especially with clothing. Even so, I continue to order everything digitally and have it delivered rather than visiting a store myself.",
+   "I almost never buy an item as soon as I see it. Before deciding, I compare prices across several shops, check delivery charges, and search for discount codes. It takes longer, but I don't mind spending the time on it. For expensive purchases, I may wait until a seasonal sale begins. Occasionally, the product sells out before I order it, but I would still rather miss a bargain than discover that I paid much more than necessary."
+  ],
+  "q": [
+   {
+    "q": "Considers the environmental impact",
+    "a": 0
+   },
+   {
+    "q": "Has limited time for shopping",
+    "a": 1
+   },
+   {
+    "q": "Shops only on the internet",
+    "a": 2
+   },
+   {
+    "q": "Tries to save money",
+    "a": 3
+   }
+  ],
+  "id": "l2_0039",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0039.m4a"
+ },
+ {
+  "t": "Topic: shopping habit (phiên bản 3)",
+  "sp": [
+   "To be honest, I used to buy whatever I liked without thinking about the price. If I saw a nice shirt or a new gadget, I would just buy it immediately. But things are different now. Recently, my company reduced my working hours, which means my monthly salary is much lower than before. I don't enjoy spending time in shopping centres any more, because everything there costs too much for me. Because of that, I always wait for discounts, and I usually go to the supermarket late in the evening because they always sell food and vegetables at a much cheaper price.",
+   "A lot of my friends always tell me that shopping at real shops in the city is great because you can actually touch the products and check them in person. But you know what? I just prefer to sit in front of my computer and browse around to buy things online. It is the most comfortable way for me, and I can buy whatever I want anytime and anywhere. For example, it is so convenient that I can just open my phone and place orders while transporting to work on the morning bus. Everything I need is right there on my screen! Some people buy products as soon as they see them in a shop, but I don't do that. I like to take my time and compare things on different websites first.",
+   "I have always loved fashion, and I used to buy a lot of new clothes every single month because I wanted to look stylish. However, my habit changed completely after I read an article about pollution and how fast fashion hurts our planet. It talked about how throwing away old clothes creates massive waste and damages nature. That really made me think seriously about my actions. Now, before I buy anything new, I always stop and think carefully. Environmental problems are always on my mind when I shop. Some people try to save money by buying lots of cheap clothes, but the price is not the main thing for me. I want to make sure I consider whether the products I buy hurt nature, because even a small impact matters to me, so I only choose eco-friendly brands and buy fewer things.",
+   "Oh, I remember the old days when I was much younger. Back then, I used to love spending hours and hours walking around the big shopping center downtown every weekend, looking at clothes and hanging out with my friends. But now, my whole life has changed completely because I have kids. Every single day, I have to wake up early, make breakfast, take the kids to school, go to work, and then rush back home. Because I am always so busy, there is almost no space left in my day. Whenever I need to buy food or household items, I have to do it in a huge rush. Some people shop only on the internet to make things easier, but that doesn't work for me. I just have very limited chances to get out of the house, so I always run to the local shop and grab everything I need in just ten minutes before I have to go pick up the children from school."
+  ],
+  "q": [
+   {
+    "q": "Tries to save money",
+    "a": 0
+   },
+   {
+    "q": "Shops only on the internet",
+    "a": 1
+   },
+   {
+    "q": "Considers the environmental impact",
+    "a": 2
+   },
+   {
+    "q": "Has limited shopping time",
+    "a": 3
+   }
+  ],
+  "id": "l2_0040",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0040.m4a"
+ },
+ {
+  "t": "Topic: sports (phiên bản 1)",
+  "sp": [
+   "I enjoy doing exercises outdoors because it brings me closer to nature. Some of my classmates love to spend time in the water and go swimming in the lake, but I don't enjoy that. When I go jogging in the park, I often see people walking their dogs, and I really love doing sports around pets. Playing fetch with a dog or just being near animals makes me feel happier and more relaxed. Dogs are always so friendly and full of energy, and that makes me want to keep moving. Having them around turns my workout into a more enjoyable experience.",
+   "I love playing outdoor games near my house because they remind me of my childhood. Back then, I used to play football and badminton with my friends outside almost every afternoon. There's plenty of space, and it's free compared to going to a sports club. A lot of people prefer to play a team sport with a coach, but I don't want all those rules and training times. Playing outside also lets me enjoy fresh air and stay active at the same time. I can just go out whenever I want.",
+   "I enjoy being active and staying healthy through exercise. Doing sports also gives me the chance to meet people and make new friends. That's why I love joining group activities like football or basketball. Some people say individual sports like running or tennis are better because you only think about yourself, but I get bored when I'm alone. Working together with others helps me improve my skills, learn teamwork, and makes every match more exciting and fun.",
+   "I always feel happy whenever I'm near the beach or a swimming pool. I like to do sports like this because they help me relax and stay in shape at the same time. Swimming, diving, or simply splashing around in the sea makes me feel refreshed and full of energy. People told me extreme sports like rock climbing are exciting, and I've tried it, but it's too dangerous for me. I don't like that feeling of fear. In the sea or the pool, I feel safe and calm. It's one of the best ways to enjoy my free time, and I go as often as I can."
+  ],
+  "q": [
+   {
+    "q": "Like animals",
+    "a": 0
+   },
+   {
+    "q": "Play in the street",
+    "a": 1
+   },
+   {
+    "q": "Play in a team sport",
+    "a": 2
+   },
+   {
+    "q": "Spend time in the water",
+    "a": 3
+   }
+  ],
+  "id": "l2_0041",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0041.m4a"
+ },
+ {
+  "t": "Topic: animals (phiên bản 1)",
+  "sp": [
+   "I think animals are great friends. People often say they make us happy and help us feel less lonely, but that's not really why I like them. For me, it's simply about having someone there to share the day with. When I play with my cat, I always feel relaxed and comfortable. Even when we're just sitting quietly together, I like having a pet around the house. Pets are loyal and always stay with us, no matter what. That's something you can't always say about people. Spending time with animals can make life more fun and full of love.",
+   "I believe animals should go outside to stay healthy and active. For example, dogs need to walk and run every day. A quick trip to the door isn't enough; they need proper time out in the open. Fresh air and sunshine make them stronger and happier. If animals stay indoors too long, they can feel bored. Some people say animals need other animals' company more than anything, but I think space to move around matters far more. That's why I think it's unfair to keep them inside all day, however comfortable the house is. Going outside helps them enjoy life and gives them more energy, and they're usually much calmer when they come back in.",
+   "Having pets is nice, but they can be very expensive to take care of. You have to spend money on food, toys, and visits to the vet. Those bills don't stop after the first month, either; they keep coming back for as long as you've got the animal. Sometimes, pets also need special medicine which costs even more. Everyone says animals are great for reducing stress, but I'd find all those bills more stressful than relaxing. Before getting an animal, people should think carefully about whether they can afford it. Pets bring happiness, but they also require a lot of money and care.",
+   "Some animals feel better when they have friends of their own kind. For example, rabbits and birds like to live in pairs or groups of the same type. They can play, eat, and sleep together, which makes them happy. People often say animals make good company for us, but I'm thinking about what they want for themselves. A person can give them food and attention, but that's not the same as being with their own kind. Without a partner, some of them can feel lonely. That's why I'd never keep just one rabbit on its own. Having a partner nearby keeps them active and comfortable."
+  ],
+  "q": [
+   {
+    "q": "Animals make good company",
+    "a": 0
+   },
+   {
+    "q": "Animals should spend time outdoors",
+    "a": 1
+   },
+   {
+    "q": "Animals are too costly",
+    "a": 2
+   },
+   {
+    "q": "Animals need other animals' company",
+    "a": 3
+   }
+  ],
+  "id": "l2_0042",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0042.m4a"
+ },
+ {
+  "t": "Topic: clothes (phiên bản 1)",
+  "sp": [
+   "I enjoy doing sports and other activities in the open air, so I need clothes that are easy to move in. I usually look for light fabrics that help me stay cool and comfortable. Some people like to wear warm clothes all the time, but I get too hot in them very quickly. For this reason, I always think carefully about what to put on before I go out, which makes it easier to enjoy every moment outside without feeling too hot or restricted. If I get it wrong, I stop having fun.",
+   "I love shopping for new outfits because it makes me feel excited about upcoming plans. When I travel, I always try to pick outfits for trips that are light and comfortable. I don't want to carry a heavy bag, so I only take what I really need. Wearing the right things makes my holidays more enjoyable, especially when I visit different places and take photos. Picking the perfect style is part of the fun. Some people like to dress up for parties, but I don't really care about that. For me, the best part is getting ready to go away.",
+   "I enjoy designing the things I wear because it lets me be creative. Sometimes, I mix different fabrics and colors to put together something unique. It feels amazing to wear something I created myself. Lots of people like to choose clothes for holidays in big shops, but buying things isn't fun for me. Designing what I wear also saves money and gives me a chance to show my personal style in a special way. It takes time, but I'm always proud of the result.",
+   "Winter is my favorite season because I like the cozy feeling of keeping the cold out. I usually put on sweaters, scarves, and thick jackets when it's cold. Wrapping up makes me feel comfortable and safe. Some people like to dress up and look nice when they go out, but I don't mind how I look. I just don't want to feel cold. That's why I love putting on lots of layers in cold weather, especially when I go outside on windy days. Then I can stay out for a long time."
+  ],
+  "q": [
+   {
+    "q": "Choose clothes for outdoor activities",
+    "a": 0
+   },
+   {
+    "q": "Choose clothes for holidays",
+    "a": 1
+   },
+   {
+    "q": "Make their own clothes",
+    "a": 2
+   },
+   {
+    "q": "Wear warm clothes",
+    "a": 3
+   }
+  ],
+  "id": "l2_0043",
+  "source": "own",
+  "status": "ready",
+  "audio": "audio/l2_0043.m4a"
  }
 ]

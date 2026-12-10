@@ -91,7 +91,21 @@ def process_p3():
     p.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def process_p4():
+    p = DATA / "listening_p4.json"
+    items = json.loads(p.read_text(encoding="utf-8"))
+    for idx, item in enumerate(items):
+        voice = VOICES_P2[idx % 4]
+        lines = [(voice, item["script"])]
+        out = AUDIO_DIR / f"{item['id']}.m4a"
+        print("l4:", item["id"], "->", out.name)
+        build_item_audio(lines, out)
+        item["audio"] = f"audio/{item['id']}.m4a"
+    p.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 if __name__ == "__main__":
     process_p2()
     process_p3()
+    process_p4()
     print("Xong.")

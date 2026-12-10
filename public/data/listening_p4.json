@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "l4_0001",
+  "source": "own",
+  "status": "ready",
+  "t": "A Break From Studying",
+  "script": "Today, I want to share the story of a student who chose to take a break before starting university. One of the main reasons he didn’t go straight to the university is that he wasn’t ready to start higher education. He felt that jumping directly from school into such a demanding environment would be overwhelming. Instead, he wanted to give himself time to prepare mentally and emotionally before facing the challenges of university life.\nDuring this break, he explored different opportunities—working part-time, traveling, and trying out new experiences. These activities not only gave him a wider perspective but also helped him understand what he truly wanted to pursue in the future.\nOverall, he believes that what he really learnt from the year’s break is how to be more independent. Living away from the usual routines taught him to manage his own time, handle responsibilities, and make decisions on his own. This sense of independence became the foundation for his confidence when he finally entered higher education.",
+  "q": [
+   {
+    "q": "Why hasn't he gone to college?",
+    "o": [
+     "He couldn't afford the tuition fees.",
+     "He didn't get good enough grades",
+     "He wasn't ready to start higher education"
+    ],
+    "a": 2,
+    "e": "Chưa sẵn sàng bắt đầu học đại học."
+   },
+   {
+    "q": "What does he learn from his break study?",
+    "o": [
+     "The importance of education",
+     "How to be more independent",
+     "Working part-time"
+    ],
+    "a": 1,
+    "e": "Học cách tự lập."
+   }
+  ],
+  "audio": "audio/l4_0001.m4a"
+ },
+ {
+  "id": "l4_0002",
+  "source": "own",
+  "status": "ready",
+  "t": "A Break From Studying",
+  "script": "After finishing school, I did not go directly to college because I was not ready to start higher education. My grades were sufficient, and although tuition was a concern, money was not the main reason for delaying. I felt exhausted by years of examinations and wanted time to decide what I actually hoped to study. I chose to travel for two years, but the purpose was not simply to avoid education or to travel without direction. I wanted to become more independent. During the trip, I worked temporary jobs, arranged accommodation, managed a limited budget, and solved problems without relying on my family. Those experiences made me more confident and also clarified the subjects that interested me. By the time I returned, university felt like a decision I had made for myself rather than the automatic next step expected by other people. A break from study can become wasted time if it has no purpose, but in my case travelling developed responsibility and prepared me to approach higher education with greater maturity.",
+  "q": [
+   {
+    "q": "Why hasn't he gone to college?",
+    "o": [
+     "He didn't get good enough grades",
+     "He wasn't ready to start higher education",
+     "He couldn't afford the tuition fees"
+    ],
+    "a": 1,
+    "e": "Chưa sẵn sàng học đại học."
+   },
+   {
+    "q": "Why did he decide to travel for 2 years?",
+    "o": [
+     "To go travelling",
+     "To be more independent",
+     "To avoid studying"
+    ],
+    "a": 1,
+    "e": "Muốn tự lập hơn."
+   }
+  ],
+  "audio": "audio/l4_0002.m4a"
+ },
+ {
+  "id": "l4_0003",
+  "source": "own",
+  "status": "ready",
+  "t": "A Musician's Life",
+  "script": "The singer we are discussing has performed for more than forty years. Fans have recently speculated about a new album or collaborations with younger artists, but he has rejected both ideas. After a final concert next month, he will probably retire from singing. He says he wants a life away from touring, recording deadlines, and constant public attention. Retirement does not mean he regrets choosing music, and he does not claim that success arrived too early. Looking back, however, he believes he could have been more successful. There were periods when poor management, long gaps between releases, and his own unwillingness to adapt limited his audience. He remains proud of several albums and of the listeners who stayed with him, but he recognises that some opportunities were missed. This is not a bitter judgment. He describes a rewarding career while honestly admitting that stronger decisions might have taken it further. His final performances are therefore both a celebration and a thoughtful ending, rather than preparation for another major project.",
+  "q": [
+   {
+    "q": "What has the musician decided regarding his singing career?",
+    "o": [
+     "He will retire from singing professionally.",
+     "He will inform fans about new albums.",
+     "He will make a comeback after a long break."
+    ],
+    "a": 0,
+    "e": "Nghỉ hát chuyên nghiệp."
+   },
+   {
+    "q": "What could the musician have achieved with his recent albums?",
+    "o": [
+     "He could have been more successful.",
+     "He could have inspired future generations.",
+     "He could have gotten a bigger fan base."
+    ],
+    "a": 0,
+    "e": "Có thể đã thành công hơn."
+   }
+  ],
+  "audio": "audio/l4_0003.m4a"
+ },
+ {
+  "id": "l4_0004",
+  "source": "own",
+  "status": "ready",
+  "t": "A New Novel Of A Famous Writer",
+  "script": "Good evening. Tonight I'm reviewing James Parker's latest novel, Shadow in the Night. Readers who know Parker from gentle romances such as Whispers of the Heart may be surprised. The new book leaves those love stories behind and moves into suspense, secrets, and psychological tension. In other words, it represents a clear departure from his earlier work rather than simply being another soft romantic novel. The change is ambitious, and several scenes are genuinely gripping, although not every critic believes the mystery is handled equally well. Some fans want Parker to continue writing thrillers, while others would prefer him to return immediately to romance. I would not recommend either extreme. Before beginning his next book, he should study the reviewers' comments carefully and decide which elements worked and which did not. Their advice could help him combine emotional depth with a stronger, more controlled plot. Whatever direction he chooses, this novel proves that he is willing to experiment rather than repeat a familiar formula.",
+  "q": [
+   {
+    "q": "What does the announcer say about the new novel?",
+    "o": [
+     "It is romantic and soft.",
+     "It is different from his earlier works.",
+     "It is less famous than his earlier works."
+    ],
+    "a": 1,
+    "e": "Khác tác phẩm trước."
+   },
+   {
+    "q": "What does the announcer say the writer should do in the future?",
+    "o": [
+     "The writer should continue to write this genre.",
+     "He should listen to critics before writing his next work.",
+     "The writer should go back to his original genre."
+    ],
+    "a": 1,
+    "e": "Nên đọc kỹ nhận xét phê bình."
+   }
+  ],
+  "audio": "audio/l4_0004.m4a"
+ },
+ {
+  "id": "l4_0005",
+  "source": "own",
+  "status": "ready",
+  "t": "James Panos Greek Art Exhibition",
+  "script": "When art critics reviewed the recent collection by the renowned Greek artist James Panos, many focused intensely on the profound emotional tone running through his work. Some casual observers might expect critics to praise the paintings for their vibrant, cheerful colors, but that was rarely the case here. Others assumed the pieces would be dismissed as overly abstract and difficult to interpret by the general public. In reality, most critics agreed that the paintings carried a deep sense of melancholy, with muted tones and solitary figures that left viewers with a lingering feeling of sadness that stayed with them long after they left the gallery. It was this specific emotional resonance that defined his latest artistic endeavor. As for the exhibition itself, visitors described their experience in very personal and evocative terms. It certainly was not seen as a confusing maze of rooms that left people feeling lost or disoriented, nor did it come across as a modern showcase built around flashy technology and interactive digital displays. Instead, many visitors said walking through the gallery felt like stepping through a window into the past, as though each canvas offered a quiet, intimate glimpse of an earlier time in Greek history and culture. The atmosphere was calm, reflective, and deeply moving for everyone who attended.",
+  "q": [
+   {
+    "q": "How did many art critics describe Jame Panos' paintings?",
+    "o": [
+     "They would be characterized by sadness.",
+     "They would be criticized for being too abstract.",
+     "They would be admired for their bright colors."
+    ],
+    "a": 0,
+    "e": "Tranh mang nỗi buồn."
+   },
+   {
+    "q": "What did the exhibition seem like to visitors?",
+    "o": [
+     "A building that was hard to find your way around.",
+     "A window into the past.",
+     "A display of the latest digital art."
+    ],
+    "a": 1,
+    "e": "Triển lãm gợi lại quá khứ."
+   }
+  ],
+  "audio": "audio/l4_0005.m4a"
+ },
+ {
+  "id": "l4_0006",
+  "source": "own",
+  "status": "ready",
+  "t": "Podcasting",
+  "script": "The new podcast contained thoughtful interviews, and the episodes were not unusually long. Its failure came from a different source: the creators did not promote the show effectively. They uploaded each episode and assumed listeners would discover it automatically, but they rarely shared short clips, contacted related communities, or explained clearly what made the programme distinctive. As a result, even people who might have enjoyed the content did not know it existed. This example should not lead us to dismiss podcasting. In my view, it is a great way to build a community. Regular episodes allow hosts and listeners to develop an ongoing conversation, especially when audiences can send messages, suggest topics, or respond to one another. Podcasting is not only useful for entertainment; it can support education, professional discussion, and shared interests. Nor is it a waste of time when the purpose and audience are clear. The lesson is that good content and community potential are not enough by themselves. Creators must also make the programme visible and invite people into the conversation.",
+  "q": [
+   {
+    "q": "Why did the new podcast fail?",
+    "o": [
+     "It had too many listeners.",
+     "They did not understand the audience.",
+     "The creators did not promote their show effectively."
+    ],
+    "a": 2,
+    "e": "Quảng bá chưa hiệu quả."
+   },
+   {
+    "q": "What is the speaker's opinion about podcasting?",
+    "o": [
+     "It is a waste of time.",
+     "It is only useful for entertainment.",
+     "It is a great way to build a community."
+    ],
+    "a": 2,
+    "e": "Xây dựng cộng đồng."
+   }
+  ],
+  "audio": "audio/l4_0006.m4a"
+ },
+ {
+  "id": "l4_0007",
+  "source": "own",
+  "status": "ready",
+  "t": "Podcasting",
+  "script": "When we look at why certain podcasts succeed while others disappear after just a few episodes, it's tempting to blame poor advertising or a lack of online visibility. And, of course, promotion can make a difference. However, the experience of one recently launched podcast suggests that the problem may have been more fundamental.\nThe creators invested considerable time in preparing their episodes. They invited knowledgeable guests, discussed a variety of interesting subjects, and even experimented with different formats to keep things fresh. They also made an effort to share their work on several online platforms. So, it would be unfair to say that they simply failed to get the word out.\nWhat they overlooked was the need to understand who they were actually speaking to. The team had assumed that listeners would be interested in the same topics and styles that appealed to the creators themselves. Unfortunately, they had done very little research into their potential audience's preferences, expectations, or everyday concerns. Some episodes were too technical for casual listeners, while others failed to offer the practical information that the intended audience was looking for. In other words, the problem wasn't necessarily the quality of the content, but the mismatch between what the creators wanted to talk about and what their listeners actually wanted to hear.\nThis brings us to a broader question: is podcasting really worth the effort? Some people see it as little more than a way to fill spare time, while others associate it mainly with comedy, celebrity interviews, or other forms of entertainment. Personally, I think that view misses something important.\nA podcast can bring together people who might otherwise never meet. Listeners can exchange ideas online, recommend episodes to people with similar interests, and sometimes even arrange face-to-face meetings to continue discussions that began through the programme. Over time, these interactions can turn a group of individual listeners into people who feel connected by a shared interest or purpose. And that, to me, is one of its most valuable qualities.",
+  "q": [
+   {
+    "q": "Why did the new podcast fail?",
+    "o": [
+     "It had too many listeners.",
+     "The creators did not promote their show effectively",
+     "They did not understand the audience"
+    ],
+    "a": 2,
+    "e": "Không hiểu nhu cầu khán giả."
+   },
+   {
+    "q": "What is the speaker's opinion about podcasting?",
+    "o": [
+     "It is a waste of time",
+     "It is only useful for entertainment",
+     "It is a great way to build a community"
+    ],
+    "a": 2,
+    "e": "Kết nối người nghe thành cộng đồng."
+   }
+  ],
+  "audio": "audio/l4_0007.m4a"
+ },
+ {
+  "id": "l4_0008",
+  "source": "own",
+  "status": "ready",
+  "t": "A Promotion Campaign For A Product",
+  "script": "A company recently launched a new fitness supplement, PowerBoost, but its promotion campaign is facing some difficulties. One major issue is that the advertisements make exaggerated claims. The campaign promises that PowerBoost will dramatically increase strength and endurance in just a few days. However, many customers feel the results are not as powerful as advertised. While bold claims can attract attention, they also risk damaging trust if the product does not deliver as expected. Another challenge is that PowerBoost is struggling to stand out in the market. Some may think the issue is pricing, but it is actually similar to its competitors. Others might assume it is hard to find, but it is already available in many stores. The real issue is that PowerBoost is too similar to many existing products, making it difficult for customers to see what makes it unique. To succeed, the company needs to adjust its messaging and find a way to differentiate PowerBoost from other fitness supplements.",
+  "q": [
+   {
+    "q": "What is the main issue with the product's promotion campaign?",
+    "o": [
+     "It is not targeting the correct market.",
+     "It is using outdated advertising methods.",
+     "They use exaggerated claims."
+    ],
+    "a": 2,
+    "e": "Tuyên bố phóng đại."
+   },
+   {
+    "q": "Why is the product struggling to stand out in the market?",
+    "o": [
+     "It is not available in enough stores.",
+     "It is priced too high compared to its competitors.",
+     "It is too similar to many existing products."
+    ],
+    "a": 2,
+    "e": "Quá giống sản phẩm hiện có."
+   }
+  ],
+  "audio": "audio/l4_0008.m4a"
+ },
+ {
+  "id": "l4_0009",
+  "source": "own",
+  "status": "ready",
+  "t": "A Promotion Campaign For A Product",
+  "script": "My main criticism of this promotion campaign is that it makes exaggerated claims about the product. The advertisements promise immediate and dramatic results without presenting enough evidence, which may attract attention briefly but can weaken trust once customers compare the promise with reality. The problem is not a shortage of information or excessive focus on a low price. The language itself creates expectations that the product is unlikely to meet. There is also a financial concern. The campaign may not be profitable because it costs too much to make compared with the possible return. Celebrity fees, expensive video production, and repeated paid advertising have consumed a large budget, while projected sales remain uncertain. The campaign has already attracted public attention, and the target group appears appropriate, so those are not the main reasons for doubt. A simpler, more credible campaign might produce a better return and protect the brand's reputation. Promotion should make a product visible, but spending and promises must remain proportionate to what the product can realistically deliver.",
+  "q": [
+   {
+    "q": "What is the speaker's main criticism of the promotion campaign?",
+    "o": [
+     "It focuses too much on the product's low price.",
+     "It provides too little information about the product.",
+     "It makes exaggerated claims about the product."
+    ],
+    "a": 2,
+    "e": "Quảng cáo phóng đại công dụng."
+   },
+   {
+    "q": "Why does the speaker think the campaign may not be profitable?",
+    "o": [
+     "It costs too much to make compared with the possible return.",
+     "It targets the wrong group of customers.",
+     "It has not attracted enough public attention."
+    ],
+    "a": 0,
+    "e": "Chi phí quá cao so với lợi nhuận kỳ vọng."
+   }
+  ],
+  "audio": "audio/l4_0009.m4a"
+ },
+ {
+  "id": "l4_0010",
+  "source": "own",
+  "status": "ready",
+  "t": "A Book Critic Talks About A Biography",
+  "script": "This biography's greatest strength is its detailed description of a specific period of time. The author reconstructs the subject's city, working conditions, political tensions, and ordinary routines so carefully that readers understand not only what happened but also why certain choices were possible in that historical moment. The book is not especially short, and it does not focus only on already famous people. Much of its value comes from the wider world surrounding the central figure. Critics have also described it as an unconventional biography. Instead of presenting events in a simple chronological sequence, the writer moves between letters, court records, memories, and imagined reconstructions clearly identified as interpretation. Some reviewers admire this method because it reveals uncertainty rather than pretending every detail is known. They do not mainly say that the book is too difficult to understand or that it contains an excessive amount of fictional material. Its unusual structure challenges traditional biography while remaining grounded in evidence. That combination makes the historical period feel vivid and open to debate.",
+  "q": [
+   {
+    "q": "What is the main strength of the book?",
+    "o": [
+     "The author is very well known in the field.",
+     "The book describes a particular historical period very effectively.",
+     "It is shorter than most other biographies."
+    ],
+    "a": 1,
+    "e": "Mô tả thời kỳ lịch sử hiệu quả."
+   },
+   {
+    "q": "What is the critic's overall opinion of the book?",
+    "o": [
+     "It follows the typical style of most biographies.",
+     "It is too long and difficult to read.",
+     "It is an unconventional biography."
+    ],
+    "a": 2,
+    "e": "Tiểu sử có cấu trúc khác thường."
+   }
+  ],
+  "audio": "audio/l4_0010.m4a"
+ },
+ {
+  "id": "l4_0011",
+  "source": "own",
+  "status": "ready",
+  "t": "A New Guidebook",
+  "script": "In recent years, a new type of travel guide has been developed to appeal to modern travelers, especially younger people who are looking for more exciting and meaningful experiences. Unlike traditional guidebooks that mainly provide practical information such as hotel reviews or transportation details, this new guide focuses on inspiring its readers. It presents travel as an adventure, encouraging people to step out of their comfort zones and explore unfamiliar destinations. As a result, one of its main advantages is that it creates a strong sense of adventure, making traveling feel more engaging and personal rather than routine. Despite these strengths, the guide is not without its drawbacks. One significant limitation is that it is designed with a specific audience in mind. The language, style, and content are tailored mainly to a particular generation, especially younger travelers who prefer exploration over convenience. Because of this, it may not be suitable for everyone. Older travelers or those who prefer detailed planning and practical information might find it less useful. Therefore, while the guide is innovative and inspiring, its appeal is somewhat limited to a specific group of users.",
+  "q": [
+   {
+    "q": "What is the advantage of this new guide?",
+    "o": [
+     "It creates a sense of adventure.",
+     "It includes detailed hotel reviews.",
+     "It focuses mainly on luxury travel."
+    ],
+    "a": 0,
+    "e": "Tạo cảm giác phiêu lưu."
+   },
+   {
+    "q": "What is the limitation of this new guide?",
+    "o": [
+     "It is too expensive for most travelers.",
+     "It doesn't cover popular tourist attractions.",
+     "It is only suitable for a particular generation."
+    ],
+    "a": 2,
+    "e": "Chủ yếu dành cho một thế hệ."
+   }
+  ],
+  "audio": "audio/l4_0011.m4a"
+ },
+ {
+  "id": "l4_0012",
+  "source": "own",
+  "status": "ready",
+  "t": "The Importance Of Sleep",
+  "script": "Sleep advice appears everywhere now, from television programmes to social media posts. Some reports suggest that everyone needs exactly the same number of hours, while others warn that modern sleep has collapsed completely. In my opinion, the media often overemphasise the subject, turning small research findings into alarming headlines. That does not mean sleep is unimportant, but the public conversation can create unnecessary anxiety. For practical improvement, experts repeatedly return to one basic point: blocking out noise and light is the key to sleeping well. A dark room helps the brain reduce stimulation and makes it easier to enter deeper stages of sleep. People often mention a comfortable bed or simply spending more hours in it, but neither of these makes as much difference as the environment. Young people are sometimes criticised for using phones late at night, yet that is not the main public attitude I am discussing. The larger problem is that sleep has become so heavily discussed that people may start worrying about every imperfect night instead of developing calm, consistent habits.",
+  "q": [
+   {
+    "q": "What is the most important factor for getting good sleep?",
+    "o": [
+     "Blocking noise and light is the key.",
+     "Buying a better bed.",
+     "Changing what you eat."
+    ],
+    "a": 0,
+    "e": "Chặn tiếng ồn và ánh sáng."
+   },
+   {
+    "q": "According to the expert, what is the public attitude towards sleeping?",
+    "o": [
+     "People are generally ignoring the benefits of rest.",
+     "The media overemphasize the subject.",
+     "There is a global movement to reduce working hours."
+    ],
+    "a": 1,
+    "e": "Truyền thông nói quá nhiều về giấc ngủ."
+   }
+  ],
+  "audio": "audio/l4_0012.m4a"
+ },
+ {
+  "id": "l4_0013",
+  "source": "own",
+  "status": "ready",
+  "t": "The Music Industry",
+  "script": "Many people often ask me what the secret to my enduring career is, especially after I have spent over two decades in the spotlight. Personally, I believe it comes from trusting my musical instincts and staying true to the kind of music I love, rather than chasing external validation. Throughout my journey, I have never once tried to copy other artists or follow every fleeting trend in the industry just to gain temporary popularity. By focusing solely on my own creative vision and listening to my inner voice, I have managed to maintain a consistent identity that resonates with my audience. At the same time, I must admit that the landscape of the music industry today is significantly more challenging for new performers compared to when I first started. There is an overwhelming amount of competition now, with thousands of songs being released daily on digital platforms. Consequently, many incredibly talented artists find it extremely difficult to break through the noise, establish a stable presence, and successfully start their careers. It is no longer just about having a great voice or technical skill; it is about navigating a saturated market where getting noticed is a monumental task. While I am grateful for my own path, I truly empathize with the struggles that young musicians face today as they attempt to make their mark in such a demanding and complex professional environment.",
+  "q": [
+   {
+    "q": "What is the key to her enduring career?",
+    "o": [
+     "Following the latest music trends.",
+     "Belief in her musical instincts.",
+     "Copying other successful artists."
+    ],
+    "a": 1,
+    "e": "Tin vào bản năng âm nhạc."
+   },
+   {
+    "q": "What is the musician's opinion of the current music industry?",
+    "o": [
+     "There are too many music genres today.",
+     "Performers find it difficult to start their careers.",
+     "The industry supports new artists very well."
+    ],
+    "a": 1,
+    "e": "Nghệ sĩ mới khó khởi nghiệp."
+   }
+  ],
+  "audio": "audio/l4_0013.m4a"
+ },
+ {
+  "id": "l4_0014",
+  "source": "own",
+  "status": "ready",
+  "t": "A Regional Development Plan",
+  "script": "Ladies and gentlemen of the press, thank you for joining us today to discuss our Regional Development Plan. As we move forward with this ambitious project, I'd like to address some of the concerns that have been raised.\nNow, I've heard whispers about our plan being too expensive or placing excessive emphasis on public transportation. Let me assure you, these are not accurate representations of our vision. Our budget has been carefully calculated, and we believe it strikes the right balance between fiscal responsibility and necessary improvements.\nHowever, I will acknowledge that one of the main criticisms we've received is that our plan doesn't provide enough alternatives to driving. This is a valid concern, and I want to assure you that we're actively exploring additional options to diversify our transportation network and reduce reliance on personal vehicles.\nSome have suggested that we might face delays due to funding issues or difficulties in gaining government approval. While we always prepare for potential hurdles, I'm confident that our thorough planning and strong relationships with various governmental bodies will help us navigate any bureaucratic challenges smoothly.\nThe real challenge we're anticipating, and the one we're preparing for most diligently, is the likelihood of resistance from local communities. Change can be difficult, and we understand that. That's why we're committed to extensive community engagement, transparent communication, and working closely with neighborhood representatives to address concerns and incorporate local feedback.\nWe believe this Regional Development Plan is crucial for our area's future, and we're dedicated to making it work for everyone. Thank you for your attention, and I'm now ready to take your questions.",
+  "q": [
+   {
+    "q": "What is one of the main criticisms of the Regional Development Plan?",
+    "o": [
+     "It places too much emphasis on public transportation.",
+     "It doesn't provide enough alternatives to driving.",
+     "It is too expensive to implement the plan."
+    ],
+    "a": 1,
+    "e": "Thiếu lựa chọn thay thế việc lái xe."
+   },
+   {
+    "q": "What challenge is the Regional Development Plan likely to face?",
+    "o": [
+     "It is likely to meet resistance from local communities.",
+     "It may be delayed due to funding issues.",
+     "It could face difficulties in gaining government approval."
+    ],
+    "a": 0,
+    "e": "Có thể gặp phản đối của cộng đồng."
+   }
+  ],
+  "audio": "audio/l4_0014.m4a"
+ },
+ {
+  "id": "l4_0015",
+  "source": "own",
+  "status": "ready",
+  "t": "Criticism Of The New Novel",
+  "script": "Good afternoon, everyone, and welcome back to our book review segment. Today, we're discussing a highly anticipated new novel that has been creating a buzz in the literary community. At first glance, the story promises emotional depth and complex relationships, but as many readers have pointed out, the characters are difficult to relate to. Their decisions often feel unrealistic, and the lack of authentic emotions makes it harder for audiences to connect with their journeys. Beyond that, there's also growing criticism that the novel lacks originality. While the author's writing style is elegant, the storyline follows a predictable pattern and heavily borrows from popular tropes we've seen many times before. As a result, the book struggles to offer a fresh perspective that sets it apart from other works in the same genre. Still, it's worth noting that the novel has sparked some interesting debates among readers about character development and storytelling in modern literature. Whether you end up loving it or not, this book serves as a reminder of how personal reading preferences can be — what fails to resonate with one reader may deeply inspire another. Stay tuned as we continue to explore more titles making waves in the literary world.",
+  "q": [
+   {
+    "q": "Why do some readers struggle to connect with the characters in the novel?",
+    "o": [
+     "They are easy to connect with.",
+     "They are difficult to relate to.",
+     "They are relatable."
+    ],
+    "a": 1,
+    "e": "Nhân vật khó tạo sự đồng cảm."
+   },
+   {
+    "q": "What criticism do readers have about the storyline?",
+    "o": [
+     "It lacks originality.",
+     "It exhibits great originality.",
+     "It is highly innovative."
+    ],
+    "a": 0,
+    "e": "Cốt truyện thiếu tính sáng tạo."
+   }
+  ],
+  "audio": "audio/l4_0015.m4a"
+ },
+ {
+  "id": "l4_0016",
+  "source": "own",
+  "status": "ready",
+  "t": "Criticism Of The New Novel",
+  "script": "Good morning, everyone, and welcome back to our literary spotlight. Today, we're talking about a newly released book that has been receiving mixed reviews from critics and readers alike. One thing that stands out is the way the writer managed to finish the story — the plot was very strong and kept readers engaged until the very last page. The tension builds gradually, and the twists are cleverly designed, making it difficult to put the book down. However, not all feedback has been positive. Some readers feel that the book is very similar to the author's other works. While the storytelling is captivating, the themes and character dynamics follow patterns that long-time fans may already find familiar. Overall, the book demonstrates the writer's undeniable skill in crafting suspenseful narratives, but a lack of fresh ideas may leave some readers wishing for something more original.",
+  "q": [
+   {
+    "q": "How did the writer finish his book?",
+    "o": [
+     "The plot was very strong.",
+     "The character is interesting.",
+     "It uses simple language as good as."
+    ],
+    "a": 0,
+    "e": "Cốt truyện hấp dẫn đến trang cuối."
+   },
+   {
+    "q": "What do some readers criticize about the book?",
+    "o": [
+     "The storytelling is not captivating.",
+     "It is very similar to the author's other books.",
+     "It ends too soon."
+    ],
+    "a": 1,
+    "e": "Quá giống các tác phẩm trước."
+   }
+  ],
+  "audio": "audio/l4_0016.m4a"
+ },
+ {
+  "id": "l4_0017",
+  "source": "own",
+  "status": "ready",
+  "t": "Criticism Of The New Novel",
+  "script": "I recently finished reading a new novel that has been receiving a lot of attention lately. From my perspective, what really attracts readers to this novel is that the characters were interesting. Each character is carefully developed with unique personalities and compelling backstories, which makes it easy for readers to connect with them and stay engaged. Based on its strong storytelling and positive reception, I believe this novel will establish the author's popularity. The writing style is fresh and captivating, and the emotional depth of the plot has already started to build a loyal fanbase for the author. Overall, this novel combines engaging characters with an appealing narrative, making it a work that will likely secure the author's place among today's most promising writers.",
+  "q": [
+   {
+    "q": "What attracts readers to this novel?",
+    "o": [
+     "The characters were unremarkable.",
+     "The characters were dull.",
+     "The characters were interesting."
+    ],
+    "a": 2,
+    "e": "Nhân vật thú vị."
+   },
+   {
+    "q": "What is the speaker's opinion about this novel?",
+    "o": [
+     "It will reduce the author's visibility.",
+     "It will establish the author's popularity.",
+     "It will diminish the author's popularity."
+    ],
+    "a": 1,
+    "e": "Giúp tác giả trở nên nổi tiếng."
+   }
+  ],
+  "audio": "audio/l4_0017.m4a"
+ },
+ {
+  "id": "l4_0018",
+  "source": "own",
+  "status": "ready",
+  "t": "Criticism Of The New Novel",
+  "script": "Although the novel has generated a fair amount of interest among readers, it has also received several critical comments. One of the most frequently mentioned issues relates to the characters. Some readers report that they find it difficult to connect with them on an emotional level. Even though the author provides clear descriptions and background details, the characters do not always feel relatable. Their thoughts, behaviors, or life experiences seem distant from those of ordinary readers, which makes it harder for the audience to become fully engaged in the story. As a result, the emotional impact of the novel is somewhat limited for certain readers. Another point of criticism focuses on the storyline itself. While the plot is generally easy to follow and logically structured, many readers feel that it lacks originality. They point out that the themes and narrative patterns appear similar to those found in other novels within the same genre. Because of this familiarity, the story may feel predictable or less exciting, especially for readers who are used to more innovative or creative storytelling. Although the novel is not necessarily poorly written, this lack of fresh ideas means it may struggle to leave a lasting impression. Overall, the book demonstrates a solid level of writing skill, but these weaknesses in character connection and originality prevent it from standing out as a truly memorable work.",
+  "q": [
+   {
+    "q": "Why do some readers struggle to connect with the characters in the novel?",
+    "o": [
+     "There are too many main characters to follow.",
+     "They are difficult to relate to.",
+     "Their motivations are explained too clearly."
+    ],
+    "a": 1,
+    "e": "Nhân vật khó đồng cảm."
+   },
+   {
+    "q": "What criticism do readers have about the storyline?",
+    "o": [
+     "The plot twists are too predictable for experts.",
+     "It lacks originality.",
+     "It is too complex for a general audience."
+    ],
+    "a": 1,
+    "e": "Thiếu ý tưởng mới."
+   }
+  ],
+  "audio": "audio/l4_0018.m4a"
+ },
+ {
+  "id": "l4_0019",
+  "source": "own",
+  "status": "ready",
+  "t": "Making Plans",
+  "script": "When discussing short-term goals, many people mistakenly think they only apply to specific situations or certain types of people. Some believe these goals create pressure and limit creativity, making it seem like they're not worth the effort. However, this view is quite misleading. In reality, short-term goals can actually be very flexible. They allow you to adjust your plans as life changes. For example, if you set a goal to read a few books this month, you might think that's too rigid, but you can easily change that goal if unexpected things come up, like work commitments or social events. Now, when we consider setting goals overall, there's a common belief that having too many goals leads to confusion and distraction. Some argue that this approach complicates things and makes it difficult to focus on what really matters. However, this perspective fails to recognize that clear goals actually help prevent mistakes. They provide a sense of direction, guiding our choices. But the irony is that without flexibility, we might miss opportunities for creativity. So, while both short-term and long-term goals can be useful, it's important to strike a balance to avoid feeling overwhelmed.",
+  "q": [
+   {
+    "q": "What does the speaker say about short-term goals?",
+    "o": [
+     "It allows you to be more flexible.",
+     "It only applies to specific situations...",
+     "It creates pressure and limits creativity."
+    ],
+    "a": 0,
+    "e": "Mục tiêu ngắn hạn có thể điều chỉnh."
+   },
+   {
+    "q": "What is the speaker's opinion about goal setting?",
+    "o": [
+     "It can prevent you from making mistakes.",
+     "It can bring about opportunities...",
+     "It can lead to confusion and distraction."
+    ],
+    "a": 0,
+    "e": "Mục tiêu rõ giúp tránh sai lầm."
+   }
+  ],
+  "audio": "audio/l4_0019.m4a"
+ },
+ {
+  "id": "l4_0020",
+  "source": "own",
+  "status": "ready",
+  "t": "Making Plans",
+  "script": "Planning is useful because it helps people make decisions. When several options appear, a plan provides priorities against which each choice can be judged. It does not make life completely predictable, and it certainly does not reduce the need to communicate with other people. Instead, it gives a reason for choosing one action over another and prevents every new request from becoming an emergency. The difficulty is that planning requires you to set yourself certain limits. Time, money, and attention are finite, so accepting one commitment usually means refusing or delaying another. Some people dislike this because limits can feel restrictive, but without them a plan becomes a list of wishes rather than a workable guide. Planning does not only apply in professional situations, and it need not discourage all risk. A good plan can include experimentation and revision. The important point is to recognise constraints honestly, choose what matters most, and update the plan when circumstances change. Decisions become clearer when priorities and limits are visible.",
+  "q": [
+   {
+    "q": "How does creating each small plan help you?",
+    "o": [
+     "They let you know exactly what will happen",
+     "They mean you rarely need to talk to others",
+     "They help you make decisions"
+    ],
+    "a": 2,
+    "e": "Kế hoạch giúp đưa ra quyết định."
+   },
+   {
+    "q": "How does creating a plan help you in general?",
+    "o": [
+     "It requires you to set yourself certain limits",
+     "It stops you from trying anything new",
+     "It is only useful in your working life"
+    ],
+    "a": 0,
+    "e": "Cần đặt giới hạn cho bản thân."
+   }
+  ],
+  "audio": "audio/l4_0020.m4a"
+ },
+ {
+  "id": "l4_0021",
+  "source": "own",
+  "status": "ready",
+  "t": "The Sport",
+  "script": "Today, I want to share my opinion on the role of sports in schools. Many people underestimate their importance, but I strongly believe they help promote students’ overall health. Regular participation in school sports allows students to stay physically active, build strength, and improve their endurance, which contributes to better physical and mental well-being.\nBeyond health benefits, sports also provide balance in students’ daily lives. With increasing academic pressure, sports offer a healthy outlet for stress and create opportunities for relaxation. They also encourage teamwork, discipline, and time management, helping students develop important life skills.\nOverall, incorporating sports into school programs not only supports students’ health but also helps them maintain a balanced lifestyle, making it an essential part of education.",
+  "q": [
+   {
+    "q": "According to the reviewer, what is one benefit of school sports?",
+    "o": [
+     "They refuse to promote students’ overall health.",
+     "They help promote students’ overall health.",
+     "They avoid promoting students’ overall health."
+    ],
+    "a": 1,
+    "e": "Tăng cường sức khỏe toàn diện."
+   },
+   {
+    "q": "What else do school sports provide for students?",
+    "o": [
+     "It creates imbalance.",
+     "It provides balance.",
+     "It disrupts equilibrium."
+    ],
+    "a": 1,
+    "e": "Tạo sự cân bằng trong cuộc sống."
+   }
+  ],
+  "audio": "audio/l4_0021.m4a"
+ },
+ {
+  "id": "l4_0022",
+  "source": "own",
+  "status": "ready",
+  "t": "The Sport",
+  "script": "Debates about school sport often focus on health, but organised competition can teach another kind of lesson. In my view, sports competitions prepare students for a competitive work environment. Young people experience pressure, learn to recover after disappointment, and discover that preparation influences performance. This is not primarily about attracting international sponsorship or selecting athletes for national teams. The educational value lies in learning how to compete responsibly without treating one result as a judgement of personal worth. Schools should nevertheless avoid allowing competition to dominate student life. My broader advice is that school sport should provide students with balance in their lives. Academic subjects demand concentration and individual assessment, whereas physical activity offers movement, teamwork, and a different source of achievement. I am not recommending a strict graduation requirement for every student, and restricting activity to protect academic performance would remove that benefit. A thoughtful programme includes competitive opportunities while also offering inclusive participation. Students need both challenge and recovery, and sport can support that balance when success is defined more widely than winning.",
+  "q": [
+   {
+    "q": "What is the expert’s opinion about sports competitions?",
+    "o": [
+     "Prepare students for a competitive work environment",
+     "Provide school with external investments",
+     "Nurture potential sportsmen for the country"
+    ],
+    "a": 0,
+    "e": "Chuẩn bị cho môi trường làm việc cạnh tranh."
+   },
+   {
+    "q": "What is the expert’s advice for schools?",
+    "o": [
+     "Keep students focused on academic subjects",
+     "Should consider sports as a mandatory subject",
+     "Provides them with a balance in their lives"
+    ],
+    "a": 2,
+    "e": "Giúp học sinh cân bằng cuộc sống."
+   }
+  ],
+  "audio": "audio/l4_0022.m4a"
+ },
+ {
+  "id": "l4_0023",
+  "source": "own",
+  "status": "ready",
+  "t": "The Sport",
+  "script": "Hello everyone. Today I want to talk about something very important: sports competitions in our schools. For a long time, people have said that school sports are great because they teach teenagers how to deal with the pressure of a tough job market later in life. Others believe that sports help build strong, competitive personalities. But after looking closely at student feedback and studies, my view on these competitive sports is different. Instead of teaching good skills, pushing kids through these high-pressure games often causes a lot of stress, worry, and emotional trouble, which in the end leaves serious negative impacts on their mental health. So, what should schools do about this? Some school leaders think we should make joining sports teams a strict rule that every student must follow just to get their diploma. On the other hand, some people argue that we should cut down on sports entirely so students can spend all their time studying books. Both of those ideas are wrong. In my view, schools need to change how they do things. Instead of intense tournaments, physical activities should be used to give students a healthy balance in their daily lives, helping them stay relaxed while managing their heavy schoolwork.",
+  "q": [
+   {
+    "q": "What is the expert's opinion about sport competitions?",
+    "o": [
+     "Create competitive personalities",
+     "Prepare students for a competitive work environment",
+     "Have harmful effect"
+    ],
+    "a": 2,
+    "e": "Thi đấu áp lực cao gây hại sức khỏe tinh thần."
+   },
+   {
+    "q": "What is the expert's advice for schools?",
+    "o": [
+     "Provide them with a balance in their lives",
+     "Restrict physical activities to ensure academic excellence",
+     "Enforce athletic participation as a strict graduation requirement"
+    ],
+    "a": 0,
+    "e": "Dùng vận động để tạo cân bằng."
+   }
+  ],
+  "audio": "audio/l4_0023.m4a"
+ },
+ {
+  "id": "l4_0024",
+  "source": "own",
+  "status": "ready",
+  "t": "Using The Time Effectively",
+  "script": "People searching for greater productivity often respond by extending the working day. Longer hours can increase output briefly, but fatigue eventually reduces it and creates mistakes. The most reliable way to maximise productivity is effective time management. This involves identifying priorities, dividing large tasks into manageable stages, and protecting time for work that requires concentration. Planning does not need to remove flexibility; it should make deliberate change easier. The difficulty is that productivity strategies require effort to use effectively. A calendar, task system, or weekly review produces no benefit if it is ignored after several days. These methods are not limited to students, and most can be implemented without expensive equipment. The challenge is consistency: people must review commitments, say no to lower-value activity, and continue using a system even when work becomes busy. Productivity is therefore not a clever trick that removes effort. Good management directs effort toward the right task and prevents energy from being lost through confusion, repetition, or constant switching.",
+  "q": [
+   {
+    "q": "How to maximise productivity?",
+    "o": [
+     "By working longer hours each day",
+     "By planning every minute with no flexibility",
+     "Effective time management"
+    ],
+    "a": 2,
+    "e": "Quản lý thời gian hiệu quả."
+   },
+   {
+    "q": "What is the problem of the productivity strategies?",
+    "o": [
+     "They only work for certain types of people",
+     "They are too expensive to implement",
+     "Using them effectively requires effort"
+    ],
+    "a": 2,
+    "e": "Cần nỗ lực duy trì phương pháp."
+   }
+  ],
+  "audio": "audio/l4_0024.m4a"
+ },
+ {
+  "id": "l4_0025",
+  "source": "own",
+  "status": "ready",
+  "t": "Using The Time Effectively",
+  "script": "Good morning, everyone. In today's fast-paced work environment, professionals often find themselves overwhelmed by endless to-do lists and demanding deadlines. A common misconception is that the best way to keep up is simply pushing through longer shifts. However, working extended hours without taking breaks almost always leads to severe mental fatigue and burnout, rather than better output.\nIf you genuinely want to maximize productivity, the foundation lies in effective time management. This does not mean packing every minute of your calendar with urgent tasks; rather, it involves learning how to prioritize high-value assignments and allocating your energy when you are most focused during the day.\nNow, when it comes to modern productivity strategies and digital planning tools, many people assume they will magically solve every issue overnight. But the reality is that simply adopting a popular system will not guarantee better results. To see lasting improvements, you must recognize that using them effectively requires consistent effort, daily discipline, and regular adjustments to match your personal workflow. Once you establish that balance, achieving your goals becomes much more sustainable.",
+  "q": [
+   {
+    "q": "According to the speaker, what is essential to maximize productivity?",
+    "o": [
+     "Using them effectively requires effort",
+     "Practicing effective time management",
+     "Working extended hours without taking breaks"
+    ],
+    "a": 1,
+    "e": "Nền tảng là quản lý thời gian."
+   },
+   {
+    "q": "What does the speaker emphasize about productivity strategies?",
+    "o": [
+     "They solve work issues automatically overnight",
+     "Simply adopting a popular system guarantees success",
+     "Using them effectively requires consistent effort"
+    ],
+    "a": 2,
+    "e": "Cần nỗ lực nhất quán."
+   }
+  ],
+  "audio": "audio/l4_0025.m4a"
+ },
+ {
+  "id": "l4_0026",
+  "source": "own",
+  "status": "ready",
+  "t": "Work From Home",
+  "script": "Working from home has its pros and cons, and I have mixed feelings about it. On one hand, I find that I work effectively without the distractions of my colleagues chatting. However, later, I got distracted by other things around the house such as the dirty laundry or the unwashed dishes. I can focus on my tasks and complete them much faster. It's nice to set my own schedule and take breaks when I want. However, working from home is not as good as I expected. I sometimes feel lonely without the social interaction from the office. Video calls are helpful, but they can't replace face-to-face conversations.\nYou don't need a big home office to be productive; a small corner of your room can work just fine. Still, it's important to stay self-motivated, which can be challenging at times. After all, how well you work from home really depends on your situation and personality. Some people thrive in this environment, while others struggle. Overall, I am learning to balance my work and personal life better as I adjust to this new way of working.",
+  "q": [
+   {
+    "q": "What does she say about working at home?",
+    "o": [
+     "Video calls are superior to face-to-face conversations",
+     "Not as good as expected",
+     "There are no distractions"
+    ],
+    "a": 1,
+    "e": "Không tốt như mong đợi."
+   },
+   {
+    "q": "According to the author, working from home:",
+    "o": [
+     "Does not require self-motivation",
+     "Needs a big home office",
+     "It depends on your situation and personality"
+    ],
+    "a": 2,
+    "e": "Tùy hoàn cảnh và tính cách."
+   }
+  ],
+  "audio": "audio/l4_0026.m4a"
+ },
+ {
+  "id": "l4_0027",
+  "source": "own",
+  "status": "ready",
+  "t": "A Research Into Happiness",
+  "script": "Good morning, listeners! Today, we're diving into a recent research study on happiness that has sparked quite a bit of discussion. Unfortunately, it seems that the media has focused more on sensational headlines rather than accurately reporting the core findings of the research. As a result, many people are left with a distorted understanding of what truly contributes to happiness.\nWhile numerous studies have attempted to uncover the secrets to a happy life, it's important to recognize that there may never be a conclusive answer. Happiness is a complex and personal experience, influenced by a variety of factors unique to each individual. Instead of seeking a one-size-fits-all solution, we should focus on understanding our own needs and values. Remember, happiness is not a destination but a journey, and it's crucial to approach it with an open mind. Stay tuned for more insights and discussions on this fascinating topic.",
+  "q": [
+   {
+    "q": "What does the radio MC say about how the research on happiness has been covered by the media?",
+    "o": [
+     "It has been accurately reported by the media",
+     "It has not been accurately reported by the media",
+     "It has been ignored completely by the media"
+    ],
+    "a": 1,
+    "e": "Truyền thông đưa tin thiếu chính xác."
+   },
+   {
+    "q": "According to the radio MC, what is unlikely regarding the research on happiness?",
+    "o": [
+     "To discuss happiness in the media",
+     "To find personal happiness",
+     "To find a conclusive answer"
+    ],
+    "a": 2,
+    "e": "Khó có kết luận dứt khoát."
+   }
+  ],
+  "audio": "audio/l4_0027.m4a"
+ },
+ {
+  "id": "l4_0028",
+  "source": "own",
+  "status": "ready",
+  "t": "A Research Into Happiness",
+  "script": "Research into happiness has attracted considerable attention, as scientists try to understand what truly contributes to people's sense of well-being. Although the topic appears frequently in newspapers and online articles, the way it is presented is often misleading. A common problem is that the media does not report the findings accurately. Instead, complex studies are simplified or taken out of context, with headlines focusing on surprising or appealing conclusions rather than the full picture. This can give the public an incomplete or even incorrect understanding of what the research actually shows.\nRegarding the overall value of this research, I have a cautious opinion. While these studies offer interesting perspectives on human behavior and emotions, it seems unlikely that they will lead to a single, definitive answer. Happiness is a complex concept that varies greatly from person to person and is influenced by many different factors, including culture, lifestyle, and personal expectations. Because of this complexity, the research may continue to evolve, but it is unlikely to produce one clear conclusion that applies universally.",
+  "q": [
+   {
+    "q": "How has this research into happiness been responded to?",
+    "o": [
+     "It has been completely ignored by the public",
+     "It has not been accurately reported by the media",
+     "It has led to immediate changes in government policy"
+    ],
+    "a": 1,
+    "e": "Đưa tin sai lệch."
+   },
+   {
+    "q": "What is the speaker's opinion on this research in general?",
+    "o": [
+     "The research has already changed public attitudes",
+     "The researchers are biased in their approach",
+     "The research is unlikely to find a conclusive answer"
+    ],
+    "a": 2,
+    "e": "Không có kết luận phổ quát."
+   }
+  ],
+  "audio": "audio/l4_0028.m4a"
+ },
+ {
+  "id": "l4_0029",
+  "source": "own",
+  "status": "ready",
+  "t": "Life After University",
+  "script": "Life after university is quite an adventure, and I've learned a lot since graduating last year. The biggest change I've noticed is how different my daily routine is now. Unlike during my university days, I don't have a fixed schedule of classes and study sessions anymore. This has actually made me more adaptable and willing to try new things. I've found myself saying 'yes' to opportunities I might have passed up before, whether it's joining a new club or learning a new skill for work. Speaking of work, the job market was quite an eye-opener. I always heard that finding a job would be tough, but I didn't realize just how fierce the competition would be. It seems like every position has dozens, if not hundreds, of applicants. This means you really have to stand out to get noticed. On the bright side, this competitive environment has pushed me to improve my skills and broaden my network. I've attended more networking events in the past year than I ever did at university. While the job search can be stressful at times, I've found that staying positive and being open to different possibilities has helped me navigate this new chapter of my life.",
+  "q": [
+   {
+    "q": "How does life change for graduates after university?",
+    "o": [
+     "They find it hard to cope without a fixed timetable",
+     "They are likely to be more flexible and open-minded",
+     "They are likely to stick to their academic routines"
+    ],
+    "a": 1,
+    "e": "Linh hoạt và cởi mở hơn."
+   },
+   {
+    "q": "What is a common characteristic of the job market after university?",
+    "o": [
+     "More competitive",
+     "Many jobs offer great benefits",
+     "Easier to enter than expected"
+    ],
+    "a": 0,
+    "e": "Thị trường việc làm cạnh tranh."
+   }
+  ],
+  "audio": "audio/l4_0029.m4a"
+ },
+ {
+  "id": "l4_0030",
+  "source": "own",
+  "status": "ready",
+  "t": "Life After University",
+  "script": "Choosing a career after university can feel urgent, but students should be flexible and open-minded. Their first role may introduce an industry they had not considered, and skills gained in one position may later lead somewhere unexpected. Following friends into the same career or focusing only on salary can prevent graduates from noticing opportunities that better match their strengths. Flexibility does not mean accepting every offer; it means exploring possibilities before making a narrow long-term commitment. Applicants must also recognise that jobs are becoming more competitive. Many people may hold similar degrees, so employers increasingly compare experience, communication, digital skills, and evidence of initiative. It is not true that most jobs have stopped requiring qualifications, and handwritten applications are not a general preference. The practical lesson is to prepare carefully and show a distinctive combination of abilities. Graduates should research organisations, adapt applications to each role, and continue learning after formal education ends. Open-minded career choices and realistic awareness of competition make the transition into employment more manageable.",
+  "q": [
+   {
+    "q": "What should students do when choosing a career?",
+    "o": [
+     "Choose the same career as their friends",
+     "Be flexible and open minded",
+     "Focus only on the salary offered"
+    ],
+    "a": 1,
+    "e": "Lựa chọn nghề nghiệp linh hoạt."
+   },
+   {
+    "q": "What should students focus on when applying for jobs today?",
+    "o": [
+     "Most jobs no longer require any qualifications",
+     "Companies prefer handwritten applications",
+     "They are becoming more competitive"
+    ],
+    "a": 2,
+    "e": "Nhận thức mức độ cạnh tranh ngày càng cao."
+   }
+  ],
+  "audio": "audio/l4_0030.m4a"
+ },
+ {
+  "id": "l4_0031",
+  "source": "own",
+  "status": "ready",
+  "t": "Managing Financial Spending",
+  "script": "Managing personal finances is crucial for long-term stability. One of the key strategies is to organize your resources more effectively. This means keeping track of your income, expenses, and savings in a way that makes sense for you. Having a clear overview helps you make informed decisions about where to allocate your money.\nWhile some might suggest spending less on non-essential items, it's not just about cutting back; it's about understanding your overall financial picture. Relying solely on online budgeting tools may also lead you to overlook personal insights that can be equally valuable.\nAdditionally, it's beneficial to get advice from someone you know who is experienced. Whether it's a family member or a friend who has successfully managed their finances, their insights can provide valuable guidance and help you avoid common pitfalls. Investing in more financial apps can be helpful, but nothing beats personalized advice.",
+  "q": [
+   {
+    "q": "What does the speaker say about managing personal finances?",
+    "o": [
+     "Rely on online budgeting tools",
+     "Organize their resources more effectively",
+     "Spend less on non-essential items"
+    ],
+    "a": 1,
+    "e": "Sắp xếp nguồn lực tài chính hiệu quả."
+   },
+   {
+    "q": "What does the speaker suggest for improving financial management?",
+    "o": [
+     "Invest in more financial apps",
+     "Seek advice from someone who is experienced",
+     "Avoid talking about money with friends"
+    ],
+    "a": 1,
+    "e": "Hỏi ý kiến người có kinh nghiệm."
+   }
+  ],
+  "audio": "audio/l4_0031.m4a"
+ },
+ {
+  "id": "l4_0032",
+  "source": "own",
+  "status": "ready",
+  "t": "Managing Financial Spending",
+  "script": "Good afternoon, everyone! Today, I want to share a few simple tips on how you can manage your personal finances better. Now, I know that saving money can sometimes feel challenging, but there are a few habits that can make it easier. One of the best ways to save effectively is to set aside a fixed amount every month. I recommend you make this a habit. You can even automate it by setting up a transfer from your checking account to your savings account. This way, the money is put aside before you even get a chance to spend it. If you just wait until the end of the month to save whatever is left over, there's a good chance there won't be much left-especially with all the small, unexpected expenses that pop up. So, it's all about making saving a priority and keeping it consistent\nNow, when it comes to managing your finances overall, one key piece of advice is to get help from people who know more than you. That could mean speaking with a financial advisor if you're able, but it could also mean getting advice from someone in your life who's really good with money whether that's a friend, a family member, or even an online resource. You don't have to figure everything out on your own. Learning from others can save you time and help you avoid costly mistakes, especially if you're new to budgeting or long-term planning\nRemember, managing money doesn't have to be complicated. By saving regularly and learning from others, you can start to feel more confident about your finances.",
+  "q": [
+   {
+    "q": "How does the speaker recommend saving money effectively?",
+    "o": [
+     "Saving a large amount only on a daily basis.",
+     "Use credit cards to manage expenses",
+     "Organizing their resources more effectively"
+    ],
+    "a": 2,
+    "e": "Phân bổ tiền tiết kiệm định kỳ; C là phương án phù hợp nhất."
+   },
+   {
+    "q": "Who does the speaker believe can save money most successfully?",
+    "o": [
+     "Keep all your savings in a single account",
+     "Avoid making any long-term financial plans",
+     "Get advice from people who have experience"
+    ],
+    "a": 2,
+    "e": "Học hỏi người có kinh nghiệm."
+   }
+  ],
+  "audio": "audio/l4_0032.m4a"
+ },
+ {
+  "id": "l4_0033",
+  "source": "own",
+  "status": "ready",
+  "t": "Managing Financial Spending",
+  "script": "To control short-term spending, begin by monitoring what you spend and using that information to create a weekly plan. Small purchases are easy to forget, so recording food, transport, subscriptions, and entertainment reveals where money is actually going. Credit cards do not automatically control spending, and trying to save a large sum every single day is usually unrealistic. A weekly plan creates a practical limit while allowing adjustments between categories. Long-term decisions require a different kind of support. People should seek advice from someone who has experience, such as a financial adviser or a trusted person who has successfully managed similar goals. Keeping every saving in one account may not suit different time horizons, and avoiding long-term planning leaves major expenses unprepared. Experienced guidance can help someone compare risk, understand fees, and avoid decisions based only on fear or excitement. Financial control therefore combines close observation in the short term with informed advice for the future. Neither method removes personal responsibility, but both make decisions more deliberate and easier to review.",
+  "q": [
+   {
+    "q": "What should you do to better control your short-term spending?",
+    "o": [
+     "Monitor your spending for a weekly plan",
+     "Avoid all unnecessary purchases entirely",
+     "Use only cash instead of cards"
+    ],
+    "a": 0,
+    "e": "Theo dõi chi tiêu để lập kế hoạch tuần."
+   },
+   {
+    "q": "What should you do to better control your long-term spending?",
+    "o": [
+     "Track every single expense daily",
+     "Seek advice from someone who has experience",
+     "Stop spending on entertainment altogether"
+    ],
+    "a": 1,
+    "e": "Xin lời khuyên có kinh nghiệm."
+   }
+  ],
+  "audio": "audio/l4_0033.m4a"
+ },
+ {
+  "id": "l4_0034",
+  "source": "own",
+  "status": "ready",
+  "t": "Managing Financial Spending",
+  "script": "Saving for the future is a goal for many, but the method you choose often determines the outcome. Some beginners mistakenly believe that relying on credit cards will somehow help them regulate their daily costs, or they attempt to force themselves to put aside a massive sum of money every single day. In reality, these tactics are often unsustainable and lead to frustration. A much more reliable approach to saving efficiently is to focus on structuring your financial assets with greater precision. By sorting through your existing budget and allocating your available funds where they are truly needed, you can create a far more robust and organized system for growth.\nFurthermore, the journey toward financial independence shouldn't be a solitary one. You will find individuals who prefer keeping every penny in a single savings account, often avoiding any kind of complex long-term strategy altogether. However, these people rarely see significant progress. In my experience, those who are most likely to reach their goals are the ones who reach out to those with a proven history of success. By consulting with mentors or seasoned professionals who have already navigated these financial hurdles, you gain invaluable insights that can't be found in any textbook.",
+  "q": [
+   {
+    "q": "What method does the speaker suggest for saving money efficiently?",
+    "o": [
+     "Putting aside a large sum every single day only",
+     "Organizing their resources more effectively",
+     "Relying on credit cards to control spending"
+    ],
+    "a": 1,
+    "e": "Tổ chức tài sản hiệu quả."
+   },
+   {
+    "q": "According to the speaker, who is most likely to save money successfully?",
+    "o": [
+     "Get advice from people who have experience",
+     "Keeping all savings in just one account",
+     "Not creating any long-term financial strategies"
+    ],
+    "a": 0,
+    "e": "Tham khảo người từng thành công."
+   }
+  ],
+  "audio": "audio/l4_0034.m4a"
+ },
+ {
+  "id": "l4_0035",
+  "source": "own",
+  "status": "ready",
+  "t": "Managing Financial Spending",
+  "script": "Effective wealth management is often misunderstood as a series of restrictive habits. You will frequently hear advisors suggesting that you must meticulously diarize every minor transaction on a daily basis just to stay afloat. Others might even insist that the only way to save is to entirely strip away any budget for recreational pursuits or leisure activities. While these tactics might yield short-term results, they often lead to burnout. In reality, the cornerstone of financial health is the systematic arrangement of your existing assets. By prioritizing and allocating your funds with greater precision, you can achieve a much more stable and organized financial structure.\nFurthermore, refining your fiscal habits should never be seen as a solitary endeavor. Many people attempt to navigate the complexities of the market alone, or they rely exclusively on automated software and algorithms to dictate their choices. However, these tools lack the nuance of human experience. For genuine improvement, the most effective strategy is to tap into the wisdom of a seasoned mentor. Engaging with someone who possesses a wealth of practical knowledge in the field provides a level of insight that no application can replicate, helping you avoid common pitfalls and build a more secure future.",
+  "q": [
+   {
+    "q": "What does the speaker mention about handling personal finances?",
+    "o": [
+     "Track every expense in detail on a daily basis",
+     "Organize their resources more effectively",
+     "Eliminate all spending on leisure activities completely"
+    ],
+    "a": 1,
+    "e": "Sắp xếp tài sản có hệ thống."
+   },
+   {
+    "q": "What does the speaker suggest for improving financial management?",
+    "o": [
+     "Seek advice from someone who is experienced",
+     "Rely on financial software to make decisions independently",
+     "Avoid seeking advice and manage finances on your own"
+    ],
+    "a": 0,
+    "e": "Học hỏi người hướng dẫn giàu kinh nghiệm."
+   }
+  ],
+  "audio": "audio/l4_0035.m4a"
+ },
+ {
+  "id": "l4_0036",
+  "source": "own",
+  "status": "ready",
+  "t": "Professionalism At Work",
+  "script": "Good morning, everyone! Today, I want to talk about professionalism and how it has changed over the years. To be seen as a professional, it's essential to be friendly, open-minded, and willing to help others. An optimistic attitude not only makes a good impression but also creates a better work environment.\nAdditionally, with the rapid changes in technology and globalization, our definition of professionalism is no longer the same as it was 40 years ago. In the past, being professional often meant simply dressing well and following strict rules. Now, it includes being adaptable, understanding different cultures, and using technology effectively.\nAs we continue to evolve in our careers, we must embrace these changes and redefine what it means to be a professional. By doing so, we can better meet the needs of our diverse workplaces and succeed in today's fast-paced world. Thank you!",
+  "q": [
+   {
+    "q": "What does the expert say being professional is all about?",
+    "o": [
+     "To maintain positive attitude",
+     "To dress well and follow strict rules",
+     "To work independently without relying on others"
+    ],
+    "a": 0,
+    "e": "Thái độ tích cực."
+   },
+   {
+    "q": "What does the expert say about the definition of professionalism?",
+    "o": [
+     "It is the same as 40 years ago",
+     "It will not change anymore",
+     "Our definition of it is changing"
+    ],
+    "a": 2,
+    "e": "Khái niệm đang thay đổi."
+   }
+  ],
+  "audio": "audio/l4_0036.m4a"
+ },
+ {
+  "id": "l4_0037",
+  "source": "own",
+  "status": "ready",
+  "t": "Restaurant And Food Delivery",
+  "script": "As someone who's reviewed dining experiences for years, I was looking forward to my visit to La Bella Bistro. The location and ambiance are certainly inviting; however, my overall experience left much to be desired. While the food itself was decent, the real issue lies with the service. From the moment I arrived, it was clear that the staff were either overwhelmed or under-trained. I had to wait far too long for basic requests, and when I did finally receive attention, it was rushed and impersonal. This level of service really detracts from what should be a pleasant evening out.\nNow, in an age where online food delivery has become so convenient, restaurants need to focus on what sets them apart. What can compete with the ease of ordering from home is the feeling of being truly valued and welcomed. Diners aren't just looking for good food: they want an experience. A warm greeting, attentive service, and the sense that their presence matters are the things that make customers want to return. Unfortunately, at La Bella Bistro, that element was noticeably lacking, and it's something they need to address if they hope to stand out in today's competitive market.",
+  "q": [
+   {
+    "q": "What is the critic's opinion about the restaurant?",
+    "o": [
+     "The food is not fresh",
+     "The chef lacks experience",
+     "The service is not good"
+    ],
+    "a": 2,
+    "e": "Dịch vụ không tốt."
+   },
+   {
+    "q": "What can compete with online food delivery?",
+    "o": [
+     "Providing a ready-made pack for customers",
+     "Customers feel valued and welcome",
+     "Organic ingredients"
+    ],
+    "a": 1,
+    "e": "Khách cảm thấy được trân trọng và chào đón."
+   }
+  ],
+  "audio": "audio/l4_0037.m4a"
+ },
+ {
+  "id": "l4_0038",
+  "source": "own",
+  "status": "ready",
+  "t": "Restaurant And Food Delivery",
+  "script": "I recently visited that new bistro downtown, and I have to say, the feedback from the community has been quite mixed. On one hand, people love the menu; despite some concerns that the dishes might be too exotic for the locals, most residents actually found the flavors refreshing and authentic. The location is also incredibly convenient, being right in the heart of the shopping district. However, the recurring complaint in almost every review is the unprofessional conduct of the staff. Guests have frequently reported feeling ignored, suggesting that the overall quality of the hospitality was significantly below par.\nLooking ahead, simply adjusting the menu prices to boost margins or shifting the business model to focus exclusively on digital delivery won't solve the core issue. If the establishment wants to survive, they must prioritize the human element. The management needs to ensure that every person who walks through the door receives attentive care. Ultimately, success will depend on their ability to foster a genuine sense of appreciation, ensuring that every guest feels truly appreciated and at home during their visit.",
+  "q": [
+   {
+    "q": "How is this restaurant reviewed by customers?",
+    "o": [
+     "Local people found the dishes too strange",
+     "The location is difficult to find",
+     "The standard of service wasn’t good"
+    ],
+    "a": 2,
+    "e": "Chất lượng phục vụ dưới mức mong đợi."
+   },
+   {
+    "q": "What should this restaurant do?",
+    "o": [
+     "Make customers feel valued and welcome",
+     "Raise prices to make more profit",
+     "Focus only on online orders"
+    ],
+    "a": 0,
+    "e": "Trân trọng và chào đón khách."
+   }
+  ],
+  "audio": "audio/l4_0038.m4a"
+ },
+ {
+  "id": "l4_0039",
+  "source": "own",
+  "status": "ready",
+  "t": "Script Production",
+  "script": "As a long-time observer of the film industry, I couldn't help but notice that The Silver Horizon, while visually stunning, suffers in certain key areas. The first half of the film, in particular, feels disconnected in terms of character development. Now, while I understand the need for certain creative liberties, I found the dialogue to be rather unrealistic. It's almost as if the characters are speaking lines that were meant for a different era or context altogether, and it really pulls the viewer out of the experience. The conversation between the protagonist and his mentor, for example, is meant to be emotionally charged, yet the words used were so stiff that it felt forced, almost like a stage play instead of natural human interaction.\nMoving on, I think this issue ties into a broader problem in today's filmmaking landscape. We're seeing more and more that the demands of the modern industry are negatively influencing the way scripts are produced. It seems studios are prioritizing fast turnaround times and market trends over well-thought-out storytelling. As a result, many films, like this one, end up feeling rushed and lacking in substance. The pressure to churn out content quickly has, in my opinion, led to a decline in the quality of scripts we're seeing on the big screen. Writers aren't given enough time to craft genuine, layered stories, and it shows in films like The Silver Horizon.",
+  "q": [
+   {
+    "q": "What part of the movie is disappointing?",
+    "o": [
+     "The settings don’t make sense",
+     "The dialogues seem unrealistic",
+     "The original cast was replaced"
+    ],
+    "a": 1,
+    "e": "Lời thoại thiếu tự nhiên."
+   },
+   {
+    "q": "What is the expert's comment on the movie industry?",
+    "o": [
+     "New story plots should be invented to capture the audience's interest",
+     "The new industry demand is negatively influencing script production",
+     "Technology will soon replace human actors"
+    ],
+    "a": 1,
+    "e": "Áp lực ngành làm giảm chất lượng kịch bản."
+   }
+  ],
+  "audio": "audio/l4_0039.m4a"
+ },
+ {
+  "id": "l4_0040",
+  "source": "own",
+  "status": "ready",
+  "t": "Script Production",
+  "script": "The main weakness of this script is that the characters' backgrounds are not adequately explored. We see them making major decisions, but we learn too little about their previous relationships, fears, and experiences to understand those choices. The setting is believable, and the dialogue is not especially complex; the emotional problem comes from missing context. Without a stronger sense of who the characters were before the story began, viewers may observe the action without becoming deeply involved. The speaker also criticises the effect of the industry on writing. New industry demands have a negative influence on script production. Tight deadlines, pressure to follow current trends, and repeated commercial revisions can reduce the time available for research and character development. These demands do not automatically increase audience engagement or provide writers with greater creative freedom. They may instead encourage safe, produced material. Improving this script therefore requires more than changing a few lines. Writers need time to build convincing personal histories and connect those histories naturally to the events shown on screen.",
+  "q": [
+   {
+    "q": "What is the speaker's opinion on this script?",
+    "o": [
+     "The dialogue is too complex for viewers",
+     "The characters' background are not adequately explored",
+     "The setting feels too unrealistic"
+    ],
+    "a": 1,
+    "e": "Bối cảnh quá khứ của nhân vật chưa được khai thác đủ."
+   },
+   {
+    "q": "How do industries impact script production?",
+    "o": [
+     "The new industry demands have a negative influence",
+     "They provide more creative freedom to writers",
+     "They increase audience engagement significantly"
+    ],
+    "a": 0,
+    "e": "Nhu cầu ngành tác động tiêu cực."
+   }
+  ],
+  "audio": "audio/l4_0040.m4a"
+ },
+ {
+  "id": "l4_0041",
+  "source": "own",
+  "status": "ready",
+  "t": "Script Production",
+  "script": "Welcome back to our weekly show about movies and television. Today we are looking at how television scripts are written and what goes into making a good drama series. When you look at the newest scripts coming from big studios, a big problem jumps right out at you regarding how the people in the show talk to each other. Some critics say the personal history and background of the main cast are not explored enough, but that is actually not the main issue; instead, the real problem is the way the conversations sound, because the back-and-forth talking between characters feels totally fake and nothing like how real people actually chat in everyday life. Moving on to a general look at the film business today, industry experts point out a major change in how studios operate. A long time ago, movie makers used to give writers plenty of time to focus deeply on character arcs and creative ideas. Sadly, studio bosses today now care way too much about pushing out content fast and following strict market trends, which forces writers to hurry through their work and ends up hurting the overall of modern scripts.",
+  "q": [
+   {
+    "q": "What does the announcer say about the script production?",
+    "o": [
+     "The characters' backgrounds are not adequately explored",
+     "The dialogues seem unrealistic",
+     "The settings do not make sense"
+    ],
+    "a": 1,
+    "e": "Lời thoại giả tạo."
+   },
+   {
+    "q": "What issue is highlighted about the series' writing?",
+    "o": [
+     "The new industry demand is negatively influencing script production",
+     "Most focus on character",
+     "They provide more creative freedom to writers"
+    ],
+    "a": 0,
+    "e": "Áp lực sản xuất làm kịch bản kém chất lượng."
+   }
+  ],
+  "audio": "audio/l4_0041.m4a"
+ },
+ {
+  "id": "l4_0042",
+  "source": "own",
+  "status": "ready",
+  "t": "Script Production",
+  "script": "Recently, I've been reviewing the scripts for our new show, and I can't help but notice that the dialogues feel a bit off. They come across as too polished, almost like the characters are reading from a script rather than having real conversations. I wonder if viewers will notice this lack of authenticity. Some might think it adds a nice touch, but I believe people connect better with genuine interactions.\nThen there's the issue of industry demand. While it's great that there's a push for more content, I feel like this rush can hurt the quality of our scripts. We're moving so fast that it's easy to overlook important details. Some might argue that the pressure leads to innovation, but I worry that we might lose the essence of good storytelling in the process. Balancing speed and quality is becoming increasingly difficult, and I hope we can maintain our standards.",
+  "q": [
+   {
+    "q": "What does the producer think about the dialogue in the new show?",
+    "o": [
+     "They seem unrealistic",
+     "They are perfectly written and engaging",
+     "They reflect real-life conversations well"
+    ],
+    "a": 0,
+    "e": "Lời thoại thiếu tính chân thực."
+   },
+   {
+    "q": "How is the current industry demand affecting the quality of script production?",
+    "o": [
+     "It is negatively influencing script production.",
+     "It is allowing for more thorough script development.",
+     "It is leading to more innovative ideas."
+    ],
+    "a": 0,
+    "e": "Tốc độ sản xuất ảnh hưởng chất lượng."
+   }
+  ],
+  "audio": "audio/l4_0042.m4a"
+ },
+ {
+  "id": "l4_0043",
+  "source": "own",
+  "status": "ready",
+  "t": "Security Cameras",
+  "script": "I've noticed that some of my coworkers get a bit nervous about the security cameras in our office. They often say things like, 'It feels like we're being watched all the time,' or 'I don't like feeling like I'm not trusted.' But honestly, I think people worry too much about it. These cameras aren't there to spy on us or catch us doing something wrong. They're actually there to keep us safe. I mean, think about it if something were to happen, like a theft or an accident, wouldn't you want there to be a record of it?\nPlus, knowing the cameras are there can actually prevent bad things from happening in the first place. I believe that once people understand the real purpose of these cameras, they'll feel much better about them. Instead of feeling worried, we should feel glad that our company cares about our safety. It's just one more way they're looking out for us while we're at work.\nYou know, I remember when we first got the cameras installed. Some people were really upset about it. But after a while, most of us hardly even notice them anymore. They're just part of the background now. And there have been times when they've been really helpful. Like when someone's bag went missing, the cameras helped us figure out what happened.\nI think it's important to remember that these cameras are in public areas, not in private spaces like bathrooms or changing rooms. They're not meant to invade our privacy, just to make sure everyone follows the rules and stays safe. In the end, I think having them makes our workplace better for everyone. It's a small thing that can make a big difference in keeping us all secure.",
+  "q": [
+   {
+    "q": "What is the speaker's opinion about security cameras at work?",
+    "o": [
+     "Cameras should be placed to ensure complete coverage.",
+     "People are unnecessarily worried about them",
+     "Most people don't even realize cameras are present."
+    ],
+    "a": 1,
+    "e": "Mọi người lo lắng quá mức."
+   },
+   {
+    "q": "How does the speaker suggest people should feel about security cameras at work?",
+    "o": [
+     "People should feel reassured about their presence",
+     "Many believe they are only useful after incidents have occurred.",
+     "People often find them intimidating and invasive."
+    ],
+    "a": 0,
+    "e": "Nên cảm thấy an tâm."
+   }
+  ],
+  "audio": "audio/l4_0043.m4a"
+ },
+ {
+  "id": "l4_0044",
+  "source": "own",
+  "status": "ready",
+  "t": "Security Cameras",
+  "script": "The widespread use of surveillance technology often sparks intense debates regarding the balance between privacy and safety. When looking specifically at the professional environment, many staff members express a certain level of anxiety about being observed throughout their shifts. However, perspective is key; in reality, employees probably worry unnecessarily about these devices. Most systems are installed primarily for insurance purposes or to ensure workplace safety in case of emergencies, rather than for the constant, minute-by-minute monitoring of staff behavior that many fear.\nFurthermore, when shifting the focus to our broader society, the presence of digital eyes in public spaces is becoming a standard feature of modern life. While it is true that some individuals feel their personal space is being invaded, the overarching consensus among security experts is that people should feel reassured by their existence. These cameras play a vital role in deterring criminal activity, aiding emergency services in real-time, and providing objective evidence in legal disputes. Ultimately, the peace of mind that comes from knowing a public area is monitored significantly contributes to a sense of collective security.",
+  "q": [
+   {
+    "q": "How should people feel about cameras in the workplace?",
+    "o": [
+     "People should feel uneasy",
+     "Employees probably worry unnecessarily",
+     "Cameras should be banned"
+    ],
+    "a": 1,
+    "e": "Nhân viên lo lắng không cần thiết."
+   },
+   {
+    "q": "How should people feel about cameras in general?",
+    "o": [
+     "People should feel reassured",
+     "Cameras invade personal space",
+     "People should feel paranoid"
+    ],
+    "a": 0,
+    "e": "Nên cảm thấy an tâm."
+   }
+  ],
+  "audio": "audio/l4_0044.m4a"
+ },
+ {
+  "id": "l4_0045",
+  "source": "own",
+  "status": "ready",
+  "t": "Writer's Block",
+  "script": "Hi everyone! I'd like to share my experience with writer's block during the process of writing my new bestseller. Many people think that to write well, you need to sit down every day for 15 to 20 minutes or find a quiet space. While those strategies work for some, I've found that establishing specific time slots for writing that truly fit my style is what helps me the most.\nHowever, I did face significant writer's block at one point, and looking back, I regret not reaching out for guidance from others. I thought I could handle everything on my own, but sometimes it's vital to get an outside perspective. Talking to fellow writers and mentors could have helped me overcome that block much faster. Now I understand that collaboration and sharing ideas can inspire creativity. So, if you ever find yourself stuck, don't hesitate to reach out to others!",
+  "q": [
+   {
+    "q": "What does the writer believe helps her the most in her writing process?",
+    "o": [
+     "Create dedicated periods for writing",
+     "Writing every day for 15-20 minutes",
+     "Finding a quiet space to work"
+    ],
+    "a": 0,
+    "e": "Dành khung giờ riêng để viết."
+   },
+   {
+    "q": "What does the writer regret doing during her experience with writer's block?",
+    "o": [
+     "Writing without a plan",
+     "Refuse to seek advice of others",
+     "Ignoring feedback from editors"
+    ],
+    "a": 1,
+    "e": "Hối tiếc vì không hỏi lời khuyên."
+   }
+  ],
+  "audio": "audio/l4_0045.m4a"
+ },
+ {
+  "id": "l4_0046",
+  "source": "own",
+  "status": "ready",
+  "t": "Writer's Block",
+  "script": "Many writers experience periods when they struggle to stay focused or produce new ideas, a situation often referred to as writer's block. According to the speaker, one effective way to overcome this problem is by creating dedicated periods of time specifically for writing. Instead of waiting for inspiration to appear naturally, writers are encouraged to build a routine and commit to writing at certain times each day. This structured approach helps improve concentration and allows writers to develop discipline, making it easier to stay productive even when motivation is low.\nAt the same time, when generating ideas, writers sometimes make avoidable mistakes. One common issue is that they refuse to seek the advice of other people. Some prefer to work entirely on their own, believing that feedback might affect their creativity. In reality, discussing ideas with others can provide fresh perspectives and help improve the quality of their work. By ignoring external input, writers may limit their creativity and miss valuable opportunities to develop stronger ideas.",
+  "q": [
+   {
+    "q": "What helps writers focus more on writing?",
+    "o": [
+     "Create dedicated periods",
+     "Work in noisy environments",
+     "Rely entirely on inspiration"
+    ],
+    "a": 0,
+    "e": "Dành thời gian riêng để viết."
+   },
+   {
+    "q": "What is a common mistake writers make when generating ideas?",
+    "o": [
+     "Writing ideas only in digital format",
+     "Spending too much time researching grammar rules",
+     "Refusing to seek the advice of other people"
+    ],
+    "a": 2,
+    "e": "Không tìm lời khuyên từ người khác."
+   }
+  ],
+  "audio": "audio/l4_0046.m4a"
+ },
+ {
+  "id": "l4_0047",
+  "source": "own",
+  "status": "ready",
+  "t": "A Book About A Life Of A Scientist",
+  "script": "Today, I want to share my thoughts on a fascinating book about the life of renowned scientist Dr. Emily Carter. One of the standout features of this book is that the way of writing is exciting for readers. The author has a talent for bringing complex scientific concepts to life, making it an engaging experience. While some may expect a heavy focus on technical details, this book skillfully balances science with storytelling, ensuring that it remains accessible. It's definitely not more of a textbook than a biography; instead, it invites readers into the scientist's world in a relatable way. Overall, I'd say it has been written for a general audience. The author's aim seems to be to inspire curiosity about science and encourage readers from all backgrounds to appreciate the contributions of Dr. Carter. Unlike other works that are only suitable for experts in the field, this book truly welcomes everyone to explore the life of an extraordinary scientist.",
+  "q": [
+   {
+    "q": "What does the speaker say about the way of writing?",
+    "o": [
+     "It is exciting to read.",
+     "It is focused on technical details.",
+     "It is more of a textbook than a biography."
+    ],
+    "a": 0,
+    "e": "Cách viết hấp dẫn, kết hợp khoa học và kể chuyện."
+   },
+   {
+    "q": "What does the speaker say about the overall content of the book?",
+    "o": [
+     "It has been written for a general audience.",
+     "It is only suitable for experts in the field.",
+     "It lacks engaging storytelling."
+    ],
+    "a": 0,
+    "e": "Sách dành cho độc giả phổ thông."
+   }
+  ],
+  "audio": "audio/l4_0047.m4a"
+ },
+ {
+  "id": "l4_0048",
+  "source": "own",
+  "status": "ready",
+  "t": "A Book About A Life Of A Scientist",
+  "script": "Good evening, everyone, and welcome to our book talk session. Today, we're exploring a newly released biography about the life of a brilliant scientist that has quickly become a bestseller. One of the main reasons behind its success is that it uses simple language to describe complex ideas. The author takes complicated scientific theories and explains them in a way that's easy for everyone to understand, making the book accessible even to readers without a science background. However, despite its popularity, many people criticize the book because it is quite similar to the previous book about the same scientist. Some readers feel that the content lacks originality, as several chapters revisit the same stories and findings that have already been covered before. Overall, while the book succeeds in making science engaging and easy to grasp, its repetitive nature has left some readers wanting a fresher and more unique perspective on the scientist's remarkable life.",
+  "q": [
+   {
+    "q": "Why do many readers find the book interesting?",
+    "o": [
+     "It uses simple language to describe complex ideas.",
+     "It relies heavily on technical vocabulary.",
+     "It avoids explaining abstract concepts."
+    ],
+    "a": 0,
+    "e": "Dùng ngôn ngữ đơn giản để giải thích ý tưởng phức tạp."
+   },
+   {
+    "q": "Why do many people criticize the book?",
+    "o": [
+     "It is too long.",
+     "It is similar to the previous book about the scientist.",
+     "It is too difficult to understand."
+    ],
+    "a": 1,
+    "e": "Nội dung giống cuốn sách trước về cùng nhà khoa học."
+   }
+  ],
+  "audio": "audio/l4_0048.m4a"
+ },
+ {
+  "id": "l4_0049",
+  "source": "own",
+  "status": "ready",
+  "t": "A Book About A Life Of A Scientist",
+  "script": "A new biography about a world-renowned scientist has recently become a bestseller, sparking a great deal of interest. Many analysts initially suggested that its success was due to a major endorsement by a famous celebrity or the inclusion of numerous high-quality illustrations. However, the real reason it has captured the public's attention is the author's remarkable ability to explain highly intricate concepts using layman's terms. By stripping away the technical jargon, the writer ensures that even the most difficult theories are presented in a way that is perfectly clear to an average reader. This approach has made the book accessible to a wide audience, from students to retirees, who might otherwise find such topics daunting. The author's skill lies in breaking down each idea step by step, using everyday examples that anyone can relate to. For instance, when explaining a complex theory, the writer compares it to something as simple as baking a cake or planning a journey. This method has been praised by educators for making science approachable without oversimplifying the core ideas. Despite this success, the book has not been without its detractors. Some readers argue that the work is too brief to be truly meaningful, while others feel it prioritizes entertaining stories over scientific facts. Nevertheless, the most frequent criticism is that the content is highly derivative. Many experts have pointed out that the book largely echoes a biography published a few years ago, offering very little in the way of new information. To many, it feels as though the author has simply recycled the same material from the previous volume without providing any fresh insights. This has led some to question whether the book adds any real value to the existing literature on the scientist's life and work.",
+  "q": [
+   {
+    "q": "Why is the book so popular?",
+    "o": [
+     "It uses simple language to describe complex ideas.",
+     "It contains many colorful illustrations.",
+     "It was endorsed by a famous celebrity."
+    ],
+    "a": 0,
+    "e": "Giải thích khái niệm phức tạp bằng ngôn ngữ phổ thông."
+   },
+   {
+    "q": "What do people criticize about the book?",
+    "o": [
+     "It is similar to the previous book about the scientist.",
+     "It focuses too much on entertainment rather than facts.",
+     "It is too short to be meaningful."
+    ],
+    "a": 0,
+    "e": "Nội dung lặp lại cuốn tiểu sử trước."
+   }
+  ],
+  "audio": "audio/l4_0049.m4a"
+ },
+ {
+  "id": "l4_0050",
+  "source": "own",
+  "status": "ready",
+  "t": "Building Design",
+  "script": "Today, I want to share some thoughts on the topic of building design. One of the most interesting aspects is that certain styles are not typical of modern buildings. While contemporary architecture often focuses on minimalism, glass walls, and sleek lines, there are still structures that reflect older traditions or unique artistic choices. These buildings stand out because they challenge the uniform look we usually associate with modern cityscapes. Some people appreciate this variety, as it brings character and history into urban areas. Instead of blending in, these designs remind us of cultural values and alternative ways of thinking about space and beauty. Overall, I'd say many new buildings often display a lack of ambition. Developers sometimes focus too heavily on cost and speed rather than creativity or innovation. As a result, cities become filled with similar-looking blocks, which may be efficient but rarely inspire. This absence of bold vision highlights the need for more imaginative approaches in modern architecture.",
+  "q": [
+   {
+    "q": "Why do modern buildings stand out?",
+    "o": [
+     "They associate with modern cityscapes.",
+     "They reflect unique artistic choices.",
+     "They focus on minimalism."
+    ],
+    "a": 1,
+    "e": "Những lựa chọn nghệ thuật độc đáo tạo sự khác biệt."
+   },
+   {
+    "q": "What does the speaker say about many new buildings?",
+    "o": [
+     "They consistently demonstrate a strong sense of ambition.",
+     "They often display a lack of ambition.",
+     "They frequently show a high level of drive and determination."
+    ],
+    "a": 1,
+    "e": "Các tòa nhà mới thiếu tham vọng, chú trọng chi phí và tốc độ."
+   }
+  ],
+  "audio": "audio/l4_0050.m4a"
+ }
+]

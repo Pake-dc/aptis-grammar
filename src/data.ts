@@ -41,6 +41,7 @@ export const PART_META: Record<PartCode, PartMeta> = {
   l1: { k: 'l', n: 'Part 1 · Nghe thông tin', def: 8, min: 1, hasOwn: true },
   l2: { k: 'l', n: 'Part 2 · 4 người nói', def: 2, min: 3, hasOwn: true },
   l3: { k: 'l', n: 'Part 3 · Nam, nữ hay cả hai', def: 1, min: 4, hasOwn: true },
+  l4: { k: 'l', n: 'Part 4 · Độc thoại', def: 1, min: 5, hasOwn: true },
   w1: { k: 'w', n: 'Part 1 · Trả lời ngắn', def: 1, min: 3, hasReal: true },
   w2: { k: 'w', n: 'Part 2 · Điền form 20–30 từ', def: 1, min: 7, hasReal: true },
   w3: { k: 'w', n: 'Part 3 · Chat 30–40 từ', def: 1, min: 10, hasReal: true },
@@ -143,6 +144,7 @@ const PART_FILE: Partial<Record<PartCode, string>> = {
   l1: 'listening_p1.json',
   l2: 'listening_p2.json',
   l3: 'listening_p3.json',
+  l4: 'listening_p4.json',
 };
 
 export async function loadExams(): Promise<ExamBundle[]> {
@@ -226,7 +228,7 @@ export function titleOf(t: PartCode, d: AnyItemData, exams: ExamBundle[] = []): 
       .toLowerCase()
       .replace(/(^|[\s-])\p{L}/gu, (c) => c.toUpperCase());
   }
-  if (t === 'l2' || t === 'l3') {
+  if (t === 'l2' || t === 'l3' || t === 'l4') {
     return (d as { t: string }).t
       .replace(/^Topic:\s*/i, '')
       .replace(/\s*\(.*$/, '')

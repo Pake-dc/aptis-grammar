@@ -72,6 +72,15 @@ def main():
         for j, sub in enumerate(item["q"]):
             assert sub.get("q") and sub.get("a") in (0, 1, 2), f"{item['id']}[{j}]: đáp án không hợp lệ"
 
+    l4 = load("listening_p4.json")
+    for idx, item in enumerate(l4):
+        check_meta(item, f"listening_p4[{idx}]")
+        assert item.get("t") and item.get("script"), f"{item['id']}: thiếu t hoặc script"
+        assert isinstance(item.get("q"), list) and len(item["q"]) >= 1, f"{item['id']}: thiếu câu hỏi"
+        for j, sub in enumerate(item["q"]):
+            assert sub.get("q") and isinstance(sub.get("o"), list) and len(sub["o"]) == 3, f"{item['id']}[{j}]: cần 3 lựa chọn"
+            assert sub.get("a") in (0, 1, 2), f"{item['id']}[{j}]: đáp án không hợp lệ"
+
     ex = load("exams_writing_speaking.json")
     for idx, e in enumerate(ex):
         check_meta(e, f"exams[{idx}]")
@@ -89,7 +98,7 @@ def main():
     print(
         f"OK: {len(all_ids)} id duy nhất | "
         f"g={len(g)}, r1={len(r1)}, r2={len(r2)}, r3={len(r3)}, "
-        f"l1={len(l1)}, l2={len(l2)}, l3={len(l3)}, ex={len(ex)}"
+        f"l1={len(l1)}, l2={len(l2)}, l3={len(l3)}, l4={len(l4)}, ex={len(ex)}"
     )
 
 

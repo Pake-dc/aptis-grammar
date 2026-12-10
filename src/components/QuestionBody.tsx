@@ -7,6 +7,7 @@ import type {
   ListeningP1Item,
   ListeningP2Item,
   ListeningP3Item,
+  ListeningP4Item,
   ReadingP1Item,
   ReadingP2Item,
   ReadingP3Item,
@@ -178,7 +179,7 @@ export const QuestionBody: React.FC<{
     return (
       <>
         <div className="card">
-          <b style={{ fontSize: 17 }}>{d.q}</b>
+          <b className="q">{d.q}</b>
         </div>
         {t === 'l1' && (
           <AudioPlayer
@@ -207,8 +208,9 @@ export const QuestionBody: React.FC<{
               disabled={rev}
               onClick={() => onAnswer('0', origIdx)}
             >
-              <b>{'ABCD'[pos]}</b>
-              <span>{d.o[origIdx]}</span>
+              <span className="ltr">{'ABCD'[pos]}</span>
+              <span className="tx">{d.o[origIdx]}</span>
+              {cls === 'ok' ? <span className="st">✓</span> : cls === 'no' ? <span className="st">✕</span> : null}
             </button>
           );
         })}
@@ -268,55 +270,64 @@ export const QuestionBody: React.FC<{
     const ord = it.ord || [0, 1, 2, 3, 4];
     return (
       <>
-        <h2>{d.t}</h2>
-        {d.prov ? <span className="tag h">Đáp án tạm, cần kiểm tra</span> : null}
-        <div className="card" style={{ background: 'var(--soft)' }}>
-          {d.f}
-        </div>
-        {ord.map((v, i) => (
-          <div className={`card row ${rev ? (v === i ? 'ok' : 'no') : ''}`} key={i}>
-            <b>{i + 1}</b>
-            <span className="grow">{d.s[v]}</span>
-            {!rev && onMoveR2 ? (
-              <span style={{ display: 'grid', gap: 4 }}>
-                <button
-                  type="button"
-                  className="ico"
-                  disabled={i === 0}
-                  aria-label="Lên"
-                  onClick={() => onMoveR2(i, -1)}
-                >
-                  ↑
-                </button>
-                <button
-                  type="button"
-                  className="ico"
-                  disabled={i === 4}
-                  aria-label="Xuống"
-                  onClick={() => onMoveR2(i, 1)}
-                >
-                  ↓
-                </button>
-              </span>
-            ) : null}
-          </div>
-        ))}
+        <h2 style={{ marginTop: 4 }}>{d.t}</h2>
+        {d.prov ? (
+          <span className="tag h" style={{ marginBottom: 10, display: 'inline-block' }}>
+            ⚠ Đáp án tạm, cần kiểm tra
+          </span>
+        ) : null}
+        <div className="card fixed">{d.f}</div>
+        {ord.map((v, i) => {
+          const cls = rev ? (v === i ? 'ok' : 'no') : '';
+          return (
+            <div className={`card ord ${cls}`} key={i}>
+              <span className="n">{i + 1}</span>
+              <span className="grow">{d.s[v]}</span>
+              {rev ? (
+                <span className="st">{v === i ? '✓' : '✕'}</span>
+              ) : onMoveR2 ? (
+                <span className="mv">
+                  <button
+                    type="button"
+                    className="ib sm"
+                    disabled={i === 0}
+                    aria-label={`Đưa câu ${i + 1} lên`}
+                    onClick={() => onMoveR2(i, -1)}
+                  >
+                    ↑
+                  </button>
+                  <button
+                    type="button"
+                    className="ib sm"
+                    disabled={i === ord.length - 1}
+                    aria-label={`Đưa câu ${i + 1} xuống`}
+                    onClick={() => onMoveR2(i, 1)}
+                  >
+                    ↓
+                  </button>
+                </span>
+              ) : null}
+            </div>
+          );
+        })}
         {rev ? (
           <div className="why">
-            <b>Thứ tự đúng</b>
-            <ol style={{ paddingLeft: 18 }}>
-              {d.s.map((s, idx) => (
-                <li key={idx}>{s}</li>
-              ))}
-            </ol>
-            {d.e}
-            {d.vi ? (
-              <>
-                <br />
-                <br />
-                {d.vi}
-              </>
-            ) : null}
+            <div>
+              <b>Thứ tự đúng</b>
+              <ol style={{ paddingLeft: 18, marginTop: 4 }}>
+                {d.s.map((s, idx) => (
+                  <li key={idx}>{s}</li>
+                ))}
+              </ol>
+              {d.e}
+              {d.vi ? (
+                <>
+                  <br />
+                  <br />
+                  {d.vi}
+                </>
+              ) : null}
+            </div>
           </div>
         ) : null}
       </>
@@ -367,6 +378,55 @@ export const QuestionBody: React.FC<{
             </div>
           );
         })}
+      </>
+    );
+  }
+
+  if (t === 'l4') {
+    const d = it.d as ListeningP4Item;
+    return (
+      <>
+        <h2 style={{ marginTop: 4 }}>{d.t}</h2>
+        <AudioPlayer
+          playerKey={playerKey}
+          it={it}
+          rev={rev}
+          mock={mock}
+          onPlayCount={onPlayCount}
+        />
+        {d.q.map((q, i) => {
+          const val = it.a[i];
+          const cls = rev ? (val === q.a ? 'ok' : 'no') : '';
+          return (
+            <div className="card" key={i}>
+              <p style={{ marginBottom: 8 }}>
+                {i + 1}. {q.q}
+              </p>
+              <select
+                className={cls}
+                disabled={rev}
+                value={val === undefined ? '' : String(val)}
+                onChange={(e) =>
+                  onAnswer(String(i), e.target.value === '' ? undefined : Number(e.target.value))
+                }
+              >
+                <option value="">Chọn…</option>
+                {q.o.map((optLabel, j) => (
+                  <option key={j} value={j}>
+                    {optLabel}
+                  </option>
+                ))}
+              </select>
+              {rev && val !== q.a ? (
+                <div className="why">
+                  Đáp án: <b>{q.o[q.a]}</b>
+                </div>
+              ) : null}
+              {rev && q.e ? <div className="m">{q.e}</div> : null}
+            </div>
+          );
+        })}
+        {rev ? <TranscriptBox it={it} /> : null}
       </>
     );
   }

@@ -149,7 +149,7 @@ export const Runner: React.FC<{
         onPlayCount={() => updateItem({ plays: (it.plays || 0) + 1 })}
       />
 
-      <div style={{ marginTop: 18, display: 'grid', gap: 8 }}>
+      <div className="dock" style={{ flexDirection: 'column' }}>
         {canCheck ? (
           <button
             type="button"
@@ -175,6 +175,7 @@ export const Runner: React.FC<{
 
       <ConfirmDialog
         message={confirmMsg}
+        danger={confirmAction === 'quit'}
         onCancel={() => {
           setConfirmMsg(null);
           setConfirmAction(null);

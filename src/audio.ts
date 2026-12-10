@@ -1,5 +1,12 @@
 import { words } from './scoring';
-import type { AnyItemData, ListeningP1Item, ListeningP2Item, ListeningP3Item, PartCode } from './types';
+import type {
+  AnyItemData,
+  ListeningP1Item,
+  ListeningP2Item,
+  ListeningP3Item,
+  ListeningP4Item,
+  PartCode,
+} from './types';
 
 export type AudioLine = [number, string, string];
 
@@ -17,6 +24,10 @@ export function getLines(t: PartCode, d: AnyItemData): AudioLine[] {
   if (t === 'l1') {
     const p1 = d as ListeningP1Item;
     return p1.script ? [[1, '', p1.script]] : [];
+  }
+  if (t === 'l4') {
+    const p4 = d as ListeningP4Item;
+    return p4.script ? [[1, '', p4.script]] : [];
   }
   return [];
 }
