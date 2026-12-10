@@ -7,6 +7,12 @@ thêm dòng mới ở trên cùng.
 
 ---
 
+- **2026-12-10** — QC: đối chiếu code Dev (Codex) với task 3/4/5 trước khi deploy. Task 4: PASS, viền
+  thêm cho `.btn.alt` đúng hướng, không tác dụng phụ ở 5 chỗ dùng class này. Task 5: đã áp dụng đúng 2
+  biện pháp phòng ngừa đã ghi, chưa kết luận lỗi gốc (vẫn chờ chủ dự án xác nhận bước chậm). Task 3: đúng
+  phạm vi cho phép (không có `sampleB1` giả nào trong data), có thêm 1 thay đổi UX ngoài spec (xem từng
+  câu qua tab thay vì hiện cùng lúc 3 câu) — đã báo chủ dự án để xác nhận. `check_data.py` + `npm run
+  build` đều pass. Đã commit (`c269140`) và deploy lên `pake-dc.github.io/english-everyday-loop`.
 - **2026-12-10** — Dev (Codex): xử lý task 3 phần có thể làm khi chưa có nguồn B1: hỗ trợ `sampleB1` tùy chọn, UI chuyển B1/B2 có điều kiện, chọn từng câu và tự đọc audio khi chuyển câu. Kiểm tra local các luồng audio và UI bằng dữ liệu thử; không thêm mẫu B1 giả. Task 3 còn chờ nguồn B1 và đặc tả riêng cho A2(c).
 - **2026-12-10** — Dev (Codex): sửa task 4 bằng viền cho `.btn.alt`; kiểm tra local ở chế độ sáng/tối. Chuyển task sang QC.
 - **2026-12-10** — Dev (Codex): áp dụng hai biện pháp phòng ngừa của task 5: không cache audio/byte-range trong service worker, preconnect Google Fonts. Vẫn chờ người dùng xác định bước tải chậm. `npm run build` và `python3 tools/check_data.py` đạt.

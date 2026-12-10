@@ -12,9 +12,9 @@ Lịch sử giao task/lỗi/kiểm tra web xem ở [HISTORY.md](HISTORY.md).
 | :-: | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | Mobile UI/UX & Add-to-Home-Screen + Giữ bài đang làm khi tải lại trang | [dot1-mobile-resume/SPEC.md](dot1-mobile-resume/SPEC.md) | Chờ bạn test trên iPhone thật | QC | 2026-12-08 | Dev đã code, Claude Code QC đối chiếu AC: PASS. Chờ xác nhận test thiết bị thật. |
 | 2 | Vòng lặp ôn tập liên tục ở màn kết quả + touch-action:manipulation | [dot2-vong-lap-on-tap/SPEC.md](dot2-vong-lap-on-tap/SPEC.md) | Chờ bạn test trên iPhone thật | QC | 2026-12-08 | Dev đã code, Claude Code QC đối chiếu AC: PASS. Chờ xác nhận test thiết bị thật. |
-| 3 | Speaking Part 2: câu trả lời mẫu 2 cấp độ (B1/B2) + các tính năng còn thiếu so với web tham khảo | [dot3-speaking-p2-ban-mau-2-cap.md](dot3-speaking-p2-ban-mau-2-cap.md) | Chờ nguồn mẫu B1; QC phần đã code | Đang làm | 2026-12-10 | Đã có UI B1/B2 có điều kiện và tự đọc câu hỏi khi chuyển câu. Chưa có nội dung B1 được duyệt; các tính năng A2(c) chờ đặc tả riêng. |
-| 4 | QC: nút "Kiểm tra đáp án" chữ bị chìm so với nền | [dot4-qc-nut-kiem-tra-dap-an-mo.md](dot4-qc-nut-kiem-tra-dap-an-mo.md) | QC | QC | 2026-12-10 | Dev đã thêm viền cho `.btn.alt`; đã kiểm tra local ở sáng/tối, chờ QC trên thiết bị thật. |
-| 5 | Điều tra web load chậm | [dot5-hieu-nang-tai-trang.md](dot5-hieu-nang-tai-trang.md) | Chờ xác định bước bị chậm | Đang làm | 2026-12-10 | Đã bỏ cache audio lớn và thêm preconnect font; chưa kết luận nguyên nhân chậm mà người dùng gặp. |
+| 3 | Speaking Part 2: câu trả lời mẫu 2 cấp độ (B1/B2) + các tính năng còn thiếu so với web tham khảo | [dot3-speaking-p2-ban-mau-2-cap.md](dot3-speaking-p2-ban-mau-2-cap.md) | Chờ nguồn mẫu B1; chờ bạn xác nhận đổi UX xem từng câu qua tab | Đang làm | 2026-12-10 | QC: code đúng phạm vi, không có B1 giả. Đã deploy. Chưa có nội dung B1 được duyệt; các tính năng A2(c) chờ đặc tả riêng. |
+| 4 | QC: nút "Kiểm tra đáp án" chữ bị chìm so với nền | [dot4-qc-nut-kiem-tra-dap-an-mo.md](dot4-qc-nut-kiem-tra-dap-an-mo.md) | Chờ bạn xác nhận trên web thật | QC | 2026-12-10 | QC: PASS (xem HISTORY.md). Đã deploy lên `pake-dc.github.io/english-everyday-loop`. |
+| 5 | Điều tra web load chậm | [dot5-hieu-nang-tai-trang.md](dot5-hieu-nang-tai-trang.md) | Chờ bạn xác định bước bị chậm | Đang làm | 2026-12-10 | Đã bỏ cache audio lớn và thêm preconnect font, đã deploy; chưa kết luận nguyên nhân chậm mà người dùng gặp. |
 
 ## Quy ước file task
 - Tên file: `dotN-ten-ngan.md`, nội dung tự quyết theo loại việc (đặc tả BA/AC, báo lỗi QC, hay cả hai
