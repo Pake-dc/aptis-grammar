@@ -62,6 +62,7 @@ export const App: React.FC = () => {
   const [cfg, setCfg] = useState<{ t: PartCode; n: number; ownLen: number; realLen: number } | null>(
     null
   );
+  const [mockDetail, setMockDetail] = useState<MockConfig | null>(null);
   const [run, setRun] = useState<RunState | null>(null);
   const [loading, setLoading] = useState(false);
   const [errMsg, setErrMsg] = useState<string | null>(null);
@@ -334,8 +335,25 @@ export const App: React.FC = () => {
     setCfg(null);
     setSk(null);
     setPart(null);
+    setMockDetail(null);
     setTab(next);
     window.scrollTo(0, 0);
+  };
+
+  const MOCK_DESC: Record<MockConfig['id'], string> = {
+    '5': 'Làm nhanh 5 câu rút gọn của cả 5 kỹ năng, phù hợp khi ít thời gian.',
+    '30': 'Làm liền mạch 5 kỹ năng với thời lượng vừa phải để kiểm tra nhanh trình độ.',
+    '60': 'Bài luyện dài hơn, cấu trúc sát với đề thi thật hơn.',
+    full: 'Làm liền mạch cả 5 phần theo đúng định dạng Aptis, rồi nhận điểm tổng quy đổi CEFR. Bài dài, có thể thoát ra làm tiếp sau.',
+  };
+
+  const fmtMin = (mins: number) => {
+    if (mins >= 60) {
+      const h = Math.floor(mins / 60);
+      const m = mins % 60;
+      return m ? `${h} giờ ${m} phút` : `${h} giờ`;
+    }
+    return `${mins} phút`;
   };
 
   const renderHome = () => {
@@ -530,24 +548,62 @@ export const App: React.FC = () => {
     );
   };
 
-  const renderMock = () => (
-    <>
-      <h1 style={{ marginBottom: 14 }}>Thi thử</h1>
-      {errMsg ? <div className="card m">{errMsg}</div> : null}
-      {MOCK_CONFIGS.map((m) => (
-        <button
-          key={m.id}
-          type="button"
-          className="card mk"
-          disabled={loading}
-          onClick={() => startMock(m)}
-        >
-          <b className="grow">{m.n}</b>
-          <span className="tag">{m.label}</span>
-        </button>
-      ))}
-    </>
-  );
+  const renderMock = () => {
+    if (mockDetail) {
+      const m = mockDetail;
+      const totalQ = m.sec.reduce(
+        (s, [, , partMap]) => s + Object.values(partMap).reduce((a, b) => a + (b || 0), 0),
+        0
+      );
+      const totalMin = m.sec.reduce((s, [, min]) => s + min, 0);
+      return (
+        <>
+          <PageHeader title={m.n} onBack={() => setMockDetail(null)} />
+          <h1 style={{ fontSize: '1.4rem', marginBottom: 6 }}>{m.n}</h1>
+          <p className="sub">{MOCK_DESC[m.id]}</p>
+          <div className="row" style={{ gap: '0.625rem', marginBottom: '0.875rem' }}>
+            <div className="statbox grow">
+              <div className="m">Số câu hỏi</div>
+              <b>{totalQ}</b>
+            </div>
+            <div className="statbox grow">
+              <div className="m">Thời gian</div>
+              <b>{fmtMin(totalMin)}</b>
+            </div>
+          </div>
+          {errMsg ? <div className="card m">{errMsg}</div> : null}
+          <button type="button" className="btn" disabled={loading} onClick={() => startMock(m)}>
+            Bắt đầu thi
+          </button>
+          <h2>Các phần thi</h2>
+          {m.sec.map(([k, min, partMap]) => (
+            <div key={k} className="card sec-row">
+              <b className="grow">{SKILL_NAMES[k]}</b>
+              <span className="m">
+                {Object.keys(partMap).length} phần · {min} phút
+              </span>
+            </div>
+          ))}
+        </>
+      );
+    }
+    return (
+      <>
+        <h1 style={{ marginBottom: 14 }}>Thi thử</h1>
+        {MOCK_CONFIGS.map((m) => (
+          <button
+            key={m.id}
+            type="button"
+            className="card mk"
+            onClick={() => setMockDetail(m)}
+          >
+            <b className="grow">{m.n}</b>
+            <span className="tag">{m.label}</span>
+          </button>
+        ))}
+      </>
+    );
+  };
 
   const renderResults = () => {
     const last = state.hist.find((h) => rank(h));

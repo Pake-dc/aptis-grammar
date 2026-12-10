@@ -326,26 +326,26 @@ nav.bottom-nav button[aria-current="true"] b {
   top: 0;
   z-index: 5;
   margin: calc(env(safe-area-inset-top) * -1 - 0.875rem) -1rem 0.875rem;
-  padding: calc(env(safe-area-inset-top) + 0.875rem) 1rem 0.625rem;
-  background: var(--glass);
-  -webkit-backdrop-filter: blur(18px) saturate(1.4);
-  backdrop-filter: blur(18px) saturate(1.4);
+  padding: calc(env(safe-area-inset-top) + 0.875rem) 1rem 0.875rem;
+  background: var(--brand);
+  color: #fff;
 }
 
 .top .row > button:first-child {
-  width: 2.75rem;
-  height: 2.75rem;
-  border-radius: 50%;
-  background: var(--card);
-  box-shadow: var(--sh);
+  width: 2rem;
+  height: 2rem;
   display: grid;
   place-items: center;
   flex: none;
+  color: #fff;
+  font-size: 1.3rem;
 }
 
 .top b {
-  font-size: 1.1rem;
+  font-size: 1.15rem;
+  font-weight: 700;
   letter-spacing: -0.01em;
+  color: #fff;
 }
 
 .timer {
@@ -718,6 +718,22 @@ img.pic {
 .mk {
   min-height: 5.25rem;
   font-size: 1.2rem;
+}
+
+.statbox {
+  background: var(--soft);
+  border-radius: 1rem;
+  padding: 0.75rem 0.875rem;
+}
+
+.statbox b {
+  font-size: 1.35rem;
+}
+
+.sec-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
 }
 
 .play {
