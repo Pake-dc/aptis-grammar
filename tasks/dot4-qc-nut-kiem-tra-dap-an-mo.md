@@ -1,6 +1,6 @@
 # QC Đợt 4 — Nút "Kiểm tra đáp án" chữ bị chìm so với nền
 
-Vai trò: QC (Claude Code). Trạng thái: **phát hiện lỗi, chưa fix** — giao Dev (Codex).
+Vai trò: QC (Claude Code). Trạng thái: **Dev đã sửa, chờ QC trên thiết bị thật**.
 
 ## Bằng chứng
 Ảnh chụp người dùng gửi: `/Users/admin/Desktop/Ảnh màn hình 2026-12-10 lúc 21.59.10.png`
@@ -31,3 +31,7 @@ vào nền, tương phản yếu so với nút "Tiếp theo" (chữ trắng/nề
    tương tự sau khi đổi CSS chung.
 3. Không phá vỡ phân cấp thị giác: nút `.btn.alt` (hành động phụ) vẫn rõ ràng **kém nổi bật hơn** nút
    `.btn` chính (ví dụ "Tiếp theo") — chỉ tăng độ rõ, không biến nó thành nút chính.
+
+## Kết quả Dev 2026-12-10
+
+Đã thêm viền theo màu chữ cho `.btn.alt` trong `src/styles.css`, giữ màu nền và phân cấp với nút chính. Kiểm tra local trên Chromium ở giao diện sáng và tối: viền hiện, nút chính vẫn nổi bật hơn. `npm run build` đạt.

@@ -7,6 +7,9 @@ thêm dòng mới ở trên cùng.
 
 ---
 
+- **2026-12-10** — Dev (Codex): xử lý task 3 phần có thể làm khi chưa có nguồn B1: hỗ trợ `sampleB1` tùy chọn, UI chuyển B1/B2 có điều kiện, chọn từng câu và tự đọc audio khi chuyển câu. Kiểm tra local các luồng audio và UI bằng dữ liệu thử; không thêm mẫu B1 giả. Task 3 còn chờ nguồn B1 và đặc tả riêng cho A2(c).
+- **2026-12-10** — Dev (Codex): sửa task 4 bằng viền cho `.btn.alt`; kiểm tra local ở chế độ sáng/tối. Chuyển task sang QC.
+- **2026-12-10** — Dev (Codex): áp dụng hai biện pháp phòng ngừa của task 5: không cache audio/byte-range trong service worker, preconnect Google Fonts. Vẫn chờ người dùng xác định bước tải chậm. `npm run build` và `python3 tools/check_data.py` đạt.
 - **2026-12-10** — Đổi quy ước: chuyển `dot3`–`dot5` từ thư mục con sang file `.md` phẳng trong
   `tasks/` (giữ nguyên `dot1`, `dot2` dạng thư mục cũ để không vỡ link); tạo file `HISTORY.md` này theo
   yêu cầu chủ dự án để tách log hoạt động ra khỏi nội dung spec/bug từng task.

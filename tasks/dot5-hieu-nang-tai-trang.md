@@ -44,3 +44,9 @@ chính:
 Nếu người dùng xác nhận là (b) hoặc (c), cần điều tra thêm (ví dụ xem lại cách tải JSON theo từng phần
 trong `src/data.ts`, hoặc cách phát audio trong `src/audio.ts`) — chưa điều tra sâu phần này vì đang chờ
 xác nhận phạm vi.
+
+## Biện pháp phòng ngừa đã triển khai 2026-12-10
+
+- Service worker đổi sang `aptis-shell-v3`, bỏ qua audio và request byte-range để tránh lưu hàng trăm MB audio vào Cache Storage. Khi bản mới kích hoạt, cache v2 cũ được xóa theo cơ chế `activate` hiện có.
+- Thêm `preconnect` cho Google Fonts trong `index.html` để giảm thời gian thiết lập kết nối trước khi tải font.
+- Đây là hai cải thiện có nguyên nhân cụ thể trong code. Chưa thể kết luận chúng giải quyết hiện tượng “load chậm” mà người dùng gặp, vì chưa biết chậm tại bước nào.

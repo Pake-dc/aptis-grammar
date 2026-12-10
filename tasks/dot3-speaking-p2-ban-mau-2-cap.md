@@ -1,6 +1,6 @@
 # Đặc tả Đợt 3 — Speaking Part 2: câu trả lời mẫu 2 cấp độ + các tính năng còn thiếu
 
-Vai trò: BA/QC (Claude Code). Trạng thái: **chưa code**, giao Dev (Codex) triển khai theo spec này.
+Vai trò: BA/QC (Claude Code). Trạng thái: **đã triển khai khung B1/B2 có điều kiện và tự đọc câu hỏi; còn chờ nguồn nội dung B1**.
 Nguồn đối chiếu: ảnh chụp web tham khảo (aptistrainer.net) tại
 `../../Source de thi/speaking - mo ta bay to y kien/Ảnh màn hình 2026-12-10 lúc 14.02.53.png`
 (màn hình làm câu 1/3 bài "Rạp chiếu phim", Speaking Part 2).
@@ -67,3 +67,10 @@ cần quyền micro ghi âm), BA sẽ tách thành đặc tả riêng (đợt sa
    đã nghe (tránh phát trùng gây khó chịu — Dev tự quyết định hành vi hợp lý, QC chỉ kiểm không bị lặp
    audio chồng nhau).
 4. `python3 tools/check_data.py` và `npm run build` pass sau khi đổi schema JSON.
+
+## Kết quả Dev 2026-12-10
+
+- `SpeakingTopicSub.sampleB1` là trường tùy chọn. Chỉ hiện hai nút B1/B2 khi câu có nội dung B1; câu chưa có B1 tiếp tục hiện mẫu hiện tại. Không thêm mẫu B1 giả vào JSON.
+- Màn luyện theo chủ đề hiển thị từng câu với nút Câu 1/2/3. Tùy chọn “Tự đọc câu hỏi khi chuyển câu” phát audio câu mới, dừng audio cũ, không tự phát lại câu đã nghe. Nếu trình duyệt chặn phát tự động, hiện hướng dẫn bấm nút nghe.
+- Kiểm tra local: audio tự phát khi bật và khi chuyển câu, không phát lại khi quay về câu cũ; dùng dữ liệu thử để xác nhận nút B1 chỉ hiện khi có `sampleB1`. Build và kiểm tra dữ liệu đạt.
+- **Còn thiếu:** nguồn mẫu B1 được duyệt cho các câu hiện có. Các tính năng A2(c) (phiên bản, lượt luyện, lưu bài, tra từ, ghi âm thử) vẫn chờ đặc tả riêng như phần A2 của task.

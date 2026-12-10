@@ -138,6 +138,7 @@ export interface SpeakingTopicSub {
   q: string;
   starter: string;
   sample: string;
+  sampleB1?: string;
   audio?: string;
 }
 

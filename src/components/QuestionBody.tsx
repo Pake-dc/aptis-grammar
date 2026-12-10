@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { audioCtrl, estimateSecs, getLines, mmss } from '../audio';
 import { PART_META } from '../data';
 import { fields, words } from '../scoring';
@@ -161,6 +161,124 @@ const SpeakingTimer: React.FC<{ prep: number; speak: number }> = ({ prep, speak 
         {text}
       </div>
     </div>
+  );
+};
+
+const SpeakingTopicPractice: React.FC<{ data: SpeakingTopicItem }> = ({ data }) => {
+  const [questionIndex, setQuestionIndex] = useState(0);
+  const [autoRead, setAutoRead] = useState(false);
+  const [sampleLevel, setSampleLevel] = useState<'b1' | 'b2'>('b2');
+  const [playError, setPlayError] = useState('');
+  const audioRef = useRef<HTMLAudioElement>(null);
+  const heard = useRef(new Set<number>());
+  const question = data.q[questionIndex];
+
+  useEffect(() => () => audioRef.current?.pause(), []);
+
+  const playQuestion = (index: number) => {
+    const audio = audioRef.current;
+    if (!data.q[index]?.audio || !audio) return;
+    setPlayError('');
+    audio.play().then(
+      () => heard.current.add(index),
+      () => setPlayError('Trình duyệt không tự phát âm thanh. Hãy bấm nút nghe bên dưới.')
+    );
+  };
+
+  useLayoutEffect(() => {
+    if (autoRead && !heard.current.has(questionIndex)) playQuestion(questionIndex);
+  }, [autoRead, questionIndex]);
+
+  const selectQuestion = (index: number) => {
+    if (index === questionIndex) return;
+    audioRef.current?.pause();
+    setQuestionIndex(index);
+    setSampleLevel('b2');
+    setPlayError('');
+  };
+
+  return (
+    <>
+      <div className="card">
+        <span className="tag">Bài {data.n}</span>
+        <b style={{ display: 'block', marginTop: 6 }}>{data.topic}</b>
+        {data.img.map((src, idx) => (
+          <img key={idx} className="pic" src={`./data/${src}`} alt={data.topic} />
+        ))}
+      </div>
+      <div className="seg" role="group" aria-label="Chọn câu nói">
+        {data.q.map((_, index) => (
+          <button
+            key={index}
+            type="button"
+            className={index === questionIndex ? 'sel' : ''}
+            aria-pressed={index === questionIndex}
+            onClick={() => selectQuestion(index)}
+          >
+            Câu {index + 1}
+          </button>
+        ))}
+      </div>
+      <div className="card">
+        <b className="q">Câu {questionIndex + 1}/{data.q.length}: {question.q}</b>
+        {question.audio ? (
+          <>
+            <audio
+              ref={audioRef}
+              controls
+              src={`./data/${question.audio}`}
+              style={{ width: '100%', marginTop: 8 }}
+              onPlay={() => heard.current.add(questionIndex)}
+            />
+            <label className="row auto-read-toggle" style={{ marginTop: 10 }}>
+              <input
+                type="checkbox"
+                checked={autoRead}
+                onChange={(event) => {
+                  const enabled = event.target.checked;
+                  setAutoRead(enabled);
+                  if (!enabled) audioRef.current?.pause();
+                }}
+              />
+              Tự đọc câu hỏi khi chuyển câu
+            </label>
+            {playError ? <p className="m" role="status">{playError}</p> : null}
+          </>
+        ) : null}
+        <p className="m" style={{ marginTop: 8 }}>
+          Gợi ý mở đầu: {question.starter}
+        </p>
+        <details>
+          <summary>Câu trả lời mẫu</summary>
+          {question.sampleB1 ? (
+            <div className="seg" role="group" aria-label="Cấp độ câu trả lời mẫu">
+              <button
+                type="button"
+                className={sampleLevel === 'b1' ? 'sel' : ''}
+                aria-pressed={sampleLevel === 'b1'}
+                onClick={() => setSampleLevel('b1')}
+              >
+                Bản B1
+              </button>
+              <button
+                type="button"
+                className={sampleLevel === 'b2' ? 'sel' : ''}
+                aria-pressed={sampleLevel === 'b2'}
+                onClick={() => setSampleLevel('b2')}
+              >
+                Bản B2 trở lên
+              </button>
+            </div>
+          ) : null}
+          <p>{sampleLevel === 'b1' && question.sampleB1 ? question.sampleB1 : question.sample}</p>
+        </details>
+      </div>
+      <SpeakingTimer prep={0} speak={45} />
+      <div className="why">
+        Luyện nói theo câu hỏi, ghi âm bằng điện thoại nếu muốn nghe lại, so với câu trả lời
+        mẫu để tự chấm.
+      </div>
+    </>
   );
 };
 
@@ -551,43 +669,7 @@ export const QuestionBody: React.FC<{
 
   if (t === 's5') {
     const d = it.d as SpeakingTopicItem;
-    return (
-      <>
-        <div className="card">
-          <span className="tag">Bài {d.n}</span>
-          <b style={{ display: 'block', marginTop: 6 }}>{d.topic}</b>
-          {d.img.map((src, idx) => (
-            <img key={idx} className="pic" src={`./data/${src}`} alt={d.topic} />
-          ))}
-        </div>
-        {d.q.map((q, i) => (
-          <div className="card" key={i}>
-            <b className="q">
-              Câu {i + 1}/3: {q.q}
-            </b>
-            {q.audio ? (
-              <audio
-                controls
-                src={`./data/${q.audio}`}
-                style={{ width: '100%', marginTop: 8 }}
-              />
-            ) : null}
-            <p className="m" style={{ marginTop: 8 }}>
-              Gợi ý mở đầu: {q.starter}
-            </p>
-            <details>
-              <summary>Câu trả lời mẫu</summary>
-              <p>{q.sample}</p>
-            </details>
-          </div>
-        ))}
-        <SpeakingTimer prep={0} speak={45} />
-        <div className="why">
-          Luyện nói theo câu hỏi, ghi âm bằng điện thoại nếu muốn nghe lại, so với câu trả lời
-          mẫu để tự chấm.
-        </div>
-      </>
-    );
+    return <SpeakingTopicPractice key={d.id} data={d} />;
   }
 
   const ws = it.d as WritingSpeakingTask;

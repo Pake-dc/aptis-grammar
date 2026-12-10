@@ -226,6 +226,22 @@ button.card {
   background: var(--soft);
   color: var(--softink);
   box-shadow: none;
+  border: 1.5px solid var(--softink);
+}
+
+.btn.alt:disabled {
+  border-color: var(--line);
+}
+
+.auto-read-toggle {
+  min-height: 2.75rem;
+  cursor: pointer;
+}
+
+.auto-read-toggle input {
+  width: 1.125rem;
+  height: 1.125rem;
+  accent-color: var(--brand);
 }
 
 .btn.danger {
