@@ -673,31 +673,33 @@ export const QuestionBody: React.FC<{
   }
 
   const ws = it.d as WritingSpeakingTask;
-  const promptCard = (
-    <div className="card">
-      <span className="tag">Đề {ws.n}</span>
-      {ws.frame && !ws.img.length ? (
-        <div className="frame">
-          Khung hình đề viết
-          <br />
-          (chờ bổ sung ảnh)
-        </div>
-      ) : null}
-      {ws.img.map((src, idx) => (
-        <img key={idx} className="pic" src={`./data/${src}`} alt="Ảnh đề bài" />
-      ))}
-      {ws.x.map((line, idx) => (
-        <p key={idx} style={{ marginTop: 6 }}>
-          {line}
-        </p>
-      ))}
-    </div>
-  );
+  const partLabel = PART_META[t].n;
+  const aiHint =
+    PART_META[t].k === 'w'
+      ? `Chụp màn hình khung này (đề + bài làm của bạn), gửi cho AI chat bất kỳ (ChatGPT, Gemini…), xin chấm theo thang điểm Aptis ${partLabel} (0–50 điểm). Nhập điểm AI trả về vào bài kiểm tra sau khi nộp bài.`
+      : `Chụp màn hình khung đề này, nói câu trả lời của bạn trước AI chat bất kỳ (ChatGPT, Gemini…), xin chấm theo thang điểm Aptis ${partLabel} (0–50 điểm). Nhập điểm AI trả về vào bài kiểm tra sau khi nộp bài.`;
 
   if (PART_META[t].k === 'w') {
     return (
-      <>
-        {promptCard}
+      <div className="card">
+        <span className="tag">
+          Đề {ws.n} · {partLabel}
+        </span>
+        {ws.frame && !ws.img.length ? (
+          <div className="frame">
+            Khung hình đề viết
+            <br />
+            (chờ bổ sung ảnh)
+          </div>
+        ) : null}
+        {ws.img.map((src, idx) => (
+          <img key={idx} className="pic" src={`./data/${src}`} alt="Ảnh đề bài" />
+        ))}
+        {ws.x.map((line, idx) => (
+          <p key={idx} style={{ marginTop: 6 }}>
+            {line}
+          </p>
+        ))}
         {fields(it).map(([label, hint, oneLine], i) => {
           const val = String(it.a[i] || '');
           return (
@@ -723,7 +725,10 @@ export const QuestionBody: React.FC<{
             </React.Fragment>
           );
         })}
-      </>
+        <div className="why" style={{ marginTop: 12 }}>
+          {aiHint}
+        </div>
+      </div>
     );
   }
 
@@ -736,12 +741,30 @@ export const QuestionBody: React.FC<{
   const [prep, speak] = secMap[t] || [0, 45];
   return (
     <>
-      {promptCard}
-      <SpeakingTimer prep={prep} speak={speak} />
-      <div className="why">
-        Chụp màn hình đề này, gửi cho AI bạn chọn, trả lời bằng giọng nói rồi xin điểm /50. Nhập
-        điểm sau khi nộp bài.
+      <div className="card">
+        <span className="tag">
+          Đề {ws.n} · {partLabel}
+        </span>
+        {ws.frame && !ws.img.length ? (
+          <div className="frame">
+            Khung hình đề viết
+            <br />
+            (chờ bổ sung ảnh)
+          </div>
+        ) : null}
+        {ws.img.map((src, idx) => (
+          <img key={idx} className="pic" src={`./data/${src}`} alt="Ảnh đề bài" />
+        ))}
+        {ws.x.map((line, idx) => (
+          <p key={idx} style={{ marginTop: 6 }}>
+            {line}
+          </p>
+        ))}
+        <div className="why" style={{ marginTop: 12 }}>
+          {aiHint}
+        </div>
       </div>
+      <SpeakingTimer prep={prep} speak={speak} />
     </>
   );
 };

@@ -52,3 +52,8 @@ thêm dòng mới ở trên cùng.
   file), tạo lại toàn bộ (478 file, 69MB). QC toàn bộ grammar/reading/vocab: không thiếu đáp án/giải
   thích. Phát hiện `listening_extra.json` là file nháp không dùng tới trong `src/`, thiếu tư liệu để
   tự soạn — để nguyên, báo lại chủ dự án.
+- **2026-12-11** — Task 8: chủ dự án yêu cầu màn hình làm bài Nói/Viết gộp thành 1 khung hình để chụp
+  gửi AI chat chấm điểm. Gộp đề + ảnh + ô trả lời (Viết) hoặc đề + ảnh (Nói) + dòng hướng dẫn AI vào
+  1 `<div className="card">` trong `QuestionBody.tsx`, nêu rõ tên Part + thang điểm 0–50 ngay trong
+  khung. Đồng hồ luyện nhịp nói để riêng (không cần trong ảnh chụp). tsc+build PASS, chưa test trực
+  quan trên thiết bị thật.
