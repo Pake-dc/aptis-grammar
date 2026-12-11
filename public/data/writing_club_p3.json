@@ -1,1200 +1,1229 @@
 [
- {
-  "id": "wc3_0001",
-  "source": "real",
-  "status": "ready",
-  "club": "Beautiful Homes Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: I have a bad relationship with my neighbors because they often make noise. Tell me how is your relationship with your neighbors?",
-    "opening_hint": "My relationship with my neighbors is quite good.",
-    "model_answer": "My relationship with my neighbors is quite good. We often help each other with small tasks and sometimes share meals. I believe good communication and mutual respect are key to maintaining a peaceful neighborhood.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: Do you prefer living in old buildings or modern buildings? Why?",
-    "opening_hint": "I prefer living in modern buildings rather than old buildings because modern buildings bring comfort and safe feelings for me...",
-    "model_answer": "I prefer living in modern buildings rather than old buildings because modern buildings bring comfort and safe feelings for me when I live here. Besides, I like simple and modern styles more than other styles.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: The house should be designed in a way that is good for the environment. Do you agree?",
-    "opening_hint": "I completely agree with this opinion.",
-    "model_answer": "I completely agree with this opinion. We can construct a greenhouse with trees and flowers around the house to create fresh air. In addition, I highly recommend using environmentally friendly materials to build it.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0002",
-  "source": "real",
-  "status": "provisional",
-  "club": "Art Club (Bản 1 & Bản 2)",
-  "note": "Chưa đủ dữ liệu để phân tách phiên bản; giữ 4 câu nguồn, không tự gán câu trùng.",
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: When learning to draw, do you prefer to learn the traditional or modern way?",
-    "opening_hint": "I like to mix traditional and modern ways.",
-    "model_answer": "I like to mix traditional and modern ways. Traditional methods help me learn the basics, while modern styles make my art more creative. Using both helps me improve and enjoy drawing more.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: I would like to learn painting, but I have not still found the effective way. Should I take a course at my local college? Please, give me some advice.",
-    "opening_hint": "A college course is great for structured learning and techniques.",
-    "model_answer": "",
-    "note": "(Lưu ý: Ảnh không có phần gợi ý trả lời đầy đủ cho câu này)"
-   },
-   {
-    "raw_q": "Michelle: Street art - where people paint on the building - are becoming popular. However, some people criticize that it is bad. What is your opinion?",
-    "opening_hint": "Street art can be powerful, beautifying urban spaces and sparking dialogue.",
-    "model_answer": "Street art adds vibrancy to urban spaces and can provoke thought and conversation. While some criticize its legality or aesthetics, it often serves as a form of artistic expression and cultural commentary, enriching the community's visual landscape.",
-    "note": ""
-   },
-   {
-    "raw_q": "Sam (từ ảnh 3): I am planning to take an art class at school. Can you give me some advice?",
-    "opening_hint": "just try to express your feelings through your art.",
-    "model_answer": "Hey, just try to express your feelings through your art. Don't be afraid of making mistakes - they're part of the process. Showing your true emotions will make your work more genuine and meaningful.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0003",
-  "source": "real",
-  "status": "ready",
-  "club": "Book Club (Bản 1 & Bản 2)",
-  "note": "Nguồn chỉ có một bộ 3 câu; chưa xác định phiên bản thứ hai.",
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: A: Hi! Welcome to the club. When and where do you like reading books?",
-    "opening_hint": "Thanks for the warm welcome.",
-    "model_answer": "Hi there! Thanks for the warm welcome. I typically enjoy reading in the evenings or on weekends, often curled up on my sofa at home. Sometimes a quiet cafe with coffee is also perfect. It truly helps me unwind.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: B: Hi! I would like to give my friend a book. What would you suggest for me to buy?",
-    "opening_hint": "To suggest the perfect book, I'd need to know your friend's preferences.",
-    "model_answer": "That's a lovely idea! To suggest the perfect book, I'd need to know your friend's preferences. A classic like 'Pride and Prejudice' or a popular contemporary novel is often a safe bet. Consider their favorite genres!",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: C: Online books replace traditional books? What do you think about that?",
-    "opening_hint": "While online books offer convenience, I don't think they will completely replace traditional ones.",
-    "model_answer": "While online books offer convenience, I don't think they will completely replace traditional ones. The unique charm of holding a physical book, turning pages, and its smell is irreplaceable for many readers. Both formats have distinct merits.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0004",
-  "source": "real",
-  "status": "ready",
-  "club": "Community Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: What do you usually do to help people around you?",
-    "opening_hint": "I often tutor children from low-income families in my neighborhood with their schoolwork.",
-    "model_answer": "I often tutor children from low-income families in my neighborhood with their schoolwork. It's rewarding to see their progress and build their confidence. I also volunteer at local clean-up drives to keep our community beautiful.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: I really like charity activities but don't know how, can you give me some advice?",
-    "opening_hint": "A great start is exploring local non-profit organizations online to find a cause you care about.",
-    "model_answer": "A great start is exploring local non-profit organizations online to find a cause you care about. You can contact them to learn about upcoming volunteer events. Even small contributions can make a significant impact.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: Should teenagers volunteer during school holidays?",
-    "opening_hint": "Volunteering offers teenagers valuable opportunities to develop crucial soft skills like communication and teamwork.",
-    "model_answer": "Definitely! Volunteering offers teenagers valuable opportunities to develop crucial soft skills like communication and teamwork. It broadens their perspective on societal issues and helps them grow into more responsible and empathetic individuals, which is incredibly beneficial.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0005",
-  "source": "real",
-  "status": "ready",
-  "club": "English Club (Bản 1 & Bản 2)",
-  "note": "V1: câu 1–3; V2: câu 4–6; nếu có V3: câu 7–9. Thứ tự theo ảnh trong nguồn.",
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam (Ảnh 6): I usually spend 6 hours a day studying English. How do you learn English?",
-    "opening_hint": "Personally, it takes me about 2 hours a day to learn English.",
-    "model_answer": "Personally, it takes me about 2 hours a day to learn English. After going home from work, I learn vocabulary by heart or listen to some English-language channels such as BBC News, and VOA Learning English.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel (Ảnh 6): English is a popular language in the world. What are your thoughts on this idea?",
-    "opening_hint": "I do think that English is a common language all around the world.",
-    "model_answer": "I do think that English is a common language all around the world. Thanks to English, people from other nations can easily connect with others. In addition, it is a decisive factor to be a global citizen.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle (Ảnh 6): When do you usually use English?",
-    "opening_hint": "I frequently speak English at work owing to my nature of work since I need to communicate with foreign customers...",
-    "model_answer": "I frequently speak English at work owing to my nature of work since I need to communicate with foreign customers every day. At first, I felt so shy when I spoke English but now, I get used to it.",
-    "note": ""
-   },
-   {
-    "raw_q": "Sam (Ảnh 7): Hi! I heard that you attended a club meeting this afternoon. How do you feel about the meeting?",
-    "opening_hint": "I really enjoyed the club meeting this afternoon.",
-    "model_answer": "I really enjoyed the club meeting this afternoon. The discussions were truly engaging, and I liked how everyone openly shared their ideas. It was a great chance to learn something new and make friends.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel (Ảnh 7): We have weekly meetings on Saturday afternoons. What topic are you expecting us to talk about?",
-    "opening_hint": "I am hoping we will talk about improving our English communication skills next time.",
-    "model_answer": "I am hoping we will talk about improving our English communication skills next time. Maybe we could discuss some effective ways to practice speaking regularly or introduce some interesting and educational language games.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle (Ảnh 7): We are thinking of holding some English games next week. Can you suggest some?",
-    "opening_hint": "For the English games, I suggest playing word association or a spelling bee competition.",
-    "model_answer": "For the English games, I suggest playing word association or a spelling bee competition. These games are both fun and educational, helping everyone improve their vocabulary, spelling skills, and overall confidence in English.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0006",
-  "source": "real",
-  "status": "ready",
-  "club": "Fashion Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: Some people like to buy clothes to try on themselves. Some prefer to buy online. How do you like it and why?",
-    "opening_hint": "I prefer buying clothes in stores because I can try them on and check the quality before purchasing.",
-    "model_answer": "I prefer buying clothes in stores because I can try them on and check the quality before purchasing. However, online shopping is also convenient, especially when looking for unique styles or discounts unavailable in local stores.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: Hi! Why did you decide to join the club?",
-    "opening_hint": "I decided to join the club because I love fashion and want to learn more about different styles and trends.",
-    "model_answer": "Hi! I decided to join the club because I love fashion and want to learn more about different styles and trends. It's also a great way to meet people who share the same interests and exchange ideas.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: Why do people like fashion?",
-    "opening_hint": "People like fashion because it helps them express their personality and creativity.",
-    "model_answer": "People like fashion because it helps them express their personality and creativity. It also boosts confidence, allows them to follow trends, and makes them feel stylish and comfortable in different situations.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0007",
-  "source": "real",
-  "status": "ready",
-  "club": "Food Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: Nowadays, lots of people order pizza instead of cooking by themselves when they are busy, what about you? When you are busy, what do you usually eat?",
-    "opening_hint": "To be honest, as a busy person, I do not have time to cook during the day.",
-    "model_answer": "To be honest, as a busy person, I do not have time to cook during the day. I often go to Vietnamese restaurants because I love the cuisine. Besides, I also enjoy eating pizza.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: Is it important for children to participate in cooking courses at school?",
-    "opening_hint": "I think children should join cooking courses in school because cooking is an essential life skill.",
-    "model_answer": "Yes, of course. I think children should join cooking courses in school because cooking is an essential life skill. When people are hungry, they can make many nutritious dishes for themselves instead of relying on fast food.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: Should everyone know how to cook?",
-    "opening_hint": "People must know how to cook, especially when they need to follow a diet.",
-    "model_answer": "Yes. People must know how to cook, especially when they need to follow a diet. Therefore, they can control the ingredients put in dishes. Someday, they can cook for the person they love, which is so romantic.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0008",
-  "source": "real",
-  "status": "ready",
-  "club": "Music Club (Bản 1, 2 & 3)",
-  "note": "V1: câu 1–3; V2: câu 4–6; nếu có V3: câu 7–9. Thứ tự theo ảnh trong nguồn.",
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam (Ảnh 1): Hi! My neighbor plays rock music. But I don't want to listen to it every day. Please give me some advice.",
-    "opening_hint": "You could politely ask your neighbor to turn down the volume during certain times.",
-    "model_answer": "You could politely ask your neighbor to turn down the volume during certain times. Alternatively, try using headphones or listening to relaxing music when you want quiet. Balancing your interests with respect for others is important.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel (Ảnh 1): My father doesn't like listening to music, I liked listening to music when I was young. Why does music change from generation to generation?",
-    "opening_hint": "Music changes across generations because each era has different cultural influences and technological advances.",
-    "model_answer": "Music changes across generations because each era has different cultural influences and technological advances. People's tastes evolve with new styles and trends, reflecting their experiences and society's development. That's why musical preferences often differ between generations.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle (Ảnh 1): Do you agree that music is important in culture?",
-    "opening_hint": "Music plays a crucial role in culture by expressing identity, preserving traditions, and bringing people together.",
-    "model_answer": "Yes, I absolutely agree. Music plays a crucial role in culture by expressing identity, preserving traditions, and bringing people together. It reflects societal values and emotions, enriching our lives and connecting us across different cultures.",
-    "note": ""
-   },
-   {
-    "raw_q": "Sam (Ảnh 2): A: My grandmother often sang to me when I was little. She has a beautiful voice. Tell me about a good memory of yours?",
-    "opening_hint": "That's such a heartwarming story!",
-    "model_answer": "That's such a heartwarming story! I remember my father teaching me how to play the guitar on our balcony every Sunday. Those peaceful moments not only sparked my passion for music but also brought us much closer together.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel (Ảnh 2): B: Hi! My neighbor plays rock music. I like listening to rock music, too. But I don't want to listen to it every day. Please give me some advice.",
-    "opening_hint": "I totally understand your frustration.",
-    "model_answer": "I totally understand your frustration. Perhaps you should try talking to your neighbor politely about setting specific time slots for music. Alternatively, investing in a pair of noise-canceling headphones could be a lifesaver for your concentration.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle (Ảnh 2): C: My father doesn't like listening to music. I liked listening to music when I was small. Why does music taste change from generation to generation?",
-    "opening_hint": "In my opinion, music tastes evolve because each generation is exposed to different social trends and technologies.",
-    "model_answer": "In my opinion, music tastes evolve because each generation is exposed to different social trends and technologies. While our parents might prefer traditional folk songs, younger people are more drawn to modern, upbeat genres like EDM or K-pop.",
-    "note": ""
-   },
-   {
-    "raw_q": "Sam (Ảnh 3): There are songs that make me relax and there are songs that make me sad. What about you?",
-    "opening_hint": "Some songs really help me relax, especially slow instrumental music.",
-    "model_answer": "I agree! Some songs really help me relax, especially slow instrumental music. But there are also songs that bring back memories and make me feel sad, depending on the mood.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel (Ảnh 3): Playing loud music annoys people around you, what do you think?",
-    "opening_hint": "I think playing loud music can be disruptive, especially in shared spaces.",
-    "model_answer": "I think playing loud music can be disruptive, especially in shared spaces. It's important to respect others by using headphones or keeping the volume at a reasonable level when possible.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle (Ảnh 3): I want to learn how to play music and I want to find a good teacher. Can you give me some advice?",
-    "opening_hint": "To learn music, I recommend starting with simple instruments like piano or guitar.",
-    "model_answer": "To learn music, I recommend starting with simple instruments like piano or guitar. Look for a teacher who can adapt to your learning pace. Online lessons or local music schools are good options.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0009",
-  "source": "real",
-  "status": "ready",
-  "club": "Science Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: Why did you decide to join our Science Club? How often can you go to the club?",
-    "opening_hint": "I joined because I'm fascinated by scientific discoveries and love learning.",
-    "model_answer": "I joined because I'm fascinated by scientific discoveries and love learning. I can attend club meetings twice a week, usually on Tuesdays and Thursdays after classes, to participate in activities and discussions.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: In the past, you learnt about Science in school. Do you remember something about Science?",
-    "opening_hint": "Yes, I vividly remember learning about the human body systems and basic chemistry experiments.",
-    "model_answer": "Yes, I vividly remember learning about the human body systems and basic chemistry experiments. The laws of physics, like gravity and motion, were also very interesting, helping me understand the world around us.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: Who is your favorite inventor or scientist? Why?",
-    "opening_hint": "My favorite scientist is Marie Curie.",
-    "model_answer": "My favorite scientist is Marie Curie. Her pioneering work in radioactivity, discovering polonium and radium, was truly groundbreaking. She broke barriers as a woman in science and her dedication inspires me greatly.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0010",
-  "source": "real",
-  "status": "ready",
-  "club": "Social Club (Bản 1 & Bản 2)",
-  "note": "Nguồn chỉ có một bộ 3 câu; chưa xác định phiên bản thứ hai.",
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: What do you do when you go out with your friends?",
-    "opening_hint": "When I go out with friends, we love exploring new cafes or trying different cuisines.",
-    "model_answer": "When I go out with friends, we love exploring new cafes or trying different cuisines. Sometimes we catch a movie or simply relax at someone's place, chatting for hours. It's always about enjoying good company.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: Is it easier for young people to have friends?",
-    "opening_hint": "I believe young people might find it slightly easier to form initial friendships due to school and social media.",
-    "model_answer": "I believe young people might find it slightly easier to form initial friendships due to school and social media. However, maintaining deep, lasting friendships requires effort from everyone, regardless of age. Quality over quantity is key.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: It is much easier to make new friends these days because of computers and mobile phones. Do you agree? Why or why not?",
-    "opening_hint": "While technology offers more avenues to connect, making truly meaningful friends online can be challenging.",
-    "model_answer": "While technology offers more avenues to connect, making truly meaningful friends online can be challenging. It's easier to initiate contact, but real connections often develop through shared physical experiences and deeper personal interactions, which tech sometimes limits.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0011",
-  "source": "real",
-  "status": "ready",
-  "club": "Technology Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: When I was studying for my exam, my computer stopped working and I lost all my notes. Can you tell me about the bad experience you've had with technology?",
-    "opening_hint": "A few months ago, when I was about to join an important online meeting, my computer turned off and I...",
-    "model_answer": "A few months ago, when I was about to join an important online meeting, my computer turned off and I couldn't join the meeting. As a result, I was reminded, which made me very sad.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: I watch films online on my laptop and I hardly ever go to the cinema. Which do you prefer doing and why?",
-    "opening_hint": "Personally, I prefer watching films on my laptop because it is more convenient and flexible.",
-    "model_answer": "Personally, I prefer watching films on my laptop because it is more convenient and flexible. I can watch anytime at home without buying tickets. However, the cinema offers a much better experience with its big screen and sound.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: Improvements in technology always make our lives better. What do you think?",
-    "opening_hint": "With the advancement of technology, our lives are becoming better and more convenient than ever.",
-    "model_answer": "With the advancement of technology, our lives are becoming better and more convenient than ever. With just a tap or a click, technology allows us to shop, news updates and so on.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0012",
-  "source": "real",
-  "status": "ready",
-  "club": "Television Club (Bản 1 & Bản 2)",
-  "note": "Nguồn chỉ có một bộ 3 câu; chưa xác định phiên bản thứ hai.",
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: What do you like to do when you watch TV?",
-    "opening_hint": "When I watch TV, I love to unwind with my favorite programs.",
-    "model_answer": "When I watch TV, I love to unwind with my favorite programs. I often choose music videos from my beloved singers or comedies to relieve stress after a demanding school day. It's a great way to relax.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: Do you like watching TV alone or with others?",
-    "opening_hint": "I definitely prefer watching TV with others, especially friends or family.",
-    "model_answer": "I definitely prefer watching TV with others, especially friends or family. The experience feels much more enjoyable and engaging when shared. Watching alone can sometimes feel quite boring and less exciting for me.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: Is it good for children to watch TV programs too much?",
-    "opening_hint": "In my opinion, excessive TV watching is not beneficial for children.",
-    "model_answer": "In my opinion, excessive TV watching is not beneficial for children. With countless channels and content, unsupervised viewing can negatively impact their health, particularly their eyesight and overall well-being. Moderation is key.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0013",
-  "source": "real",
-  "status": "ready",
-  "club": "Travel Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: Tell me a time you had a trip in bad weather.",
-    "opening_hint": "Once, I was in Ha Long Bay during a sudden storm.",
-    "model_answer": "Once, I was in Ha Long Bay during a sudden storm. The boat ride was bumpy, and the views were obscured by rain. Despite the weather, it was an unforgettable adventure, adding a unique thrill to the experience.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: Traveling a long distance by some means of transportation is not good for the environment? Do you agree?",
-    "opening_hint": "I agree that long-distance travel, especially by air, significantly impacts the environment due to carbon emissions.",
-    "model_answer": "I agree that long-distance travel, especially by air, significantly impacts the environment due to carbon emissions. We should consider more eco-friendly options like trains or choose destinations closer to home to minimize our footprint.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: What are the most interesting places to visit in your country?",
-    "opening_hint": "In Vietnam, Ha Long Bay's stunning limestone karsts are a must-see.",
-    "model_answer": "In Vietnam, Ha Long Bay's stunning limestone karsts are a must-see. Hoi An offers ancient charm and delicious food, while Ho Chi Minh City buzzes with vibrant history and modern life. Each place offers unique experiences.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0014",
-  "source": "real",
-  "status": "ready",
-  "club": "Travel Club (Bản 2)",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: What is the most exciting journey you've been on?",
-    "opening_hint": "The most exciting journey I've been on was a trip to the mountains last year.",
-    "model_answer": "The most exciting journey I've been on was a trip to the mountains last year. I hiked through beautiful trails, enjoyed stunning views, and experienced the thrill of being surrounded by nature.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: Can you remember the first time you went on a journey by yourself? What was it like?",
-    "opening_hint": "I remember my first solo journey when I traveled to a nearby city.",
-    "model_answer": "I remember my first solo journey when I traveled to a nearby city. It was both exciting and intimidating, but I learned so much about independence, navigation, and making new connections.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: Some people like taking photos when they are on vacation. Your opinion?",
-    "opening_hint": "I believe taking photos during vacations is a great way to preserve memories and capture beautiful moments.",
-    "model_answer": "I believe taking photos during vacations is a great way to preserve memories and capture beautiful moments. It allows us to relive the experiences and share them with others, making the trip more memorable.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0015",
-  "source": "real",
-  "status": "ready",
-  "club": "Car Club (Bản 1 & Bản 2)",
-  "note": "V1: câu 1–3; V2: câu 4–6; nếu có V3: câu 7–9. Thứ tự theo ảnh trong nguồn.",
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam (Ảnh 2 & 3): Tell me about a time you traveled by car.",
-    "opening_hint": "Last month, I traveled by car to the mountains with my family.",
-    "model_answer": "Last month, I traveled by car to the mountains with my family. The drive was long, but we enjoyed the fresh air, beautiful views, and stopped to take pictures along the way.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel (Ảnh 2 & 3): Tell me about memories when traveling by car.",
-    "opening_hint": "I remember a family trip to the countryside when I was a child.",
-    "model_answer": "I remember a family trip to the countryside when I was a child. We brought snacks, played games, and enjoyed the beautiful scenery. The long drive felt exciting, and it was a wonderful time spent together.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle (Ảnh 2 & 3): Should we take public transportation or buy a car?",
-    "opening_hint": "It depends on your situation.",
-    "model_answer": "It depends on your situation. Public transport is cheaper and eco-friendly, but a car offers more convenience for long trips and personal schedules. If you travel frequently, owning a car might be the better choice overall.",
-    "note": ""
-   },
-   {
-    "raw_q": "Sam (Ảnh 4): Tell me about a memorable car trip you had.",
-    "opening_hint": "One of my favourite trips was a journey to Da Lat with my cousins.",
-    "model_answer": "One of my favourite trips was a journey to Da Lat with my cousins. We drove through winding mountain roads and stopped for coffee breaks. The view was stunning, and the air was so fresh.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel (Ảnh 4): What do you usually do during long car rides?",
-    "opening_hint": "During long car rides, I love listening to music and chatting with others.",
-    "model_answer": "During long car rides, I love listening to music and chatting with others. Sometimes, I also take photos of the scenery or play small games to pass the time.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle (Ảnh 4): Do you prefer traveling by car or train? Why?",
-    "opening_hint": "Personally, I prefer traveling by car because it is more flexible.",
-    "model_answer": "Personally, I prefer traveling by car because it is more flexible. I can stop wherever I want to take pictures or rest, unlike a train where the schedule is fixed.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0016",
-  "source": "real",
-  "status": "ready",
-  "club": "Sports Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: When was the last time you played sports?",
-    "opening_hint": "I played basketball last weekend with some friends at the local park.",
-    "model_answer": "I played basketball last weekend with some friends at the local park. It was a really fun and energetic match. I enjoy staying active and competing, even if it's just a friendly game.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: I usually play sports with my friends and watch sports programs. What about you?",
-    "opening_hint": "I also love playing team sports, especially volleyball.",
-    "model_answer": "That sounds great! I also love playing team sports, especially volleyball. Watching professional matches inspires me, but playing is where the real fun is. What are your favorite sports to play?",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: I like playing sports with my friend but my brother likes playing sports alone. What do you think about this issue?",
-    "opening_hint": "Playing with friends builds teamwork and social connections, which I enjoy.",
-    "model_answer": "Both ways are good! Playing with friends builds teamwork and social connections, which I enjoy. However, playing alone allows for focused practice and personal improvement. It really depends on individual goals and preferences, so both approaches are valid.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0017",
-  "source": "real",
-  "status": "ready",
-  "club": "Walking Club (Bản 1 & Bản 2)",
-  "note": "V1: câu 1–3; V2: câu 4–6; nếu có V3: câu 7–9. Thứ tự theo ảnh trong nguồn.",
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam (Ảnh 6): I usually go for a walk. Do you like walking?",
-    "opening_hint": "Yes of course, I really like walking.",
-    "model_answer": "Yes of course, I really like walking. After working hard at the company, I often go home, change clothes to go for a walk. This activity helps me relieve stress and feel relaxed. It's also good for my health.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel (Ảnh 6): I like walking but when it rains I get wet. Tell me about a time you had a bad experience while hiking.",
-    "opening_hint": "One day, I decided to walk to a place far from home instead of my usual route.",
-    "model_answer": "One day, I decided to walk to a place far from home instead of my usual route. It suddenly rained but I had forgotten my umbrella. As a result, I got completely wet and fell sick afterward.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle (Ảnh 6): Walking is the best form of exercise. What do you think when many people walk and know it's good for their health?",
-    "opening_hint": "I completely agree with this opinion.",
-    "model_answer": "I completely agree with this opinion. Walking is not only good for health but also keeps you fit. After working hard, your body and mind need refreshing, and walking is an excellent choice to improve that.",
-    "note": ""
-   },
-   {
-    "raw_q": "Sam (Ảnh 7): I often go for a walk. What about you?",
-    "opening_hint": "I also enjoy going for walks, especially in nature.",
-    "model_answer": "I also enjoy going for walks, especially in nature. I find it helps me relax, clear my mind, and stay active. Walking is a peaceful way to connect with the environment.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel (Ảnh 7): I prefer to go to the countryside for a walk. Walking in the city is stressful and noisy. What do you think?",
-    "opening_hint": "The countryside offers a much more peaceful environment for walking compared to the city.",
-    "model_answer": "I agree with you. The countryside offers a much more peaceful environment for walking compared to the city. The noise and traffic in urban areas can make walking stressful and less enjoyable.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle (Ảnh 7): In the past, people walked long distances as part of their lives. These days, they don't walk anymore. Why?",
-    "opening_hint": "These days, many people rely on cars and public transport for convenience and speed.",
-    "model_answer": "These days, many people rely on cars and public transport for convenience and speed. With modern technology, walking has become less necessary for most daily activities, leading to a more sedentary lifestyle.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0018",
-  "source": "real",
-  "status": "ready",
-  "club": "Computer Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: My grandmother doesn't know how to use the computer. Your solutions.",
-    "opening_hint": "Computers can seem complicated at first.",
-    "model_answer": "Computers can seem complicated at first. Teach your grandmother basic skills, such as typing and using the internet. Additionally, you could help her find and join a computer class designed for seniors.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: The last time you used your computer. Your purpose.",
-    "opening_hint": "Yesterday, I used my laptop to organize documents and prepare for an upcoming exam.",
-    "model_answer": "Yesterday, I used my laptop to organize documents and prepare for an upcoming exam. After I finished my study work, I relaxed by watching movies and listening to music for some downtime.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: Nowadays people use computers a lot. This is not good. Your opinion.",
-    "opening_hint": "Computers are widely used in work, study, and entertainment, but people are becoming too dependent on them.",
-    "model_answer": "Computers are widely used in work, study, and entertainment, but people are becoming too dependent on them. This excessive dependence may reduce their creativity, make them less physically active, and limit real social interactions.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0019",
-  "source": "real",
-  "status": "ready",
-  "club": "Debate Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: Hi! Nowadays, there are many ways to update news. How do you keep up with world issues?",
-    "opening_hint": "I mainly follow world issues through reputable online news sources and social media platforms.",
-    "model_answer": "I mainly follow world issues through reputable online news sources and social media platforms. I also enjoy watching documentaries and reading analytical articles to get deeper insights into current global affairs and trends.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: I am going to join a debate in front of 50 people next week. How can I make a good impression?",
-    "opening_hint": "To make a good impression, prepare thoroughly by researching your topic well and practicing your arguments.",
-    "model_answer": "To make a good impression, prepare thoroughly by researching your topic well and practicing your arguments. Maintain confident body language, speak clearly, and engage with the audience effectively to convey your points persuasively.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: Before making a decision about something, you should consider two sides of the problem. What do you think about that?",
-    "opening_hint": "Considering both sides of a problem is crucial for making informed and balanced decisions.",
-    "model_answer": "Considering both sides of a problem is crucial for making informed and balanced decisions. It allows for comprehensive understanding, helps anticipate counter-arguments, and ultimately leads to more thoughtful and effective solutions overall.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0020",
-  "source": "real",
-  "status": "ready",
-  "club": "Film Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: Hi. Welcome to the club. How often do you watch films?",
-    "opening_hint": "I usually watch films about two to three times a week.",
-    "model_answer": "Hi! Thanks for the welcome. I usually watch films about two to three times a week. I enjoy catching up on new releases and revisiting old favorites. How often do you watch movies, and do you have a preferred genre?",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: Hi. Can you remember the first film you watch? What was it like?",
-    "opening_hint": "Yes, I remember the first film I watched was \"The Lion King.\" It was an unforgettable experience with its captivating...",
-    "model_answer": "Yes, I remember the first film I watched was \"The Lion King.\" It was an unforgettable experience with its captivating story and beautiful animation. I was amazed by the characters and the music left a lasting impression.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: What would you like to learn from the film club?",
-    "opening_hint": "I would like to learn more about film analysis and the different techniques used in filmmaking.",
-    "model_answer": "I would like to learn more about film analysis and the different techniques used in filmmaking. I'm also interested in discovering lesser-known films and discussing various genres and directors with fellow members.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0021",
-  "source": "real",
-  "status": "ready",
-  "club": "Film Club (Bản 2)",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: Tell me the last time you watched a movie.",
-    "opening_hint": "Yesterday I watched a movie with my friends at the cinema.",
-    "model_answer": "Yesterday I watched a movie with my friends at the cinema. It was a cartoon. It was about a cat and a mouse. It was very funny. I laughed from the beginning to the end.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: When I watch films, I always fall asleep. What are useful ways to avoid falling asleep when watching movies?",
-    "opening_hint": "I think you should drink coffee or tea to stay awake when watching movies.",
-    "model_answer": "I think you should drink coffee or tea to stay awake when watching movies. Also, you can eat some snacks or talk to other people during the film. Choosing an exciting genre also helps a lot.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: I think films made in the past, like black-and-white films, are outdated and we shouldn't watch them. What do you think?",
-    "opening_hint": "While I understand why some find black-and-white films outdated, I believe they still hold immense artistic value.",
-    "model_answer": "While I understand why some find black-and-white films outdated, I believe they still hold immense artistic value. These classics laid the foundation for modern cinema, and we should appreciate their unique storytelling and aesthetics.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0022",
-  "source": "real",
-  "status": "ready",
-  "club": "Language Club (Bản 1 & Bản 2)",
-  "note": "V1: câu 1–3; V2: câu 4–6; nếu có V3: câu 7–9. Thứ tự theo ảnh trong nguồn.",
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam (Ảnh 2): Why did you choose this course?",
-    "opening_hint": "I choose this course organized by Mr.",
-    "model_answer": "Hello! I choose this course organized by Mr. Alex. I decided to join this course because I knew he was one of the best teachers at my university. It was a great opportunity to improve my English skills.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel (Ảnh 2): How have you found the course so far? What's been difficult?",
-    "opening_hint": "My friend recommended it to me and learning foreign languages is my hobby.",
-    "model_answer": "My friend recommended it to me and learning foreign languages is my hobby. I had read an advertisement about the club on Facebook and Instagram before. Actually, my listening and speaking skills have problems.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle (Ảnh 2): What are you hoping to do when you finish the course?",
-    "opening_hint": "I hope my English skills improve, especially my listening and speaking skills because they are really difficult for me.",
-    "model_answer": "I hope my English skills improve, especially my listening and speaking skills because they are really difficult for me. I will feel more confident when communicating in English with foreigners.",
-    "note": ""
-   },
-   {
-    "raw_q": "Sam (Ảnh 3): I used to learn French and found it very interesting. Tell me about a memory you have with a foreign language?",
-    "opening_hint": "I have a great memory of using English when traveling abroad.",
-    "model_answer": "I have a great memory of using English when traveling abroad. I practiced speaking with locals, which helped me improve my fluency and gave me the confidence to continue learning the language.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel (Ảnh 3): I am very forgetful. Can you give me some tips on how to remember new words?",
-    "opening_hint": "To remember new words, try associating them with images, creating sentences, and reviewing them regularly.",
-    "model_answer": "To remember new words, try associating them with images, creating sentences, and reviewing them regularly. Additionally, flashcards and spaced repetition can also be very helpful for reinforcing memory and building vocabulary over time.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle (Ảnh 3): Some people learn English through videos and reading books. However, there are also many private classes and teachers. What do you think is the most effective way to learn?",
-    "opening_hint": "I believe a combination of methods is most effective for learning English.",
-    "model_answer": "I believe a combination of methods is most effective for learning English. Private classes with teachers provide structure and valuable feedback, while videos and books help with immersion. Therefore, a balanced approach definitely accelerates learning progress.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0023",
-  "source": "real",
-  "status": "ready",
-  "club": "Reading Club (Bản 1 & Bản 2)",
-  "note": "V1: câu 1–3 (ảnh 4). V2: câu 4–5 và câu 3 (ảnh 5), giữ bài mẫu riêng.",
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam (Ảnh 4): What kind of books do you like reading? Why?",
-    "opening_hint": "I love reading travel books because they give me new perspectives and valuable knowledge about cultures around the world.",
-    "model_answer": "I love reading travel books because they give me new perspectives and valuable knowledge about cultures around the world. They also inspire me to explore new places and try different experiences in the future.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel (Ảnh 4): When do you usually read books?",
-    "opening_hint": "I often read books before bedtime since it helps me relax and sleep better.",
-    "model_answer": "I often read books before bedtime since it helps me relax and sleep better. Sometimes, I also enjoy reading at coffee shops on weekends when I want a calm and peaceful atmosphere around me.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle (Ảnh 4 & 5): Children nowadays prefer playing games to reading books. Do you think this is worrying, why?",
-    "opening_hint": "",
-    "model_answer": "It is worrying that children prefer playing games over reading, as reading helps with cognitive development, language skills, and imagination. We should encourage children to balance both activities for their growth.",
-    "note": ""
-   },
-   {
-    "raw_q": "Sam (Ảnh 5): I like reading sports magazines. What genre of books do you like to read? Why?",
-    "opening_hint": "I enjoy reading fiction, especially mystery and fantasy books.",
-    "model_answer": "I enjoy reading fiction, especially mystery and fantasy books. I love how these genres allow me to escape into different worlds and stimulate my imagination with complex plots and characters.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel (Ảnh 5): I have a lot of books for my studies, but I can't remember everything I read. Do you have any suggestions for me?",
-    "opening_hint": "To retain information, try summarizing key points after reading, and review your notes regularly.",
-    "model_answer": "To retain information, try summarizing key points after reading, and review your notes regularly. Additionally, breaking the material into smaller sections and studying in short intervals can significantly improve your memory retention.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0024",
-  "source": "real",
-  "status": "ready",
-  "club": "Business Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: I know there are a lot of successful small businesses these days. Tell me about a successful small business in your area.",
-    "opening_hint": "There is a local shop near my school selling special clothes with outstanding printed symbols.",
-    "model_answer": "There is a local shop near my school selling special clothes with outstanding printed symbols. I visited it as a freshman, and the cheap prices attract many daily visitors. It is quite a unique place.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: I have a friend who wants to open a second coffee shop. She opened her first one a year ago and it was quite successful. What advice do you have to help her be more successful in her second shop?",
-    "opening_hint": "First, I suggest opening a new shop in the city center.",
-    "model_answer": "First, I suggest opening a new shop in the city center. Second, create an eye-catching logo to attract customers. Third, promote your shop on social media platforms like Facebook or Instagram for easy access.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: Can you tell me what qualities and skills are needed to create a successful small business?",
-    "opening_hint": "From my perspective, the most important quality is thinking carefully before making decisions.",
-    "model_answer": "From my perspective, the most important quality is thinking carefully before making decisions. For example, practice critical thinking to prevent problems. Additionally, you need a strong budget to overcome the hardest challenges.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0025",
-  "source": "real",
-  "status": "ready",
-  "club": "Cooking Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: Hi! Welcome to the club. Why did you decide to join the club?",
-    "opening_hint": "I decided to join the club because I wanted to meet new people, learn new skills, and participate in interesting...",
-    "model_answer": "I decided to join the club because I wanted to meet new people, learn new skills, and participate in interesting activities. It seemed like a fun and engaging community to be a part of.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: Hi! What do you think about the club's price/ membership fee?",
-    "opening_hint": "I think the club's membership fee is quite reasonable considering the activities and benefits offered.",
-    "model_answer": "I think the club's membership fee is quite reasonable considering the activities and benefits offered. It is affordable, and the wide variety of events and workshops makes it truly worth the cost for me.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: How often do you go to the club?",
-    "opening_hint": "I usually go to the club twice a week.",
-    "model_answer": "I usually go to the club twice a week. I try to attend the events that interest me most, such as workshops and social gatherings, to make the most of my membership.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0026",
-  "source": "real",
-  "status": "ready",
-  "club": "Garden Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: Describe your garden?",
-    "opening_hint": "My garden is a small, vibrant space filled with colorful roses, fragrant lavender, and a few thriving tomato plants.",
-    "model_answer": "My garden is a small, vibrant space filled with colorful roses, fragrant lavender, and a few thriving tomato plants. I also have a cozy bench where I enjoy watching butterflies. It's my peaceful sanctuary.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: Do people in your country like gardening?",
-    "opening_hint": "Yes, gardening is quite popular!",
-    "model_answer": "Yes, gardening is quite popular! Many people enjoy growing herbs, vegetables, and flowers in their backyards or balconies. It's seen as a relaxing hobby and a great way to connect with nature, even in urban areas.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: What is your favorite season? Why?",
-    "opening_hint": "Spring is definitely my favorite season.",
-    "model_answer": "Spring is definitely my favorite season. Everything awakens with new life, and the garden bursts with fresh blooms and vibrant green. The mild weather is perfect for planting and spending hours outdoors without the intense heat.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0027",
-  "source": "real",
-  "status": "ready",
-  "club": "Home Living Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: You have to stay in the bedroom but have to share with your brother. How do you feel?",
-    "opening_hint": "I have to stay in the bedroom but have to share with my brother.",
-    "model_answer": "I have to stay in the bedroom but have to share with my brother. I feel very happy about that. It made my brother and I become closer and closer to each other.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: It is better to live in the city or in the countryside. Do you agree and Why?",
-    "opening_hint": "It is better to live in the countryside and I agree.",
-    "model_answer": "It is better to live in the countryside and I agree. Because the countryside is very peaceful, fresh air and very friendly people make me feel relaxed. Whenever I have free time, I want to go back to the countryside.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: Nowadays, old buildings are demolished and replaced with modern buildings. I feel we should protect historic buildings. What do you think?",
-    "opening_hint": "Nowadays, old buildings are demolished and replaced with modern buildings.",
-    "model_answer": "Nowadays, old buildings are demolished and replaced with modern buildings. I strongly feel we should protect historic buildings because they represent our cultural heritage. In my opinion, preserving them helps future generations understand and appreciate our history.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0028",
-  "source": "real",
-  "status": "ready",
-  "club": "Museum Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: Tell me the time you went to a museum when you were a kid.",
-    "opening_hint": "When I was in primary school, my parents took me to the Vietnam Museum of Ethnology during the Tet holiday...",
-    "model_answer": "When I was in primary school, my parents took me to the Vietnam Museum of Ethnology during the Tet holiday so that I could understand more about Vietnamese culture. It was a truly memorable and educational experience.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: What do you prefer: A history museum or a Sports museum?",
-    "opening_hint": "If you are a person who loves sports, you should not miss a visit to the Sports museum because you...",
-    "model_answer": "If you are a person who loves sports, you should not miss a visit to the Sports museum because you can learn wonderful things about sports history and understand more about sports.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: Nowadays, many museums use technology to create online exhibitions. Do you think that will be successful?",
-    "opening_hint": "I think online exhibitions using modern technology will be quite successful because they bring people closer to the museum...",
-    "model_answer": "I think online exhibitions using modern technology will be quite successful because they bring people closer to the museum and attract visitors, especially young people. Moreover, everything becomes more vivid and accessible from anywhere in the world.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0029",
-  "source": "real",
-  "status": "ready",
-  "club": "Fitness Club (Bản 1 & Bản 2)",
-  "note": "V1: câu 1–3; V2: câu 4–6; nếu có V3: câu 7–9. Thứ tự theo ảnh trong nguồn.",
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam (Ảnh 1): I live in a tall building, I usually walk downstairs to exercise, how do you usually exercise?",
-    "opening_hint": "I am a sports lover, especially running.",
-    "model_answer": "I am a sports lover, especially running. Therefore, I often go to the park near my house to run every day. Sometimes I also participate in some city races to challenge myself.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel (Ảnh 1): I usually get up early to run in the morning because I usually get tired in the evening. What about you?",
-    "opening_hint": "I am in a similar situation to you.",
-    "model_answer": "I am in a similar situation to you. Morning is a better time for me to run because I have more energy. After working all day, I just want to stay home, relax and watch TV.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle (Ảnh 1): Nowadays, technology makes people's lives easier, but it also makes them lazy and dislike exercise. Do you agree with this opinion?",
-    "opening_hint": "I agree with this point of view.",
-    "model_answer": "I agree with this point of view. Due to the development of technology, many activities like cleaning are done by machines. Therefore, people nowadays rarely go out to exercise because they prefer the conveniences at home.",
-    "note": ""
-   },
-   {
-    "raw_q": "Sam (Ảnh 2): Why do you want to join a fitness club?",
-    "opening_hint": "I want to join a fitness club to improve my physical health and build strength.",
-    "model_answer": "I want to join a fitness club to improve my physical health and build strength. It also provides a great environment to meet like-minded people and stay motivated with diverse classes.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel (Ảnh 2): Give advice for busy people wanting to keep fit.",
-    "opening_hint": "For busy individuals, short, high-intensity workouts are effective.",
-    "model_answer": "For busy individuals, short, high-intensity workouts are effective. Try 30-minute daily exercises like brisk walking or bodyweight routines. Also, integrating small bursts of activity throughout the day, like taking stairs, really adds up and helps maintain fitness levels.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle (Ảnh 2): How to improve the quality of the fitness club?",
-    "opening_hint": "To improve club quality, we should upgrade older equipment to newer models.",
-    "model_answer": "To improve club quality, we should upgrade older equipment to newer models. Regularly gathering member feedback on facilities and classes is also key. Offering more diverse fitness classes and workshops would further enhance member experience and attract new enthusiasts.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0030",
-  "source": "real",
-  "status": "ready",
-  "club": "Photography Club (Bản 1 & Bản 2)",
-  "note": "V1: câu 1–3; V2: câu 4–6; nếu có V3: câu 7–9. Thứ tự theo ảnh trong nguồn.",
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam (Ảnh 3): Hi! Welcome to the club. What is your favorite photo?",
-    "opening_hint": "glad to talk to you.",
-    "model_answer": "Hello, glad to talk to you. I really like a picture of a waterfall in Cao Bang province. I saw it at my friend's house last month, and the majestic scenery made a strong impression on me.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel (Ảnh 3): Hi! What kind of photos do you like to take?",
-    "opening_hint": "I am a big fan of natural beauty, so I mostly take photos of scenery.",
-    "model_answer": "I am a big fan of natural beauty, so I mostly take photos of scenery. I usually capture sunrises, sunsets on the sea, waterfalls in forests, and ripe rice fields. Nature is truly wonderful.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle (Ảnh 3): Is it good to take pictures with the phone?",
-    "opening_hint": "In my perspective, taking pictures with the phone is very convenient.",
-    "model_answer": "In my perspective, taking pictures with the phone is very convenient. Phones are smaller and easier to carry than cameras, so you can capture memorable moments anytime and anywhere. Moreover, modern phones produce high-resolution photos.",
-    "note": ""
-   },
-   {
-    "raw_q": "Sam (Ảnh 4): Hi! Welcome to the club. How to have a beautiful picture?",
-    "opening_hint": "To have a beautiful picture, it is important to focus on lighting, composition, and framing.",
-    "model_answer": "To have a beautiful picture, it is important to focus on lighting, composition, and framing. Additionally, using the right camera settings and editing afterward can greatly enhance the image's overall appeal and quality.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel (Ảnh 4): I often save my photos as files on my computer or print them out. How do you save your photos?",
-    "opening_hint": "I usually save my photos both digitally on cloud storage and on an external hard drive.",
-    "model_answer": "I usually save my photos both digitally on cloud storage and on an external hard drive. I also occasionally print them out to create albums or frame my favorite shots.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle (Ảnh 4): What skills do you need to take good photos?",
-    "opening_hint": "To take good photos, you need skills in composition, understanding lighting, choosing the right angles, and mastering camera settings.",
-    "model_answer": "To take good photos, you need skills in composition, understanding lighting, choosing the right angles, and mastering camera settings. Editing also plays an important role in enhancing the final image.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0031",
-  "source": "real",
-  "status": "ready",
-  "club": "Cinema Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: I like to sit near the screen when I go to the cinema? I never drink or eat anything during the film. What about you?",
-    "opening_hint": "I prefer sitting in the middle for a balanced view, and I always get a large popcorn and a drink.",
-    "model_answer": "That's interesting! I prefer sitting in the middle for a balanced view, and I always get a large popcorn and a drink. It just feels essential for the full cinema experience, even if it can be a bit noisy.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: I don't like watching old back-and-white. They are boring. I prefer modern films, which do you prefer, and why?",
-    "opening_hint": "I understand why some find black-and-white films less engaging.",
-    "model_answer": "I understand why some find black-and-white films less engaging. Personally, I enjoy both modern and classic films. Modern films offer stunning visuals, while older ones provide unique historical and artistic perspectives. It truly depends on my mood.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: Some people say we don't need cinemas anymore. We can watch everything on TV or online at home? What do you think about this?",
-    "opening_hint": "While watching movies at home is convenient, the cinema experience is irreplaceable.",
-    "model_answer": "While watching movies at home is convenient, the cinema experience is irreplaceable. The huge screen, immersive sound, and shared atmosphere create unique magic. It is more than just a film; it is a special communal event.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0032",
-  "source": "real",
-  "status": "ready",
-  "club": "College Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: Hi! Welcome to college. What course are you doing and why did you choose it?",
-    "opening_hint": "I chose it because I'm fascinated by technology and problem-solving.",
-    "model_answer": "Hi! I'm doing Computer Science. I chose it because I'm fascinated by technology and problem-solving. I hope to innovate in software development and contribute to future advancements, learning a lot along the way.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: Welcome! How do you feel about the college so far?",
-    "opening_hint": "far, I'm really enjoying it!",
-    "model_answer": "So far, I'm really enjoying it! The campus is vibrant, and the professors are very engaging. I've already made some great friends and I'm excited for the challenges and opportunities ahead. It's a fantastic environment.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: Did you hear that the college sports club has closed? What do you think about this?",
-    "opening_hint": "Yes, I heard that sad news.",
-    "model_answer": "Yes, I heard that sad news. It is quite disappointing for students who rely on it for physical activity and social interaction. I hope the college considers alternative ways to support student well-being and recreation.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0033",
-  "source": "real",
-  "status": "ready",
-  "club": "Health Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: A: Hi! Welcome to the club. How did you hear about the club?",
-    "opening_hint": "I heard about the club from my friend Mai, who has been a member for months.",
-    "model_answer": "Thanks! I heard about the club from my friend Mai, who has been a member for months. She praised the facilities and variety of classes, especially the swimming pool. I'm excited to join!",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: B: Hi! What do you hope to achieve by joining the club?",
-    "opening_hint": "I hope to improve my overall fitness and maintain a healthy lifestyle.",
-    "model_answer": "I hope to improve my overall fitness and maintain a healthy lifestyle. Specifically, I want to build more strength, increase my stamina, and try some new group exercises. It's also a great way to stay motivated.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: C: What do you think of the health club facilities? Should we change anything?",
-    "opening_hint": "The facilities are quite impressive, especially the modern gym equipment and clean changing rooms.",
-    "model_answer": "The facilities are quite impressive, especially the modern gym equipment and clean changing rooms. One minor suggestion could be to add more lockers, as they seem to fill up quickly during peak hours. Otherwise, everything seems well-maintained and enjoyable.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0034",
-  "source": "real",
-  "status": "ready",
-  "club": "Movie Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: Why did you join the club?",
-    "opening_hint": "The reason why I joined the club is that I want to let my hair down after a slogging day...",
-    "model_answer": "The reason why I joined the club is that I want to let my hair down after a slogging day at work. Besides, joining the club will help me make new friends who have the same passion as me.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: I want to pick up my friend to go to the cinema? Which films should I watch?",
-    "opening_hint": "I highly recommend the film called \"Women\".",
-    "model_answer": "I highly recommend the film called \"Women\". I watched it at the cinema with my friend last week. It tells the story of women who devoted their lives to their family and country during the war. I felt great sympathy.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: What is your favorite kind of film?",
-    "opening_hint": "My favorite kind of film is comedy because it helps me relax after studying at school.",
-    "model_answer": "My favorite kind of film is comedy because it helps me relax after studying at school. For example, I always watch comedies with my sister in the evening. Furthermore, I'm also keen on romantic movies.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0035",
-  "source": "real",
-  "status": "ready",
-  "club": "Nature Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: I went for a walk in the forest last month, and I got lost. Can you tell me about a time when you got lost?",
-    "opening_hint": "Last year, my friends and I visited a remote beach.",
-    "model_answer": "Last year, my friends and I visited a remote beach. After enjoying the view, we wandered off and got lost for a while. It was challenging but an adventure in itself.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: I like visiting the mountains because they are so peaceful. What kinds of places do you like to visit and why?",
-    "opening_hint": "I enjoy visiting places like beaches, forests, and lakes.",
-    "model_answer": "I enjoy visiting places like beaches, forests, and lakes. They provide a peaceful atmosphere where I can relax, enjoy nature, and disconnect from the stress of daily life. It's rejuvenating.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: Large group holidays in areas of natural beauty are becoming more and more popular. I'm not sure that's a good thing. Do you agree? Why or why not?",
-    "opening_hint": "I understand the popularity of large group holidays, but I feel they can impact the environment negatively.",
-    "model_answer": "I understand the popularity of large group holidays, but I feel they can impact the environment negatively. Therefore, smaller and more sustainable trips would better preserve nature while still offering a more personal and meaningful experience.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0036",
-  "source": "real",
-  "status": "ready",
-  "club": "Outdoor Club",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: A: Hi! Welcome to the club. Tell me about the outdoor activities in the bad weather",
-    "opening_hint": "In bad weather, I prefer activities like indoor climbing or bouldering, or even planning future trips.",
-    "model_answer": "In bad weather, I prefer activities like indoor climbing or bouldering, or even planning future trips. For outdoor options, a gentle walk in a well-sheltered forest can still be pleasant, provided proper gear is worn.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: B: Hi! Please give your ideas and advice for hiking?",
-    "opening_hint": "For hiking, always plan your route carefully, check the weather forecast, and wear appropriate footwear.",
-    "model_answer": "For hiking, always plan your route carefully, check the weather forecast, and wear appropriate footwear. Pack enough water, snacks, and a first-aid kit. It's also wise to inform someone of your itinerary for safety.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: C: What are the most popular outdoor activities in your country?",
-    "opening_hint": "A successful writer combines talent with discipline and perseverance.",
-    "model_answer": "A successful writer combines talent with discipline and perseverance. They need a unique voice, a strong command of language, and the ability to connect with readers. Constant practice, feedback, and a willingness to revise are also crucial for growth.",
-    "note": ""
-   }
-  ]
- },
- {
-  "id": "wc3_0037",
-  "source": "real",
-  "status": "ready",
-  "club": "Writing Club — V1 (ảnh)",
-  "note": null,
-  "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
-  "tasks": [
-   {
-    "raw_q": "Sam: A: I usually write at the coffee shop. What about you?",
-    "opening_hint": "I prefer the quiet solitude of my home study.",
-    "model_answer": "I prefer the quiet solitude of my home study. It's where I can fully focus without distractions. Sometimes, I also visit a quiet park bench for inspiration, especially when working on nature-themed poetry.",
-    "note": ""
-   },
-   {
-    "raw_q": "Miguel: B: Do you prefer handwriting or typing?",
-    "opening_hint": "I mostly type nowadays for efficiency and ease of editing.",
-    "model_answer": "I mostly type nowadays for efficiency and ease of editing. However, I still enjoy handwriting for brainstorming or journaling. There's a certain connection to the words when they flow directly from pen to paper, making the creative process more personal.",
-    "note": ""
-   },
-   {
-    "raw_q": "Michelle: C: There are many people who like to write, but only a few become writers. What makes a successful writer?",
-    "opening_hint": "A successful writer combines talent with discipline and perseverance.",
-    "model_answer": "A successful writer combines talent with discipline and perseverance. They need a unique voice, a strong command of language, and the ability to connect with readers. Constant practice, feedback, and a willingness to revise are also crucial for growth.",
-    "note": ""
-   }
-  ]
- }
+  {
+    "id": "wc3_0001",
+    "source": "real",
+    "status": "ready",
+    "club": "Beautiful Homes Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: I have a bad relationship with my neighbors because they often make noise. Tell me how is your relationship with your neighbors?",
+        "opening_hint": "My relationship with my neighbors is quite good.",
+        "model_answer": "My relationship with my neighbors is quite good. We often help each other with small tasks and sometimes share meals. I believe good communication and mutual respect are key to maintaining a peaceful neighborhood.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: Do you prefer living in old buildings or modern buildings? Why?",
+        "opening_hint": "I prefer living in modern buildings rather than old buildings because modern buildings bring comfort and safe feelings for me...",
+        "model_answer": "I prefer living in modern buildings rather than old buildings because modern buildings bring comfort and safe feelings for me when I live here. Besides, I like simple and modern styles more than other styles.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: The house should be designed in a way that is good for the environment. Do you agree?",
+        "opening_hint": "I completely agree with this opinion.",
+        "model_answer": "I completely agree with this opinion. We can construct a greenhouse with trees and flowers around the house to create fresh air. In addition, I highly recommend using environmentally friendly materials to build it.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0002",
+    "source": "real",
+    "status": "ready",
+    "club": "Art Club (Bản 1 & Bản 2)",
+    "note": "Chưa đủ dữ liệu để phân tách phiên bản; giữ 4 câu nguồn, không tự gán câu trùng.",
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: When learning to draw, do you prefer to learn the traditional or modern way?",
+        "opening_hint": "I like to mix traditional and modern ways.",
+        "model_answer": "I like to mix traditional and modern ways. Traditional methods help me learn the basics, while modern styles make my art more creative. Using both helps me improve and enjoy drawing more.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: I would like to learn painting, but I have not still found the effective way. Should I take a course at my local college? Please, give me some advice.",
+        "opening_hint": "A college course is great for structured learning and techniques.",
+        "model_answer": "A college course is great for structured learning and techniques. You will get regular feedback from a teacher and practice with other students, which helps you improve faster. If you prefer a flexible schedule, online tutorials are also a good alternative.",
+        "note": "Bài mẫu do Claude soạn thêm theo yêu cầu chủ dự án (ảnh nguồn không có phần gợi ý trả lời)."
+      },
+      {
+        "raw_q": "Michelle: Street art - where people paint on the building - are becoming popular. However, some people criticize that it is bad. What is your opinion?",
+        "opening_hint": "Street art can be powerful, beautifying urban spaces and sparking dialogue.",
+        "model_answer": "Street art adds vibrancy to urban spaces and can provoke thought and conversation. While some criticize its legality or aesthetics, it often serves as a form of artistic expression and cultural commentary, enriching the community's visual landscape.",
+        "note": ""
+      },
+      {
+        "raw_q": "Sam (từ ảnh 3): I am planning to take an art class at school. Can you give me some advice?",
+        "opening_hint": "just try to express your feelings through your art.",
+        "model_answer": "Hey, just try to express your feelings through your art. Don't be afraid of making mistakes - they're part of the process. Showing your true emotions will make your work more genuine and meaningful.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0003",
+    "source": "real",
+    "status": "ready",
+    "club": "Book Club (Bản 1 & Bản 2)",
+    "note": "Nguồn chỉ có một bộ 3 câu; chưa xác định phiên bản thứ hai.",
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: A: Hi! Welcome to the club. When and where do you like reading books?",
+        "opening_hint": "Thanks for the warm welcome.",
+        "model_answer": "Hi there! Thanks for the warm welcome. I typically enjoy reading in the evenings or on weekends, often curled up on my sofa at home. Sometimes a quiet cafe with coffee is also perfect. It truly helps me unwind.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: B: Hi! I would like to give my friend a book. What would you suggest for me to buy?",
+        "opening_hint": "To suggest the perfect book, I'd need to know your friend's preferences.",
+        "model_answer": "That's a lovely idea! To suggest the perfect book, I'd need to know your friend's preferences. A classic like 'Pride and Prejudice' or a popular contemporary novel is often a safe bet. Consider their favorite genres!",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: C: Online books replace traditional books? What do you think about that?",
+        "opening_hint": "While online books offer convenience, I don't think they will completely replace traditional ones.",
+        "model_answer": "While online books offer convenience, I don't think they will completely replace traditional ones. The unique charm of holding a physical book, turning pages, and its smell is irreplaceable for many readers. Both formats have distinct merits.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0004",
+    "source": "real",
+    "status": "ready",
+    "club": "Community Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: What do you usually do to help people around you?",
+        "opening_hint": "I often tutor children from low-income families in my neighborhood with their schoolwork.",
+        "model_answer": "I often tutor children from low-income families in my neighborhood with their schoolwork. It's rewarding to see their progress and build their confidence. I also volunteer at local clean-up drives to keep our community beautiful.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: I really like charity activities but don't know how, can you give me some advice?",
+        "opening_hint": "A great start is exploring local non-profit organizations online to find a cause you care about.",
+        "model_answer": "A great start is exploring local non-profit organizations online to find a cause you care about. You can contact them to learn about upcoming volunteer events. Even small contributions can make a significant impact.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: Should teenagers volunteer during school holidays?",
+        "opening_hint": "Volunteering offers teenagers valuable opportunities to develop crucial soft skills like communication and teamwork.",
+        "model_answer": "Definitely! Volunteering offers teenagers valuable opportunities to develop crucial soft skills like communication and teamwork. It broadens their perspective on societal issues and helps them grow into more responsible and empathetic individuals, which is incredibly beneficial.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0005",
+    "source": "real",
+    "status": "ready",
+    "club": "English Club (Bản 1 & Bản 2)",
+    "note": "V1: câu 1–3; V2: câu 4–6; nếu có V3: câu 7–9. Thứ tự theo ảnh trong nguồn.",
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam (Ảnh 6): I usually spend 6 hours a day studying English. How do you learn English?",
+        "opening_hint": "Personally, it takes me about 2 hours a day to learn English.",
+        "model_answer": "Personally, it takes me about 2 hours a day to learn English. After going home from work, I learn vocabulary by heart or listen to some English-language channels such as BBC News, and VOA Learning English.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel (Ảnh 6): English is a popular language in the world. What are your thoughts on this idea?",
+        "opening_hint": "I do think that English is a common language all around the world.",
+        "model_answer": "I do think that English is a common language all around the world. Thanks to English, people from other nations can easily connect with others. In addition, it is a decisive factor to be a global citizen.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle (Ảnh 6): When do you usually use English?",
+        "opening_hint": "I frequently speak English at work owing to my nature of work since I need to communicate with foreign customers...",
+        "model_answer": "I frequently speak English at work owing to my nature of work since I need to communicate with foreign customers every day. At first, I felt so shy when I spoke English but now, I get used to it.",
+        "note": ""
+      },
+      {
+        "raw_q": "Sam (Ảnh 7): Hi! I heard that you attended a club meeting this afternoon. How do you feel about the meeting?",
+        "opening_hint": "I really enjoyed the club meeting this afternoon.",
+        "model_answer": "I really enjoyed the club meeting this afternoon. The discussions were truly engaging, and I liked how everyone openly shared their ideas. It was a great chance to learn something new and make friends.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel (Ảnh 7): We have weekly meetings on Saturday afternoons. What topic are you expecting us to talk about?",
+        "opening_hint": "I am hoping we will talk about improving our English communication skills next time.",
+        "model_answer": "I am hoping we will talk about improving our English communication skills next time. Maybe we could discuss some effective ways to practice speaking regularly or introduce some interesting and educational language games.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle (Ảnh 7): We are thinking of holding some English games next week. Can you suggest some?",
+        "opening_hint": "For the English games, I suggest playing word association or a spelling bee competition.",
+        "model_answer": "For the English games, I suggest playing word association or a spelling bee competition. These games are both fun and educational, helping everyone improve their vocabulary, spelling skills, and overall confidence in English.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0006",
+    "source": "real",
+    "status": "ready",
+    "club": "Fashion Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: Some people like to buy clothes to try on themselves. Some prefer to buy online. How do you like it and why?",
+        "opening_hint": "I prefer buying clothes in stores because I can try them on and check the quality before purchasing.",
+        "model_answer": "I prefer buying clothes in stores because I can try them on and check the quality before purchasing. However, online shopping is also convenient, especially when looking for unique styles or discounts unavailable in local stores.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: Hi! Why did you decide to join the club?",
+        "opening_hint": "I decided to join the club because I love fashion and want to learn more about different styles and trends.",
+        "model_answer": "Hi! I decided to join the club because I love fashion and want to learn more about different styles and trends. It's also a great way to meet people who share the same interests and exchange ideas.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: Why do people like fashion?",
+        "opening_hint": "People like fashion because it helps them express their personality and creativity.",
+        "model_answer": "People like fashion because it helps them express their personality and creativity. It also boosts confidence, allows them to follow trends, and makes them feel stylish and comfortable in different situations.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0007",
+    "source": "real",
+    "status": "ready",
+    "club": "Food Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: Nowadays, lots of people order pizza instead of cooking by themselves when they are busy, what about you? When you are busy, what do you usually eat?",
+        "opening_hint": "To be honest, as a busy person, I do not have time to cook during the day.",
+        "model_answer": "To be honest, as a busy person, I do not have time to cook during the day. I often go to Vietnamese restaurants because I love the cuisine. Besides, I also enjoy eating pizza.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: Is it important for children to participate in cooking courses at school?",
+        "opening_hint": "I think children should join cooking courses in school because cooking is an essential life skill.",
+        "model_answer": "Yes, of course. I think children should join cooking courses in school because cooking is an essential life skill. When people are hungry, they can make many nutritious dishes for themselves instead of relying on fast food.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: Should everyone know how to cook?",
+        "opening_hint": "People must know how to cook, especially when they need to follow a diet.",
+        "model_answer": "Yes. People must know how to cook, especially when they need to follow a diet. Therefore, they can control the ingredients put in dishes. Someday, they can cook for the person they love, which is so romantic.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0008",
+    "source": "real",
+    "status": "ready",
+    "club": "Music Club (Bản 1, 2 & 3)",
+    "note": "V1: câu 1–3; V2: câu 4–6; nếu có V3: câu 7–9. Thứ tự theo ảnh trong nguồn.",
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam (Ảnh 1): Hi! My neighbor plays rock music. But I don't want to listen to it every day. Please give me some advice.",
+        "opening_hint": "You could politely ask your neighbor to turn down the volume during certain times.",
+        "model_answer": "You could politely ask your neighbor to turn down the volume during certain times. Alternatively, try using headphones or listening to relaxing music when you want quiet. Balancing your interests with respect for others is important.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel (Ảnh 1): My father doesn't like listening to music, I liked listening to music when I was young. Why does music change from generation to generation?",
+        "opening_hint": "Music changes across generations because each era has different cultural influences and technological advances.",
+        "model_answer": "Music changes across generations because each era has different cultural influences and technological advances. People's tastes evolve with new styles and trends, reflecting their experiences and society's development. That's why musical preferences often differ between generations.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle (Ảnh 1): Do you agree that music is important in culture?",
+        "opening_hint": "Music plays a crucial role in culture by expressing identity, preserving traditions, and bringing people together.",
+        "model_answer": "Yes, I absolutely agree. Music plays a crucial role in culture by expressing identity, preserving traditions, and bringing people together. It reflects societal values and emotions, enriching our lives and connecting us across different cultures.",
+        "note": ""
+      },
+      {
+        "raw_q": "Sam (Ảnh 2): A: My grandmother often sang to me when I was little. She has a beautiful voice. Tell me about a good memory of yours?",
+        "opening_hint": "That's such a heartwarming story!",
+        "model_answer": "That's such a heartwarming story! I remember my father teaching me how to play the guitar on our balcony every Sunday. Those peaceful moments not only sparked my passion for music but also brought us much closer together.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel (Ảnh 2): B: Hi! My neighbor plays rock music. I like listening to rock music, too. But I don't want to listen to it every day. Please give me some advice.",
+        "opening_hint": "I totally understand your frustration.",
+        "model_answer": "I totally understand your frustration. Perhaps you should try talking to your neighbor politely about setting specific time slots for music. Alternatively, investing in a pair of noise-canceling headphones could be a lifesaver for your concentration.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle (Ảnh 2): C: My father doesn't like listening to music. I liked listening to music when I was small. Why does music taste change from generation to generation?",
+        "opening_hint": "In my opinion, music tastes evolve because each generation is exposed to different social trends and technologies.",
+        "model_answer": "In my opinion, music tastes evolve because each generation is exposed to different social trends and technologies. While our parents might prefer traditional folk songs, younger people are more drawn to modern, upbeat genres like EDM or K-pop.",
+        "note": ""
+      },
+      {
+        "raw_q": "Sam (Ảnh 3): There are songs that make me relax and there are songs that make me sad. What about you?",
+        "opening_hint": "Some songs really help me relax, especially slow instrumental music.",
+        "model_answer": "I agree! Some songs really help me relax, especially slow instrumental music. But there are also songs that bring back memories and make me feel sad, depending on the mood.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel (Ảnh 3): Playing loud music annoys people around you, what do you think?",
+        "opening_hint": "I think playing loud music can be disruptive, especially in shared spaces.",
+        "model_answer": "I think playing loud music can be disruptive, especially in shared spaces. It's important to respect others by using headphones or keeping the volume at a reasonable level when possible.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle (Ảnh 3): I want to learn how to play music and I want to find a good teacher. Can you give me some advice?",
+        "opening_hint": "To learn music, I recommend starting with simple instruments like piano or guitar.",
+        "model_answer": "To learn music, I recommend starting with simple instruments like piano or guitar. Look for a teacher who can adapt to your learning pace. Online lessons or local music schools are good options.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0009",
+    "source": "real",
+    "status": "ready",
+    "club": "Science Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: Why did you decide to join our Science Club? How often can you go to the club?",
+        "opening_hint": "I joined because I'm fascinated by scientific discoveries and love learning.",
+        "model_answer": "I joined because I'm fascinated by scientific discoveries and love learning. I can attend club meetings twice a week, usually on Tuesdays and Thursdays after classes, to participate in activities and discussions.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: In the past, you learnt about Science in school. Do you remember something about Science?",
+        "opening_hint": "Yes, I vividly remember learning about the human body systems and basic chemistry experiments.",
+        "model_answer": "Yes, I vividly remember learning about the human body systems and basic chemistry experiments. The laws of physics, like gravity and motion, were also very interesting, helping me understand the world around us.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: Who is your favorite inventor or scientist? Why?",
+        "opening_hint": "My favorite scientist is Marie Curie.",
+        "model_answer": "My favorite scientist is Marie Curie. Her pioneering work in radioactivity, discovering polonium and radium, was truly groundbreaking. She broke barriers as a woman in science and her dedication inspires me greatly.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0010",
+    "source": "real",
+    "status": "ready",
+    "club": "Social Club (Bản 1 & Bản 2)",
+    "note": "Nguồn chỉ có một bộ 3 câu; chưa xác định phiên bản thứ hai.",
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: What do you do when you go out with your friends?",
+        "opening_hint": "When I go out with friends, we love exploring new cafes or trying different cuisines.",
+        "model_answer": "When I go out with friends, we love exploring new cafes or trying different cuisines. Sometimes we catch a movie or simply relax at someone's place, chatting for hours. It's always about enjoying good company.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: Is it easier for young people to have friends?",
+        "opening_hint": "I believe young people might find it slightly easier to form initial friendships due to school and social media.",
+        "model_answer": "I believe young people might find it slightly easier to form initial friendships due to school and social media. However, maintaining deep, lasting friendships requires effort from everyone, regardless of age. Quality over quantity is key.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: It is much easier to make new friends these days because of computers and mobile phones. Do you agree? Why or why not?",
+        "opening_hint": "While technology offers more avenues to connect, making truly meaningful friends online can be challenging.",
+        "model_answer": "While technology offers more avenues to connect, making truly meaningful friends online can be challenging. It's easier to initiate contact, but real connections often develop through shared physical experiences and deeper personal interactions, which tech sometimes limits.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0011",
+    "source": "real",
+    "status": "ready",
+    "club": "Technology Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: When I was studying for my exam, my computer stopped working and I lost all my notes. Can you tell me about the bad experience you've had with technology?",
+        "opening_hint": "A few months ago, when I was about to join an important online meeting, my computer turned off and I...",
+        "model_answer": "A few months ago, when I was about to join an important online meeting, my computer turned off and I couldn't join the meeting. As a result, I was reminded, which made me very sad.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: I watch films online on my laptop and I hardly ever go to the cinema. Which do you prefer doing and why?",
+        "opening_hint": "Personally, I prefer watching films on my laptop because it is more convenient and flexible.",
+        "model_answer": "Personally, I prefer watching films on my laptop because it is more convenient and flexible. I can watch anytime at home without buying tickets. However, the cinema offers a much better experience with its big screen and sound.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: Improvements in technology always make our lives better. What do you think?",
+        "opening_hint": "With the advancement of technology, our lives are becoming better and more convenient than ever.",
+        "model_answer": "With the advancement of technology, our lives are becoming better and more convenient than ever. With just a tap or a click, technology allows us to shop, news updates and so on.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0012",
+    "source": "real",
+    "status": "ready",
+    "club": "Television Club (Bản 1 & Bản 2)",
+    "note": "Nguồn chỉ có một bộ 3 câu; chưa xác định phiên bản thứ hai.",
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: What do you like to do when you watch TV?",
+        "opening_hint": "When I watch TV, I love to unwind with my favorite programs.",
+        "model_answer": "When I watch TV, I love to unwind with my favorite programs. I often choose music videos from my beloved singers or comedies to relieve stress after a demanding school day. It's a great way to relax.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: Do you like watching TV alone or with others?",
+        "opening_hint": "I definitely prefer watching TV with others, especially friends or family.",
+        "model_answer": "I definitely prefer watching TV with others, especially friends or family. The experience feels much more enjoyable and engaging when shared. Watching alone can sometimes feel quite boring and less exciting for me.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: Is it good for children to watch TV programs too much?",
+        "opening_hint": "In my opinion, excessive TV watching is not beneficial for children.",
+        "model_answer": "In my opinion, excessive TV watching is not beneficial for children. With countless channels and content, unsupervised viewing can negatively impact their health, particularly their eyesight and overall well-being. Moderation is key.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0013",
+    "source": "real",
+    "status": "ready",
+    "club": "Travel Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: Tell me a time you had a trip in bad weather.",
+        "opening_hint": "Once, I was in Ha Long Bay during a sudden storm.",
+        "model_answer": "Once, I was in Ha Long Bay during a sudden storm. The boat ride was bumpy, and the views were obscured by rain. Despite the weather, it was an unforgettable adventure, adding a unique thrill to the experience.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: Traveling a long distance by some means of transportation is not good for the environment? Do you agree?",
+        "opening_hint": "I agree that long-distance travel, especially by air, significantly impacts the environment due to carbon emissions.",
+        "model_answer": "I agree that long-distance travel, especially by air, significantly impacts the environment due to carbon emissions. We should consider more eco-friendly options like trains or choose destinations closer to home to minimize our footprint.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: What are the most interesting places to visit in your country?",
+        "opening_hint": "In Vietnam, Ha Long Bay's stunning limestone karsts are a must-see.",
+        "model_answer": "In Vietnam, Ha Long Bay's stunning limestone karsts are a must-see. Hoi An offers ancient charm and delicious food, while Ho Chi Minh City buzzes with vibrant history and modern life. Each place offers unique experiences.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0014",
+    "source": "real",
+    "status": "ready",
+    "club": "Travel Club (Bản 2)",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: What is the most exciting journey you've been on?",
+        "opening_hint": "The most exciting journey I've been on was a trip to the mountains last year.",
+        "model_answer": "The most exciting journey I've been on was a trip to the mountains last year. I hiked through beautiful trails, enjoyed stunning views, and experienced the thrill of being surrounded by nature.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: Can you remember the first time you went on a journey by yourself? What was it like?",
+        "opening_hint": "I remember my first solo journey when I traveled to a nearby city.",
+        "model_answer": "I remember my first solo journey when I traveled to a nearby city. It was both exciting and intimidating, but I learned so much about independence, navigation, and making new connections.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: Some people like taking photos when they are on vacation. Your opinion?",
+        "opening_hint": "I believe taking photos during vacations is a great way to preserve memories and capture beautiful moments.",
+        "model_answer": "I believe taking photos during vacations is a great way to preserve memories and capture beautiful moments. It allows us to relive the experiences and share them with others, making the trip more memorable.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0015",
+    "source": "real",
+    "status": "ready",
+    "club": "Car Club (Bản 1 & Bản 2)",
+    "note": "V1: câu 1–3; V2: câu 4–6; nếu có V3: câu 7–9. Thứ tự theo ảnh trong nguồn.",
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam (Ảnh 2 & 3): Tell me about a time you traveled by car.",
+        "opening_hint": "Last month, I traveled by car to the mountains with my family.",
+        "model_answer": "Last month, I traveled by car to the mountains with my family. The drive was long, but we enjoyed the fresh air, beautiful views, and stopped to take pictures along the way.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel (Ảnh 2 & 3): Tell me about memories when traveling by car.",
+        "opening_hint": "I remember a family trip to the countryside when I was a child.",
+        "model_answer": "I remember a family trip to the countryside when I was a child. We brought snacks, played games, and enjoyed the beautiful scenery. The long drive felt exciting, and it was a wonderful time spent together.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle (Ảnh 2 & 3): Should we take public transportation or buy a car?",
+        "opening_hint": "It depends on your situation.",
+        "model_answer": "It depends on your situation. Public transport is cheaper and eco-friendly, but a car offers more convenience for long trips and personal schedules. If you travel frequently, owning a car might be the better choice overall.",
+        "note": ""
+      },
+      {
+        "raw_q": "Sam (Ảnh 4): Tell me about a memorable car trip you had.",
+        "opening_hint": "One of my favourite trips was a journey to Da Lat with my cousins.",
+        "model_answer": "One of my favourite trips was a journey to Da Lat with my cousins. We drove through winding mountain roads and stopped for coffee breaks. The view was stunning, and the air was so fresh.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel (Ảnh 4): What do you usually do during long car rides?",
+        "opening_hint": "During long car rides, I love listening to music and chatting with others.",
+        "model_answer": "During long car rides, I love listening to music and chatting with others. Sometimes, I also take photos of the scenery or play small games to pass the time.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle (Ảnh 4): Do you prefer traveling by car or train? Why?",
+        "opening_hint": "Personally, I prefer traveling by car because it is more flexible.",
+        "model_answer": "Personally, I prefer traveling by car because it is more flexible. I can stop wherever I want to take pictures or rest, unlike a train where the schedule is fixed.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0016",
+    "source": "real",
+    "status": "ready",
+    "club": "Sports Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: When was the last time you played sports?",
+        "opening_hint": "I played basketball last weekend with some friends at the local park.",
+        "model_answer": "I played basketball last weekend with some friends at the local park. It was a really fun and energetic match. I enjoy staying active and competing, even if it's just a friendly game.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: I usually play sports with my friends and watch sports programs. What about you?",
+        "opening_hint": "I also love playing team sports, especially volleyball.",
+        "model_answer": "That sounds great! I also love playing team sports, especially volleyball. Watching professional matches inspires me, but playing is where the real fun is. What are your favorite sports to play?",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: I like playing sports with my friend but my brother likes playing sports alone. What do you think about this issue?",
+        "opening_hint": "Playing with friends builds teamwork and social connections, which I enjoy.",
+        "model_answer": "Both ways are good! Playing with friends builds teamwork and social connections, which I enjoy. However, playing alone allows for focused practice and personal improvement. It really depends on individual goals and preferences, so both approaches are valid.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0017",
+    "source": "real",
+    "status": "ready",
+    "club": "Walking Club (Bản 1 & Bản 2)",
+    "note": "V1: câu 1–3; V2: câu 4–6; nếu có V3: câu 7–9. Thứ tự theo ảnh trong nguồn.",
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam (Ảnh 6): I usually go for a walk. Do you like walking?",
+        "opening_hint": "Yes of course, I really like walking.",
+        "model_answer": "Yes of course, I really like walking. After working hard at the company, I often go home, change clothes to go for a walk. This activity helps me relieve stress and feel relaxed. It's also good for my health.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel (Ảnh 6): I like walking but when it rains I get wet. Tell me about a time you had a bad experience while hiking.",
+        "opening_hint": "One day, I decided to walk to a place far from home instead of my usual route.",
+        "model_answer": "One day, I decided to walk to a place far from home instead of my usual route. It suddenly rained but I had forgotten my umbrella. As a result, I got completely wet and fell sick afterward.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle (Ảnh 6): Walking is the best form of exercise. What do you think when many people walk and know it's good for their health?",
+        "opening_hint": "I completely agree with this opinion.",
+        "model_answer": "I completely agree with this opinion. Walking is not only good for health but also keeps you fit. After working hard, your body and mind need refreshing, and walking is an excellent choice to improve that.",
+        "note": ""
+      },
+      {
+        "raw_q": "Sam (Ảnh 7): I often go for a walk. What about you?",
+        "opening_hint": "I also enjoy going for walks, especially in nature.",
+        "model_answer": "I also enjoy going for walks, especially in nature. I find it helps me relax, clear my mind, and stay active. Walking is a peaceful way to connect with the environment.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel (Ảnh 7): I prefer to go to the countryside for a walk. Walking in the city is stressful and noisy. What do you think?",
+        "opening_hint": "The countryside offers a much more peaceful environment for walking compared to the city.",
+        "model_answer": "I agree with you. The countryside offers a much more peaceful environment for walking compared to the city. The noise and traffic in urban areas can make walking stressful and less enjoyable.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle (Ảnh 7): In the past, people walked long distances as part of their lives. These days, they don't walk anymore. Why?",
+        "opening_hint": "These days, many people rely on cars and public transport for convenience and speed.",
+        "model_answer": "These days, many people rely on cars and public transport for convenience and speed. With modern technology, walking has become less necessary for most daily activities, leading to a more sedentary lifestyle.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0018",
+    "source": "real",
+    "status": "ready",
+    "club": "Computer Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: My grandmother doesn't know how to use the computer. Your solutions.",
+        "opening_hint": "Computers can seem complicated at first.",
+        "model_answer": "Computers can seem complicated at first. Teach your grandmother basic skills, such as typing and using the internet. Additionally, you could help her find and join a computer class designed for seniors.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: The last time you used your computer. Your purpose.",
+        "opening_hint": "Yesterday, I used my laptop to organize documents and prepare for an upcoming exam.",
+        "model_answer": "Yesterday, I used my laptop to organize documents and prepare for an upcoming exam. After I finished my study work, I relaxed by watching movies and listening to music for some downtime.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: Nowadays people use computers a lot. This is not good. Your opinion.",
+        "opening_hint": "Computers are widely used in work, study, and entertainment, but people are becoming too dependent on them.",
+        "model_answer": "Computers are widely used in work, study, and entertainment, but people are becoming too dependent on them. This excessive dependence may reduce their creativity, make them less physically active, and limit real social interactions.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0019",
+    "source": "real",
+    "status": "ready",
+    "club": "Debate Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: Hi! Nowadays, there are many ways to update news. How do you keep up with world issues?",
+        "opening_hint": "I mainly follow world issues through reputable online news sources and social media platforms.",
+        "model_answer": "I mainly follow world issues through reputable online news sources and social media platforms. I also enjoy watching documentaries and reading analytical articles to get deeper insights into current global affairs and trends.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: I am going to join a debate in front of 50 people next week. How can I make a good impression?",
+        "opening_hint": "To make a good impression, prepare thoroughly by researching your topic well and practicing your arguments.",
+        "model_answer": "To make a good impression, prepare thoroughly by researching your topic well and practicing your arguments. Maintain confident body language, speak clearly, and engage with the audience effectively to convey your points persuasively.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: Before making a decision about something, you should consider two sides of the problem. What do you think about that?",
+        "opening_hint": "Considering both sides of a problem is crucial for making informed and balanced decisions.",
+        "model_answer": "Considering both sides of a problem is crucial for making informed and balanced decisions. It allows for comprehensive understanding, helps anticipate counter-arguments, and ultimately leads to more thoughtful and effective solutions overall.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0020",
+    "source": "real",
+    "status": "ready",
+    "club": "Film Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: Hi. Welcome to the club. How often do you watch films?",
+        "opening_hint": "I usually watch films about two to three times a week.",
+        "model_answer": "Hi! Thanks for the welcome. I usually watch films about two to three times a week. I enjoy catching up on new releases and revisiting old favorites. How often do you watch movies, and do you have a preferred genre?",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: Hi. Can you remember the first film you watch? What was it like?",
+        "opening_hint": "Yes, I remember the first film I watched was \"The Lion King.\" It was an unforgettable experience with its captivating...",
+        "model_answer": "Yes, I remember the first film I watched was \"The Lion King.\" It was an unforgettable experience with its captivating story and beautiful animation. I was amazed by the characters and the music left a lasting impression.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: What would you like to learn from the film club?",
+        "opening_hint": "I would like to learn more about film analysis and the different techniques used in filmmaking.",
+        "model_answer": "I would like to learn more about film analysis and the different techniques used in filmmaking. I'm also interested in discovering lesser-known films and discussing various genres and directors with fellow members.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0021",
+    "source": "real",
+    "status": "ready",
+    "club": "Film Club (Bản 2)",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: Tell me the last time you watched a movie.",
+        "opening_hint": "Yesterday I watched a movie with my friends at the cinema.",
+        "model_answer": "Yesterday I watched a movie with my friends at the cinema. It was a cartoon. It was about a cat and a mouse. It was very funny. I laughed from the beginning to the end.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: When I watch films, I always fall asleep. What are useful ways to avoid falling asleep when watching movies?",
+        "opening_hint": "I think you should drink coffee or tea to stay awake when watching movies.",
+        "model_answer": "I think you should drink coffee or tea to stay awake when watching movies. Also, you can eat some snacks or talk to other people during the film. Choosing an exciting genre also helps a lot.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: I think films made in the past, like black-and-white films, are outdated and we shouldn't watch them. What do you think?",
+        "opening_hint": "While I understand why some find black-and-white films outdated, I believe they still hold immense artistic value.",
+        "model_answer": "While I understand why some find black-and-white films outdated, I believe they still hold immense artistic value. These classics laid the foundation for modern cinema, and we should appreciate their unique storytelling and aesthetics.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0022",
+    "source": "real",
+    "status": "ready",
+    "club": "Language Club (Bản 1 & Bản 2)",
+    "note": "V1: câu 1–3; V2: câu 4–6; nếu có V3: câu 7–9. Thứ tự theo ảnh trong nguồn.",
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam (Ảnh 2): Why did you choose this course?",
+        "opening_hint": "I choose this course organized by Mr.",
+        "model_answer": "Hello! I choose this course organized by Mr. Alex. I decided to join this course because I knew he was one of the best teachers at my university. It was a great opportunity to improve my English skills.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel (Ảnh 2): How have you found the course so far? What's been difficult?",
+        "opening_hint": "My friend recommended it to me and learning foreign languages is my hobby.",
+        "model_answer": "My friend recommended it to me and learning foreign languages is my hobby. I had read an advertisement about the club on Facebook and Instagram before. Actually, my listening and speaking skills have problems.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle (Ảnh 2): What are you hoping to do when you finish the course?",
+        "opening_hint": "I hope my English skills improve, especially my listening and speaking skills because they are really difficult for me.",
+        "model_answer": "I hope my English skills improve, especially my listening and speaking skills because they are really difficult for me. I will feel more confident when communicating in English with foreigners.",
+        "note": ""
+      },
+      {
+        "raw_q": "Sam (Ảnh 3): I used to learn French and found it very interesting. Tell me about a memory you have with a foreign language?",
+        "opening_hint": "I have a great memory of using English when traveling abroad.",
+        "model_answer": "I have a great memory of using English when traveling abroad. I practiced speaking with locals, which helped me improve my fluency and gave me the confidence to continue learning the language.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel (Ảnh 3): I am very forgetful. Can you give me some tips on how to remember new words?",
+        "opening_hint": "To remember new words, try associating them with images, creating sentences, and reviewing them regularly.",
+        "model_answer": "To remember new words, try associating them with images, creating sentences, and reviewing them regularly. Additionally, flashcards and spaced repetition can also be very helpful for reinforcing memory and building vocabulary over time.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle (Ảnh 3): Some people learn English through videos and reading books. However, there are also many private classes and teachers. What do you think is the most effective way to learn?",
+        "opening_hint": "I believe a combination of methods is most effective for learning English.",
+        "model_answer": "I believe a combination of methods is most effective for learning English. Private classes with teachers provide structure and valuable feedback, while videos and books help with immersion. Therefore, a balanced approach definitely accelerates learning progress.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0023",
+    "source": "real",
+    "status": "ready",
+    "club": "Reading Club (Bản 1 & Bản 2)",
+    "note": "V1: câu 1–3 (ảnh 4). V2: câu 4–5 và câu 3 (ảnh 5), giữ bài mẫu riêng.",
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam (Ảnh 4): What kind of books do you like reading? Why?",
+        "opening_hint": "I love reading travel books because they give me new perspectives and valuable knowledge about cultures around the world.",
+        "model_answer": "I love reading travel books because they give me new perspectives and valuable knowledge about cultures around the world. They also inspire me to explore new places and try different experiences in the future.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel (Ảnh 4): When do you usually read books?",
+        "opening_hint": "I often read books before bedtime since it helps me relax and sleep better.",
+        "model_answer": "I often read books before bedtime since it helps me relax and sleep better. Sometimes, I also enjoy reading at coffee shops on weekends when I want a calm and peaceful atmosphere around me.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle (Ảnh 4 & 5): Children nowadays prefer playing games to reading books. Do you think this is worrying, why?",
+        "opening_hint": "",
+        "model_answer": "It is worrying that children prefer playing games over reading, as reading helps with cognitive development, language skills, and imagination. We should encourage children to balance both activities for their growth.",
+        "note": ""
+      },
+      {
+        "raw_q": "Sam (Ảnh 5): I like reading sports magazines. What genre of books do you like to read? Why?",
+        "opening_hint": "I enjoy reading fiction, especially mystery and fantasy books.",
+        "model_answer": "I enjoy reading fiction, especially mystery and fantasy books. I love how these genres allow me to escape into different worlds and stimulate my imagination with complex plots and characters.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel (Ảnh 5): I have a lot of books for my studies, but I can't remember everything I read. Do you have any suggestions for me?",
+        "opening_hint": "To retain information, try summarizing key points after reading, and review your notes regularly.",
+        "model_answer": "To retain information, try summarizing key points after reading, and review your notes regularly. Additionally, breaking the material into smaller sections and studying in short intervals can significantly improve your memory retention.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0024",
+    "source": "real",
+    "status": "ready",
+    "club": "Business Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: I know there are a lot of successful small businesses these days. Tell me about a successful small business in your area.",
+        "opening_hint": "There is a local shop near my school selling special clothes with outstanding printed symbols.",
+        "model_answer": "There is a local shop near my school selling special clothes with outstanding printed symbols. I visited it as a freshman, and the cheap prices attract many daily visitors. It is quite a unique place.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: I have a friend who wants to open a second coffee shop. She opened her first one a year ago and it was quite successful. What advice do you have to help her be more successful in her second shop?",
+        "opening_hint": "First, I suggest opening a new shop in the city center.",
+        "model_answer": "First, I suggest opening a new shop in the city center. Second, create an eye-catching logo to attract customers. Third, promote your shop on social media platforms like Facebook or Instagram for easy access.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: Can you tell me what qualities and skills are needed to create a successful small business?",
+        "opening_hint": "From my perspective, the most important quality is thinking carefully before making decisions.",
+        "model_answer": "From my perspective, the most important quality is thinking carefully before making decisions. For example, practice critical thinking to prevent problems. Additionally, you need a strong budget to overcome the hardest challenges.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0025",
+    "source": "real",
+    "status": "ready",
+    "club": "Cooking Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: Hi! Welcome to the club. Why did you decide to join the club?",
+        "opening_hint": "I decided to join the club because I wanted to meet new people, learn new skills, and participate in interesting...",
+        "model_answer": "I decided to join the club because I wanted to meet new people, learn new skills, and participate in interesting activities. It seemed like a fun and engaging community to be a part of.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: Hi! What do you think about the club's price/ membership fee?",
+        "opening_hint": "I think the club's membership fee is quite reasonable considering the activities and benefits offered.",
+        "model_answer": "I think the club's membership fee is quite reasonable considering the activities and benefits offered. It is affordable, and the wide variety of events and workshops makes it truly worth the cost for me.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: How often do you go to the club?",
+        "opening_hint": "I usually go to the club twice a week.",
+        "model_answer": "I usually go to the club twice a week. I try to attend the events that interest me most, such as workshops and social gatherings, to make the most of my membership.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0026",
+    "source": "real",
+    "status": "ready",
+    "club": "Garden Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: Describe your garden?",
+        "opening_hint": "My garden is a small, vibrant space filled with colorful roses, fragrant lavender, and a few thriving tomato plants.",
+        "model_answer": "My garden is a small, vibrant space filled with colorful roses, fragrant lavender, and a few thriving tomato plants. I also have a cozy bench where I enjoy watching butterflies. It's my peaceful sanctuary.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: Do people in your country like gardening?",
+        "opening_hint": "Yes, gardening is quite popular!",
+        "model_answer": "Yes, gardening is quite popular! Many people enjoy growing herbs, vegetables, and flowers in their backyards or balconies. It's seen as a relaxing hobby and a great way to connect with nature, even in urban areas.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: What is your favorite season? Why?",
+        "opening_hint": "Spring is definitely my favorite season.",
+        "model_answer": "Spring is definitely my favorite season. Everything awakens with new life, and the garden bursts with fresh blooms and vibrant green. The mild weather is perfect for planting and spending hours outdoors without the intense heat.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0027",
+    "source": "real",
+    "status": "ready",
+    "club": "Home Living Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: You have to stay in the bedroom but have to share with your brother. How do you feel?",
+        "opening_hint": "I have to stay in the bedroom but have to share with my brother.",
+        "model_answer": "I have to stay in the bedroom but have to share with my brother. I feel very happy about that. It made my brother and I become closer and closer to each other.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: It is better to live in the city or in the countryside. Do you agree and Why?",
+        "opening_hint": "It is better to live in the countryside and I agree.",
+        "model_answer": "It is better to live in the countryside and I agree. Because the countryside is very peaceful, fresh air and very friendly people make me feel relaxed. Whenever I have free time, I want to go back to the countryside.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: Nowadays, old buildings are demolished and replaced with modern buildings. I feel we should protect historic buildings. What do you think?",
+        "opening_hint": "Nowadays, old buildings are demolished and replaced with modern buildings.",
+        "model_answer": "Nowadays, old buildings are demolished and replaced with modern buildings. I strongly feel we should protect historic buildings because they represent our cultural heritage. In my opinion, preserving them helps future generations understand and appreciate our history.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0028",
+    "source": "real",
+    "status": "ready",
+    "club": "Museum Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: Tell me the time you went to a museum when you were a kid.",
+        "opening_hint": "When I was in primary school, my parents took me to the Vietnam Museum of Ethnology during the Tet holiday...",
+        "model_answer": "When I was in primary school, my parents took me to the Vietnam Museum of Ethnology during the Tet holiday so that I could understand more about Vietnamese culture. It was a truly memorable and educational experience.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: What do you prefer: A history museum or a Sports museum?",
+        "opening_hint": "If you are a person who loves sports, you should not miss a visit to the Sports museum because you...",
+        "model_answer": "If you are a person who loves sports, you should not miss a visit to the Sports museum because you can learn wonderful things about sports history and understand more about sports.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: Nowadays, many museums use technology to create online exhibitions. Do you think that will be successful?",
+        "opening_hint": "I think online exhibitions using modern technology will be quite successful because they bring people closer to the museum...",
+        "model_answer": "I think online exhibitions using modern technology will be quite successful because they bring people closer to the museum and attract visitors, especially young people. Moreover, everything becomes more vivid and accessible from anywhere in the world.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0029",
+    "source": "real",
+    "status": "ready",
+    "club": "Fitness Club (Bản 1 & Bản 2)",
+    "note": "V1: câu 1–3; V2: câu 4–6; nếu có V3: câu 7–9. Thứ tự theo ảnh trong nguồn.",
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam (Ảnh 1): I live in a tall building, I usually walk downstairs to exercise, how do you usually exercise?",
+        "opening_hint": "I am a sports lover, especially running.",
+        "model_answer": "I am a sports lover, especially running. Therefore, I often go to the park near my house to run every day. Sometimes I also participate in some city races to challenge myself.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel (Ảnh 1): I usually get up early to run in the morning because I usually get tired in the evening. What about you?",
+        "opening_hint": "I am in a similar situation to you.",
+        "model_answer": "I am in a similar situation to you. Morning is a better time for me to run because I have more energy. After working all day, I just want to stay home, relax and watch TV.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle (Ảnh 1): Nowadays, technology makes people's lives easier, but it also makes them lazy and dislike exercise. Do you agree with this opinion?",
+        "opening_hint": "I agree with this point of view.",
+        "model_answer": "I agree with this point of view. Due to the development of technology, many activities like cleaning are done by machines. Therefore, people nowadays rarely go out to exercise because they prefer the conveniences at home.",
+        "note": ""
+      },
+      {
+        "raw_q": "Sam (Ảnh 2): Why do you want to join a fitness club?",
+        "opening_hint": "I want to join a fitness club to improve my physical health and build strength.",
+        "model_answer": "I want to join a fitness club to improve my physical health and build strength. It also provides a great environment to meet like-minded people and stay motivated with diverse classes.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel (Ảnh 2): Give advice for busy people wanting to keep fit.",
+        "opening_hint": "For busy individuals, short, high-intensity workouts are effective.",
+        "model_answer": "For busy individuals, short, high-intensity workouts are effective. Try 30-minute daily exercises like brisk walking or bodyweight routines. Also, integrating small bursts of activity throughout the day, like taking stairs, really adds up and helps maintain fitness levels.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle (Ảnh 2): How to improve the quality of the fitness club?",
+        "opening_hint": "To improve club quality, we should upgrade older equipment to newer models.",
+        "model_answer": "To improve club quality, we should upgrade older equipment to newer models. Regularly gathering member feedback on facilities and classes is also key. Offering more diverse fitness classes and workshops would further enhance member experience and attract new enthusiasts.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0030",
+    "source": "real",
+    "status": "ready",
+    "club": "Photography Club (Bản 1 & Bản 2)",
+    "note": "V1: câu 1–3; V2: câu 4–6; nếu có V3: câu 7–9. Thứ tự theo ảnh trong nguồn.",
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam (Ảnh 3): Hi! Welcome to the club. What is your favorite photo?",
+        "opening_hint": "glad to talk to you.",
+        "model_answer": "Hello, glad to talk to you. I really like a picture of a waterfall in Cao Bang province. I saw it at my friend's house last month, and the majestic scenery made a strong impression on me.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel (Ảnh 3): Hi! What kind of photos do you like to take?",
+        "opening_hint": "I am a big fan of natural beauty, so I mostly take photos of scenery.",
+        "model_answer": "I am a big fan of natural beauty, so I mostly take photos of scenery. I usually capture sunrises, sunsets on the sea, waterfalls in forests, and ripe rice fields. Nature is truly wonderful.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle (Ảnh 3): Is it good to take pictures with the phone?",
+        "opening_hint": "In my perspective, taking pictures with the phone is very convenient.",
+        "model_answer": "In my perspective, taking pictures with the phone is very convenient. Phones are smaller and easier to carry than cameras, so you can capture memorable moments anytime and anywhere. Moreover, modern phones produce high-resolution photos.",
+        "note": ""
+      },
+      {
+        "raw_q": "Sam (Ảnh 4): Hi! Welcome to the club. How to have a beautiful picture?",
+        "opening_hint": "To have a beautiful picture, it is important to focus on lighting, composition, and framing.",
+        "model_answer": "To have a beautiful picture, it is important to focus on lighting, composition, and framing. Additionally, using the right camera settings and editing afterward can greatly enhance the image's overall appeal and quality.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel (Ảnh 4): I often save my photos as files on my computer or print them out. How do you save your photos?",
+        "opening_hint": "I usually save my photos both digitally on cloud storage and on an external hard drive.",
+        "model_answer": "I usually save my photos both digitally on cloud storage and on an external hard drive. I also occasionally print them out to create albums or frame my favorite shots.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle (Ảnh 4): What skills do you need to take good photos?",
+        "opening_hint": "To take good photos, you need skills in composition, understanding lighting, choosing the right angles, and mastering camera settings.",
+        "model_answer": "To take good photos, you need skills in composition, understanding lighting, choosing the right angles, and mastering camera settings. Editing also plays an important role in enhancing the final image.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0031",
+    "source": "real",
+    "status": "ready",
+    "club": "Cinema Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: I like to sit near the screen when I go to the cinema? I never drink or eat anything during the film. What about you?",
+        "opening_hint": "I prefer sitting in the middle for a balanced view, and I always get a large popcorn and a drink.",
+        "model_answer": "That's interesting! I prefer sitting in the middle for a balanced view, and I always get a large popcorn and a drink. It just feels essential for the full cinema experience, even if it can be a bit noisy.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: I don't like watching old back-and-white. They are boring. I prefer modern films, which do you prefer, and why?",
+        "opening_hint": "I understand why some find black-and-white films less engaging.",
+        "model_answer": "I understand why some find black-and-white films less engaging. Personally, I enjoy both modern and classic films. Modern films offer stunning visuals, while older ones provide unique historical and artistic perspectives. It truly depends on my mood.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: Some people say we don't need cinemas anymore. We can watch everything on TV or online at home? What do you think about this?",
+        "opening_hint": "While watching movies at home is convenient, the cinema experience is irreplaceable.",
+        "model_answer": "While watching movies at home is convenient, the cinema experience is irreplaceable. The huge screen, immersive sound, and shared atmosphere create unique magic. It is more than just a film; it is a special communal event.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0032",
+    "source": "real",
+    "status": "ready",
+    "club": "College Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: Hi! Welcome to college. What course are you doing and why did you choose it?",
+        "opening_hint": "I chose it because I'm fascinated by technology and problem-solving.",
+        "model_answer": "Hi! I'm doing Computer Science. I chose it because I'm fascinated by technology and problem-solving. I hope to innovate in software development and contribute to future advancements, learning a lot along the way.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: Welcome! How do you feel about the college so far?",
+        "opening_hint": "far, I'm really enjoying it!",
+        "model_answer": "So far, I'm really enjoying it! The campus is vibrant, and the professors are very engaging. I've already made some great friends and I'm excited for the challenges and opportunities ahead. It's a fantastic environment.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: Did you hear that the college sports club has closed? What do you think about this?",
+        "opening_hint": "Yes, I heard that sad news.",
+        "model_answer": "Yes, I heard that sad news. It is quite disappointing for students who rely on it for physical activity and social interaction. I hope the college considers alternative ways to support student well-being and recreation.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0033",
+    "source": "real",
+    "status": "ready",
+    "club": "Health Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: A: Hi! Welcome to the club. How did you hear about the club?",
+        "opening_hint": "I heard about the club from my friend Mai, who has been a member for months.",
+        "model_answer": "Thanks! I heard about the club from my friend Mai, who has been a member for months. She praised the facilities and variety of classes, especially the swimming pool. I'm excited to join!",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: B: Hi! What do you hope to achieve by joining the club?",
+        "opening_hint": "I hope to improve my overall fitness and maintain a healthy lifestyle.",
+        "model_answer": "I hope to improve my overall fitness and maintain a healthy lifestyle. Specifically, I want to build more strength, increase my stamina, and try some new group exercises. It's also a great way to stay motivated.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: C: What do you think of the health club facilities? Should we change anything?",
+        "opening_hint": "The facilities are quite impressive, especially the modern gym equipment and clean changing rooms.",
+        "model_answer": "The facilities are quite impressive, especially the modern gym equipment and clean changing rooms. One minor suggestion could be to add more lockers, as they seem to fill up quickly during peak hours. Otherwise, everything seems well-maintained and enjoyable.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0034",
+    "source": "real",
+    "status": "ready",
+    "club": "Movie Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: Why did you join the club?",
+        "opening_hint": "The reason why I joined the club is that I want to let my hair down after a slogging day...",
+        "model_answer": "The reason why I joined the club is that I want to let my hair down after a slogging day at work. Besides, joining the club will help me make new friends who have the same passion as me.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: I want to pick up my friend to go to the cinema? Which films should I watch?",
+        "opening_hint": "I highly recommend the film called \"Women\".",
+        "model_answer": "I highly recommend the film called \"Women\". I watched it at the cinema with my friend last week. It tells the story of women who devoted their lives to their family and country during the war. I felt great sympathy.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: What is your favorite kind of film?",
+        "opening_hint": "My favorite kind of film is comedy because it helps me relax after studying at school.",
+        "model_answer": "My favorite kind of film is comedy because it helps me relax after studying at school. For example, I always watch comedies with my sister in the evening. Furthermore, I'm also keen on romantic movies.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0035",
+    "source": "real",
+    "status": "ready",
+    "club": "Nature Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: I went for a walk in the forest last month, and I got lost. Can you tell me about a time when you got lost?",
+        "opening_hint": "Last year, my friends and I visited a remote beach.",
+        "model_answer": "Last year, my friends and I visited a remote beach. After enjoying the view, we wandered off and got lost for a while. It was challenging but an adventure in itself.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: I like visiting the mountains because they are so peaceful. What kinds of places do you like to visit and why?",
+        "opening_hint": "I enjoy visiting places like beaches, forests, and lakes.",
+        "model_answer": "I enjoy visiting places like beaches, forests, and lakes. They provide a peaceful atmosphere where I can relax, enjoy nature, and disconnect from the stress of daily life. It's rejuvenating.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: Large group holidays in areas of natural beauty are becoming more and more popular. I'm not sure that's a good thing. Do you agree? Why or why not?",
+        "opening_hint": "I understand the popularity of large group holidays, but I feel they can impact the environment negatively.",
+        "model_answer": "I understand the popularity of large group holidays, but I feel they can impact the environment negatively. Therefore, smaller and more sustainable trips would better preserve nature while still offering a more personal and meaningful experience.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0036",
+    "source": "real",
+    "status": "ready",
+    "club": "Outdoor Club",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: A: Hi! Welcome to the club. Tell me about the outdoor activities in the bad weather",
+        "opening_hint": "In bad weather, I prefer activities like indoor climbing or bouldering, or even planning future trips.",
+        "model_answer": "In bad weather, I prefer activities like indoor climbing or bouldering, or even planning future trips. For outdoor options, a gentle walk in a well-sheltered forest can still be pleasant, provided proper gear is worn.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: B: Hi! Please give your ideas and advice for hiking?",
+        "opening_hint": "For hiking, always plan your route carefully, check the weather forecast, and wear appropriate footwear.",
+        "model_answer": "For hiking, always plan your route carefully, check the weather forecast, and wear appropriate footwear. Pack enough water, snacks, and a first-aid kit. It's also wise to inform someone of your itinerary for safety.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: C: What are the most popular outdoor activities in your country?",
+        "opening_hint": "A successful writer combines talent with discipline and perseverance.",
+        "model_answer": "A successful writer combines talent with discipline and perseverance. They need a unique voice, a strong command of language, and the ability to connect with readers. Constant practice, feedback, and a willingness to revise are also crucial for growth.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0037",
+    "source": "real",
+    "status": "ready",
+    "club": "Writing Club — V1 (ảnh)",
+    "note": null,
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: A: I usually write at the coffee shop. What about you?",
+        "opening_hint": "I prefer the quiet solitude of my home study.",
+        "model_answer": "I prefer the quiet solitude of my home study. It's where I can fully focus without distractions. Sometimes, I also visit a quiet park bench for inspiration, especially when working on nature-themed poetry.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: B: Do you prefer handwriting or typing?",
+        "opening_hint": "I mostly type nowadays for efficiency and ease of editing.",
+        "model_answer": "I mostly type nowadays for efficiency and ease of editing. However, I still enjoy handwriting for brainstorming or journaling. There's a certain connection to the words when they flow directly from pen to paper, making the creative process more personal.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: C: There are many people who like to write, but only a few become writers. What makes a successful writer?",
+        "opening_hint": "A successful writer combines talent with discipline and perseverance.",
+        "model_answer": "A successful writer combines talent with discipline and perseverance. They need a unique voice, a strong command of language, and the ability to connect with readers. Constant practice, feedback, and a willingness to revise are also crucial for growth.",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wc3_0038",
+    "source": "own",
+    "status": "ready",
+    "club": "Food Club",
+    "version": "Phiên bản 2",
+    "note": "Bài mới do Claude soạn (nguồn docx chỉ ghi \"ảnh nguồn đính kèm để đối chiếu, chưa chép lại thành dữ liệu\", không có câu hỏi/đáp án thật) — theo yêu cầu chủ dự án bổ sung cho đủ, không phải đề thi thật đã có nguồn.",
+    "instruction": "You are communicating online with other members of the club. Reply to their questions. Write in sentences. Use 30–40 words per answer. Recommended time: 10 minutes.",
+    "tasks": [
+      {
+        "raw_q": "Sam: Do you prefer eating at home or going out to a restaurant? Why?",
+        "opening_hint": "I prefer eating at home most of the time.",
+        "model_answer": "I prefer eating at home most of the time. It is cheaper and healthier because I can choose fresh ingredients myself. However, I still enjoy going out to a restaurant occasionally to try new dishes with friends.",
+        "note": ""
+      },
+      {
+        "raw_q": "Miguel: What is a traditional dish from your country that you would recommend to a foreign visitor?",
+        "opening_hint": "I would recommend pho, a traditional Vietnamese noodle soup.",
+        "model_answer": "I would recommend pho, a traditional Vietnamese noodle soup. It has a rich broth with herbs and rice noodles, so visitors can experience the real flavor of Vietnamese cuisine in just one bowl.",
+        "note": ""
+      },
+      {
+        "raw_q": "Michelle: Have you ever tried cooking a dish from another culture? How did it go?",
+        "opening_hint": "Yes, I once tried cooking Italian pasta at home.",
+        "model_answer": "Yes, I once tried cooking Italian pasta at home. It was more difficult than I expected, but the final result tasted delicious. The experience made me more confident about trying other international recipes in the future.",
+        "note": ""
+      }
+    ]
+  }
 ]
