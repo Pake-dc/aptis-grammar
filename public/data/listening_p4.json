@@ -1498,5 +1498,35 @@
    }
   ],
   "audio": "audio/l4_0050.m4a"
+ },
+ {
+  "id": "l4_0051",
+  "source": "real",
+  "status": "ready",
+  "t": "Goal Setting",
+  "script": "When discussing short-term goals, many people mistakenly think they only apply to specific situations or certain types of people. Some believe these goals create pressure and limit creativity, making it seem like they're not worth the effort. However, this view is quite misleading. In reality, short-term goals can actually be very flexible. They allow you to adjust your plans as life changes. For example, if you set a goal to read a few books this month, you might think that's too rigid, but you can easily change that goal if unexpected things come up, like work commitments or social events.\nNow, when we consider setting goals overall, there's a common belief that having too many goals leads to confusion and distraction. Some argue that this approach complicates things and makes it difficult to focus on what really matters. However, this perspective fails to recognize that clear goals actually help prevent mistakes. They provide a sense of direction, guiding our choices. But the irony is that without flexibility, we might miss opportunities for creativity. So, while both short-term and long-term goals can be useful, it's important to strike a balance to avoid feeling overwhelmed.",
+  "q": [
+   {
+    "q": "What does the speaker say about short-term goals?",
+    "o": [
+     "It allows you to be more flexible",
+     "It creates pressure and limits creativity",
+     "It only applies to specific situations or certain types of people"
+    ],
+    "a": 0,
+    "e": "Mục tiêu ngắn hạn giúp linh hoạt điều chỉnh kế hoạch."
+   },
+   {
+    "q": "What is the speaker's opinion about goal setting?",
+    "o": [
+     "It can lead to confusion and distraction",
+     "It can prevent you from making mistakes",
+     "It can bring about opportunities for individuals"
+    ],
+    "a": 1,
+    "e": "Mục tiêu rõ ràng giúp tránh sai lầm, định hướng lựa chọn."
+   }
+  ],
+  "audio": "audio/l4_0051.m4a"
  }
 ]

@@ -494,5 +494,408 @@
     "audio": "audio/s5_bai12_v1_c3.m4a"
    }
   ]
+ },
+ {
+  "id": "s5_bai13_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 13,
+  "topic": "Gia đình đá bóng trước nhà",
+  "img": [
+   "images/speaking_p2/bai13.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture",
+    "starter": "In the picture, I can see a family of four playing football together on the front lawn of their house.",
+    "sample": "This picture was taken on a neat front lawn, in front of a large house with a red tiled roof and a flower bed along the path. In it, I can see a father, a mother, a boy and a girl, all running after a black and white football. The father is about to kick the ball, and the two children are chasing after him, laughing. The mother is wearing a pink T-shirt and white shorts, and she is running just behind them. Everyone looks relaxed and happy, as if it is the end of a warm afternoon. If I were there, I would probably ask to join in and try to steal the ball from the father.",
+    "audio": "audio/s5_bai13_v1_c1.m4a"
+   },
+   {
+    "q": "Tell me about the last time you played a sport with your family.",
+    "starter": "Actually, it was not that long ago, just last month during Tet.",
+    "sample": "Actually, it was not that long ago, just last month during Tet. My whole family went back to my grandparents' house in the countryside, and in the afternoon my cousins and I set up a badminton net in the yard. My uncle joined in too, even though he kept losing on purpose to make the kids laugh. We played until it got dark and the mosquitoes came out. It was simple, but I remember it more than any expensive trip, because everyone was together and nobody was looking at their phone.",
+    "audio": "audio/s5_bai13_v1_c2.m4a"
+   },
+   {
+    "q": "Why is it important for families to spend time together?",
+    "starter": "To me, it is mainly about staying close as people grow busier.",
+    "sample": "To me, it is mainly about staying close as people grow busier. My parents work long hours, and my brother is at university in another city, so our group chat is often the only place we talk during the week. When we do get a weekend together, like cooking dinner or watching a match, it reminds us that we are not just living separate lives under one roof. Without that time, I think family members can become like strangers who happen to share a surname, so making an effort to be together really matters.",
+    "audio": "audio/s5_bai13_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai14_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 14,
+  "topic": "Nhóm bạn ăn tối cùng nhau ở nhà hàng",
+  "img": [
+   "images/speaking_p2/bai14.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture",
+    "starter": "In the picture, I can see a group of six friends having dinner together at a cosy restaurant.",
+    "sample": "This picture was taken inside a cosy restaurant with brick walls and warm string lights hanging from the ceiling. In it, I can see six friends sitting around a wooden table that is full of pasta, pizza, salad and drinks. One woman in the middle is passing a bowl of pasta across the table, and everyone is laughing at the same time, as if someone has just made a joke. Two of them are holding glasses of white wine, and there are a few bottles of beer on the table too. If I were there, I would probably reach for that pizza first.",
+    "audio": "audio/s5_bai14_v1_c1.m4a"
+   },
+   {
+    "q": "Tell me about the last time you had a meal with your friends.",
+    "starter": "That would be two weekends ago, when four of us met up at a hotpot place.",
+    "sample": "That would be two weekends ago, when four of us met up at a hotpot place near my office. We had not all seen each other since we graduated, so we spent almost three hours there, mostly talking instead of eating. The broth went cold twice because we kept forgetting about it. We ended up planning a short trip together for next year before we even finished the meal. It reminded me how a simple dinner can turn into the best part of the week when it is with the right people.",
+    "audio": "audio/s5_bai14_v1_c2.m4a"
+   },
+   {
+    "q": "Why do people like eating out with friends?",
+    "starter": "For most people, it is less about the food itself and more about the company.",
+    "sample": "For most people, it is less about the food itself and more about the company. Sitting across from someone at a restaurant gives you time to actually talk, without the distractions of cooking or cleaning up. It also feels like an occasion, even a cheap meal, because you have dressed up a little and gone somewhere together. In a busy city, booking a table is often the easiest way to guarantee that friends will actually show up and stay for a few hours, instead of cancelling at the last minute.",
+    "audio": "audio/s5_bai14_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai15_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 15,
+  "topic": "Ba cậu bé đá bóng trên sân đất",
+  "img": [
+   "images/speaking_p2/bai15.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture",
+    "starter": "In the picture, I can see three young boys playing football together on a dusty field.",
+    "sample": "This picture was taken on a dusty, open field surrounded by tall trees and a low concrete wall, with a few bicycles parked against it. In it, I can see three boys, all wearing bright T-shirts in blue, red and white, chasing after a worn football with orange cones marking out their pitch. The boy in blue is dribbling the ball while the other two run close behind, and dust is rising from the ground under their feet. All three of them are smiling, clearly enjoying the game even though there is no proper grass pitch. If I were there, I would probably want to be the goalkeeper.",
+    "audio": "audio/s5_bai15_v1_c1.m4a"
+   },
+   {
+    "q": "Did you play football when you were a child?",
+    "starter": "Yes, constantly, pretty much every afternoon after school.",
+    "sample": "Yes, constantly, pretty much every afternoon after school. There was an empty plot of land near my house, not unlike the one in this picture, and a group of us would meet there with one battered ball that somebody's older brother had given away. We did not have real goals, just two school bags placed a few metres apart. Looking back, I think I learned more about teamwork from those games than from almost anything else at that age, even though none of us were particularly good players.",
+    "audio": "audio/s5_bai15_v1_c2.m4a"
+   },
+   {
+    "q": "Why is it good for children to play sports?",
+    "starter": "Beyond the obvious fitness side, I think it teaches children how to lose gracefully.",
+    "sample": "Beyond the obvious fitness side, I think it teaches children how to lose gracefully. In a match, you cannot always win, and learning to accept that without giving up is a useful lesson for later life. Sport also forces children away from screens and into the fresh air, which matters more now than it did a generation ago. And it builds friendships quickly, since kicking a ball around with someone is often all it takes to turn a classmate into a real friend.",
+    "audio": "audio/s5_bai15_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai16_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 16,
+  "topic": "Bố và con gái cùng làm bánh",
+  "img": [
+   "images/speaking_p2/bai16.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture",
+    "starter": "In the picture, I can see a father and his young daughter baking cookies together in the kitchen.",
+    "sample": "This picture was taken in a bright, modern kitchen with white cabinets and a large window looking out onto a garden. In it, I can see a father and his daughter standing at the kitchen island, which is covered in flour. The little girl, who has curly hair and is wearing a purple T-shirt, is using a cookie cutter to shape the dough, while her father sprinkles more flour over it with a smile. Behind them there is a glass bowl of batter, a carton of eggs, and a tray already filled with star and heart shaped cookies ready for the oven. If I were there, I would probably want to taste the dough before it is even baked.",
+    "audio": "audio/s5_bai16_v1_c1.m4a"
+   },
+   {
+    "q": "Tell me about a time you cooked with a family member.",
+    "starter": "That would be last Sunday, when my mother and I made spring rolls together.",
+    "sample": "That would be last Sunday, when my mother and I made spring rolls together for a small family gathering. She rolled them much faster than me, and kept teasing me because mine kept falling apart. We spent almost two hours in the kitchen, and the radio was playing in the background the whole time. By the end my hands smelled of garlic for the rest of the day, but it was worth it, because everyone finished the plate within minutes at dinner.",
+    "audio": "audio/s5_bai16_v1_c2.m4a"
+   },
+   {
+    "q": "Why is it important for parents to spend time with their children?",
+    "starter": "I think the main reason is that children learn far more from doing things together than from being told what to do.",
+    "sample": "I think the main reason is that children learn far more from doing things together than from being told what to do. Baking, like in this picture, teaches patience and following steps, without it feeling like a lesson at all. It also gives parents and children something ordinary to talk about later, long after the cookies are gone. In families where both parents work long hours, these small shared activities are often what the children remember most clearly as adults, more than any expensive gift.",
+    "audio": "audio/s5_bai16_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai17_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 17,
+  "topic": "Cặp đôi leo núi ngắm thung lũng",
+  "img": [
+   "images/speaking_p2/bai17.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture",
+    "starter": "In the picture, I can see a young couple standing on a rocky mountain peak, looking out over a wide valley.",
+    "sample": "This picture was taken on a rocky mountain peak, high above a wide green valley with a river winding through it and clouds drifting below. In it, I can see a man and a woman wearing hiking jackets and carrying backpacks. The woman, in a light blue jacket and white cap, is pointing towards the distant mountains, and the man beside her, in a red jacket, is looking in the same direction. They both appear to have just reached the top after a long climb, since the surrounding peaks and forest stretch out below them. If I were there, I would probably need a few minutes to catch my breath before enjoying the view.",
+    "audio": "audio/s5_bai17_v1_c1.m4a"
+   },
+   {
+    "q": "Have you ever been hiking? Tell me about it.",
+    "starter": "Yes, once, when I climbed Fansipan with two university friends.",
+    "sample": "Yes, once, when I climbed Fansipan with two university friends two years ago. We started early in the morning and it took almost six hours to reach the top, with my legs shaking by the final section. The weather turned cold and foggy near the summit, so we could barely see anything at first, until the clouds suddenly cleared for about ten minutes. That short view of the mountains below made the whole exhausting climb feel completely worth it.",
+    "audio": "audio/s5_bai17_v1_c2.m4a"
+   },
+   {
+    "q": "Why do people enjoy outdoor adventures like hiking?",
+    "starter": "Mostly, I think it is the sense of achievement that keeps people coming back.",
+    "sample": "Mostly, I think it is the sense of achievement that keeps people coming back. Reaching a summit after hours of effort gives a kind of satisfaction that sitting at home never can. It also pulls people away from their phones and daily worries, since you have to focus on the path in front of you. On top of that, the views from places like this are simply impossible to get anywhere else, so for many people it becomes almost addictive once they have experienced it once.",
+    "audio": "audio/s5_bai17_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai18_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 18,
+  "topic": "Cặp đôi leo núi chụp ảnh phong cảnh",
+  "img": [
+   "images/speaking_p2/bai18.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture",
+    "starter": "In the picture, I can see a couple standing on a mountain trail, with the man taking a photo while the woman points towards the lake below.",
+    "sample": "This picture was taken on a narrow rocky trail on the side of a mountain, with pine trees on one side and a deep blue lake visible far below on the other. In it, I can see a man in a blue jacket holding up a camera to take a photo, while the woman next to him, in a red jacket, is pointing towards the mountains in the distance and smiling. Both of them are carrying backpacks and wearing proper hiking boots, suggesting they have been walking for some time. Snow-capped peaks rise up behind them under a partly cloudy sky. If I were there, I would probably ask to see the photo straight after it was taken.",
+    "audio": "audio/s5_bai18_v1_c1.m4a"
+   },
+   {
+    "q": "Do you like taking photos when you travel? Why?",
+    "starter": "Yes, I take far too many, if I am honest.",
+    "sample": "Yes, I take far too many, if I am honest. Whenever I travel somewhere new, like my trip to Da Lat last year, I end up with hundreds of photos of the same waterfall from slightly different angles. Part of it is wanting to remember the details, since memory alone tends to fade quickly. The other part is simply wanting to share the moment with friends who could not come along, even though I know a photo never fully captures how it actually felt standing there.",
+    "audio": "audio/s5_bai18_v1_c2.m4a"
+   },
+   {
+    "q": "Why do people like to keep photos of their trips?",
+    "starter": "I suppose photos work almost like proof that something good actually happened.",
+    "sample": "I suppose photos work almost like proof that something good actually happened, rather than just a story that gets exaggerated over time. Looking back at old travel photos also brings back small details you would otherwise forget completely, like the weather or what you were wearing. For many people, a wall or album of travel photos becomes a kind of personal record of their lives, showing where they have been and who they were with at each stage.",
+    "audio": "audio/s5_bai18_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai19_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 19,
+  "topic": "Cặp đôi ngồi sofa, người dùng laptop người đọc báo",
+  "img": [
+   "images/speaking_p2/bai19.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture",
+    "starter": "In the picture, I can see a couple sitting together on a sofa, with the man using a laptop and the woman reading a newspaper.",
+    "sample": "This picture was taken in a cosy living room with cream-coloured sofas, a bookshelf in the background and a small coffee table in front. In it, I can see a man and a woman sitting side by side. The man, wearing a green jumper, is typing on a laptop resting on his knees and smiling slightly, while the woman beside him is holding open a large newspaper and reading it closely. On the coffee table there are two mugs of what looks like coffee or tea, along with a small potted plant. Everything about the scene looks calm and unhurried, like a quiet morning at home. If I were there, I would probably be the one reading the newspaper.",
+    "audio": "audio/s5_bai19_v1_c1.m4a"
+   },
+   {
+    "q": "How do you usually relax at home?",
+    "starter": "Honestly, most evenings I just end up reading something on my phone or a book.",
+    "sample": "Honestly, most evenings I just end up reading something on my phone or a book, usually on the sofa with the television on quietly in the background. On weekends it is a bit different, since I try to cook something slightly more complicated than usual, which somehow feels relaxing even though it is still work. I rarely just sit and do nothing, though, because my mind tends to wander back to things I still need to finish.",
+    "audio": "audio/s5_bai19_v1_c2.m4a"
+   },
+   {
+    "q": "Why is it important to relax after work?",
+    "starter": "Without some downtime, I think people simply carry stress from one day into the next.",
+    "sample": "Without some downtime, I think people simply carry stress from one day into the next, and it builds up until even small problems start to feel overwhelming. A quiet evening, even one as ordinary as the scene in this picture, gives the brain a chance to slow down before the next day starts. It also tends to make people easier to live with, since nobody wants to come home to someone who is permanently tired and short-tempered because they never properly switch off.",
+    "audio": "audio/s5_bai19_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai20_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 20,
+  "topic": "Hai bạn nhỏ học vẽ tranh",
+  "img": [
+   "images/speaking_p2/bai20.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture",
+    "starter": "In the picture, I can see two young boys sitting at a table, painting pictures together in an art classroom.",
+    "sample": "This picture was taken inside a bright art classroom, with children's drawings of flowers and animals pinned all over the walls, and shelves full of paints and brushes behind the boys. In it, I can see two boys sitting opposite each other at a small white table. The boy on the left, wearing a yellow T-shirt, is carefully painting an orange sun onto his paper, while the boy on the right, in a green T-shirt, is smiling and painting a green landscape. Between them there are trays of watercolours, a jar of brushes standing in cloudy water, and an eraser. If I were there, I would probably paint something much messier than either of them.",
+    "audio": "audio/s5_bai20_v1_c1.m4a"
+   },
+   {
+    "q": "Did you enjoy art classes when you were young?",
+    "starter": "I did, actually, far more than most of my other school subjects.",
+    "sample": "I did, actually, far more than most of my other school subjects. I was never particularly talented at drawing, but I liked that there was no single correct answer, unlike maths or spelling tests. My favourite memory is painting a poster for a school festival with two classmates, and we ended up covered in paint by the end of it. Looking back, that freedom to make mistakes without being marked wrong was probably what I enjoyed the most.",
+    "audio": "audio/s5_bai20_v1_c2.m4a"
+   },
+   {
+    "q": "Why is it good for children to learn art?",
+    "starter": "For one thing, it gives children a way to express feelings they cannot yet put into words.",
+    "sample": "For one thing, it gives children a way to express feelings they cannot yet put into words, which matters a lot at a young age. Art also encourages patience, since a painting cannot be finished in thirty seconds the way a game on a tablet can. Beyond that, sitting side by side painting, as the two boys are doing in this picture, naturally teaches children to share materials and enjoy a quiet activity together, rather than always competing.",
+    "audio": "audio/s5_bai20_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai21_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 21,
+  "topic": "Hai cô gái đi mua sắm quần áo",
+  "img": [
+   "images/speaking_p2/bai21.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture",
+    "starter": "In the picture, I can see two young women taking a selfie together while shopping for clothes, holding several shopping bags.",
+    "sample": "This picture was taken inside a clothing shop, with racks of jackets, scarves and coats visible on both sides in the background. In it, I can see two women holding up a phone to take a selfie, both smiling broadly at the camera. The woman on the left has long brown hair and is wearing a denim jacket, while the woman on the right has blonde hair and a grey striped jumper. Between them they are holding at least three shopping bags, in red, green and patterned pink, suggesting they have already bought quite a lot. If I were there, I would probably be the one carrying the heaviest bag.",
+    "audio": "audio/s5_bai21_v1_c1.m4a"
+   },
+   {
+    "q": "Tell me about the last time you went shopping with a friend.",
+    "starter": "That was about three weeks ago, at a shopping mall downtown.",
+    "sample": "That was about three weeks ago, at a shopping mall downtown, when my friend needed a new outfit for a wedding. We ended up spending almost the whole afternoon there, going in and out of nearly every shop on one floor. I was supposed to be helping her choose, but somehow I also walked out with two new shirts I had not planned on buying at all. By the end, my legs were aching more than they do after a gym session.",
+    "audio": "audio/s5_bai21_v1_c2.m4a"
+   },
+   {
+    "q": "Why do people like shopping with friends?",
+    "starter": "Mainly, I think it is because a friend gives you honest feedback you would not get shopping alone.",
+    "sample": "Mainly, I think it is because a friend gives you honest feedback you would not get shopping alone, since a shop mirror alone can be misleading. It also turns a fairly boring errand into something closer to a social outing, with coffee breaks in between stores. For a lot of people, like the two women in this picture, the shopping itself almost becomes secondary to the chatting and the photos taken along the way.",
+    "audio": "audio/s5_bai21_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai22_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 22,
+  "topic": "Hai doanh nhân ngồi chờ, một người đọc báo một người dùng điện thoại",
+  "img": [
+   "images/speaking_p2/bai22.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture",
+    "starter": "In the picture, I can see two businessmen sitting on a bench in an office lobby, one reading a newspaper and the other looking at his phone.",
+    "sample": "This picture was taken in a spacious, modern office lobby with floor-to-ceiling glass windows and a polished concrete floor. In it, I can see two men in dark suits sitting next to each other on a wooden bench. The older man on the left is holding open a newspaper, reading it with a serious expression, while the younger man beside him, with a leather briefcase resting against his leg, is looking down at his phone. In the background, two other people can be seen walking through the lobby. If I were there, I would probably be checking my phone too, out of nerves.",
+    "audio": "audio/s5_bai22_v1_c1.m4a"
+   },
+   {
+    "q": "Tell me about a time you had to wait for something.",
+    "starter": "That would be at a hospital, a few months ago, waiting for a routine check-up.",
+    "sample": "That would be at a hospital, a few months ago, waiting for a routine check-up that ended up taking almost two hours longer than expected. I had brought a book, like the newspaper in this picture, but I barely read three pages because I kept glancing up every time a name was called. By the time it was finally my turn, I had drunk three cups of water from boredom alone. It taught me to always bring something more absorbing next time.",
+    "audio": "audio/s5_bai22_v1_c2.m4a"
+   },
+   {
+    "q": "Why do people get impatient while waiting?",
+    "starter": "I think it mostly comes down to feeling like time is being wasted.",
+    "sample": "I think it mostly comes down to feeling like time is being wasted, especially when there is no clear idea of how much longer it will take. Not knowing whether it will be five minutes or an hour makes it far harder to relax than the waiting itself. Phones have probably made this worse in some ways too, since people are used to instant replies and have less patience for delays, even small ones like the two men in this picture are facing.",
+    "audio": "audio/s5_bai22_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai23_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 23,
+  "topic": "Nhóm bạn học nhóm ở quán cà phê",
+  "img": [
+   "images/speaking_p2/bai23.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture",
+    "starter": "In the picture, I can see a group of four students studying together at a table in a coffee shop.",
+    "sample": "This picture was taken inside a cosy coffee shop, with hanging lamps, potted plants and a barista working behind the counter in the background. In it, I can see four students sitting around a wooden table covered in open notebooks, textbooks and iced coffees. One woman is pointing at something on a laptop screen, while the man next to her writes notes, and the other two students, one holding a highlighter, are listening closely. Through the window on the left, people can be seen walking along the street outside. If I were there, I would probably be the one distracted by my coffee instead of the notes.",
+    "audio": "audio/s5_bai23_v1_c1.m4a"
+   },
+   {
+    "q": "Do you prefer studying alone or with friends? Why?",
+    "starter": "It really depends on the subject, but for exam revision I actually prefer studying with others.",
+    "sample": "It really depends on the subject, but for exam revision I actually prefer studying with others, similar to the group in this picture. When I study alone, I tend to skip the parts I find difficult, but in a group someone always asks the question I was avoiding. Last semester, four of us met at a cafe almost every weekend before finals, and explaining a topic out loud to the others helped me understand it far better than just rereading my notes silently.",
+    "audio": "audio/s5_bai23_v1_c2.m4a"
+   },
+   {
+    "q": "Why do many students like studying in cafes?",
+    "starter": "Partly it is the atmosphere, since a cafe feels more alive than a silent library.",
+    "sample": "Partly it is the atmosphere, since a cafe feels more alive than a silent library, which actually helps some people concentrate rather than distracting them. The background noise and the smell of coffee make long study sessions feel a little less like a chore. There is also a practical side to it, since a cafe gives a group of friends somewhere comfortable to sit for hours, order drinks, and spread out their books without anyone telling them to be quiet.",
+    "audio": "audio/s5_bai23_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai24_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 24,
+  "topic": "Phòng họp vui vẻ đập tay ăn mừng",
+  "img": [
+   "images/speaking_p2/bai24.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture",
+    "starter": "In the picture, I can see a group of six colleagues in a meeting room, clapping and high-fiving each other happily.",
+    "sample": "This picture was taken inside a bright, modern meeting room, with a whiteboard and tall glass windows overlooking the city in the background. In it, I can see six colleagues sitting around a long white table, with two laptops and several notebooks placed in front of them. Two women in the middle are leaning across the table to high-five each other, both laughing, while the other four colleagues around them are clapping and smiling. It looks as though they have just received some good news, perhaps about a project or a deal that has finally succeeded. If I were there, I would probably be clapping the loudest, even if I was not entirely sure what had just happened.",
+    "audio": "audio/s5_bai24_v1_c1.m4a"
+   },
+   {
+    "q": "Tell me about a time you succeeded at work or school.",
+    "starter": "That would be last year, when our small team finally finished a project we had struggled with for months.",
+    "sample": "That would be last year, when our small team finally finished a project we had struggled with for months, after two earlier versions had both been rejected. When our manager told us the final version had been approved, everyone in the room actually stood up and clapped, almost exactly like the scene in this picture. It was a small success by most standards, but after so many late evenings working on it, it genuinely felt like a huge relief.",
+    "audio": "audio/s5_bai24_v1_c2.m4a"
+   },
+   {
+    "q": "Why is it important to celebrate success with colleagues?",
+    "starter": "I think it mainly reminds everyone that the hard work was actually noticed.",
+    "sample": "I think it mainly reminds everyone that the hard work was actually noticed, rather than just quietly moving on to the next task. Celebrating together, even with something as small as a round of applause, also strengthens the sense that the whole team achieved it, not just one person. Without moments like that, long stressful projects can start to feel pointless, so I think celebrating success is just as important as managing failure properly.",
+    "audio": "audio/s5_bai24_v1_c3.m4a"
+   }
+  ]
+ },
+ {
+  "id": "s5_bai25_v1",
+  "source": "own",
+  "status": "ready",
+  "t": "s5",
+  "n": 25,
+  "topic": "Phóng viên phỏng vấn trên đường phố",
+  "img": [
+   "images/speaking_p2/bai25.webp"
+  ],
+  "q": [
+   {
+    "q": "Describe the picture",
+    "starter": "In the picture, I can see a female reporter interviewing a businessman on a busy city street, with a cameraman filming them.",
+    "sample": "This picture was taken on a busy city street, lined with tall glass office buildings and crowded with pedestrians and traffic in the background. In it, I can see a woman in a bright red blazer holding out a microphone towards a man in a dark suit, who appears to be answering her question while gesturing with his hand. Just behind the woman, a cameraman in a grey jacket is holding a large professional camera on his shoulder, filming the interview. Yellow taxis and buses can be seen passing by on the road beside them. If I were there, I would probably be too nervous to answer clearly in front of a camera.",
+    "audio": "audio/s5_bai25_v1_c1.m4a"
+   },
+   {
+    "q": "Have you ever been interviewed? Tell me about it.",
+    "starter": "Only once, for a short segment on local television during a school event.",
+    "sample": "Only once, for a short segment on local television during a school event, when a reporter asked a few of us about a charity fair we had organised. I remember my hands were shaking slightly, even though the questions were quite simple. I ended up repeating myself a little, but thankfully it was only on air for about ten seconds. Watching it back later, I was surprised at how nervous I sounded compared to how calm I thought I felt at the time.",
+    "audio": "audio/s5_bai25_v1_c2.m4a"
+   },
+   {
+    "q": "Why is it important for journalists to interview people?",
+    "starter": "I think interviews give a story a human voice that plain facts alone cannot provide.",
+    "sample": "I think interviews give a story a human voice that plain facts alone cannot provide. Hearing someone explain their own experience, like the businessman in this picture, often makes a news report feel more trustworthy and easier to understand than a written statement. Interviews also allow journalists to ask follow-up questions on the spot, which can reveal details that would never appear in a prepared press release, so they remain one of the most important tools in honest reporting.",
+    "audio": "audio/s5_bai25_v1_c3.m4a"
+   }
+  ]
  }
 ]

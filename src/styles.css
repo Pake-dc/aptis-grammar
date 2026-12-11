@@ -364,6 +364,10 @@ nav.bottom-nav button[aria-current="true"] b {
   color: #fff;
 }
 
+.top .m {
+  color: rgba(255, 255, 255, 0.85);
+}
+
 .timer {
   display: inline-flex;
   align-items: center;

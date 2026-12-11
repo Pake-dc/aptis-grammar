@@ -3797,5 +3797,325 @@
   "script": "Hi Emma, it's Lucy. I hope you're doing well! I need a small favor from you today. Could you pick up my sister after school? She'll be standing at the school gate at 3 P.M. She looks just like me, so you'll recognize her easily. I have a meeting, and I won't make it in time. Thank you so much! Let me know if that's okay with you.",
   "e": "Transcript chỉ nói ngoại hình giống nhau, không xác nhận tính cách giống nhau. B là đáp án nguồn, cần đối chiếu.",
   "audio": "audio/l1_0263.m4a"
+ },
+ {
+  "no": 264,
+  "q": "Max is calling his friend. How much can Max pay for the computer?",
+  "vi": "Mua máy tính cũ - trả giá",
+  "o": [
+   "350 pounds",
+   "250 pounds",
+   "150 pounds"
+  ],
+  "a": 1,
+  "script": "It's me, Max. I'm calling about the computer that you are selling. You see, my computer is old and slow. I can't play any games on it anymore, and would like to replace it with a new one. How much do you offer? I can pay 250 pounds. This afternoon. I'm busy but we can discuss this tomorrow morning. Is that okay? Call me back soon.",
+  "id": "l1_0264",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0264.m4a"
+ },
+ {
+  "no": 265,
+  "q": "A man is talking to the shopping assistant. What color top does he buy?",
+  "vi": "Mua áo - màu sắc, cỡ áo",
+  "o": [
+   "black",
+   "green",
+   "blue"
+  ],
+  "a": 0,
+  "script": "Hello, I would like to buy a top, please. Sure. Do you have anything particular in mind? I like the design of that green one over there. Do you have it in blue? Maybe, what size are you? I am wearing large. Let me see. Oh, we have that one in blue, but small; the red and black ones, however, are available in large. Red is not my cup of tea. Well, I will go with the other option, then.",
+  "id": "l1_0265",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0265.m4a"
+ },
+ {
+  "no": 266,
+  "q": "Two people are talking about meeting for dinner. What time does Ahmed meet Rose?",
+  "vi": "Hẹn ăn tối - đổi giờ",
+  "o": [
+   "half past seven",
+   "quarter to eight",
+   "quarter past seven"
+  ],
+  "a": 1,
+  "script": "Rose, it's Ahmed. What time should we meet for dinner tonight? How about we meet at quarter past seven? Oh wait, I just remembered, I have a meeting ending at half past seven. Let's make it quarter to eight instead so we could have 15 minutes to travel. Does that work for you?",
+  "id": "l1_0266",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0266.m4a"
+ },
+ {
+  "no": 267,
+  "q": "A man is talking about the city concert. How will the concert end?",
+  "vi": "Concert thành phố - tiết mục kết thúc",
+  "o": [
+   "A surprise performance",
+   "Special offers",
+   "City's favorite group"
+  ],
+  "a": 2,
+  "script": "Welcome to the park. We extend our thanks to local businesses for sponsoring this free concert event. Be sure to check out their special offers. The concert will open with an orchestra performing traditional songs, and this year is especially exciting as many school orchestras are joining in. Following that there will be a surprise talent performance which has been praised by critics as a highlight of the show, leading up to a closing performance by the local favorite boy band. While entry is free, seating is limited. You can reserve tickets online, especially for elderly guests or young children. A standing area will also be available for those who want to enjoy the rhythm and dance along.",
+  "id": "l1_0267",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0267.m4a"
+ },
+ {
+  "no": 268,
+  "q": "A man is ordering a drink. What does he want?",
+  "vi": "Gọi đồ uống - thời tiết nóng",
+  "o": [
+   "Beer",
+   "Water",
+   "Iced tea"
+  ],
+  "a": 2,
+  "script": "Hi there. I'm really thirsty. Can I have a drink, please? I was thinking about getting a beer, but it's a bit too early for that. Water sounds good, but I'm in the mood for something cooler. I'll go with an iced tea, please. That sounds perfect for this weather.",
+  "id": "l1_0268",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0268.m4a"
+ },
+ {
+  "no": 269,
+  "q": "A man is talking about his trip. What did he enjoy last year?",
+  "vi": "Chuyến đi năm ngoái - hoạt động yêu thích",
+  "o": [
+   "Go cycling",
+   "Go for a walk",
+   "Go picnic"
+  ],
+  "a": 0,
+  "script": "Last year, I had an amazing trip. One of the best things I enjoyed was going cycling in the countryside. The views were stunning, and it felt great to be outdoors. I also went for a walk a few times, but cycling really allowed me to explore more areas. We even had a picnic one day, which was lovely too.",
+  "id": "l1_0269",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0269.m4a"
+ },
+ {
+  "no": 270,
+  "q": "Vincent is calling James. Why does Vincent call James?",
+  "vi": "Gọi bạn cũ - rủ đi uống",
+  "o": [
+   "To arrange meeting",
+   "To say hello",
+   "To suggest a drink"
+  ],
+  "a": 2,
+  "script": "Hi James, it's Vincent. I just wanted to check in and see how you're doing. It's been a while since we got caught up. How about we grab a drink later? I know a great new place that has very nice tea. You should definitely try it next time you visit me. Text me back.",
+  "id": "l1_0270",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0270.m4a"
+ },
+ {
+  "no": 271,
+  "q": "Jana is talking to her friend. What does Jana's sister look like?",
+  "vi": "Nhờ gửi đồ - nhận diện em gái",
+  "o": [
+   "Short",
+   "Tall",
+   "Curly hair"
+  ],
+  "a": 0,
+  "script": "Hey, could you do me a favor? My sister is waiting outside and I need you to give her my book. She's the one who is short and has straight hair, so you can't miss her. I also think she's wearing a blue jacket today. If you see her, just hand it to her and I'll be so grateful. Thanks for helping me out.",
+  "id": "l1_0271",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0271.m4a"
+ },
+ {
+  "no": 272,
+  "q": "Mary is talking to her friend about her new home. What does she ask her friend about?",
+  "vi": "Nhà mới - hỏi mua bàn ở đâu",
+  "o": [
+   "Where to buy a new table",
+   "The furniture",
+   "Mirror"
+  ],
+  "a": 0,
+  "script": "Hi Ivan, it's Mary. I just moved into my new house. I want something nice for the dining area. I also saw a cute coffee shop nearby, and I'm thinking about getting a mirror for the living room. I need to get some furniture, especially a coffee table. Do you know where to buy one?",
+  "id": "l1_0272",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0272.m4a"
+ },
+ {
+  "no": 273,
+  "q": "A woman is talking about her job. What encouraged her to become a scientist?",
+  "vi": "Nghề khoa học - cảm hứng từ hòn đá",
+  "o": [
+   "The computer",
+   "Her mother",
+   "A large stone"
+  ],
+  "a": 2,
+  "script": "I always loved science, but there was a moment that really encouraged me to become a scientist. I remember when I was a child, I found a large stone during a school trip. It sparked my curiosity about geology. My mother also inspired me to explore my interests in science. Of course, I use the computer a lot now for my research, but that stone was the beginning.",
+  "id": "l1_0273",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0273.m4a"
+ },
+ {
+  "no": 274,
+  "q": "Anna is calling her brother Max. What does Anna do later in the afternoon?",
+  "vi": "Nhờ đón con - bận việc công ty",
+  "o": [
+   "Hang out with friends",
+   "Stay late at the office",
+   "Pick up her kids"
+  ],
+  "a": 1,
+  "script": "Hey Max, it's Anna. I wanted to ask you for a favor this afternoon. I have to stay late at the office to finish some work. Could you please pick up my kids from school? After that, I know you'll want to hang out with your friends, so feel free to take them along. I really appreciate your help.",
+  "id": "l1_0274",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0274.m4a"
+ },
+ {
+  "no": 275,
+  "q": "A man calls the teleshop. What is the teleshop number?",
+  "vi": "Gọi tổng đài - số điện thoại",
+  "o": [
+   "102030",
+   "201030",
+   "301020"
+  ],
+  "a": 1,
+  "script": "Hello, I need to call the teleshop for some information. My phone is not working. Can you remind me of the number? I think it starts with 20 or 10 or 30, something. Is it 102030 or 301020? No, wait, I remember now. It's 201030. I really need to order that new gadget. Thanks for your help.",
+  "id": "l1_0275",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0275.m4a"
+ },
+ {
+  "no": 276,
+  "q": "A man is talking to a waiter. What drink does the man choose?",
+  "vi": "Gọi nước trong quán - thời tiết nóng",
+  "o": [
+   "Milk tea",
+   "Hot tea",
+   "Iced tea"
+  ],
+  "a": 2,
+  "script": "So, what do you recommend? I usually go for a hot tea, especially when it's chilly, but it's so warm today. I'm in the mood for something refreshing. Maybe milk tea. Actually, I think I'll just get iced tea instead. That sounds perfect for this kind of weather.",
+  "id": "l1_0276",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0276.m4a"
+ },
+ {
+  "no": 277,
+  "q": "A man is reading the news about a housing development plan. How many new houses are going to be built?",
+  "vi": "Tin tức - kế hoạch xây nhà mới",
+  "o": [
+   "2500",
+   "1500",
+   "2000"
+  ],
+  "a": 2,
+  "script": "I just heard the news that the local authority is planning to build 2000 new houses. I remember they were initially saying it would only be 1500. But then I heard someone mention 2500. That's quite a jump. I wonder how this will affect the neighborhood. Will it bring in more families or just more traffic? It'll be interesting to see how it all unfolds.",
+  "id": "l1_0277",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0277.m4a"
+ },
+ {
+  "no": 278,
+  "q": "Two friends are talking with each other. What did they both buy?",
+  "vi": "Hai người bạn - đi mua sắm",
+  "o": [
+   "Clothes",
+   "Tea",
+   "Cakes"
+  ],
+  "a": 0,
+  "script": "M: I just got back from shopping. I found a great jacket, and also picked up some nice tea. What kind of jacket did you get? W: It's a stylish leather jacket. I think it'll be perfect for the fall. What about you? M: I bought a cozy sweater and also grabbed a delicious cake. W: Sounds great, those are perfect for this weather. M: Thanks, I'm excited to try the cake later. Looks like we both made good choices today. W: Absolutely, new clothes and tasty treats for the chilly days ahead.",
+  "id": "l1_0278",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0278.m4a"
+ },
+ {
+  "no": 279,
+  "q": "Tom is calling his mom. Who is visiting Tom this weekend?",
+  "vi": "Gọi mẹ - ai sẽ đến thăm",
+  "o": [
+   "His mother and uncle",
+   "His sister and children",
+   "His mother and sister"
+  ],
+  "a": 1,
+  "script": "Hey Mom, are you coming over this weekend? I'd really love to see you. What? You're busy, that's too bad. But at least my sister is visiting with her kids, I'm excited about that. Is her uncle coming with her too? Oh, he's not. That's a shame. Hopefully you can all get together next time.",
+  "id": "l1_0279",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0279.m4a"
+ },
+ {
+  "no": 280,
+  "q": "A woman is discussing with her team. How many chairs does she need?",
+  "vi": "Họp nhóm - chuẩn bị ghế ngồi",
+  "o": [
+   "12",
+   "15",
+   "20"
+  ],
+  "a": 2,
+  "script": "Hi everyone, as we get ready for the meeting, I need to confirm how many seats we need. I've counted 12 people on the list, so I was thinking of setting up 15 chairs. Oh wait, I just remembered, there might be a few guests joining us. Let's go ahead and set up 20 chairs to be safe. Does that work for everyone?",
+  "id": "l1_0280",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0280.m4a"
+ },
+ {
+  "no": 281,
+  "q": "A woman is going home after shopping. What did she buy?",
+  "vi": "Đi mua sắm - chọn đồ cho chuyến đi",
+  "o": [
+   "A dress",
+   "A blouse",
+   "A hat"
+  ],
+  "a": 0,
+  "script": "I just went shopping because I'm getting ready for a trip. At first, I wanted to buy a hat, but then I realized I could borrow one from a friend. I was really torn between a dress and a blouse. I love the style of the blouse, but in the end I chose the dress because it fits me better. I can't wait to wear it on my trip.",
+  "id": "l1_0281",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0281.m4a"
+ },
+ {
+  "no": 282,
+  "q": "A woman is talking about her babysitter. How old is the babysitter?",
+  "vi": "Người trông trẻ - bao nhiêu tuổi",
+  "o": [
+   "20",
+   "21",
+   "22"
+  ],
+  "a": 1,
+  "script": "Whenever my husband and I want to go out, we always leave our child with the babysitter. She is 21 years old and a responsible college student. I feel very comfortable knowing she takes great care of our child; she plays with them, helps with homework, and makes sure they are safe. It really gives us peace of mind to enjoy our time together.",
+  "id": "l1_0282",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0282.m4a"
+ },
+ {
+  "no": 283,
+  "q": "A woman is calling her son. What time will the mother meet the son?",
+  "vi": "Gọi con - hẹn giờ gặp nhau",
+  "o": [
+   "3 o'clock",
+   "4 o'clock",
+   "5 o'clock"
+  ],
+  "a": 0,
+  "script": "Hi sweetheart, I just wanted to tell you that we'll meet at 3 o'clock when you finish school. After that, I can take you to your soccer club at 4 o'clock. If you need anything, just let me know and I can pick it up for you. Then we can head out to dinner at 5 o'clock. Looking forward to seeing you.",
+  "id": "l1_0283",
+  "source": "real",
+  "status": "ready",
+  "audio": "audio/l1_0283.m4a"
  }
 ]
