@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { audioCtrl, mmss } from '../audio';
-import { PART_META, SKILL_NAMES } from '../data';
+import { PART_FILE, PART_META, SKILL_NAMES } from '../data';
 import type { RunState } from '../types';
 import { ConfirmDialog } from './Icons';
 import { QuestionBody } from './QuestionBody';
@@ -20,15 +20,23 @@ export const Runner: React.FC<{
       ? Math.max(0, Math.ceil((run.end - Date.now()) / 1000))
       : Math.floor((Date.now() - run.t0) / 1000);
 
+  const totalMin = run.mock ? run.secs.reduce((a, s) => a + (s.min || 0), 0) : 0;
+  const totalEnd = run.tAll && totalMin ? run.tAll + totalMin * 60000 : 0;
+  const calcTotalLeft = () =>
+    totalEnd ? Math.max(0, Math.ceil((totalEnd - Date.now()) / 1000)) : 0;
+
   const [leftSec, setLeftSec] = useState<number>(calcLeft);
+  const [totalLeftSec, setTotalLeftSec] = useState<number>(calcTotalLeft);
   const [confirmMsg, setConfirmMsg] = useState<string | null>(null);
   const [confirmAction, setConfirmAction] = useState<'quit' | 'nextSec' | null>(null);
 
   useEffect(() => {
     setLeftSec(calcLeft());
+    setTotalLeftSec(calcTotalLeft());
     const id = window.setInterval(() => {
       const v = calcLeft();
       setLeftSec(v);
+      setTotalLeftSec(calcTotalLeft());
       if (run.end && v <= 0) {
         window.clearInterval(id);
         audioCtrl.stop();
@@ -39,6 +47,7 @@ export const Runner: React.FC<{
       if (document.visibilityState === 'visible') {
         const v = calcLeft();
         setLeftSec(v);
+        setTotalLeftSec(calcTotalLeft());
         if (run.end && v <= 0) {
           audioCtrl.stop();
           onNextSection();
@@ -50,7 +59,7 @@ export const Runner: React.FC<{
       window.clearInterval(id);
       document.removeEventListener('visibilitychange', onVis);
     };
-  }, [run.s, run.end, run.t0]);
+  }, [run.s, run.end, run.t0, run.tAll]);
 
   const updateItem = (patch: Partial<typeof it>) => {
     const nextSecs = run.secs.map((s, si) =>
@@ -70,10 +79,17 @@ export const Runner: React.FC<{
     updateItem({ a: nextA, checked: shouldAutoCheck ? true : it.checked });
   };
 
-  const handleMoveR2 = (idx: number, dir: -1 | 1) => {
-    const ord = [...(it.ord || [0, 1, 2, 3, 4])];
-    [ord[idx], ord[idx + dir]] = [ord[idx + dir], ord[idx]];
-    updateItem({ ord });
+  const handlePlaceR2 = (origIdx: number) => {
+    const placed = [...(it.placed || [])];
+    if (placed.includes(origIdx) || placed.length >= 5) return;
+    placed.push(origIdx);
+    updateItem({ placed });
+  };
+
+  const handleRemoveR2 = (pos: number) => {
+    const placed = [...(it.placed || [])];
+    placed.splice(pos, 1);
+    updateItem({ placed });
   };
 
   const handleNext = () => {
@@ -103,6 +119,9 @@ export const Runner: React.FC<{
 
   const partKind = PART_META[it.t].k;
   const canCheck = !run.mock && !it.checked && it.t !== 'l1' && partKind !== 'w' && partKind !== 's';
+  const isExamTask = PART_FILE[it.t] === undefined && (partKind === 'w' || partKind === 's');
+  const hasScore = typeof it.a.score === 'number';
+  const blockNext = isExamTask && !hasScore;
 
   return (
     <>
@@ -126,8 +145,15 @@ export const Runner: React.FC<{
               Mục {run.i + 1}/{sec.items.length}
             </div>
           </div>
-          <span className={`timer ${run.end && leftSec < 60 ? 'low' : ''}`}>
-            {mmss(leftSec)}
+          <span style={{ display: 'grid', gap: 4, justifyItems: 'end' }}>
+            <span className={`timer ${run.end && leftSec < 60 ? 'low' : ''}`}>
+              {mmss(leftSec)}
+            </span>
+            {totalEnd ? (
+              <span className={`timer ${totalLeftSec < 60 ? 'low' : ''}`} style={{ fontSize: 12, padding: '0.3rem 0.6rem' }}>
+                Tổng {mmss(totalLeftSec)}
+              </span>
+            ) : null}
           </span>
         </div>
         <div className="bar">
@@ -145,7 +171,8 @@ export const Runner: React.FC<{
         mock={run.mock}
         playerKey={`run_${run.s}_${run.i}_${it.d.id}`}
         onAnswer={handleAnswer}
-        onMoveR2={handleMoveR2}
+        onPlaceR2={handlePlaceR2}
+        onRemoveR2={handleRemoveR2}
         onPlayCount={() => updateItem({ plays: (it.plays || 0) + 1 })}
       />
 
@@ -159,7 +186,12 @@ export const Runner: React.FC<{
             Kiểm tra đáp án
           </button>
         ) : null}
-        <button type="button" className="btn" onClick={handleNext}>
+        {blockNext ? (
+          <p className="m" style={{ textAlign: 'center' }}>
+            Nhập điểm AI chấm ở trên để chuyển tiếp.
+          </p>
+        ) : null}
+        <button type="button" className="btn" disabled={blockNext} onClick={handleNext}>
           {!last
             ? 'Tiếp theo'
             : run.s < run.secs.length - 1

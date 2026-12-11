@@ -65,6 +65,7 @@ export const App: React.FC = () => {
     null
   );
   const [mockDetail, setMockDetail] = useState<MockConfig | null>(null);
+  const [showScoreInfo, setShowScoreInfo] = useState(false);
   const [run, setRun] = useState<RunState | null>(null);
   const [loading, setLoading] = useState(false);
   const [errMsg, setErrMsg] = useState<string | null>(null);
@@ -120,7 +121,7 @@ export const App: React.FC = () => {
       ...s,
       items: s.items.map((it) => {
         if (it.t === 'r2') {
-          return { ...it, ord: it.ord || shuf([0, 1, 2, 3, 4]) };
+          return { ...it, ord: it.ord || shuf([0, 1, 2, 3, 4]), placed: it.placed || [] };
         }
         if ((it.t === 'g' || it.t === 'l1') && !it.ord) {
           const d = it.d as GrammarItem | ListeningP1Item;
@@ -143,6 +144,7 @@ export const App: React.FC = () => {
       i: 0,
       end: firstSec.min ? now + firstSec.min * 60000 : 0,
       t0: now,
+      tAll: now,
       done: false,
       mock: Boolean(opts.mock),
       key: opts.key,
@@ -173,14 +175,22 @@ export const App: React.FC = () => {
       const [ok, tot] = sum[k]!;
       sc[k] = Math.round((ok / tot) * 50);
     }
-    const pend = [
-      ...new Set(
-        allItems
-          .filter((i) => PART_FILE[i.t] === undefined)
-          .map((i) => PART_META[i.t].k)
-          .filter((k): k is SkillCode => k === 'w' || k === 's')
-      ),
-    ];
+    // Đề thi viết/nói thật (w1-w4/w5/s1-4, không gồm Thư viện Club wc1-4): điểm nhập trực tiếp
+    // dưới từng bài ("Nhập điểm AI") khi đang làm, gộp lại thành điểm trung bình của kỹ năng.
+    const examTasks = allItems.filter((i) => PART_FILE[i.t] === undefined);
+    const pend: SkillCode[] = [];
+    for (const k of ['w', 's'] as SkillCode[]) {
+      const tasks = examTasks.filter((i) => PART_META[i.t].k === k);
+      if (!tasks.length) continue;
+      const scores = tasks
+        .map((i) => i.a.score)
+        .filter((v): v is number => typeof v === 'number');
+      if (scores.length === tasks.length) {
+        sc[k] = Math.round(scores.reduce((a, v) => a + v, 0) / scores.length);
+      } else {
+        pend.push(k);
+      }
+    }
     const h: HistoryEntry = {
       n: current.name,
       d: today(),
@@ -198,6 +208,7 @@ export const App: React.FC = () => {
         id: x.d.id,
         a: x.a,
         ord: x.ord,
+        placed: x.placed,
       })),
     };
     updateState((prev) => {
@@ -214,7 +225,6 @@ export const App: React.FC = () => {
       h,
       pend,
       sum,
-      step: pend.length ? 'ai' : '',
     });
     window.scrollTo(0, 0);
   };
@@ -308,7 +318,7 @@ export const App: React.FC = () => {
       for (const item of h.items || []) {
         const d = await findItemById(item.t, item.id);
         if (d) {
-          resolved.push({ t: item.t, d, a: item.a || {}, ord: item.ord });
+          resolved.push({ t: item.t, d, a: item.a || {}, ord: item.ord, placed: item.placed });
         }
       }
       setRun({
@@ -631,6 +641,23 @@ export const App: React.FC = () => {
             </div>
           </>
         ) : null}
+        <button
+          type="button"
+          className="btn alt"
+          style={{ marginBottom: 10 }}
+          onClick={() => setShowScoreInfo((v) => !v)}
+        >
+          {showScoreInfo ? 'Ẩn' : 'ℹ️ Cách tính điểm Aptis'}
+        </button>
+        {showScoreInfo ? (
+          <div className="why" style={{ marginBottom: 12 }}>
+            Aptis ESOL General chấm 4 kỹ năng Nghe/Đọc/Viết/Nói, mỗi kỹ năng 0–50 điểm, cộng lại
+            tối đa 200 điểm rồi quy đổi ra bậc CEFR chung (A0–C) theo mốc điểm thấp nhất của từng
+            kỹ năng trong 4 kỹ năng đó. Ngữ pháp và Từ vựng là phần luyện thêm, không tính vào bậc
+            CEFR. Viết và Nói do AI/giám khảo chấm chủ quan nên app chỉ ước tính dựa trên điểm bạn
+            nhập lại sau khi nhờ AI chấm.
+          </div>
+        ) : null}
         <button type="button" className="btn" onClick={() => goTab('mock')}>
           Kiểm tra ngay
         </button>
@@ -677,19 +704,6 @@ export const App: React.FC = () => {
             <ResultView
               run={run}
               hist={state.hist}
-              onSetStep={(step) => setRun({ ...run, step })}
-              onUpdateAiScore={(k, val) => {
-                if (!run.h) return;
-                const nextSc = { ...run.h.sc };
-                if (val === undefined) delete nextSc[k];
-                else nextSc[k] = val;
-                const updatedH = { ...run.h, sc: nextSc };
-                updateState((prev) => ({
-                  ...prev,
-                  hist: prev.hist.map((item) => (item === run.h ? updatedH : item)),
-                }));
-                setRun({ ...run, h: updatedH });
-              }}
               onOpenHistory={openHistory}
               onGoResults={() => goTab('res')}
             />

@@ -50,6 +50,7 @@ export function saveActiveSession(run: RunState | null): void {
       i: run.i,
       end: run.end,
       t0: run.t0,
+      tAll: run.tAll,
       mock: run.mock,
       key: run.key,
       secs: run.secs.map((sec) => ({
@@ -60,6 +61,7 @@ export function saveActiveSession(run: RunState | null): void {
           id: it.d.id,
           a: it.a,
           ord: it.ord,
+          placed: it.placed,
           checked: it.checked,
           plays: it.plays,
         })),
@@ -95,6 +97,7 @@ export async function restoreActiveSession(): Promise<RunState | null> {
           d,
           a: it.a || {},
           ord: it.ord,
+          placed: it.placed,
           checked: it.checked,
           plays: it.plays,
         });
@@ -109,6 +112,7 @@ export async function restoreActiveSession(): Promise<RunState | null> {
       i: Math.min(saved.i, secs[saved.s].items.length - 1),
       end: saved.end,
       t0: saved.t0,
+      tAll: saved.tAll,
       done: false,
       mock: saved.mock,
       key: saved.key,

@@ -1,4 +1,4 @@
-import { PART_META, SKILL_NAMES } from './data';
+import { PART_META } from './data';
 import type {
   GrammarItem,
   HistoryEntry,
@@ -8,7 +8,6 @@ import type {
   ReadingP1Item,
   ReadingP3Item,
   RunItem,
-  RunSection,
   SkillCode,
   WritingSpeakingTask,
 } from './types';
@@ -34,7 +33,8 @@ export function grade(it: RunItem): [number, number] | null {
     return [it.a[0] === d.a ? 1 : 0, 1];
   }
   if (t === 'r2') {
-    const correct = it.ord ? it.ord.filter((v, i) => v === i).length : 0;
+    const seq = it.placed && it.placed.length ? it.placed : it.ord;
+    const correct = seq ? seq.filter((v, i) => v === i).length : 0;
     return [correct, 5];
   }
   if (PART_META[t].k === 'w' || PART_META[t].k === 's') return null;
@@ -94,24 +94,3 @@ export function fields(it: RunItem): Array<[string, string, boolean?]> {
   ];
 }
 
-export function aiText(secs: RunSection[], k: SkillCode): string {
-  const header = `Bạn là giám khảo Aptis ESOL General, kỹ năng ${SKILL_NAMES[k]}. Chấm theo thang 0–50, nêu bậc CEFR ước tính, lỗi sai, cách sửa và câu trả lời mẫu. Giải thích bằng tiếng Việt.${
-    k === 's' ? ' Tôi sẽ trả lời từng câu bằng giọng nói, chờ tôi nói xong rồi mới chấm.' : ''
-  }\n\n`;
-  const body = secs
-    .flatMap((s) => s.items)
-    .filter((i) => PART_META[i.t].k === k)
-    .map((i) => {
-      const ws = i.d as WritingSpeakingTask;
-      const ans =
-        k === 'w'
-          ? '\n\nBài làm của tôi:\n' +
-            fields(i)
-              .map(([l], j) => `${l}\n→ ${i.a[j] || '(bỏ trống)'}`)
-              .join('\n')
-          : '';
-      return `== ${PART_META[i.t].n} ==\n${ws.x.join('\n')}${ans}`;
-    })
-    .join('\n\n');
-  return header + body;
-}

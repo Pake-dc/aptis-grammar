@@ -292,15 +292,44 @@ const SpeakingTopicPractice: React.FC<{ data: SpeakingTopicItem }> = ({ data }) 
   );
 };
 
+const ScoreInput: React.FC<{
+  rev: boolean;
+  value: number | string | undefined;
+  onAnswer: (key: string, val: number | string | undefined) => void;
+}> = ({ rev, value, onAnswer }) => (
+  <label className="row" style={{ marginTop: 10 }}>
+    <b className="grow">Nhập điểm AI chấm (0–50)</b>
+    <input
+      type="number"
+      inputMode="numeric"
+      min={0}
+      max={50}
+      disabled={rev}
+      style={{ width: 88 }}
+      placeholder="0–50"
+      value={typeof value === 'number' ? value : ''}
+      onChange={(e) => {
+        if (e.target.value === '') {
+          onAnswer('score', undefined);
+          return;
+        }
+        const v = Math.min(50, Math.max(0, Math.round(Number(e.target.value))));
+        onAnswer('score', v);
+      }}
+    />
+  </label>
+);
+
 export const QuestionBody: React.FC<{
   it: RunItem;
   rev: boolean;
   mock: boolean;
   playerKey: string;
   onAnswer: (key: string, val: number | string | undefined) => void;
-  onMoveR2?: (idx: number, dir: -1 | 1) => void;
+  onPlaceR2?: (origIdx: number) => void;
+  onRemoveR2?: (pos: number) => void;
   onPlayCount?: () => void;
-}> = ({ it, rev, mock, playerKey, onAnswer, onMoveR2, onPlayCount }) => {
+}> = ({ it, rev, mock, playerKey, onAnswer, onPlaceR2, onRemoveR2, onPlayCount }) => {
   const t = it.t;
 
   if (t === 'g' || t === 'l1') {
@@ -397,7 +426,10 @@ export const QuestionBody: React.FC<{
 
   if (t === 'r2') {
     const d = it.d as ReadingP2Item;
-    const ord = it.ord || [0, 1, 2, 3, 4];
+    const poolOrd = it.ord || [0, 1, 2, 3, 4];
+    // Tương thích dữ liệu lịch sử cũ (chưa có placed): coi ord lúc đó là đã xếp đủ 5 vị trí.
+    const placed = it.placed && it.placed.length ? it.placed : rev ? poolOrd : it.placed || [];
+    const pool = poolOrd.filter((v) => !placed.includes(v));
     return (
       <>
         <h2 style={{ marginTop: 4 }}>{d.t}</h2>
@@ -407,39 +439,46 @@ export const QuestionBody: React.FC<{
           </span>
         ) : null}
         <div className="card fixed">{d.f}</div>
-        {ord.map((v, i) => {
-          const cls = rev ? (v === i ? 'ok' : 'no') : '';
+        {[0, 1, 2, 3, 4].map((i) => {
+          const v = placed[i];
+          const cls = rev && v !== undefined ? (v === i ? 'ok' : 'no') : '';
+          if (v === undefined) {
+            return (
+              <div className="card ord empty" key={i}>
+                <span className="n">{i + 1}</span>
+                <span className="grow m">Chạm câu bên dưới để xếp vào đây</span>
+              </div>
+            );
+          }
           return (
-            <div className={`card ord ${cls}`} key={i}>
+            <button
+              type="button"
+              className={`card ord ${cls}`}
+              key={i}
+              disabled={rev}
+              onClick={() => onRemoveR2?.(i)}
+            >
               <span className="n">{i + 1}</span>
               <span className="grow">{d.s[v]}</span>
-              {rev ? (
-                <span className="st">{v === i ? '✓' : '✕'}</span>
-              ) : onMoveR2 ? (
-                <span className="mv">
-                  <button
-                    type="button"
-                    className="ib sm"
-                    disabled={i === 0}
-                    aria-label={`Đưa câu ${i + 1} lên`}
-                    onClick={() => onMoveR2(i, -1)}
-                  >
-                    ↑
-                  </button>
-                  <button
-                    type="button"
-                    className="ib sm"
-                    disabled={i === ord.length - 1}
-                    aria-label={`Đưa câu ${i + 1} xuống`}
-                    onClick={() => onMoveR2(i, 1)}
-                  >
-                    ↓
-                  </button>
-                </span>
-              ) : null}
-            </div>
+              {rev ? <span className="st">{v === i ? '✓' : '✕'}</span> : <span className="handle">⠿</span>}
+            </button>
           );
         })}
+        {!rev && pool.length ? (
+          <div className="card">
+            <p className="m" style={{ marginBottom: 8 }}>
+              Chạm câu đúng thứ tự để xếp vào ô trống bên trên:
+            </p>
+            <div className="r2pool">
+              {pool.map((v) => (
+                <button type="button" key={v} className="r2chip" onClick={() => onPlaceR2?.(v)}>
+                  <span className="handle">⠿</span>
+                  {d.s[v]}
+                </button>
+              ))}
+            </div>
+          </div>
+        ) : null}
         {rev ? (
           <div className="why">
             <div>
@@ -695,6 +734,11 @@ export const QuestionBody: React.FC<{
       : `Chụp màn hình khung đề này, nói câu trả lời của bạn trước AI chat bất kỳ (ChatGPT, Gemini…), xin chấm theo thang điểm Aptis ${partLabel} (0–50 điểm). Nhập điểm AI trả về vào bài kiểm tra sau khi nộp bài.`;
 
   if (PART_META[t].k === 'w') {
+    const flds = fields(it);
+    // Tránh lặp lại câu hỏi: dòng nào trong đề đã dùng nguyên văn làm nhãn ô trả lời bên dưới
+    // (Part 1, Part 3) thì không hiện lại ở đoạn đề chung nữa.
+    const fieldLabels = new Set(flds.map(([label]) => label));
+    const introLines = ws.x.filter((line) => !fieldLabels.has(line));
     return (
       <div className="card">
         <span className="tag">
@@ -710,12 +754,12 @@ export const QuestionBody: React.FC<{
         {ws.img.map((src, idx) => (
           <img key={idx} className="pic" src={`./data/${src}`} alt="Ảnh đề bài" />
         ))}
-        {ws.x.map((line, idx) => (
+        {introLines.map((line, idx) => (
           <p key={idx} style={{ marginTop: 6 }}>
             {line}
           </p>
         ))}
-        {fields(it).map(([label, hint, oneLine], i) => {
+        {flds.map(([label, hint, oneLine], i) => {
           const val = String(it.a[i] || '');
           return (
             <React.Fragment key={i}>
@@ -743,6 +787,7 @@ export const QuestionBody: React.FC<{
         <div className="why" style={{ marginTop: 12 }}>
           {aiHint}
         </div>
+        <ScoreInput rev={rev} value={it.a.score} onAnswer={onAnswer} />
       </div>
     );
   }
@@ -778,6 +823,7 @@ export const QuestionBody: React.FC<{
         <div className="why" style={{ marginTop: 12 }}>
           {aiHint}
         </div>
+        <ScoreInput rev={rev} value={it.a.score} onAnswer={onAnswer} />
       </div>
       <SpeakingTimer prep={prep} speak={speak} />
     </>

@@ -248,6 +248,8 @@ export interface RunItem {
   d: AnyItemData;
   a: Record<string, number | string | undefined>;
   ord?: number[];
+  /** r2: thứ tự câu người dùng đã chạm xếp vào ô (chỉ số gốc trong d.s), theo đúng vị trí ô. */
+  placed?: number[];
   checked?: boolean;
   plays?: number;
 }
@@ -263,6 +265,7 @@ export interface StoredItem {
   id: string;
   a: Record<string, number | string | undefined>;
   ord?: number[];
+  placed?: number[];
 }
 
 export interface HistoryEntry {
@@ -293,6 +296,7 @@ export interface ActiveSession {
       id: string;
       a: Record<string, number | string | undefined>;
       ord?: number[];
+      placed?: number[];
       checked?: boolean;
       plays?: number;
     }>;
@@ -301,6 +305,7 @@ export interface ActiveSession {
   i: number;
   end: number;
   t0: number;
+  tAll?: number;
   mock: boolean;
   key?: string;
 }
@@ -312,10 +317,11 @@ export interface RunState {
   i: number;
   end: number;
   t0: number;
+  /** Mốc bắt đầu toàn bộ bài thi (không đổi khi sang phần mới) — dùng cho đồng hồ đếm tổng. */
+  tAll?: number;
   done: boolean;
   mock: boolean;
   key?: string;
-  step?: 'ai' | '';
   h?: HistoryEntry;
   pend: SkillCode[];
   sum: Partial<Record<SkillCode, [number, number]>>;

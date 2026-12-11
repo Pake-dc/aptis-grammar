@@ -7,6 +7,19 @@ thêm dòng mới ở trên cùng.
 
 ---
 
+- **2026-12-11** — Task 10: chủ dự án gửi 9 ảnh chụp, yêu cầu 7 thay đổi giao diện. (1) Đọc Part 2:
+  thay nút ↑↓ bằng kiểu "chạm để xếp" (ô trống + khu câu nguồn xáo trộn), thêm field `placed` cho
+  RunItem, `grade()` ưu tiên đọc `placed` fallback `ord` (không ảnh hưởng lịch sử cũ). (2) Viết Part
+  1/3: sửa lỗi câu hỏi hiện lặp 2 lần (đề chung + nhãn ô trả lời) — lọc trùng theo đúng văn bản. (3)
+  Thêm ô nhập điểm AI (0-50) ngay dưới mỗi bài Viết/Nói thật (không áp dụng Thư viện Club). (4) Xoá
+  hẳn trang "Chấm Viết và Nói" riêng (step 'ai' của RunState/ResultView) vì điểm giờ nhập ngay lúc
+  làm bài; điểm kỹ năng w/s tính trung bình các điểm đã nhập trong phiên. (5) Khoá nút Tiếp
+  theo/Nộp bài ở bài Viết/Nói thật tới khi nhập điểm AI. (6) Thêm đồng hồ đếm tổng thời lượng cả bài
+  thi thử bên cạnh đồng hồ từng phần (2 ô). (7) Thay danh sách dài "Xem lại và giải thích" (liệt kê
+  mọi câu) bằng 1 nút "Xem lại N câu sai" mở ô duyệt từng câu sai có Câu trước/Câu tiếp. (8) Thêm nút
+  giải thích ngắn cách tính điểm Aptis ở tab Kết quả. Test bằng Chrome headless/CDP tự viết: chạm xếp
+  câu đúng/sai đều hoạt động, nút Nộp bài khoá/mở đúng theo điểm AI, 2 đồng hồ cùng hiện — 0 lỗi
+  console. `tsc -b` + `npm run build` + `check_data.py` đều PASS (không đổi dữ liệu, chỉ đổi UI/logic).
 - **2026-12-11** — Task 9: nguồn mới `Writing.docx`. Rà soát trùng với 16 đề cũ bằng so khớp fuzzy —
   kết luận **không trùng** (chỉ trùng tên chủ đề "club" theo quy ước APTIS, câu hỏi khác nhau), không
   xoá/thay đề cũ nào. Parse 1936 dòng docx (2 định dạng khác nhau ở Part 2) thành "Thư viện Club" mới
