@@ -167,6 +167,10 @@ export async function loadHotTopics(): Promise<HotTopics> {
   return fetchJson<HotTopics>('hot_topics.json');
 }
 
+export async function loadPartCounts(): Promise<Partial<Record<PartCode, number>>> {
+  return fetchJson<Partial<Record<PartCode, number>>>('part_counts.json');
+}
+
 export async function loadPartData(t: PartCode): Promise<{ own: AnyItemData[]; real: AnyItemData[] }> {
   if (t === 'w5') {
     // Chưa có ảnh nguồn cho các bài này — không đưa vào danh sách để tránh mở

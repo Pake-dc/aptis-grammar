@@ -112,3 +112,13 @@ tạo audio sau này (bài mới) theo đúng chuẩn nhẹ, không quay lại 9
    thật — xác nhận giọng vẫn rõ, không méo/rè (AC-6.9).
 6. `du -sh public/data/audio` sau khi tạo lại — xác nhận giảm đáng kể so với 178 MB hiện tại.
 7. `python3 tools/check_data.py` và `npm run build` pass.
+
+## Kết quả triển khai 2026-12-11
+
+- `public/sw.js` dùng cache-first cho JS/CSS có hash, stale-while-revalidate cho JSON, network-first có fallback cache sau 1,5 giây cho HTML. Cache là `aptis-shell-v4`. Lúc cài đặt, SW lưu cùng HTML và đúng hai asset có hash mà HTML tham chiếu để tránh trang trắng nếu mất mạng ngay sau lần mở đầu. Đã xử lý `Vary: Origin` ở request module.
+- `index.html` tải Google Fonts bằng `media="print"` rồi chuyển sang `all` khi tải xong; có đường dự phòng `<noscript>`.
+- `tools/gen_part_counts.mjs` dùng chính `getTopics()` của app để sinh `public/data/part_counts.json` lúc build. `App.tsx` chỉ tải metadata khi mở kỹ năng; JSON đầy đủ chỉ tải khi mở Part. `npm run check:data` kiểm tra metadata không bị cũ.
+- `tools/gen_audio.py` tạo AAC mono 24 kHz/36 kbps với `faststart`; `CLAUDE.md` ghi chuẩn mới. Trong lúc task 7 đồng thời bổ sung câu hỏi, tổng số audio tăng từ 272 lên 332. Đã tạo lại và thay thế các file chuẩn cũ còn lại; kiểm tra toàn bộ 332 file đều là mono 24 kHz, không thiếu tham chiếu, tổng thư mục `public/data/audio/` là **65 MB**.
+- Kiểm tra local bằng Chromium: mất mạng sau lần mở đầu vẫn mở được app; JS/CSS nằm trong SW cache; mở màn Nghe chỉ tải `part_counts.json`, chọn Part 2 mới tải `listening_p2.json`; JSON sửa trên server hiện ở lần mở kế tiếp; server cố tình trễ 4 giây nhưng HTML cache hiện sau khoảng 1,75 giây.
+- So sánh 20–25 giây audio cũ/mới ở 5 phần l1/l2/l3/l4/s5 bằng Whisper `base.en`: transcript nhận dạng trùng nhau (độ tương đồng từ = 1,0). Đây là kiểm tra độ rõ lời nói tự động; **QC vẫn cần nghe A/B trên iPhone thật** để xác nhận cảm nhận âm thanh, đặc biệt méo/rè.
+- `npm run build`, `npm run check:data`, `node --check public/sw.js`, `git diff --check` đạt. Chưa deploy trong lượt Dev này.

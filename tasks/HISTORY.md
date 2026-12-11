@@ -7,6 +7,7 @@ thêm dòng mới ở trên cùng.
 
 ---
 
+- **2026-12-11** — Dev (Codex): triển khai task 6. SW cache-first cho asset có hash, SWR cho JSON, HTML timeout 1,5 giây; sửa lỗi trang trắng offline do module script có `Vary: Origin`; font tải không chặn render; số chủ đề lấy từ metadata sinh tự động. Audio hiện 332/332 file mono 24 kHz, 65 MB sau khi task 7 bổ sung dữ liệu song song. Build, kiểm tra dữ liệu, kiểm tra browser offline/SWR/timeout và ASR A/B 5 phần đạt; chờ QC nghe trên iPhone thật.
 - **2026-12-10** — BA: nhận góp ý kỹ thuật chi tiết từ chủ dự án về hiệu năng (4 điểm: SW network-first
   toàn bộ, font chặn render, tải hết JSON 1 kỹ năng khi chỉ cần đếm số lượng, audio 96kbps/44.1kHz quá
   nặng). Tự xác minh lại từng điểm trong code trước khi ghi spec (không chép nguyên văn không kiểm

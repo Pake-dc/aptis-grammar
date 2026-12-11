@@ -8,6 +8,7 @@ import {
   getTopics,
   loadAllForMock,
   loadExams,
+  loadPartCounts,
   loadPartData,
   MOCK_CONFIGS,
   PART_META,
@@ -83,14 +84,11 @@ export const App: React.FC = () => {
 
   useEffect(() => {
     if (!sk) return;
-    const ps = (Object.keys(PART_META) as PartCode[]).filter((t) => PART_META[t].k === sk);
-    Promise.all(ps.map(async (t) => [t, (await getTopics(t)).length] as const))
-      .then((entries) => {
-        const next: Partial<Record<PartCode, number>> = {};
-        for (const [t, count] of entries) next[t] = count;
-        setPartCounts(next);
-      })
-      .catch(() => {});
+    let active = true;
+    loadPartCounts()
+      .then((counts) => { if (active) setPartCounts(counts); })
+      .catch(() => { if (active) setPartCounts({}); });
+    return () => { active = false; };
   }, [sk]);
 
   useEffect(() => {

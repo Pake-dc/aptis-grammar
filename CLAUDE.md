@@ -15,6 +15,7 @@
 - Audio luyện nghe/nói: **chuẩn duy nhất là `tools/gen_audio.py` dùng edge-tts**
   (Microsoft Edge Neural TTS, qua `.venv/bin/python tools/gen_audio.py`), giọng
   chính `en-GB-SoniaNeural`, tốc độ chậm hơn ~12% (`RATE = "-12%"`) cho dễ nghe.
+  File đầu ra là AAC mono 24 kHz / 36 kbps trong `.m4a`, có `faststart` để phát sớm.
   Không dùng lệnh `say` của macOS nữa (giọng rè, không chỉnh tốc độ mượt được).
   Mọi bài nghe/câu hỏi nói mới đều phải tự sinh audio từ transcript/script đã
   có trong JSON bằng script này — không có file ghi âm sẵn, không tự bịa

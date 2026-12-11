@@ -14,6 +14,7 @@ Chạy lại khi transcript/script trong các file JSON dưới đây thay đổ
 """
 import asyncio
 import json
+import os
 import pathlib
 import subprocess
 import tempfile
@@ -22,7 +23,7 @@ import edge_tts
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "public" / "data"
-AUDIO_DIR = DATA / "audio"
+AUDIO_DIR = pathlib.Path(os.environ.get("APTIS_AUDIO_OUTPUT_DIR", str(DATA / "audio")))
 AUDIO_DIR.mkdir(parents=True, exist_ok=True)
 
 # Giọng Edge Neural (en-GB), rõ và tự nhiên hơn giọng hệ thống macOS.
@@ -37,8 +38,10 @@ VOICES_4 = [
 ]
 RATE = "-12%"  # chậm hơn tốc độ bình thường ~12%, dễ nghe khi luyện tập
 CONCURRENCY = 12
+ITEM_CONCURRENCY = 4
 
 semaphore = asyncio.Semaphore(CONCURRENCY)
+item_semaphore = asyncio.Semaphore(ITEM_CONCURRENCY)
 
 
 async def tts_to_mp3(text: str, voice: str, out_path: pathlib.Path) -> None:
@@ -60,14 +63,14 @@ async def build_item_audio(lines: list[tuple[str, str]], out_path: pathlib.Path)
         for i, mp3 in enumerate(mp3s):
             wav = tmp / f"line_{i}.wav"
             subprocess.run(
-                ["ffmpeg", "-y", "-i", str(mp3), "-ar", "44100", "-ac", "1", str(wav)],
+                ["ffmpeg", "-y", "-i", str(mp3), "-ar", "24000", "-ac", "1", str(wav)],
                 check=True, capture_output=True,
             )
             parts.append(wav)
             if i < len(mp3s) - 1:
                 silence = tmp / f"sil_{i}.wav"
                 subprocess.run(
-                    ["ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono",
+                    ["ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono",
                      "-t", "0.6", str(silence)],
                     check=True, capture_output=True,
                 )
@@ -77,13 +80,15 @@ async def build_item_audio(lines: list[tuple[str, str]], out_path: pathlib.Path)
                 f.write(f"file '{p}'\n")
         subprocess.run(
             ["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(concat_list),
-             "-c:a", "aac", "-b:a", "96k", str(out_path)],
+             "-ar", "24000", "-ac", "1", "-c:a", "aac", "-b:a", "36k",
+             "-movflags", "+faststart", str(out_path)],
             check=True, capture_output=True,
         )
 
 
 async def build_and_log(tag: str, lines: list[tuple[str, str]], out: pathlib.Path) -> None:
-    await build_item_audio(lines, out)
+    async with item_semaphore:
+        await build_item_audio(lines, out)
     print(tag, "->", out.name)
 
 
