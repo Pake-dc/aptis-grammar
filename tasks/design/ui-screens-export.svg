@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3030" height="1000" viewBox="0 0 3030 1000" font-family="Be Vietnam Pro, Arial, sans-serif">
+
+  <defs>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="btnGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3d7bf2"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="heroGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3d7bf2"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+<rect width="3030" height="1000" fill="#eef1f6"/>
+<text x="0.0" y="36.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="20" font-weight="800" fill="#1f2937" text-anchor="start">01 · Chọn kỹ năng (Home)</text>
+<rect x="0.0" y="60.0" width="430.0" height="980.0" rx="32" fill="#f3f5fa" stroke="#cbd5e1" stroke-width="1"/>
+<text x="16.0" y="90.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="26" font-weight="800" fill="#0f172a" text-anchor="start">Luyện Aptis mỗi ngày</text>
+<text x="16.0" y="116.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="13" font-weight="500" fill="#566077" text-anchor="start">Mục tiêu hôm nay: 15 phút</text>
+<rect x="16.0" y="146.0" width="398.0" height="54.0" rx="17" fill="url(#btnGrad)"/>
+<text x="215.0" y="178.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">🎯  Thi thử 162 phút (full)</text>
+<text x="16.0" y="220.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12" font-weight="700" fill="#566077" text-anchor="start" letter-spacing="1px">KỸ NĂNG</text>
+<rect x="16.0" y="240.0" width="192.0" height="150.0" rx="20" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<circle cx="44.0" cy="270.0" r="21.0" fill="#2563eb"/>
+<text x="44.0" y="277.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">Gp</text>
+<text x="34.0" y="346.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">Ngữ pháp</text>
+<text x="34.0" y="368.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12" font-weight="500" fill="#566077" text-anchor="start">598 câu · own</text>
+<rect x="222.0" y="240.0" width="192.0" height="150.0" rx="20" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<circle cx="250.0" cy="270.0" r="21.0" fill="#059669"/>
+<text x="250.0" y="277.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">Đ</text>
+<text x="240.0" y="346.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">Đọc hiểu</text>
+<text x="240.0" y="368.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12" font-weight="500" fill="#566077" text-anchor="start">154 câu · own</text>
+<rect x="16.0" y="404.0" width="192.0" height="150.0" rx="20" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<circle cx="44.0" cy="434.0" r="21.0" fill="#d97706"/>
+<text x="44.0" y="441.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">Ng</text>
+<text x="34.0" y="510.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">Nghe</text>
+<text x="34.0" y="532.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12" font-weight="500" fill="#566077" text-anchor="start">391 câu · own/real</text>
+<rect x="222.0" y="404.0" width="192.0" height="150.0" rx="20" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<circle cx="250.0" cy="434.0" r="21.0" fill="#7c3aed"/>
+<text x="250.0" y="441.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">Tv</text>
+<text x="240.0" y="510.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">Từ vựng</text>
+<text x="240.0" y="532.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12" font-weight="500" fill="#566077" text-anchor="start">80 câu · own</text>
+<rect x="16.0" y="568.0" width="192.0" height="150.0" rx="20" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<circle cx="44.0" cy="598.0" r="21.0" fill="#db2777"/>
+<text x="44.0" y="605.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">Vi</text>
+<text x="34.0" y="674.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">Viết</text>
+<text x="34.0" y="696.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12" font-weight="500" fill="#566077" text-anchor="start">16 đề · real</text>
+<rect x="222.0" y="568.0" width="192.0" height="150.0" rx="20" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<circle cx="250.0" cy="598.0" r="21.0" fill="#0891b2"/>
+<text x="250.0" y="605.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">Nó</text>
+<text x="240.0" y="674.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">Nói</text>
+<text x="240.0" y="696.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12" font-weight="500" fill="#566077" text-anchor="start">16 đề + 29 chủ đề</text>
+<rect x="16.0" y="950.0" width="398.0" height="64.0" rx="28" fill="#ffffffe0" stroke="#e3e8f2" stroke-width="1"/>
+<rect x="20.0" y="954.0" width="124.7" height="56.0" rx="22" fill="#e8effe"/>
+<text x="82.3" y="976.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="16" font-weight="400" fill="#0f172a" text-anchor="middle">📘</text>
+<text x="82.3" y="996.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="11" font-weight="700" fill="#1d4ed8" text-anchor="middle">Luyện tập</text>
+<text x="215.0" y="976.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="16" font-weight="400" fill="#0f172a" text-anchor="middle">🕘</text>
+<text x="215.0" y="996.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="11" font-weight="700" fill="#566077" text-anchor="middle">Lịch sử</text>
+<text x="347.7" y="976.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="16" font-weight="400" fill="#0f172a" text-anchor="middle">🎯</text>
+<text x="347.7" y="996.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="11" font-weight="700" fill="#566077" text-anchor="middle">Thi thử</text>
+<text x="520.0" y="36.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="20" font-weight="800" fill="#1f2937" text-anchor="start">02 · Chọn Part (vd. Nghe)</text>
+<rect x="520.0" y="60.0" width="430.0" height="760.0" rx="32" fill="#f3f5fa" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="520.0" y="60.0" width="430.0" height="72.0" rx="0" fill="#2563eb"/>
+<text x="540.0" y="90.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">‹</text>
+<text x="568.0" y="90.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Nghe</text>
+<text x="568.0" y="112.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="13" font-weight="500" fill="#ffffffd9" text-anchor="start">Chọn 1 Part để luyện</text>
+<rect x="536.0" y="152.0" width="398.0" height="74.0" rx="20" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<text x="554.0" y="182.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Part 1 · Nhận biết thông tin</text>
+<text x="554.0" y="204.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#566077" text-anchor="start">283 câu · own/real</text>
+<text x="910.0" y="194.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="20" font-weight="700" fill="#566077" text-anchor="middle">›</text>
+<rect x="536.0" y="238.0" width="398.0" height="74.0" rx="20" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<text x="554.0" y="268.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Part 2 · Ghép thông tin</text>
+<text x="554.0" y="290.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#566077" text-anchor="start">43 câu · own</text>
+<text x="910.0" y="280.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="20" font-weight="700" fill="#566077" text-anchor="middle">›</text>
+<rect x="536.0" y="324.0" width="398.0" height="74.0" rx="20" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<text x="554.0" y="354.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Part 3 · Ghép ý kiến</text>
+<text x="554.0" y="376.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#566077" text-anchor="start">14 câu · own</text>
+<text x="910.0" y="366.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="20" font-weight="700" fill="#566077" text-anchor="middle">›</text>
+<rect x="536.0" y="410.0" width="398.0" height="74.0" rx="20" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<text x="554.0" y="440.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">Part 4 · Nghe hiểu độc thoại</text>
+<text x="554.0" y="462.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#566077" text-anchor="start">51 câu · own/real</text>
+<text x="910.0" y="452.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="20" font-weight="700" fill="#566077" text-anchor="middle">›</text>
+<text x="1040.0" y="36.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="20" font-weight="800" fill="#1f2937" text-anchor="start">03 · Làm bài trắc nghiệm</text>
+<rect x="1040.0" y="60.0" width="430.0" height="760.0" rx="32" fill="#f3f5fa" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="1040.0" y="60.0" width="430.0" height="72.0" rx="0" fill="#2563eb"/>
+<text x="1060.0" y="90.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">‹</text>
+<text x="1088.0" y="90.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Ngữ pháp</text>
+<text x="1088.0" y="112.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="13" font-weight="500" fill="#ffffffd9" text-anchor="start">Mục 3/10</text>
+<rect x="1056.0" y="142.0" width="398.0" height="6.0" rx="3" fill="#e3e8f2"/>
+<rect x="1056.0" y="142.0" width="119.4" height="6.0" rx="3" fill="url(#barGrad)"/>
+<rect x="1056.0" y="172.0" width="398.0" height="110.0" rx="20" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<text x="1074.0" y="204.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="start">Chọn từ đúng: By the time we</text>
+<text x="1074.0" y="226.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a" text-anchor="start">arrived, the film ___ already.</text>
+<rect x="1056.0" y="298.0" width="398.0" height="58.0" rx="18" fill="#e5f6ec" stroke="#15803d" stroke-width="2"/>
+<circle cx="1086.0" cy="327.0" r="17.0" fill="#15803d"/>
+<text x="1086.0" y="332.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle">A</text>
+<text x="1114.0" y="332.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0f172a" text-anchor="start">had started</text>
+<rect x="1056.0" y="366.0" width="398.0" height="58.0" rx="18" fill="#fdecec" stroke="#b91c1c" stroke-width="2"/>
+<circle cx="1086.0" cy="395.0" r="17.0" fill="#b91c1c"/>
+<text x="1086.0" y="400.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle">B</text>
+<text x="1114.0" y="400.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0f172a" text-anchor="start">has started</text>
+<rect x="1056.0" y="434.0" width="398.0" height="58.0" rx="18" fill="#ffffff" stroke="#e3e8f2" stroke-width="2"/>
+<circle cx="1086.0" cy="463.0" r="17.0" fill="#e8effe"/>
+<text x="1086.0" y="468.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14" font-weight="800" fill="#1d4ed8" text-anchor="middle">C</text>
+<text x="1114.0" y="468.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0f172a" text-anchor="start">was starting</text>
+<rect x="1056.0" y="512.0" width="398.0" height="70.0" rx="16" fill="#fef3e2"/>
+<text x="1072.0" y="538.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#b45309" text-anchor="start">Giải thích: dùng quá khứ hoàn thành (had +</text>
+<text x="1072.0" y="556.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#b45309" text-anchor="start">Vp2) vì hành động xảy ra trước 1 mốc trong</text>
+<text x="1072.0" y="574.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#b45309" text-anchor="start">quá khứ.</text>
+<rect x="1056.0" y="734.0" width="398.0" height="54.0" rx="17" fill="url(#btnGrad)"/>
+<text x="1255.0" y="766.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Kiểm tra đáp án</text>
+<text x="1560.0" y="36.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="20" font-weight="800" fill="#1f2937" text-anchor="start">04 · Nghe — có audio player</text>
+<rect x="1560.0" y="60.0" width="430.0" height="760.0" rx="32" fill="#f3f5fa" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="1560.0" y="60.0" width="430.0" height="72.0" rx="0" fill="#2563eb"/>
+<text x="1580.0" y="90.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">‹</text>
+<text x="1608.0" y="90.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Nghe · Part 1</text>
+<text x="1608.0" y="112.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="13" font-weight="500" fill="#ffffffd9" text-anchor="start">Mục 5/8</text>
+<rect x="1576.0" y="142.0" width="398.0" height="6.0" rx="3" fill="#e3e8f2"/>
+<rect x="1576.0" y="142.0" width="238.8" height="6.0" rx="3" fill="url(#barGrad)"/>
+<rect x="1576.0" y="172.0" width="398.0" height="96.0" rx="20" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<circle cx="1620.0" cy="220.0" r="28.0" fill="#2563eb"/>
+<text x="1620.0" y="227.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">►</text>
+<rect x="1662.0" y="212.0" width="298.0" height="6.0" rx="3" fill="#e3e8f2"/>
+<rect x="1662.0" y="212.0" width="104.3" height="6.0" rx="3" fill="url(#barGrad)"/>
+<text x="1662.0" y="240.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12" font-weight="600" fill="#566077" text-anchor="start">00:14 / 00:38</text>
+<rect x="1576.0" y="284.0" width="398.0" height="70.0" rx="20" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<text x="1594.0" y="326.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">What is her favorite thing to do in her spare time?</text>
+<rect x="1576.0" y="370.0" width="398.0" height="58.0" rx="18" fill="#ffffff" stroke="#e3e8f2" stroke-width="2"/>
+<circle cx="1606.0" cy="399.0" r="17.0" fill="#e8effe"/>
+<text x="1606.0" y="404.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14" font-weight="800" fill="#1d4ed8" text-anchor="middle">A</text>
+<text x="1634.0" y="404.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0f172a" text-anchor="start">going shopping</text>
+<rect x="1576.0" y="438.0" width="398.0" height="58.0" rx="18" fill="#ffffff" stroke="#e3e8f2" stroke-width="2"/>
+<circle cx="1606.0" cy="467.0" r="17.0" fill="#e8effe"/>
+<text x="1606.0" y="472.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14" font-weight="800" fill="#1d4ed8" text-anchor="middle">B</text>
+<text x="1634.0" y="472.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0f172a" text-anchor="start">playing sports</text>
+<rect x="1576.0" y="506.0" width="398.0" height="58.0" rx="18" fill="#e8effe" stroke="#2563eb" stroke-width="2"/>
+<circle cx="1606.0" cy="535.0" r="17.0" fill="#2563eb"/>
+<text x="1606.0" y="540.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14" font-weight="800" fill="#fff" text-anchor="middle">C</text>
+<text x="1634.0" y="540.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#0f172a" text-anchor="start">going to the theatre</text>
+<rect x="1576.0" y="734.0" width="398.0" height="54.0" rx="17" fill="url(#btnGrad)"/>
+<text x="1775.0" y="766.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Tiếp theo</text>
+<text x="2080.0" y="36.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="20" font-weight="800" fill="#1f2937" text-anchor="start">05 · Khung đề Nói/Viết (task 8, gộp 1 ô)</text>
+<rect x="2080.0" y="60.0" width="430.0" height="900.0" rx="32" fill="#f3f5fa" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="2080.0" y="60.0" width="430.0" height="72.0" rx="0" fill="#2563eb"/>
+<text x="2100.0" y="90.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">‹</text>
+<text x="2128.0" y="90.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff" text-anchor="start">Nói</text>
+<text x="2128.0" y="112.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="13" font-weight="500" fill="#ffffffd9" text-anchor="start">Mục 2/4</text>
+<rect x="2096.0" y="142.0" width="398.0" height="6.0" rx="3" fill="#e3e8f2"/>
+<rect x="2096.0" y="142.0" width="199.0" height="6.0" rx="3" fill="url(#barGrad)"/>
+<rect x="2096.0" y="172.0" width="398.0" height="520.0" rx="22" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<rect x="2114.0" y="190.0" width="344.0" height="26.0" rx="13" fill="#e8effe"/>
+<text x="2286.0" y="207.5" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12" font-weight="700" fill="#1d4ed8" text-anchor="middle">Đề 3 · Part 2 · Mô tả, bày tỏ ý kiến</text>
+<rect x="2114.0" y="236.0" width="362.0" height="150.0" rx="18" fill="#ffffff" stroke="#e3e8f2" stroke-width="2" stroke-dasharray="7,6"/>
+<text x="2295.0" y="311.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14" font-weight="600" fill="#566077" text-anchor="middle">Ảnh đề bài</text>
+<text x="2114.0" y="406.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">Look at the picture. Describe what you</text>
+<text x="2114.0" y="426.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">can see.</text>
+<text x="2114.0" y="452.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">Why do you think people enjoy doing this</text>
+<text x="2114.0" y="472.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">activity?</text>
+<rect x="2114.0" y="506.0" width="362.0" height="92.0" rx="16" fill="#fef3e2"/>
+<text x="2128.0" y="528.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#b45309" text-anchor="start">Chụp màn hình khung đề này, nói câu trả lời</text>
+<text x="2128.0" y="544.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#b45309" text-anchor="start">của bạn trước AI chat bất kỳ (ChatGPT,</text>
+<text x="2128.0" y="560.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#b45309" text-anchor="start">Gemini…), xin chấm theo thang điểm Aptis Part</text>
+<text x="2128.0" y="576.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#b45309" text-anchor="start">2 · Mô tả, bày tỏ ý kiến (0–50 điểm). Nhập</text>
+<text x="2128.0" y="592.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#b45309" text-anchor="start">điểm AI trả về vào bài kiểm tra sau khi nộp</text>
+<text x="2128.0" y="608.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#b45309" text-anchor="start">bài.</text>
+<rect x="2096.0" y="708.0" width="398.0" height="110.0" rx="20" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<text x="2114.0" y="734.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">Luyện nhịp nói</text>
+<text x="2114.0" y="754.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12" font-weight="500" fill="#566077" text-anchor="start">Chuẩn bị 60 giây, nói 2 phút</text>
+<rect x="2114.0" y="768.0" width="120.0" height="34.0" rx="12" fill="#e8effe"/>
+<text x="2174.0" y="790.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12" font-weight="700" fill="#1d4ed8" text-anchor="middle">Chuẩn bị 60s</text>
+<rect x="2246.0" y="768.0" width="90.0" height="34.0" rx="12" fill="#e8effe"/>
+<text x="2291.0" y="790.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12" font-weight="700" fill="#1d4ed8" text-anchor="middle">Nói 120s</text>
+<rect x="2096.0" y="874.0" width="398.0" height="54.0" rx="17" fill="url(#btnGrad)"/>
+<text x="2295.0" y="906.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Nộp bài</text>
+<text x="2600.0" y="36.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="20" font-weight="800" fill="#1f2937" text-anchor="start">06 · Kết quả &amp; xếp hạng</text>
+<rect x="2600.0" y="60.0" width="430.0" height="900.0" rx="32" fill="#f3f5fa" stroke="#cbd5e1" stroke-width="1"/>
+<text x="2616.0" y="94.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="22" font-weight="800" fill="#0f172a" text-anchor="start">Thi thử 162 phút</text>
+<text x="2616.0" y="116.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#566077" text-anchor="start">11/12/2026 · 14:05</text>
+<rect x="2616.0" y="140.0" width="398.0" height="110.0" rx="22" fill="url(#heroGrad)"/>
+<circle cx="2664.0" cy="195.0" r="30.0" fill="#ffffff33"/>
+<text x="2664.0" y="202.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="20" font-weight="800" fill="#fff" text-anchor="middle">B1</text>
+<text x="2712.0" y="187.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="13" font-weight="700" fill="#fff" text-anchor="start">Xếp hạng CEFR (ước tính)</text>
+<text x="2994.0" y="191.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="24" font-weight="800" fill="#fff" text-anchor="end">162</text>
+<text x="2994.0" y="211.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12" font-weight="600" fill="#ffffffd0" text-anchor="end">/200</text>
+<text x="2649.2" y="285.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#566077" text-anchor="middle">A1</text>
+<text x="2715.5" y="285.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#566077" text-anchor="middle">A2</text>
+<rect x="2751.7" y="264.0" width="60.3" height="32.0" rx="10" fill="#2563eb"/>
+<text x="2781.8" y="285.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#fff" text-anchor="middle">B1</text>
+<text x="2848.2" y="285.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#566077" text-anchor="middle">B2</text>
+<text x="2914.5" y="285.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#566077" text-anchor="middle">C</text>
+<text x="2980.8" y="285.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#566077" text-anchor="middle">C+</text>
+<rect x="2616.0" y="312.0" width="398.0" height="64.0" rx="18" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<text x="2632.0" y="339.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">Ngữ pháp</text>
+<text x="2632.0" y="358.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#566077" text-anchor="start">Đúng 21/25</text>
+<text x="2994.0" y="350.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="19" font-weight="800" fill="#0f172a" text-anchor="end">21</text>
+<rect x="2616.0" y="386.0" width="398.0" height="64.0" rx="18" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<text x="2632.0" y="413.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">Đọc hiểu</text>
+<text x="2632.0" y="432.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#566077" text-anchor="start">Đúng 29/35</text>
+<text x="2994.0" y="424.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="19" font-weight="800" fill="#0f172a" text-anchor="end">29</text>
+<rect x="2616.0" y="460.0" width="398.0" height="64.0" rx="18" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<text x="2632.0" y="487.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">Nghe</text>
+<text x="2632.0" y="506.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#566077" text-anchor="start">Đúng 32/40</text>
+<text x="2994.0" y="498.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="19" font-weight="800" fill="#0f172a" text-anchor="end">32</text>
+<rect x="2616.0" y="534.0" width="398.0" height="64.0" rx="18" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<text x="2632.0" y="561.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">Viết</text>
+<text x="2632.0" y="580.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#566077" text-anchor="start">AI chấm</text>
+<text x="2944.0" y="572.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="19" font-weight="800" fill="#0f172a" text-anchor="end">38</text>
+<rect x="2960.0" y="554.0" width="44.0" height="26.0" rx="10" fill="#e8effe"/>
+<text x="2982.0" y="571.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12" font-weight="800" fill="#1d4ed8" text-anchor="middle">B1</text>
+<rect x="2616.0" y="608.0" width="398.0" height="64.0" rx="18" fill="#ffffff" stroke="#e3e8f2" stroke-width="1"/>
+<text x="2632.0" y="635.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0f172a" text-anchor="start">Nói</text>
+<text x="2632.0" y="654.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#566077" text-anchor="start">AI chấm</text>
+<text x="2944.0" y="646.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="19" font-weight="800" fill="#0f172a" text-anchor="end">42</text>
+<rect x="2960.0" y="628.0" width="44.0" height="26.0" rx="10" fill="#e8effe"/>
+<text x="2982.0" y="645.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="12" font-weight="800" fill="#1d4ed8" text-anchor="middle">B2</text>
+<rect x="2616.0" y="688.0" width="398.0" height="54.0" rx="17" fill="#e8effe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="2815.0" y="720.0" font-family="Be Vietnam Pro, Arial, sans-serif" font-size="15" font-weight="700" fill="#1d4ed8" text-anchor="middle">Xem đề và sửa điểm AI</text>
+</svg>
