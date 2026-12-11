@@ -46,3 +46,9 @@ thêm dòng mới ở trên cùng.
   vì đã code trực tiếp từ phiên trước khi áp dụng quy ước BA/QC-only này).
 - **2026-12-10** — Chủ dự án yêu cầu: từ nay Claude Code chỉ giữ vai trò BA/QC (tìm vấn đề, viết spec,
   báo lỗi), không tự sửa code trực tiếp nữa — dev do Codex đảm nhiệm. Áp dụng từ task `dot3` trở đi.
+- **2026-12-11** — Task 7 (tiếp): phát hiện 146/283 câu Listening Part 1 chưa từng có script audio
+  (nút nghe bị disable) → soạn script cho cả 146 câu (giữ đúng đáp án cũ). Sửa `gen_audio.py` để Part
+  1/Part 4/Speaking P2 xen kẽ giọng nữ/nam theo index thay vì luôn 1 giọng nữ. Xoá sạch audio cũ (332
+  file), tạo lại toàn bộ (478 file, 69MB). QC toàn bộ grammar/reading/vocab: không thiếu đáp án/giải
+  thích. Phát hiện `listening_extra.json` là file nháp không dùng tới trong `src/`, thiếu tư liệu để
+  tự soạn — để nguyên, báo lại chủ dự án.

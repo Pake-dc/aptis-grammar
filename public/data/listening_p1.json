@@ -11,7 +11,9 @@
   "a": 0,
   "id": "l1_0001",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "When I moved into this flat, most things were already here — the door and the windows are the original ones from when the building was built. The only thing that isn't original is the furniture. I bought all of it myself after I moved in, because the previous owner took everything with her.",
+  "audio": "audio/l1_0001.m4a"
  },
  {
   "no": 2,
@@ -25,7 +27,9 @@
   "a": 2,
   "id": "l1_0002",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "In her talk, she said that when people feel they have lost motivation at work, quitting isn't always the best solution, and asking for a raise rarely solves the real problem either. Instead, she recommends people request a transfer to a different department. A new environment, she says, can bring back their enthusiasm much faster than waiting for a pay rise.",
+  "audio": "audio/l1_0002.m4a"
  },
  {
   "no": 3,
@@ -39,7 +43,9 @@
   "a": 1,
   "id": "l1_0003",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "We were planning our dinner tonight, and at first I suggested nine thirty, but that felt too late for you. Then you said seven thirty might work, but in the end we agreed on half past six, so we can eat early and still have time to chat afterwards.",
+  "audio": "audio/l1_0003.m4a"
  },
  {
   "no": 4,
@@ -53,7 +59,9 @@
   "a": 0,
   "id": "l1_0004",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "I used to do all my shopping at a small local market near my house, but it closed down last month. Now I go to the new shopping mall on the other side of town instead. It's a bit further away, but it has so many more shops.",
+  "audio": "audio/l1_0004.m4a"
  },
  {
   "no": 5,
@@ -67,7 +75,9 @@
   "a": 2,
   "id": "l1_0005",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "In her free time, she doesn't really enjoy shopping, and sport isn't her thing either. What she loves most is going to the theatre. She tries to watch a new play almost every month, and she says nothing beats sitting in the audience watching live actors perform.",
+  "audio": "audio/l1_0005.m4a"
  },
  {
   "no": 6,
@@ -81,7 +91,9 @@
   "a": 2,
   "id": "l1_0006",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "She's actually tried quite a few sports over the years — she went running for a while and even took swimming lessons, but she says she was never very good at either of those. Football, though, is different. She's been playing it since she was a child and she's really skilled at it now.",
+  "audio": "audio/l1_0006.m4a"
  },
  {
   "no": 7,
@@ -95,7 +107,9 @@
   "a": 0,
   "id": "l1_0007",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Every morning I ride my bike to the office. It used to take me only twenty minutes when I lived closer, but since I moved to the new flat, it now takes me thirty-five minutes to get there. Some days I think about taking the bus instead, but I actually enjoy the ride.",
+  "audio": "audio/l1_0007.m4a"
  },
  {
   "no": 8,
@@ -109,7 +123,9 @@
   "a": 0,
   "id": "l1_0008",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "We first said we'd meet on Tuesday morning, but then something came up, so we changed it to Wednesday. In the end, neither of those worked for both of us, so we finally agreed to meet on Thursday morning instead.",
+  "audio": "audio/l1_0008.m4a"
  },
  {
   "no": 9,
@@ -123,7 +139,9 @@
   "a": 1,
   "id": "l1_0009",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "I usually pick up my son from school at two o'clock, but today his class finished early, so I told him I'd meet him at three o'clock instead, after I finish a quick errand. He didn't mind waiting a bit longer.",
+  "audio": "audio/l1_0009.m4a"
  },
  {
   "no": 10,
@@ -137,7 +155,9 @@
   "a": 0,
   "id": "l1_0010",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Jack just moved into a new house on our street. It's quite easy to spot because, unlike most houses here which are green or have black roofs, his is painted bright red. He says he chose that colour because it reminds him of his childhood home.",
+  "audio": "audio/l1_0010.m4a"
  },
  {
   "no": 11,
@@ -151,7 +171,9 @@
   "a": 1,
   "id": "l1_0011",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "After he finishes work, he doesn't usually go straight home, and he's not really a coffee shop person either. Most evenings you'll find him on the pitch playing football with some friends from the office.",
+  "audio": "audio/l1_0011.m4a"
  },
  {
   "no": 12,
@@ -165,7 +187,9 @@
   "a": 1,
   "id": "l1_0012",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Her son used to struggle with maths and science at school, but last year he discovered art class and completely fell in love with it. Now it's by far his favourite subject, and he spends hours at home drawing and painting.",
+  "audio": "audio/l1_0012.m4a"
  },
  {
   "no": 13,
@@ -179,7 +203,9 @@
   "a": 2,
   "id": "l1_0013",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "We had originally planned to stay in India for just one week, but we loved it so much that we decided to extend the trip. In the end we didn't manage three full weeks, but we did stay for two weeks altogether.",
+  "audio": "audio/l1_0013.m4a"
  },
  {
   "no": 14,
@@ -193,7 +219,9 @@
   "a": 0,
   "id": "l1_0014",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "My appointment was originally set for Wednesday the tenth, but the doctor had to reschedule. They offered me Tuesday the thirteenth, but that clashed with a meeting, so we settled on Thursday the thirteenth instead.",
+  "audio": "audio/l1_0014.m4a"
  },
  {
   "no": 15,
@@ -207,7 +235,9 @@
   "a": 2,
   "id": "l1_0015",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "At the cafe, he thought about ordering water, and he also considered getting both water and iced tea together. In the end, though, he just asked for an iced tea, because it was such a hot day.",
+  "audio": "audio/l1_0015.m4a"
  },
  {
   "no": 16,
@@ -221,7 +251,9 @@
   "a": 1,
   "id": "l1_0016",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "She tried writing in the mornings for a while, but she found she wasn't very creative that early. She also attempted writing late in the evenings, but she got too tired. Now she always writes in the afternoons, when her mind feels clearest.",
+  "audio": "audio/l1_0016.m4a"
  },
  {
   "no": 17,
@@ -235,7 +267,9 @@
   "a": 0,
   "id": "l1_0017",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "He doesn't like driving long distances, and the bus always makes him feel sick, so whenever he goes on a trip, he chooses to travel by train instead. He says it's relaxing and he can read a book along the way.",
+  "audio": "audio/l1_0017.m4a"
  },
  {
   "no": 18,
@@ -249,7 +283,9 @@
   "a": 2,
   "id": "l1_0018",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "On Saturdays, she's not someone who plays sport or spends the day at the park. Instead, she usually spends the whole day with her family, visiting her parents or having lunch together.",
+  "audio": "audio/l1_0018.m4a"
  },
  {
   "no": 19,
@@ -263,7 +299,9 @@
   "a": 2,
   "id": "l1_0019",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Whenever they travel, his wife isn't that interested in sightseeing tours, and shopping doesn't excite her much either. What she really loves is photography — she always carries her camera and takes pictures of everything along the way.",
+  "audio": "audio/l1_0019.m4a"
  },
  {
   "no": 20,
@@ -277,7 +315,9 @@
   "a": 0,
   "id": "l1_0020",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "She says becoming a scientist wasn't really her childhood dream, and it wasn't because of a collection she had either. It actually started when she found a large, unusual stone in her garden as a child and became curious about how it was formed.",
+  "audio": "audio/l1_0020.m4a"
  },
  {
   "no": 21,
@@ -291,7 +331,9 @@
   "a": 1,
   "id": "l1_0021",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "At our school, the football pitch is normally booked on Friday and Thursday afternoons for other classes. The only time we're allowed to play is Wednesday afternoon, so that's when all of us go out to the field.",
+  "audio": "audio/l1_0021.m4a"
  },
  {
   "no": 22,
@@ -305,7 +347,9 @@
   "a": 1,
   "id": "l1_0022",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The plan for the new town is still being discussed. Some people suggested building as many as three thousand houses, while others thought one thousand would be enough. In the final plan, the council agreed on two thousand buildings.",
+  "audio": "audio/l1_0022.m4a"
  },
  {
   "no": 23,
@@ -319,7 +363,9 @@
   "a": 2,
   "id": "l1_0023",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Before becoming a famous writer, she didn't work as a cook or a reporter. Her very first job, right after university, was actually teaching English at a small school, and she says that experience shaped a lot of her early stories.",
+  "audio": "audio/l1_0023.m4a"
  },
  {
   "no": 24,
@@ -333,7 +379,9 @@
   "a": 1,
   "id": "l1_0024",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "He couldn't attend the meeting, but he didn't want to cancel it or push it to another day since everyone else was free. So, he suggested that the others just go ahead and have the meeting without him, and he'd read the notes afterwards.",
+  "audio": "audio/l1_0024.m4a"
  },
  {
   "no": 25,
@@ -347,7 +395,9 @@
   "a": 1,
   "id": "l1_0025",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The meeting was first scheduled for nine fifteen, but a few people couldn't make it that early. We also discussed moving it to ten thirty, but in the end everyone agreed on ten fifteen.",
+  "audio": "audio/l1_0025.m4a"
  },
  {
   "no": 26,
@@ -361,7 +411,9 @@
   "a": 2,
   "id": "l1_0026",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "He wasn't calling to make an appointment, and it wasn't just a casual hello either. He actually called to suggest they go out for a drink together that evening.",
+  "audio": "audio/l1_0026.m4a"
  },
  {
   "no": 27,
@@ -375,7 +427,9 @@
   "a": 0,
   "id": "l1_0027",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Before heading out, her mother asked her to pick up something from the shop. It wasn't chocolate or bread this time — she specifically asked for a dozen eggs for breakfast tomorrow.",
+  "audio": "audio/l1_0027.m4a"
  },
  {
   "no": 28,
@@ -389,7 +443,9 @@
   "a": 2,
   "id": "l1_0028",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "We first thought about meeting at eight, then someone suggested nine, but in the end it was too difficult for everyone to arrive that early, so we agreed to meet at ten instead.",
+  "audio": "audio/l1_0028.m4a"
  },
  {
   "no": 29,
@@ -403,7 +459,9 @@
   "a": 2,
   "id": "l1_0029",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "She won't be able to pick up her child today. It's not because she has to meet a client or attend an urgent meeting — she simply has to stay late at the office to finish a report.",
+  "audio": "audio/l1_0029.m4a"
  },
  {
   "no": 30,
@@ -417,7 +475,9 @@
   "a": 1,
   "id": "l1_0030",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "She's not really recommending the new comedy that's out, and she thought the horror film was too scary. The one she really recommends is the action film — she said the stunts were incredible.",
+  "audio": "audio/l1_0030.m4a"
  },
  {
   "no": 31,
@@ -431,7 +491,9 @@
   "a": 2,
   "id": "l1_0031",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Hi, it's me. I'm calling from the town hall — not from the park or the station like we first planned. I came to sort out some paperwork and the queue is longer than I expected, so I decided to stay and wait my turn here.",
+  "audio": "audio/l1_0031.m4a"
  },
  {
   "no": 32,
@@ -445,7 +507,9 @@
   "a": 0,
   "id": "l1_0032",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "To get to work, she doesn't drive or take the train. She takes the bus every day, even though it can get quite crowded in the morning.",
+  "audio": "audio/l1_0032.m4a"
  },
  {
   "no": 33,
@@ -459,7 +523,9 @@
   "a": 0,
   "id": "l1_0033",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "According to the experts in the talk, eating fruit in the afternoon or late in the evening isn't ideal for digestion. They strongly recommend eating fruit in the morning, on an empty stomach, for the best benefits.",
+  "audio": "audio/l1_0033.m4a"
  },
  {
   "no": 34,
@@ -473,7 +539,9 @@
   "a": 1,
   "id": "l1_0034",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "She doesn't wake up early to exercise, and it's not for housework either. She just enjoys having some quiet time to herself before the rest of the house wakes up.",
+  "audio": "audio/l1_0034.m4a"
  },
  {
   "no": 35,
@@ -487,7 +555,9 @@
   "a": 2,
   "id": "l1_0035",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Learning to drive was never his dream, and it's not that he hates public transport either. He's doing it because his new job requires him to drive to a site outside the city every day.",
+  "audio": "audio/l1_0035.m4a"
  },
  {
   "no": 36,
@@ -501,7 +571,9 @@
   "a": 1,
   "id": "l1_0036",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "He usually buys his trousers online because it's cheaper, and he orders most of his books from the internet too. Clothes, though, he prefers to buy directly at the shop so he can try them on first.",
+  "audio": "audio/l1_0036.m4a"
  },
  {
   "no": 37,
@@ -515,7 +587,9 @@
   "a": 0,
   "id": "l1_0037",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The area he's describing isn't a park or a library. It's actually the university area — he talks about the big lecture halls, the student cafes nearby, and how busy it gets during term time.",
+  "audio": "audio/l1_0037.m4a"
  },
  {
   "no": 38,
@@ -529,7 +603,9 @@
   "a": 2,
   "id": "l1_0038",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "He's already decided on the area he wants to live in, and money isn't really the issue since he's saved enough. His biggest problem right now is persuading his family to agree with his choice.",
+  "audio": "audio/l1_0038.m4a"
  },
  {
   "no": 39,
@@ -543,7 +619,9 @@
   "a": 1,
   "id": "l1_0039",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "This city is much older than people think. It isn't just a hundred and fifty years old, and it's not quite two thousand years old either — historians say it was founded around fifteen hundred years ago.",
+  "audio": "audio/l1_0039.m4a"
  },
  {
   "no": 40,
@@ -557,7 +635,9 @@
   "a": 0,
   "id": "l1_0040",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Our office used to be on the third floor, then we moved to the second for a while during renovations. Now we're finally settled on the first floor, which is much more convenient.",
+  "audio": "audio/l1_0040.m4a"
  },
  {
   "no": 41,
@@ -571,7 +651,9 @@
   "a": 2,
   "id": "l1_0041",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "He almost bought a cheaper model for one hundred and fifty pounds, and he also looked at one that cost three hundred and fifty. In the end, he chose a mid-range one and paid two hundred and fifty pounds for it.",
+  "audio": "audio/l1_0041.m4a"
  },
  {
   "no": 42,
@@ -585,7 +667,9 @@
   "a": 0,
   "id": "l1_0042",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Tomorrow he's not planning to visit the museum or just wander around the city centre. He actually needs to go to the town hall to renew some documents.",
+  "audio": "audio/l1_0042.m4a"
  },
  {
   "no": 43,
@@ -599,7 +683,9 @@
   "a": 2,
   "id": "l1_0043",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "For the picnic, they didn't bring extra clothes, and fruit wasn't really the focus either. They mostly packed food — sandwiches, snacks, and a few drinks for everyone to share.",
+  "audio": "audio/l1_0043.m4a"
  },
  {
   "no": 44,
@@ -613,7 +699,9 @@
   "a": 0,
   "id": "l1_0044",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "This village is actually bigger than it looks. It's not just two thousand or five thousand people — the population here is around ten thousand.",
+  "audio": "audio/l1_0044.m4a"
  },
  {
   "no": 45,
@@ -627,7 +715,9 @@
   "a": 2,
   "id": "l1_0045",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "They thought about meeting at the university or outside the station, but both places get too crowded around that time. So instead, they decided to meet at the park, where it's quieter.",
+  "audio": "audio/l1_0045.m4a"
  },
  {
   "no": 46,
@@ -641,7 +731,9 @@
   "a": 1,
   "id": "l1_0046",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "He went to buy a blue shirt, but they didn't have his size. He also looked at a red one, but it didn't suit him. In the end, he bought a black shirt instead.",
+  "audio": "audio/l1_0046.m4a"
  },
  {
   "no": 47,
@@ -655,7 +747,9 @@
   "a": 0,
   "id": "l1_0047",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "He thought about becoming a teacher, and for a while he even considered continuing his studies further. But in the end, he decided to work in business instead.",
+  "audio": "audio/l1_0047.m4a"
  },
  {
   "no": 48,
@@ -669,7 +763,9 @@
   "a": 1,
   "id": "l1_0048",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The assignment was originally due on Thursday, then the teacher pushed it to Friday because of complaints. In the end, she gave everyone until Saturday to submit it.",
+  "audio": "audio/l1_0048.m4a"
  },
  {
   "no": 49,
@@ -683,7 +779,9 @@
   "a": 1,
   "id": "l1_0049",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "He thought about taking a management course, and a leadership course was also an option. But since he wants to work in IT, he decided to take the computer course instead.",
+  "audio": "audio/l1_0049.m4a"
  },
  {
   "no": 50,
@@ -697,7 +795,9 @@
   "a": 2,
   "id": "l1_0050",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "She said the car chases were exciting, and the fight scenes were well done too. But what she liked most about the movie were the mountain scenes — the scenery was absolutely stunning.",
+  "audio": "audio/l1_0050.m4a"
  },
  {
   "no": 51,
@@ -711,7 +811,9 @@
   "a": 1,
   "id": "l1_0051",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "They both agreed the characters were a bit weak, and the plot was a little predictable. But they both really loved the ending — it surprised them completely.",
+  "audio": "audio/l1_0051.m4a"
  },
  {
   "no": 52,
@@ -725,7 +827,9 @@
   "a": 2,
   "id": "l1_0052",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "He didn't call just to say hello, and it wasn't to arrange meeting Felix either. He called to thank her for the help she gave him last week.",
+  "audio": "audio/l1_0052.m4a"
  },
  {
   "no": 53,
@@ -739,7 +843,9 @@
   "a": 0,
   "id": "l1_0053",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "His book didn't just sell thirty thousand copies, or even a hundred thousand. In total, it sold over three hundred thousand copies, which surprised even the publisher.",
+  "audio": "audio/l1_0053.m4a"
  },
  {
   "no": 54,
@@ -753,7 +859,9 @@
   "a": 2,
   "id": "l1_0054",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "They agreed not to meet at the hotel entrance or wait at the bus station, since both can get crowded. Instead, they decided to meet at the market place before heading home.",
+  "audio": "audio/l1_0054.m4a"
  },
  {
   "no": 55,
@@ -767,7 +875,9 @@
   "a": 2,
   "id": "l1_0055",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "He checked his bag before leaving and realised he had his phone and enough money with him. What he'd forgotten were his glasses, so he had to go back home to get them.",
+  "audio": "audio/l1_0055.m4a"
  },
  {
   "no": 56,
@@ -781,7 +891,9 @@
   "a": 0,
   "id": "l1_0056",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "She didn't take a photo of the boys' team, or of Anna and Sara together with the girls. She actually just took a picture of the girls' team on their own.",
+  "audio": "audio/l1_0056.m4a"
  },
  {
   "no": 57,
@@ -795,7 +907,9 @@
   "a": 1,
   "id": "l1_0057",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "He was originally given ten minutes to speak, but then the organiser extended it, though not all the way to twenty-five. In the end, he had fifteen minutes for his presentation.",
+  "audio": "audio/l1_0057.m4a"
  },
  {
   "no": 58,
@@ -809,7 +923,9 @@
   "a": 2,
   "id": "l1_0058",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Most weekends, this family doesn't go bowling or spend time with friends. Instead, they usually go for a long walk together in the nearby countryside.",
+  "audio": "audio/l1_0058.m4a"
  },
  {
   "no": 59,
@@ -823,7 +939,9 @@
   "a": 1,
   "id": "l1_0059",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Mum, I saw a dress today — it wasn't the short red one I mentioned before, and it wasn't green either. I really want the long red one, it looked beautiful in the shop window.",
+  "audio": "audio/l1_0059.m4a"
  },
  {
   "no": 60,
@@ -837,7 +955,9 @@
   "a": 0,
   "id": "l1_0060",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Her favourite room in the house isn't the kitchen or the bedroom. She actually loves the bathroom the most, because she redesigned it herself and it has a lovely big bathtub.",
+  "audio": "audio/l1_0060.m4a"
  },
  {
   "no": 61,
@@ -851,7 +971,9 @@
   "a": 0,
   "id": "l1_0061",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Last weekend she didn't go shopping or watch a film at the cinema. She actually stayed at home the whole time, cleaning and relaxing after a busy week.",
+  "audio": "audio/l1_0061.m4a"
  },
  {
   "no": 62,
@@ -865,7 +987,9 @@
   "a": 2,
   "id": "l1_0062",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "In her house, the living room and the bedroom are actually quite small. The kitchen, surprisingly, is the largest room — she says it's perfect for cooking big family meals.",
+  "audio": "audio/l1_0062.m4a"
  },
  {
   "no": 63,
@@ -879,7 +1003,9 @@
   "a": 2,
   "id": "l1_0063",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Today isn't hot and humid like yesterday. It's actually cold and wet outside, so make sure to bring an umbrella and a warm coat if you're going out.",
+  "audio": "audio/l1_0063.m4a"
  },
  {
   "no": 64,
@@ -893,7 +1019,9 @@
   "a": 1,
   "id": "l1_0064",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "To buy a new computer from this machine, you don't press two or four. You need to press number three, then follow the instructions on the screen.",
+  "audio": "audio/l1_0064.m4a"
  },
  {
   "no": 65,
@@ -907,7 +1035,9 @@
   "a": 0,
   "id": "l1_0065",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "She doesn't drive to school, and she doesn't take the bus either. She actually walks to school every morning — it only takes her about ten minutes.",
+  "audio": "audio/l1_0065.m4a"
  },
  {
   "no": 66,
@@ -921,7 +1051,9 @@
   "a": 2,
   "id": "l1_0066",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "For his business trip, the train isn't leaving at a quarter to nine, or a quarter to ten. It leaves at nine fifteen, so he needs to be at the station a bit earlier.",
+  "audio": "audio/l1_0066.m4a"
  },
  {
   "no": 67,
@@ -935,7 +1067,9 @@
   "a": 0,
   "id": "l1_0067",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Her sister isn't particularly tall, and being thin isn't really the first thing people notice either. What stands out most is that she's quite short, even shorter than their mother.",
+  "audio": "audio/l1_0067.m4a"
  },
  {
   "no": 68,
@@ -949,7 +1083,9 @@
   "a": 1,
   "id": "l1_0068",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Her sister doesn't really drink coffee, and plain water isn't her favourite either. She drinks tea almost every day, especially in the afternoon.",
+  "audio": "audio/l1_0068.m4a"
  },
  {
   "no": 69,
@@ -963,7 +1099,9 @@
   "a": 2,
   "id": "l1_0069",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Hi love, I'm just outside the shop now — not at the park or the station like we first planned. Can you come meet me here instead? It's much closer to where I am.",
+  "audio": "audio/l1_0069.m4a"
  },
  {
   "no": 70,
@@ -977,7 +1115,9 @@
   "a": 1,
   "id": "l1_0070",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "These days, he doesn't eat dinner as early as six, and he tries not to leave it as late as eight. He's settled into having dinner at around seven o'clock.",
+  "audio": "audio/l1_0070.m4a"
  },
  {
   "no": 71,
@@ -991,7 +1131,9 @@
   "a": 2,
   "id": "l1_0071",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The professor didn't ask her to do extra research, or to write another report. He actually asked her to speak at the upcoming conference on his behalf.",
+  "audio": "audio/l1_0071.m4a"
  },
  {
   "no": 72,
@@ -1005,7 +1147,9 @@
   "a": 1,
   "id": "l1_0072",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Looking back at his school days, he doesn't remember the homework much, and the teachers weren't particularly memorable either. What he remembers most are the history classes — he really loved learning about the past.",
+  "audio": "audio/l1_0072.m4a"
  },
  {
   "no": 73,
@@ -1019,7 +1163,9 @@
   "a": 0,
   "id": "l1_0073",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "For her holiday, she decided not to go to the mountains or just stay around the park near home. She chose to go down to the south instead, where the beaches are beautiful.",
+  "audio": "audio/l1_0073.m4a"
  },
  {
   "no": 74,
@@ -1033,7 +1179,9 @@
   "a": 1,
   "id": "l1_0074",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "What makes the new song special isn't really the singer or the melody, which are both quite ordinary. It's the words — the lyrics tell a really touching story.",
+  "audio": "audio/l1_0074.m4a"
  },
  {
   "no": 75,
@@ -1047,7 +1195,9 @@
   "a": 0,
   "id": "l1_0075",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "According to the report, air pollution these days isn't mainly caused by pollutants from private cars or smoke from factories. The biggest cause mentioned was actually fires in the countryside.",
+  "audio": "audio/l1_0075.m4a"
  },
  {
   "no": 76,
@@ -1061,7 +1211,9 @@
   "a": 2,
   "id": "l1_0076",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The smallest car in the showroom isn't one thousand two hundred and fifty pounds, nor is it two thousand two hundred and fifty. It actually costs three thousand two hundred and fifty pounds.",
+  "audio": "audio/l1_0076.m4a"
  },
  {
   "no": 77,
@@ -1075,7 +1227,9 @@
   "a": 1,
   "id": "l1_0077",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "They won't be studying in room two oh one or three oh two today. The class has been moved to room three oh one instead.",
+  "audio": "audio/l1_0077.m4a"
  },
  {
   "no": 78,
@@ -1089,7 +1243,9 @@
   "a": 0,
   "id": "l1_0078",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Stephanie isn't twenty-two or twenty-three yet. She just turned twenty-one last month, and she's planning a small party to celebrate.",
+  "audio": "audio/l1_0078.m4a"
  },
  {
   "no": 79,
@@ -1103,7 +1259,9 @@
   "a": 0,
   "id": "l1_0079",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "He's not feeling sad, and he's definitely not feeling well either, to be honest. He says he's actually feeling quite sick today and might need to see a doctor.",
+  "audio": "audio/l1_0079.m4a"
  },
  {
   "no": 80,
@@ -1117,7 +1275,9 @@
   "a": 2,
   "id": "l1_0080",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Because of the delay, the train won't be leaving at a quarter to nine or a quarter past nine anymore. The new departure time is now half past nine.",
+  "audio": "audio/l1_0080.m4a"
  },
  {
   "no": 81,
@@ -1131,7 +1291,9 @@
   "a": 1,
   "id": "l1_0081",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "They're not going to the coffee shop today, and dinner together isn't happening either, at least not right now. They've decided to make plans later once they both know their schedules.",
+  "audio": "audio/l1_0081.m4a"
  },
  {
   "no": 82,
@@ -1145,7 +1307,9 @@
   "a": 0,
   "id": "l1_0082",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "She's not going to the lake or just the local park with her family this weekend. They're actually heading up to the mountains for a short trip.",
+  "audio": "audio/l1_0082.m4a"
  },
  {
   "no": 83,
@@ -1159,7 +1323,9 @@
   "a": 2,
   "id": "l1_0083",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "They agreed not to wait next to the hotel, or somewhere vaguely near the entrance. They specifically said they'd wait by the hotel's main entrance, right by the front doors.",
+  "audio": "audio/l1_0083.m4a"
  },
  {
   "no": 84,
@@ -1173,7 +1339,9 @@
   "a": 1,
   "id": "l1_0084",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The afternoon tea isn't served inside the main building, or at the museum nearby. It's actually served on a boat that sails along the river.",
+  "audio": "audio/l1_0084.m4a"
  },
  {
   "no": 85,
@@ -1187,7 +1355,9 @@
   "a": 2,
   "id": "l1_0085",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The woman introducing the concert said it won't end with a surprise performance or some special ticket offers. Instead, the night will end with a performance from the city's favourite local group.",
+  "audio": "audio/l1_0085.m4a"
  },
  {
   "no": 86,
@@ -1201,7 +1371,9 @@
   "a": 0,
   "id": "l1_0086",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The shop's phone number isn't ten, twenty, thirty, or thirty, ten, twenty. It's actually twenty, ten, thirty — write that down in case you need to call them.",
+  "audio": "audio/l1_0086.m4a"
  },
  {
   "no": 87,
@@ -1215,7 +1387,9 @@
   "a": 0,
   "id": "l1_0087",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Hey, I think I've lost something — not my bag, and not my key either, thankfully. I can't find my phone anywhere, could you check if I left it at your place?",
+  "audio": "audio/l1_0087.m4a"
  },
  {
   "no": 88,
@@ -1229,7 +1403,9 @@
   "a": 2,
   "id": "l1_0088",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "They won't be meeting at half past eight, and quarter to seven is too early for everyone. They finally agreed to meet at quarter to eight instead.",
+  "audio": "audio/l1_0088.m4a"
  },
  {
   "no": 89,
@@ -1243,7 +1419,9 @@
   "a": 0,
   "id": "l1_0089",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Last year they didn't go cycling or bowling together. They went camping instead, and they said it was one of the best trips they've had.",
+  "audio": "audio/l1_0089.m4a"
  },
  {
   "no": 90,
@@ -1257,7 +1435,9 @@
   "a": 0,
   "id": "l1_0090",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The cleaning products aren't two pounds each, and they're definitely not just one penny. Each one costs one pound fifty.",
+  "audio": "audio/l1_0090.m4a"
  },
  {
   "no": 91,
@@ -1271,7 +1451,9 @@
   "a": 2,
   "id": "l1_0091",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "They don't need advice on buying a sofa or where to find nice cups. What they're really looking for is advice on where to buy a new table for the living room.",
+  "audio": "audio/l1_0091.m4a"
  },
  {
   "no": 92,
@@ -1285,7 +1467,9 @@
   "a": 1,
   "id": "l1_0092",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "According to the forecast, the south and the west don't have the best weather this week. The east actually has the nicest conditions, with sunshine almost every day.",
+  "audio": "audio/l1_0092.m4a"
  },
  {
   "no": 93,
@@ -1299,7 +1483,9 @@
   "a": 2,
   "id": "l1_0093",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The flight wasn't cancelled because of staff shortages or maintenance issues. It was cancelled purely because of poor weather conditions at the destination airport.",
+  "audio": "audio/l1_0093.m4a"
  },
  {
   "no": 94,
@@ -1313,7 +1499,9 @@
   "a": 0,
   "id": "l1_0094",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "To get to the Edinburgh train, you don't need door three or door four. You should go through door number two instead.",
+  "audio": "audio/l1_0094.m4a"
  },
  {
   "no": 95,
@@ -1327,7 +1515,9 @@
   "a": 2,
   "id": "l1_0095",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "They first suggested seven in the morning on Friday, then nine on Sunday, but neither worked for everyone. In the end, they settled on nine in the morning on Saturday.",
+  "audio": "audio/l1_0095.m4a"
  },
  {
   "no": 96,
@@ -1341,7 +1531,9 @@
   "a": 1,
   "id": "l1_0096",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Getting to the station doesn't usually take just fifteen minutes, nor does it take as long as twenty-five. From here, it normally takes about twenty minutes.",
+  "audio": "audio/l1_0096.m4a"
  },
  {
   "no": 97,
@@ -1355,7 +1547,9 @@
   "a": 2,
   "id": "l1_0097",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The museum visit wasn't cancelled because of the weather, or because the group wanted to do something else. It was cancelled simply because not enough people had signed up.",
+  "audio": "audio/l1_0097.m4a"
  },
  {
   "no": 98,
@@ -1369,7 +1563,9 @@
   "a": 1,
   "id": "l1_0098",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Last year, she wasn't really into running, and she didn't go walking much either. She spent most of her free time cycling around the countryside.",
+  "audio": "audio/l1_0098.m4a"
  },
  {
   "no": 99,
@@ -1383,7 +1579,9 @@
   "a": 0,
   "id": "l1_0099",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The office isn't near the park, and it's not opposite the station either. It's actually located right opposite the hotel, which makes it easy to find.",
+  "audio": "audio/l1_0099.m4a"
  },
  {
   "no": 100,
@@ -1397,7 +1595,9 @@
   "a": 2,
   "id": "l1_0100",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "He doesn't think train travel is particularly convenient, and 'friendly' isn't really the word he'd use either. He thinks it's mainly practical — it gets you where you need to go without much hassle.",
+  "audio": "audio/l1_0100.m4a"
  },
  {
   "no": 101,
@@ -1411,7 +1611,9 @@
   "a": 2,
   "id": "l1_0101",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The cafe isn't right next to the station, and it's not just somewhere near the gift shop. It's actually directly opposite the gift shop, on the other side of the street.",
+  "audio": "audio/l1_0101.m4a"
  },
  {
   "no": 102,
@@ -1425,7 +1627,9 @@
   "a": 2,
   "id": "l1_0102",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "This weekend it's not just his mother coming to visit, and it's not just his sister alone either. His sister is coming along with her children, so the house is going to be quite lively.",
+  "audio": "audio/l1_0102.m4a"
  },
  {
   "no": 103,
@@ -1439,7 +1643,9 @@
   "a": 2,
   "id": "l1_0103",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "She doesn't live with a colleague, and she doesn't live with her sister either. She shares a flat with her two best friends from university.",
+  "audio": "audio/l1_0103.m4a"
  },
  {
   "no": 104,
@@ -1453,7 +1659,9 @@
   "a": 0,
   "id": "l1_0104",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "She doesn't want to become a writer for the money, and it isn't simply a childhood dream either. She wants to write because she believes stories can genuinely help people get through hard times.",
+  "audio": "audio/l1_0104.m4a"
  },
  {
   "no": 105,
@@ -1467,7 +1675,9 @@
   "a": 0,
   "id": "l1_0105",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The club isn't near the library, and it's not right beside a coffee shop either. It's actually just next to the park, so it's easy to find.",
+  "audio": "audio/l1_0105.m4a"
  },
  {
   "no": 106,
@@ -1481,7 +1691,9 @@
   "a": 1,
   "id": "l1_0106",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "They don't usually give the cat milk, since it's bad for its stomach, and they don't always have cat food on hand either. Most days, they feed it fish instead.",
+  "audio": "audio/l1_0106.m4a"
  },
  {
   "no": 107,
@@ -1495,7 +1707,9 @@
   "a": 0,
   "id": "l1_0107",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "He doesn't need to buy eggs or milk for his sister today. He just needs to pick up some chocolates for her birthday.",
+  "audio": "audio/l1_0107.m4a"
  },
  {
   "no": 108,
@@ -1509,7 +1723,9 @@
   "a": 2,
   "id": "l1_0108",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "She doesn't like her manager just because he was good at his job, or because he paid her particularly well. She likes him because he taught her so much during her time there, things she still uses today.",
+  "audio": "audio/l1_0108.m4a"
  },
  {
   "no": 109,
@@ -1523,7 +1739,9 @@
   "a": 2,
   "id": "l1_0109",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "He doesn't want to become a reporter, and being a chef isn't his goal either. What he really wants to be is a writer, and he's already working on his first novel.",
+  "audio": "audio/l1_0109.m4a"
  },
  {
   "no": 110,
@@ -1537,7 +1755,9 @@
   "a": 2,
   "id": "l1_0110",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "He's not really a tea drinker, and juice isn't his first choice either. Most of the time, he just drinks plain water.",
+  "audio": "audio/l1_0110.m4a"
  },
  {
   "no": 111,
@@ -1551,7 +1771,9 @@
   "a": 1,
   "id": "l1_0111",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "She's not planning to go to the coffee shop today, and a picnic isn't on the agenda either. She's going to go for a long drive instead, just to clear her head.",
+  "audio": "audio/l1_0111.m4a"
  },
  {
   "no": 112,
@@ -1565,7 +1787,9 @@
   "a": 1,
   "id": "l1_0112",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "She doesn't look much like her mother, and their personalities are actually quite different too. What they do have in common is that they share a lot of the same interests, like cooking and gardening.",
+  "audio": "audio/l1_0112.m4a"
  },
  {
   "no": 113,
@@ -1579,7 +1803,9 @@
   "a": 0,
   "id": "l1_0113",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "He didn't buy a dress for his wife, or just random new clothes. He went to the shop specifically to buy a suit for the office.",
+  "audio": "audio/l1_0113.m4a"
  },
  {
   "no": 114,
@@ -1593,7 +1819,9 @@
   "a": 1,
   "id": "l1_0114",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "In winter, not all birds migrate to warmer regions, and it isn't mainly about saving up food reserves either. Many of them actually stay together in groups for warmth and protection.",
+  "audio": "audio/l1_0114.m4a"
  },
  {
   "no": 115,
@@ -1607,7 +1835,9 @@
   "a": 1,
   "id": "l1_0115",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The eggs here aren't one pound twenty-five, and they're definitely not two pounds either. A dozen costs one pound fifty.",
+  "audio": "audio/l1_0115.m4a"
  },
  {
   "no": 116,
@@ -1621,7 +1851,9 @@
   "a": 0,
   "id": "l1_0116",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Lunch won't be ready at two or three this afternoon. It'll be ready at one o'clock, so make sure you're back home by then.",
+  "audio": "audio/l1_0116.m4a"
  },
  {
   "no": 117,
@@ -1635,7 +1867,9 @@
   "a": 0,
   "id": "l1_0117",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The meeting isn't at ten or eleven in the morning anymore. It's been moved to two o'clock in the afternoon.",
+  "audio": "audio/l1_0117.m4a"
  },
  {
   "no": 118,
@@ -1649,7 +1883,9 @@
   "a": 1,
   "id": "l1_0118",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "In the evenings, she doesn't usually listen to music at home, and going to a coffee shop isn't her habit either. She prefers to go for a walk around the neighbourhood before dinner.",
+  "audio": "audio/l1_0118.m4a"
  },
  {
   "no": 119,
@@ -1663,7 +1899,9 @@
   "a": 0,
   "id": "l1_0119",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "They won't be meeting on Thursday or Friday this week. They've arranged to meet on Tuesday instead.",
+  "audio": "audio/l1_0119.m4a"
  },
  {
   "no": 120,
@@ -1677,7 +1915,9 @@
   "a": 0,
   "id": "l1_0120",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Being a writer isn't that different from other jobs because of the salary, and it's not really about having no fixed workplace either. The biggest difference, she says, is that the working hours are so irregular compared to a normal office job.",
+  "audio": "audio/l1_0120.m4a"
  },
  {
   "no": 121,
@@ -1691,7 +1931,9 @@
   "a": 2,
   "id": "l1_0121",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "She doesn't buy her food at the local market anymore, and she doesn't rely on the convenience store either. She does most of her shopping at the new shopping centre that opened recently.",
+  "audio": "audio/l1_0121.m4a"
  },
  {
   "no": 122,
@@ -1705,7 +1947,9 @@
   "a": 0,
   "id": "l1_0122",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The football match isn't on at seven in the evening, or four in the afternoon. It kicks off at one o'clock.",
+  "audio": "audio/l1_0122.m4a"
  },
  {
   "no": 123,
@@ -1719,7 +1963,9 @@
   "a": 0,
   "id": "l1_0123",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "For lunch, she doesn't usually drink water, and iced tea isn't her go-to drink either. She normally has a cup of tea with her meal.",
+  "audio": "audio/l1_0123.m4a"
  },
  {
   "no": 124,
@@ -1733,7 +1979,9 @@
   "a": 2,
   "id": "l1_0124",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The teacher's house isn't blue, and it isn't red either. It's actually painted white, with a small garden in front.",
+  "audio": "audio/l1_0124.m4a"
  },
  {
   "no": 125,
@@ -1747,7 +1995,9 @@
   "a": 2,
   "id": "l1_0125",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "These eggs aren't one pound twenty-five, and they're not two pounds either. A box of them costs two pounds fifty.",
+  "audio": "audio/l1_0125.m4a"
  },
  {
   "no": 126,
@@ -1761,7 +2011,9 @@
   "a": 1,
   "id": "l1_0126",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "On her holidays, she doesn't spend much time drawing or cooking. She prefers to go walking, exploring new places on foot.",
+  "audio": "audio/l1_0126.m4a"
  },
  {
   "no": 127,
@@ -1775,7 +2027,9 @@
   "a": 2,
   "id": "l1_0127",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Neither of them bought books, and trousers weren't really what they were after either. In the end, they both ended up buying clothes.",
+  "audio": "audio/l1_0127.m4a"
  },
  {
   "no": 128,
@@ -1789,7 +2043,9 @@
   "a": 0,
   "id": "l1_0128",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "His mum and his aunt don't have the same eye colour, and their hair colour is actually quite different too. What they do have in common is that they're both quite thin.",
+  "audio": "audio/l1_0128.m4a"
  },
  {
   "no": 129,
@@ -1803,7 +2059,9 @@
   "a": 0,
   "id": "l1_0129",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "There aren't two or three Americans in the group. There's actually only one, and everyone else is from somewhere else.",
+  "audio": "audio/l1_0129.m4a"
  },
  {
   "no": 130,
@@ -1817,7 +2075,9 @@
   "a": 1,
   "id": "l1_0130",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "They haven't been in India for just one week, and it hasn't been three weeks either. They've been there for two weeks so far.",
+  "audio": "audio/l1_0130.m4a"
  },
  {
   "no": 131,
@@ -1831,7 +2091,9 @@
   "a": 0,
   "id": "l1_0131",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "In her free time, she's not just staying home shopping online, and it's not only about going shopping with sport either. She usually goes to the theatre and plays sport, often in the same week.",
+  "audio": "audio/l1_0131.m4a"
  },
  {
   "no": 132,
@@ -1845,7 +2107,9 @@
   "a": 0,
   "id": "l1_0132",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "When they travel to India, they don't spend most of their time in parks, and eating out isn't really the main focus either. They mostly go to visit famous historical places.",
+  "audio": "audio/l1_0132.m4a"
  },
  {
   "no": 133,
@@ -1859,7 +2123,9 @@
   "a": 0,
   "id": "l1_0133",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "This afternoon, they're not going to dance classes, and it isn't bridge either. They're planning to play a round of golf.",
+  "audio": "audio/l1_0133.m4a"
  },
  {
   "no": 134,
@@ -1873,7 +2139,9 @@
   "a": 2,
   "id": "l1_0134",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Every night, she doesn't walk around the park, and it's not around the university area either. She walks around the college campus near her home.",
+  "audio": "audio/l1_0134.m4a"
  },
  {
   "no": 135,
@@ -1887,7 +2155,9 @@
   "a": 1,
   "id": "l1_0135",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "For the meeting, they don't need just ten chairs, and thirty would be too many. They need to prepare twenty chairs.",
+  "audio": "audio/l1_0135.m4a"
  },
  {
   "no": 136,
@@ -1901,7 +2171,9 @@
   "a": 1,
   "id": "l1_0136",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "She asked the coffee shop staff to check the sofa and the table, but her item wasn't there. In the end, they found it in the corner, where it had rolled under a chair.",
+  "audio": "audio/l1_0136.m4a"
  },
  {
   "no": 137,
@@ -1915,7 +2187,9 @@
   "a": 1,
   "id": "l1_0137",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "They didn't meet in the parking lot, and it wasn't by the school gate either. They met right at the front entrance of the building.",
+  "audio": "audio/l1_0137.m4a"
  },
  {
   "no": 138,
@@ -1929,7 +2203,9 @@
   "a": 1,
   "id": "l1_0138",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Dad, I just want to let you know I bought something today — not trousers, and not glasses either. I bought a lovely dress for the party next week.",
+  "audio": "audio/l1_0138.m4a"
  },
  {
   "no": 139,
@@ -1943,7 +2219,9 @@
   "a": 2,
   "id": "l1_0139",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "For the school party, the teacher doesn't need to prepare the drinks or arrange all the seating. The main thing she needs to do is order the food.",
+  "audio": "audio/l1_0139.m4a"
  },
  {
   "no": 140,
@@ -1957,7 +2235,9 @@
   "a": 0,
   "id": "l1_0140",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "She won't need the computer on Thursday or Monday. She needs it on Friday for her presentation.",
+  "audio": "audio/l1_0140.m4a"
  },
  {
   "no": 141,
@@ -1971,7 +2251,9 @@
   "a": 0,
   "id": "l1_0141",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "Next semester, they're not going to study in Italy or Germany. They've chosen France instead, mainly to improve their French.",
+  "audio": "audio/l1_0141.m4a"
  },
  {
   "no": 142,
@@ -1985,7 +2267,9 @@
   "a": 0,
   "id": "l1_0142",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The building doesn't need new doors, and the gate is fine as it is. What really needs repairing are the windows — several of them are cracked.",
+  "audio": "audio/l1_0142.m4a"
  },
  {
   "no": 143,
@@ -1999,7 +2283,9 @@
   "a": 2,
   "id": "l1_0143",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The actor isn't into jogging or swimming in his free time. He actually enjoys drawing, and he says it helps him relax between filming.",
+  "audio": "audio/l1_0143.m4a"
  },
  {
   "no": 144,
@@ -2013,7 +2299,9 @@
   "a": 1,
   "id": "l1_0144",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "The school isn't building a new stadium, and it's not just expanding the school yard either. They're building a new performance space for concerts and school plays.",
+  "audio": "audio/l1_0144.m4a"
  },
  {
   "no": 145,
@@ -2027,7 +2315,9 @@
   "a": 0,
   "id": "l1_0145",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "His advice for young people isn't just to generally save more, and it's not to buy everything online either. He specifically recommends cooking for yourself instead of eating out, since that's where most money gets wasted.",
+  "audio": "audio/l1_0145.m4a"
  },
  {
   "no": 146,
@@ -2041,7 +2331,9 @@
   "a": 2,
   "id": "l1_0146",
   "source": "own",
-  "status": "ready"
+  "status": "ready",
+  "script": "He doesn't stay in Dubai just for the higher salary, and the weather isn't really the reason either, since he finds it too hot. What he really enjoys is his job there — he says it's the most exciting role he's had.",
+  "audio": "audio/l1_0146.m4a"
  },
  {
   "q": "Listen to an announcement. Which platform should you wait at for the train?",

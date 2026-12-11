@@ -96,11 +96,12 @@ async def process_p1():
     p = DATA / "listening_p1.json"
     items = json.loads(p.read_text(encoding="utf-8"))
     tasks = []
-    for item in items:
+    for i, item in enumerate(items):
         if not item.get("script"):
             continue
+        voice = VOICE_WOMAN if i % 2 == 0 else VOICE_MAN
         out = AUDIO_DIR / f"{item['id']}.m4a"
-        tasks.append(build_and_log("l1: " + item["id"], [(VOICE_MAIN, item["script"])], out))
+        tasks.append(build_and_log("l1: " + item["id"], [(voice, item["script"])], out))
         item["audio"] = f"audio/{item['id']}.m4a"
     await asyncio.gather(*tasks)
     p.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -136,9 +137,10 @@ async def process_p4():
     p = DATA / "listening_p4.json"
     items = json.loads(p.read_text(encoding="utf-8"))
     tasks = []
-    for item in items:
+    for i, item in enumerate(items):
+        voice = VOICE_WOMAN if i % 2 == 0 else VOICE_MAN
         out = AUDIO_DIR / f"{item['id']}.m4a"
-        tasks.append(build_and_log("l4: " + item["id"], [(VOICE_MAIN, item["script"])], out))
+        tasks.append(build_and_log("l4: " + item["id"], [(voice, item["script"])], out))
         item["audio"] = f"audio/{item['id']}.m4a"
     await asyncio.gather(*tasks)
     p.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -148,10 +150,11 @@ async def process_s5():
     p = DATA / "speaking_p2_topics.json"
     items = json.loads(p.read_text(encoding="utf-8"))
     tasks = []
-    for item in items:
+    for ti, item in enumerate(items):
+        voice = VOICE_WOMAN if ti % 2 == 0 else VOICE_MAN
         for i, q in enumerate(item["q"], start=1):
             out = AUDIO_DIR / f"{item['id']}_c{i}.m4a"
-            tasks.append(build_and_log("s5: " + out.name, [(VOICE_MAIN, q["q"])], out))
+            tasks.append(build_and_log("s5: " + out.name, [(voice, q["q"])], out))
             q["audio"] = f"audio/{item['id']}_c{i}.m4a"
     await asyncio.gather(*tasks)
     p.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")

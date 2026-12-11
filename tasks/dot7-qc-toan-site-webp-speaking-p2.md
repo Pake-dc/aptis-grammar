@@ -67,6 +67,35 @@ nghe, có sẵn đáp án + giải thích/transcript) kèm audio mp3 gốc, yêu
   toàn trong app + file tổng hợp `.md` còn lại). **Chưa đụng** `Aptis_16_de_tong_hop.docx` và
   `LISTENING APTIS FULL.docx` — chủ dự án đã dặn chưa xử lý 2 file này ở lượt trước.
 
+## Cập nhật 2026-12-11 (tiếp 2) — Rà soát audio thiếu + giọng nam/nữ xen kẽ + QC bài tập
+Chủ dự án hỏi "audio không có giọng nam hả" rồi yêu cầu: (1) kiểm tra đoạn voice còn thiếu, (2) xoá
+toàn bộ audio và soạn lại xen kẽ nam/nữ, (3) kiểm tra toàn bộ bài tập xem thiếu đáp án/gợi ý thì bổ
+sung hoặc loại khỏi dữ liệu.
+
+- **Audio thiếu**: rà soát `listening_p1-4.json` + `speaking_p2_topics.json`, phát hiện **146/283 câu
+  Listening Part 1** (toàn bộ nhóm `l1_0001`–`l1_0146`, các câu "own" soạn từ trước khi có tính năng
+  audio) không có trường `script` → nút nghe bị disable hoàn toàn trên web (không phải lỗi bitrate, mà
+  là chưa từng có lời thoại). Đã tự soạn script 3-5 câu tiếng Anh tự nhiên cho cả 146 câu, giữ đúng đáp
+  án `a` đã có sẵn trong data (không đổi đáp án, chỉ viết lời thoại dẫn tới đáp án đó).
+- **Giọng nam/nữ xen kẽ**: trước đây Part 1/Part 4/Speaking P2 (1 người kể) luôn dùng 1 giọng nữ cố
+  định (`en-GB-SoniaNeural`). Sửa `tools/gen_audio.py`: những phần này giờ xen kẽ nữ/nam theo chỉ số
+  chẵn/lẻ của từng câu (Part 1, Part 4) hoặc từng bài (Speaking P2, 3 câu hỏi 1 bài dùng cùng 1 giọng
+  để nhất quán người kể). Part 2 (4 người, đã xen kẽ Sonia/Ryan/Libby/Thomas) và Part 3 (hội thoại
+  Man/Woman) giữ nguyên logic cũ vì đã có nam/nữ rồi.
+- **Xoá toàn bộ + tạo lại**: xoá sạch `public/data/audio/` (332 file cũ) rồi chạy lại
+  `tools/gen_audio.py` từ đầu → 478 file mới (283 l1 + 43 l2 + 14 l3 + 51 l4 + 87 s5, tăng từ 332 vì
+  146 câu l1 giờ mới có audio lần đầu). Dung lượng vẫn 69MB (24kHz mono/36kbps đúng chuẩn).
+- **QC bài tập thiếu đáp án/gợi ý**: kiểm tra toàn bộ `grammar.json` (598), `reading_p1-3.json`
+  (18/84/52, kể cả các câu lồng trong `i[]`/`q[]`), `vocab_v1-4.json` (20×4) — không có câu nào thiếu
+  đáp án (`a`) hay giải thích (`e`)/hướng dẫn (`instr`). `exams_writing_speaking.json` (16 đề) chỉ gồm
+  câu hỏi mở (`x[]`) cho Speaking/Writing, không có đáp án cố định nên không áp dụng.
+- **Phát hiện ngoài phạm vi**: `public/data/listening_extra.json` (23+4+57 mục "part1_chi_co_dap_an",
+  "part3_can_ra_lai", "part4_chi_co_dap_an") là file nháp **không được code nào trong `src/` đọc tới**
+  — không phải bài tập đang hiển thị trên web. Các mục này chỉ có đáp án/chủ đề ngắn, thiếu hẳn lời
+  thoại/phương án nhiễu nên không thể tự soạn thành bài tập đầy đủ mà không bịa — **để nguyên, chưa xử
+  lý**, báo lại chủ dự án quyết định (bổ sung tư liệu gốc hay xoá file nháp này).
+- `check_data.py` (1389 id) và `npm run build` đều PASS sau khi đổi.
+
 ## Ghi chú vai trò
 Từ 2026-12-10 quy ước là Claude chỉ làm BA/QC, Dev do Codex đảm nhiệm. Task này là ngoại lệ một lần:
 chủ dự án yêu cầu Claude code trực tiếp vì Codex đang bận việc khác (convert text-to-voice). Các task
