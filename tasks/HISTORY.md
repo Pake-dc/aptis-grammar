@@ -7,6 +7,17 @@ thêm dòng mới ở trên cùng.
 
 ---
 
+- **2026-12-11** — Task 9: nguồn mới `Writing.docx`. Rà soát trùng với 16 đề cũ bằng so khớp fuzzy —
+  kết luận **không trùng** (chỉ trùng tên chủ đề "club" theo quy ước APTIS, câu hỏi khác nhau), không
+  xoá/thay đề cũ nào. Parse 1936 dòng docx (2 định dạng khác nhau ở Part 2) thành "Thư viện Club" mới
+  (`wc1`-`wc4`, 169 mục: 35+47+37+50), gắn vào kiến trúc Part/Topic/Session có sẵn, component mới
+  `WritingClubPractice.tsx`. Giữ trống đúng 4 khoảng thiếu nguồn gốc (Walking V2, Art Club-Miguel, Food
+  Club V2 "ảnh nguồn", Language Club V2) — không bịa. Nhân lúc rà soát cuối phát hiện và sửa lỗi tiềm ẩn
+  từ trước: `pend` (bước chấm AI) tính sai gồm cả `s5`/`wc1`-`wc4` (không có field `x[]`) → sẽ crash màn
+  kết quả nếu người dùng hoàn thành; sửa bằng cách chỉ nhận PartCode có trong `exams_writing_speaking.json`
+  (xuất `PART_FILE`). Test bằng Chrome headless + CDP tự viết (không có Playwright/screenshot tool):
+  click qua đủ 4 part mới, xác nhận UI đúng, 0 lỗi console; test riêng nút "Nộp bài" ở `wc4` xác nhận
+  không còn crash. `check_data.py` (wc1=35/wc2=47/wc3=37/wc4=50) + `tsc -b` + `npm run build` đều PASS.
 - **2026-12-11** — Dev (Codex): triển khai task 6. SW cache-first cho asset có hash, SWR cho JSON, HTML timeout 1,5 giây; sửa lỗi trang trắng offline do module script có `Vary: Origin`; font tải không chặn render; số chủ đề lấy từ metadata sinh tự động. Audio hiện 332/332 file mono 24 kHz, 65 MB sau khi task 7 bổ sung dữ liệu song song. Build, kiểm tra dữ liệu, kiểm tra browser offline/SWR/timeout và ASR A/B 5 phần đạt; chờ QC nghe trên iPhone thật.
 - **2026-12-10** — BA: nhận góp ý kỹ thuật chi tiết từ chủ dự án về hiệu năng (4 điểm: SW network-first
   toàn bộ, font chặn render, tải hết JSON 1 kỹ năng khi chỉ cần đếm số lượng, audio 96kbps/44.1kHz quá

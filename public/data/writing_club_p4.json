@@ -1,0 +1,902 @@
+[
+ {
+  "id": "wc4_0001",
+  "source": "real",
+  "status": "ready",
+  "club": "Beautiful Homes Club",
+  "variant": "",
+  "context": "You are a member of the Beautiful Homes Club. You have received this email from the club: You are a member of a beautiful home club. You received an email from the club informing about the government's proposal: knock down old buildings and build more modern blocks due to high maintenance costs and space consumption.",
+  "tasks": [
+   {
+    "instr": "1. Write a letter to your friend, express your thoughts and what you want to do. Recommended time: 10 minutes.",
+    "model_answer": "Hi Ngan,\nHow are things with you? Have you read the club's email about the government knocking down our old buildings to put up modern blocks?\nI'm honestly a bit gutted, because some of those houses are over a century old. If you ask me, they should restore the finest ones instead.\nWhat's your view?\nTalk soon,\nMinh"
+   },
+   {
+    "instr": "2. Write an email to the club manager. Express your feelings and what you think the club should do in this situation. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Minh Tran, and I am a member of the club. I am writing to express my concerns regarding the notice that I received from our club recently.\nAccording to the announcement, the government intends to demolish older buildings and replace them with modern blocks because maintenance is costly and they take up space.\nI would recommend that the club ask the council to survey every building first, since a number of them have real architectural value and could be repaired far more cheaply than rebuilding. In addition, we could propose that any new blocks reuse local brick and traditional roof tiles, because that would preserve the character of the neighbourhood while still giving residents warmer, safer homes.\nI would be grateful for your response.\nYours faithfully,\nMinh Tran"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0002",
+  "source": "real",
+  "status": "ready",
+  "club": "Art Club",
+  "variant": "",
+  "context": "You are a member of the Art Club. You have received this email from the club: The Art Club is organizing a talk to the public to attract more attention. We are going to invite an artist to give a talk to the members. As a member of our club, could you give us an artist to join our talk and what topic should they share to gain more attention? Especially, we would like to have more both young and elderly members.",
+  "tasks": [
+   {
+    "instr": "1. Write a letter to your friend, express your thoughts and what you want to do. Recommended time: 10 minutes.",
+    "model_answer": "Hi Emily,\nHow have you been? Did you see the club's email about inviting an artist to give a public talk?\nI'm quite excited, since it could bring in people of every age. I reckon they should invite a mural artist and let her talk about street art in our city.\nWould you come along?\nTalk soon,\nGrace"
+   },
+   {
+    "instr": "2. Write an email to the club manager. Express your feelings and what you think the club should do in this situation. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Grace Turner, and I am a member of the club. I am writing to express my suggestions regarding the notice that I received from our club recently.\nAccording to the announcement, the club plans to invite an artist to speak publicly and hopes to attract both younger and older members.\nI firmly believe that the club should invite a young mural artist to talk about street art around our city, as this subject is popular online and would draw in teenagers. On top of that, I would ask her to include a section on traditional watercolour landscapes, since many older members painted in that style themselves and would enjoy comparing the two.\nI hope these ideas prove useful, and I look forward to hearing from you soon.\nYours faithfully,\nGrace Turner"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0003",
+  "source": "real",
+  "status": "ready",
+  "club": "Art Club",
+  "variant": "Phiên bản 2",
+  "context": "You are a member of the Art Club. You have received this email from the club: Dear all members, The club is looking to encourage the dynamism and creativity of young people through some activities. The club is planning to invite an artist and he will share about his work. In addition, there is another idea that we will organize a meeting so that members can express their opinions about art.",
+  "tasks": [
+   {
+    "instr": "1. Write a short email (about 50 words) to your friend, telling them what suggestions you will make and why. Recommended time: 10 minutes.",
+    "model_answer": "Hi John,\nHow's it going? Have you heard our art club is inviting an artist and planning a meeting for members to share their views? Honestly, I was really chuffed when I found out. I reckon they should do both — the talk first, then an open discussion. What do you think?\nWrite back soon!\nPhuong"
+   },
+   {
+    "instr": "2. Write a longer email (120-150 words) to the manager of the club, telling them what suggestions you will make and why. Recommended time: 20 minutes.",
+    "model_answer": "Dear Sir/Madam,\nMy name is Phuong, and I am a member of the club. I am writing to express my suggestions regarding the notice that I received from our club recently.\nAccording to the announcement, the club is planning to invite an artist to share his work, and is also considering a meeting where members can express their opinions about art.\nIn my opinion, the club should combine both ideas into one event: a short talk by the artist, followed by an open discussion. This would spark fresh inspiration and give every member a chance to speak. Furthermore, I would suggest inviting a young contemporary artist whose style appeals to the new generation, which would draw in far more young creatives.\nI trust that my suggestions will be taken into consideration. I look forward to hearing from you.\nBest regards,\nPhuong"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0004",
+  "source": "real",
+  "status": "ready",
+  "club": "Book Club",
+  "variant": "",
+  "context": "You are a member of the Book Club. You have received this email from the club: The club will hold a meeting. Who do you want to invite? What is the theme? Please give a suggestion for both young and old people.",
+  "tasks": [
+   {
+    "instr": "1. Write a letter to your friend, express your thoughts and what you want to do. Recommended time: 10 minutes.",
+    "model_answer": "Hi Lily,\nHow's everything? Did you hear the club is planning a meeting and wants ideas about guests and a theme?\nI'm really pleased, as it's ages since we had a proper get-together. They could always ask a local crime writer and make the theme books set in our own town.\nFancy coming with me?\nTalk soon,\nOliver"
+   },
+   {
+    "instr": "2. Write an email to the club manager. Express your feelings and what you think the club should do in this situation. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Oliver Hayes, and I am a member of the club. I am writing to express my suggestions regarding the notice that I received from our club recently.\nAccording to the announcement, the club is arranging a meeting and would like members to propose a guest and a theme.\nMy first suggestion is that we invite a local crime novelist, because her books are widely read by younger members and a live question-and-answer session would encourage them to speak up. Another idea would be to choose \"Stories From Our Town\" as the theme, since our older members grew up here and could share memories that bring the readings to life.\nI would gladly help contact her myself, and I look forward to hearing your thoughts.\nYours faithfully,\nOliver Hayes"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0005",
+  "source": "real",
+  "status": "ready",
+  "club": "Book Club",
+  "variant": "Phiên bản 2",
+  "context": "You are a member of the Book Club. You have received this email from the club: Dear member, From next month we will no longer be able to continue our offer of one free book every month. Also, because of problems with our delivery service, please expect a wait 4-6 weeks before your order arrives.",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Write about how you feel and what you think the club should do. Recommended time: 10 minutes.",
+    "model_answer": "Hi Linh,\nHow are you doing? Did you see the club's email? They're scrapping the free monthly book, and orders will now take up to six weeks to arrive. I was disappointed to hear it, since that free book was the reason I joined. Hopefully they'll find a quicker courier. What do you reckon?\nTalk soon,\nMai"
+   },
+   {
+    "instr": "2. Write an email to the president of the club (about 120-150 words). Write about your feelings and what you think the club should do in this situation. Recommended time: 20 minutes.",
+    "model_answer": "Dear Club President,\nMy name is Mai, and I am a member of the club. I am writing to express my disappointment regarding the notice that I received from our club recently.\nAccording to the announcement, the free monthly book will be withdrawn from next month, and deliveries may take four to six weeks. I was disappointed to learn this, as the free book was one of the main reasons many of us joined. A six-week wait will also be a considerable inconvenience for members who order titles for their reading groups. I would therefore recommend that the club negotiate a discount with local bookshops, so members still receive something in return for their fees. As a temporary arrangement, the club could also switch to a more reliable courier and send tracking updates with every order.\nI would be grateful for your reply.\nYours faithfully,\nMai"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0006",
+  "source": "real",
+  "status": "ready",
+  "club": "Community Club",
+  "variant": "Phiên bản 1",
+  "context": "You are a member of the Community Club. You have received this email from the club: You are a member of a Community Club. You received this email from the club. The Community Club is running two community projects. The first is to provide local sports facilities for children and young people. The second is to build parks with large gardens for the elderly. Which project do you think the club should do and why?",
+  "tasks": [
+   {
+    "instr": "1. Write an email to your friend. (about 50 words) Recommended time: 10 minutes.",
+    "model_answer": "Hi Chloe,\nHow are things with you? Our club has announced two possible projects: sports facilities for young people, or parks with gardens for older residents. Both sound great, honestly.\nI'd go for the sports facilities rather than the parks, because so many kids here have nowhere safe to play. What do you think?\nTalk soon,\nSophie"
+   },
+   {
+    "instr": "2. Write an email to the manager of the club. (about 120 words) Recommended time: 20 minutes.",
+    "model_answer": "Dear Club Manager,\nMy name is Sophie Turner, and I am a member of the club. I am writing to express my support regarding the notice that I received from our club recently.\nAccording to the announcement, the club is choosing between building sports facilities for children and young people, and creating parks with large gardens for the elderly.\nAfter careful consideration, I would opt for the sports facilities. The main reason is that there is nowhere safe for local children to play, so many of them spend their afternoons indoors. Moreover, sports sessions would bring families together and give volunteers a real role in the club. That said, the parks could still be worth considering later, since our older members would certainly enjoy a quiet green space.\nI would be grateful for any update on the final decision.\nYours faithfully,\nSophie Turner"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0007",
+  "source": "real",
+  "status": "ready",
+  "club": "Community Club",
+  "variant": "Phiên bản 2",
+  "context": "You are a member of the Community Club. You have received this email from the club: Dear Member, Our club needs support with several tasks this year. First, we need more members who can actively participate in our ongoing projects. Second, we are looking for creative ideas to develop new activities. Could you share some suggestions with us to help support our projects this year?",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Write about your feelings and what you would like to do. Recommended time: 10 minutes.",
+    "model_answer": "Hi Linh,\nHow have you been? Did you read the club's email asking for more active helpers and fresh ideas for this year's activities?\nI felt a bit guilty, honestly, since I've hardly turned up lately. If you ask me, they should run a weekend clean-up and a cooking class.\nWill you sign up with me?\nTalk soon,\nHoang Anh"
+   },
+   {
+    "instr": "2. Write an email to the president of the club (about 120-150 words). Write about your feelings and what you would like to do. Recommended time: 20 minutes.",
+    "model_answer": "Dear Club President,\nMy name is Hoang Anh, and I am a member of the club. I am writing to express my suggestions regarding the notice that I received from our club recently.\nAccording to the announcement, the club needs members who can take part in our current projects, as well as fresh ideas for new activities.\nThe club might consider pairing every new volunteer with an experienced member for the first month, as people often stay away simply because they do not know what is expected of them. Beyond that, I would suggest a monthly skills evening where members teach one another cooking, repairs or photography, since it costs almost nothing and gives neighbours a genuine reason to come along.\nI look forward to your reply.\nYours faithfully,\nHoang Anh"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0008",
+  "source": "real",
+  "status": "ready",
+  "club": "English Club",
+  "variant": "Phiên bản 1",
+  "context": "You are a member of the English Club. You have received this email from the club: Nowadays more and more new words and phrases are added to the language, so many people have strong reactions to this issue. Some people gladly accept others and argue that there should be rules for language. Write a letter to your friend and the club manager to express your views and explain why so many people react like this.",
+  "tasks": [
+   {
+    "instr": "1. Write a letter to your friend, express your views. Recommended time: 10 minutes.",
+    "model_answer": "Hey Anna,\nHow's it going?\nI just read this article about new words popping up in English all the time — stuff like \"ghosting\" or \"slay\". Honestly, I reckon it's totally normal because language always changes, right? But I get why some people aren't happy about it — they feel like their language identity is fading away. What do you think?\nWrite back soon!\nAlex"
+   },
+   {
+    "instr": "2. Write an email to the club manager. Express your views and explain why so many people react like this. Recommended time: 20 minutes.",
+    "model_answer": "Dear Sir/Madam,\nMy name is Alex, and I am a member of the club. I am writing to express my opinions regarding the debate about new words entering our language.\nAccording to the discussion raised in the club, more and more new words and phrases are appearing, and members have reacted strongly to this.\nIn my opinion, new vocabulary is a positive development, since language has always changed to reflect new technology and culture. Words such as \"blog\" and \"livestream\" describe things that simply did not exist before. Nevertheless, I do understand the objections: for older members, unfamiliar slang can feel alienating, and some fear that accepting every new term will blur standards. I would therefore suggest that the club run a debate evening where both generations can air their views.\nI look forward to hearing from you soon.\nYours sincerely,\nAlex"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0009",
+  "source": "real",
+  "status": "ready",
+  "club": "English Club",
+  "variant": "Phiên bản 2",
+  "context": "You are a member of the English Club. You have received this email from the club: Dear Member, We are sorry to inform you that the Talk show has been canceled as the guests are unexpectedly busy. We do not have any backup plan, so there will be no meeting this week. We will inform you of the reopening of the Talk show as soon as we can. We are sorry for the inconvenience.",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Write about how you feel and what you think the club should do. Recommended time: 10 minutes.",
+    "model_answer": "Hi Minh,\nHow are things? Have you heard? This week's talk show has been called off because the guests are suddenly unavailable, so there's no meeting at all. I was really looking forward to it, so it's a shame — I'd even prepared my questions. Hopefully they'll line up a stand-in speaker soon. Shall we practise together instead?\nTalk soon,\nKhanh"
+   },
+   {
+    "instr": "2. Write an email to the president of the club (about 120-150 words). Write about your feelings and what you think the club should do in this situation. Recommended time: 20 minutes.",
+    "model_answer": "Dear Club President,\nMy name is Khanh, and I am a member of the club. I am writing to express my disappointment regarding the notice that I received from our club recently.\nAccording to the announcement, this week's talk show has been cancelled because the guests are unexpectedly busy, and no meeting will take place. While I do understand that speakers occasionally have to withdraw, I am concerned that the session was dropped with nothing offered in its place. Several members travel a long way for these evenings, and a week without any meeting breaks the habit of attending. I would therefore recommend that the club hold an informal discussion evening this week, so members can still practise speaking. It would also help if a reserve speaker were arranged for future events.\nI look forward to hearing from you.\nYours faithfully,\nKhanh"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0010",
+  "source": "real",
+  "status": "ready",
+  "club": "English Club",
+  "variant": "Phiên bản 3",
+  "context": "You are a member of the English Club. You have received this email from the club: The english club will organize a talk to attract both old and young people. Please give your opinions.",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Recommended time: 10 minutes.",
+    "model_answer": "Hi Phuong,\nHow are you? Have you heard the club is organising a talk that should appeal to older and younger members alike?\nI'm delighted, as we rarely mix the two groups. I reckon they should invite someone who works abroad, then finish with a relaxed conversation game.\nShall we go together?\nTalk soon,\nThu Ha"
+   },
+   {
+    "instr": "2. Write an email to the president of the club (about 120-150 words). Recommended time: 20 minutes.",
+    "model_answer": "Dear Club President,\nMy name is Thu Ha, and I am a member of the club. I am writing to express my suggestions regarding the notice that I received from our club recently.\nAccording to the announcement, the club is organising a talk intended to attract both older and younger people.\nWhat I would suggest first is that we invite a Vietnamese engineer working overseas to speak about using English at work, as students are keen to hear how the language leads to real careers. Equally important, the second half should be a relaxed conversation game in mixed pairs, because our older members prefer talking to listening and enjoy practising with younger learners.\nI would be happy to help organise the second half, and I look forward to your reply.\nYours faithfully,\nThu Ha"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0011",
+  "source": "real",
+  "status": "ready",
+  "club": "Fashion Club",
+  "variant": "",
+  "context": "You are a member of the Fashion Club. You have received this email from the club: The club is going to hold an event with a famous designer. It needs to be suitable for both the young and the old. Please give your ideas.",
+  "tasks": [
+   {
+    "instr": "1. Write a letter to your friend, express your thoughts and what you want to do. Recommended time: 10 minutes.",
+    "model_answer": "Hi Emily,\nHow are things? Did you hear our club is holding an event with a famous designer, suitable for young and old?\nI'm thrilled, though I hope it isn't aimed only at teenagers. They could always ask the designer to style outfits for different ages on stage.\nWhich designer would you pick?\nTalk soon,\nMarcus"
+   },
+   {
+    "instr": "2. Write an email to the club manager. Express your feelings and what you think the club should do in this situation. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Marcus Bell, and I am a member of the club. I am writing to express my suggestions regarding the notice that I received from our club recently.\nAccording to the announcement, the club is holding an event with a famous designer that must suit younger and older members alike.\nPerhaps the most practical step would be to ask the designer to restyle everyday clothes on stage using volunteers of different ages, because seeing a winter coat updated for a grandmother is far more useful than watching a runway. Furthermore, a short session on choosing fabrics that last would appeal to older members, since they grew up mending clothes and value quality over passing trends.\nI look forward to hearing from you.\nYours faithfully,\nMarcus Bell"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0012",
+  "source": "real",
+  "status": "ready",
+  "club": "Food Club",
+  "variant": "Phiên bản 1",
+  "context": "You are a member of the Food Club. You have received this email from the club: Our food club is planning to encourage young people to cook at home. Can you give some suggestions and explain them?",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Tell your friend what suggestions you will make and why. Recommended time: 10 minutes.",
+    "model_answer": "Hi Anna,\nHope you're well!\nOur food club is trying to get young people cooking at home, and they've asked members for ideas. I think it's a great cause, because takeaways are costing us a fortune.\nIf you ask me, they should film short recipe videos for phones. Have you got any better ideas?\nTalk soon,\nDuc"
+   },
+   {
+    "instr": "2. Write an email to the manager of the club (about 120-150 words). Give your suggestions for encouraging young people to cook at home and explain them. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Nguyen Minh Duc, and I am a member of the club. I am writing to express my suggestions regarding the notice that I received from our club recently.\nAccording to the announcement, the club hopes to persuade young people to cook for themselves at home rather than rely on takeaways.\nThe most effective step would be a series of short recipe videos filmed on a phone, since most young people learn from social media and will only try a dish if it looks quick and inexpensive.\nIn addition, the club could run a monthly cooking challenge with a small prize. Competition gives beginners a reason to actually switch the cooker on, and sharing the results would encourage participation from those who are still nervous in the kitchen.\nI look forward to hearing from you.\nYours faithfully,\nNguyen Minh Duc"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0013",
+  "source": "real",
+  "status": "ready",
+  "club": "Food Club",
+  "variant": "Phiên bản 2",
+  "context": "You are a member of the Food Club. You have received this email from the club: Dear members, the club needs volunteers to be guest speakers for the talk show with a famous chef. Please suggest your desire to be a speaker and what topic will you talk about?",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Tell your friend whether you want to be a speaker and what topic you would talk about. Recommended time: 10 minutes.",
+    "model_answer": "Hi Ngoc,\nHow are you? Did you read the club's email about the talk show with the famous chef? They're looking for guest speakers, and I've decided to put my name down. I'll talk about cooking healthy weekday dinners on a tight budget, since that's what I do at home. Why don't you volunteer too?\nTalk soon,\nThao"
+   },
+   {
+    "instr": "2. Write an email to the president of the club (about 120-150 words). Tell the president whether you would like to be a guest speaker, what topic you would talk about and why. Recommended time: 20 minutes.",
+    "model_answer": "Dear Club President,\nMy name is Thao Vu, and I am a member of the club. I am writing to express my interest regarding the notice that I received from our club recently.\nAccording to the announcement, the club is looking for volunteers to speak as guests at the talk show with a well-known chef. I would be delighted to take on this role. I have five years of hands-on experience cooking for a large family, and I have run two short workshops for our younger members. If selected, I would speak on preparing healthy weekday meals on a limited budget, with a live demonstration of three quick dishes. This topic sits naturally alongside the chef's professional advice, and I believe it would draw a far larger audience.\nI look forward to hearing from you.\nYours faithfully,\nThao Vu"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0014",
+  "source": "real",
+  "status": "ready",
+  "club": "Music Club",
+  "variant": "Phiên bản 1",
+  "context": "You are a member of the Music Club. You have received this email from the club: Dear members, The club organizes music events for everyone who loves listening to music to join the club. We want this event to be accessible to both young and old, please give your thoughts and solutions for this idea.",
+  "tasks": [
+   {
+    "instr": "1. Write a letter to your friend, express your thoughts and what you want to do. Recommended time: 10 minutes.",
+    "model_answer": "Hi John,\nHow's life treating you?\nOur music club wants to run events that work for young and old alike, and they're asking for ideas. I love the thought of my nan dancing next to teenagers.\nI reckon they could mix modern bands with old classics in one evening. Fancy helping out?\nTalk soon,\nOlivia"
+   },
+   {
+    "instr": "2. Write an email to the club manager. Express your feelings and what you think the club should do in this situation. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Olivia Grant, and I am a member of the club. I am writing to express my suggestions regarding the notice that I received from our club recently.\nAccording to the announcement, the club intends to organise music events that are accessible to younger and older listeners alike.\nIt would be worth programming each evening in two halves, opening with familiar songs from the fifties and sixties and finishing with current bands, because older guests hear the music they grew up with while teenagers stay for the second set.\nAnother suggestion would be to hold the events early on Sunday afternoons in a venue with lifts and seating. Late nights and standing crowds are exactly what discourage older members from attending, and families with children face the same problem.\nI look forward to hearing from you.\nYours faithfully,\nOlivia Grant"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0015",
+  "source": "real",
+  "status": "ready",
+  "club": "Music Club",
+  "variant": "Phiên bản 2",
+  "context": "You are a member of the Music Club. You have received this email from the club: Dear members, The club wants to find volunteers to organize the event. The club does not require experience but you need to be free in the evenings.",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Tell your friend whether you want to volunteer and what you would help with. Recommended time: 10 minutes.",
+    "model_answer": "Hi Linh,\nHow's it going? Have you heard the club is looking for volunteers to organise the event? Honestly, I was really chuffed when I found out because I have got a few ideas already. I'm thinking of putting my name down for it — I'm free most evenings. What do you think?\nTalk soon,\nMinh"
+   },
+   {
+    "instr": "2. Write an email to the president of the club (about 120-150 words). Say whether you would like to volunteer, what you can offer and what you would do. Recommended time: 20 minutes.",
+    "model_answer": "Dear Club President,\nMy name is Minh, and I am a member of the club. I am writing to express my interest in the notice that I received from our club recently.\nAccording to the announcement, the club is looking for volunteers to help organise the upcoming event, and no experience is required as long as we are free in the evenings.\nI would like to volunteer for this role. I have helped run two small school concerts before, and I am available on weekday evenings. If selected, I would take charge of contacting local performers and preparing the running order, which I believe would take a great deal of pressure off the committee.\nI would be grateful if you could take my suggestions into consideration. I look forward to hearing from you soon.\nYours faithfully,\nMinh"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0016",
+  "source": "real",
+  "status": "ready",
+  "club": "Science Club",
+  "variant": "",
+  "context": "You are a member of the Science Club. You have received this email from the club: You have received an email from the Science Club about the club exhibition next month. 'Dear all members in our club, our club is preparing to organize the science exhibition next month. Both young people and elderly people can take part in our activities in the exhibition. Could you contribute some ideas for our event team? Whether our club issues tickets for participants? I would like to hear your contribution.'",
+  "tasks": [
+   {
+    "instr": "1. Write an email to a friend. (about 50 words) Recommended time: 10 minutes.",
+    "model_answer": "Hi Sarah,\nAre you keeping well? Our club has just announced a science exhibition next month, and I'm really looking forward to it because both students and pensioners can join in. I reckon they should run hands-on experiment stalls and keep entry free for members. Would you fancy helping out?\nTalk soon,\nThu Ha"
+   },
+   {
+    "instr": "2. Write an email to reply and express your feeling to Ms. Jenny – manager of the club. (about 120-150 words) Recommended time: 20 minutes.",
+    "model_answer": "Dear Ms. Jenny,\nMy name is Thu Ha, and I am a member of the club. I am writing to express my enthusiasm regarding the notice that I received from our club recently.\nAccording to the announcement, the club is preparing a science exhibition next month for young and elderly participants, and you have asked whether tickets should be issued.\nMy main suggestion is to set up hands-on experiment stalls run by student volunteers, because children learn far more when they can touch things, and our older visitors will enjoy chatting with them. In addition, tickets should be free for members but cost a small fee for guests, since this tells us how many people are coming and lets us prepare enough seating for elderly guests.\nI look forward to your reply.\nWarm regards,\nThu Ha"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0017",
+  "source": "real",
+  "status": "ready",
+  "club": "Social Club",
+  "variant": "Phiên bản 1",
+  "context": "You are a member of the Social Club. You have received this email from the club: You are a member of a social club. You received this email from the club. We would like to organize some monthly face to face meetings. We would like your suggestions about when and where we could meet. It suits both young and older people. Please send us your suggestions and your reasons.",
+  "tasks": [
+   {
+    "instr": "1. Write an email to your friend. Write about 50 words. Recommended time: 10 minutes.",
+    "model_answer": "Hi Mai,\nHow are things with you? Our club wants to start monthly face-to-face meetings, and I'm delighted, as chatting online gets rather impersonal. They could always meet on the first Saturday morning, ideally at the community centre near the market, since it's easy to reach. Which venue would suit you?\nTalk soon,\nQuang Huy"
+   },
+   {
+    "instr": "2. Write an email to the club manager. Write about 120 - 150 words. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Quang Huy, and I am a member of the club. I am writing to express my suggestions regarding the notice that I received from our club recently.\nAccording to the announcement, the club hopes to hold monthly face-to-face meetings and would like ideas about the time and the place.\nI would propose that we meet on the first Saturday of every month, from ten until noon, because students and workers are free at weekends, while older members much prefer travelling in daylight. As for the venue, the community centre on Tran Phu Street would be ideal, since it has a lift, parking and a café, so nobody struggles with stairs.\nI would gladly help book the room, and I look forward to hearing your decision.\nYours sincerely,\nQuang Huy"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0018",
+  "source": "real",
+  "status": "ready",
+  "club": "Social Club",
+  "variant": "Phiên bản 2",
+  "context": "You are a member of the Social Club. You have received this email from the club: Dear members, The club is planning to organize an event for people to make friends. Currently, there are two ways to organize it: online or face to face. Please give your feelings and opinions about this idea.",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Tell your friend which option you would choose and why. Recommended time: 10 minutes.",
+    "model_answer": "Hi Linh,\nHow's it going? Did you get the club's email about the new friendship event? Honestly, I was really pleased when I found out. I'd go for the face-to-face one rather than the online version because you remember people far better in person. What would you pick?\nTalk soon,\nHa"
+   },
+   {
+    "instr": "2. Write an email to the manager of the club (about 120-150 words). Say which option you would choose and explain your reasons. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Ha, and I am a member of the club. I am writing to express my opinions regarding the notice that I received from our club recently.\nAccording to the announcement, the club is planning an event for members to make friends, and is deciding whether to hold it online or face to face.\nOn balance, I would come down firmly on the side of the face-to-face event. Firstly, people relax far more quickly when they can chat over a coffee. Secondly, it gives members from the same area a reason to keep meeting afterwards. Although the online option also has its merits, I believe it would leave many members as silent names on a screen.\nI would be grateful if you could take my suggestions into consideration. I look forward to hearing from you soon.\nYours faithfully,\nHa"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0019",
+  "source": "real",
+  "status": "ready",
+  "club": "Technology Club",
+  "variant": "Phiên bản 1",
+  "context": "You are a member of the Technology Club. You have received this email from the club: You are a member of a Technology club. You received this email from the club. Our Technology club is considering changing the system to identify everyone who posts comments. Please give some suggestions.",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Tell your friend what you think about the new system and what suggestions you will make. Recommended time: 10 minutes.",
+    "model_answer": "Hi Anna,\nHow have you been? You've probably seen the club's plan to identify everyone who posts comments. I'm rather uneasy about it, to be honest, because I'd hate my full name appearing online. They could always verify accounts by email and let us keep nicknames instead. What's your view?\nTalk soon,\nTien Dat"
+   },
+   {
+    "instr": "2. Write an email to the manager of the club (about 120-150 words). Give your opinions on identifying everyone who posts comments and suggest what the club should do. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Tien Dat, and I am a member of the club. I am writing to express my opinion regarding the notice that I received from our club recently.\nAccording to the announcement, the club is thinking of changing the system so that everyone who posts a comment can be identified. I understand the reasoning, though I do have reservations.\nThe club might consider verifying members by email address while still allowing them to post under a nickname, since this makes people accountable without exposing anyone's private details. Another idea would be to publish clear posting rules and appoint two volunteer moderators, because offensive comments could then be removed quickly and members would know exactly where the line lies.\nI would be grateful for your thoughts on this.\nYours faithfully,\nTien Dat"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0020",
+  "source": "real",
+  "status": "ready",
+  "club": "Technology Club",
+  "variant": "Phiên bản 2",
+  "context": "You are a member of the Technology Club. You have received this email from the club: Dear members, The club will hold a technology fair and is looking for a volunteer to help run the event. Please tell us whether you would like to take part and what you would contribute.",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Tell your friend whether you want to volunteer and what you would help with. Recommended time: 10 minutes.",
+    "model_answer": "Hi Linh,\nHow's it going? Did you get the email about the technology fair the club is holding? Honestly, I was really chuffed when I found out because it is exactly my sort of thing. I fancy having a go at it, actually — I've built a few small robots at school. What do you reckon?\nTalk soon,\nNam"
+   },
+   {
+    "instr": "2. Write an email to the manager of the club (about 120-150 words). Explain why technology matters to the club and why you should be chosen for the role. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Nam, and I am a member of the club. I am writing to express my interest in the notice that I received from our club recently.\nAccording to the announcement, the club is looking for a volunteer to help run the upcoming technology fair.\nI would like to put myself forward for this position. I have hands-on experience in building small robotics projects, and I am free at weekends. If selected, I would set up a corner where visitors can try the exhibits themselves, which would certainly show younger guests how useful technology has become in daily life.\nThank you for your time and attention. I hope to hear from you soon.\nKind regards,\nNam"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0021",
+  "source": "real",
+  "status": "ready",
+  "club": "Travel Club",
+  "variant": "Phiên bản 1",
+  "context": "You are a member of the Travel Club. You have received this email from the club: Dear members, Our club is planning to encourage tourists to visit the area. We also want visitors coming to our areas to behave politely. Please raise your voice and give some suggestions for this plan.",
+  "tasks": [
+   {
+    "instr": "1. Write to your friend and share your suggestions. Write about 50 words. Recommended time: 10 minutes.",
+    "model_answer": "Hi David,\nHow are you keeping? Our club wants to attract more tourists and persuade them to behave respectfully here. I think it's long overdue, because the beach was in a dreadful state last summer. They could always film short clips of the area and print polite-visitor leaflets. Any thoughts?\nTalk soon,\nEmily"
+   },
+   {
+    "instr": "2. Write to the president of the club and give your suggestions. Write about 120 - 150 words. Recommended time: 20 minutes.",
+    "model_answer": "Dear Club President,\nMy name is Emily Carter, and I am a member of the club. I am writing to express my suggestions regarding the notice that I received from our club recently.\nAccording to the announcement, the club wishes to attract visitors to our area and encourage them to behave politely once they arrive.\nOne idea worth exploring is a short video campaign filmed by our younger members and posted online, since travellers now choose destinations from social media and this would cost the club almost nothing. Alongside this, I would print a bilingual visitor code and ask cafés and hotels to display it, because most tourists behave badly through ignorance rather than rudeness.\nI would be delighted to help with either project, and I look forward to your reply.\nYours faithfully,\nEmily Carter"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0022",
+  "source": "real",
+  "status": "ready",
+  "club": "Travel Club",
+  "variant": "Phiên bản 2",
+  "context": "You are a member of the Travel Club. You have received this email from the club: Dear members, The club wants members to give their opinions to make it easier for those traveling abroad for the first time, and suggest the best way to communicate easily abroad. Please raise your voice and give some suggestions.",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Recommended time: 10 minutes.",
+    "model_answer": "Hi Linh,\nHow's everything going? Our club has asked for ideas to help members travelling abroad for the first time. I'm pleased about it, as I panicked completely at the airport last year. I reckon they should run a short workshop and recommend an offline translation app. Have you tried one?\nTalk soon,\nPhuong Thao"
+   },
+   {
+    "instr": "2. Write an email to the president of the club (about 120-150 words). Recommended time: 20 minutes.",
+    "model_answer": "Dear Club President,\nMy name is Phuong Thao, and I am a member of the club. I am writing to express my suggestions regarding the notice that I received from our club recently.\nAccording to the announcement, the club would like advice for first-time travellers and ideas about communicating easily overseas.\nTo begin with, I would urge the club to hold a pre-departure workshop led by members who travel often, because beginners worry most about check-in, visas and customs, and hearing real experiences settles those nerves. As a further step, we could hand out a pocket card of essential phrases and recommend a translation app that works offline, since mobile data abroad is expensive and a card never runs flat.\nI look forward to your response.\nYours faithfully,\nPhuong Thao"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0023",
+  "source": "real",
+  "status": "ready",
+  "club": "Car Club",
+  "variant": "",
+  "context": "You are a member of the Car Club. You have received this email from the club: You are a member of the CAR club. You have received this email from the club: There will be a car program running across Europe. The program invites the Car Club to send 2 representatives (1 main driver and 1 passenger) and both must have good driving skills. Do you have any suggestions for the above positions?",
+  "tasks": [
+   {
+    "instr": "1. Write a letter to your friend, express your thoughts and what you want to do. Recommended time: 10 minutes.",
+    "model_answer": "Hi An,\nHow are you doing? Did you see the club's email about the drive across Europe? They need two representatives with strong driving skills. I'm going to put Minh's name forward as the main driver — he's done long rallies before — and I'd happily go along as his passenger. Would you back him too?\nTalk soon,\nHung"
+   },
+   {
+    "instr": "2. Write an email to the club manager. Express your feelings and what you think the club should do in this situation. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Hung Pham, and I am a member of the club. I am writing to express my enthusiasm regarding the notice that I received from our club recently.\nAccording to the announcement, the club must send two representatives, a main driver and a passenger, on the European tour. I would like to nominate Minh Le for the position of main driver. He has fifteen years behind the wheel and has completed two long-distance rallies in France without a single incident. For the passenger's seat I would like to put myself forward, as I can navigate, share the night driving and keep the daily records. Together we would represent the club responsibly and report back with photographs and a full write-up for the newsletter, which would certainly raise our profile.\nI look forward to your reply.\nYours faithfully,\nHung Pham"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0024",
+  "source": "real",
+  "status": "ready",
+  "club": "Sports Club",
+  "variant": "",
+  "context": "You are a member of the Sports Club. You have received this email from the club: Dear members, The club needs suggestions about the organization of a sports competition for young members.",
+  "tasks": [
+   {
+    "instr": "1. Write a letter to your friend. Write about 50 words. Recommended time: 10 minutes.",
+    "model_answer": "Hi Alex,\nHow's everything going? Our club is asking for ideas about the sports competition for younger members, and I think it's a brilliant move, since the teenagers rarely get an event of their own. They could always mix team games with individual races. Any sports you'd like included?\nTalk soon,\nNgoc Lan"
+   },
+   {
+    "instr": "2. Write an email to the manager of the club. Write about 120 - 150 words. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Ngoc Lan, and I am a member of the club. I am writing to express my suggestions regarding the notice that I received from our club recently.\nAccording to the announcement, the club is planning a sports competition for our younger members and needs help organising it.\nIt would be worth offering a mixture of team and individual events, such as five-a-side football alongside swimming races, because beginners are easily put off when everything is fiercely competitive. On top of that, I would invite experienced adult members to act as coaches and referees, which would keep the day running smoothly and give the youngsters someone to look up to.\nThank you for considering this, and I hope to hear from you soon.\nYours faithfully,\nNgoc Lan"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0025",
+  "source": "real",
+  "status": "ready",
+  "club": "Walking Club",
+  "variant": "",
+  "context": "You are a member of the Walking Club. You have received this email from the club: The club will organize a 2-week walking tour through European countries. Some members' opinions differ on this issue. What do you think, please give your opinion or suggestion about this plan.",
+  "tasks": [
+   {
+    "instr": "1. Write a letter to your friend, express your thoughts and what you want to do. Recommended time: 10 minutes.",
+    "model_answer": "Hi Anna,\nHow's it going? Have you heard about the club's two-week walking tour across Europe? I'm quite tempted, although some members think it's far too long.\nI'd rather do the full two weeks than a short trip nearby, because we'd actually see several countries properly. What do you think?\nTalk soon,\nAlex"
+   },
+   {
+    "instr": "2. Write an email to the club manager. Express your feelings and what you think the club should do in this situation. Recommended time: 20 minutes.",
+    "model_answer": "Dear Club Manager,\nMy name is Alex Morgan, and I am a member of the club. I am writing to express my opinion regarding the notice that I received from our club recently.\nAccording to the announcement, the club intends to run a two-week walking tour through several European countries, and members appear to be divided about it.\nHaving weighed up both sides, I would choose to keep the full two-week itinerary. Firstly, a fortnight allows us to cross borders slowly and enjoy the routes, whereas a rushed week would feel exhausting. Secondly, booking flights and hostels as one large group for a longer stay usually brings the cost per person down. Although a shorter trip also has its merits for members with limited holiday, I believe an optional one-week package would solve that problem.\nI look forward to hearing from you.\nYours faithfully,\nAlex Morgan"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0026",
+  "source": "real",
+  "status": "ready",
+  "club": "Computer Club",
+  "variant": "",
+  "context": "You are a member of the Computer Club. You have received this email from the club: The club has a plan to adjust our website in order to attract more members. Your feelings and suggestions.",
+  "tasks": [
+   {
+    "instr": "1. Write a letter to your friend, express your thoughts and what you want to do. Recommended time: 10 minutes.",
+    "model_answer": "Hi Alex,\nHow's it going? Have you seen the club's plan to redesign our website so that we attract more members?\nI think it's overdue, frankly, because the current pages look ancient on a phone. They could always make it mobile-friendly and add short beginner tutorials.\nWould you help me test it?\nTalk soon,\nNathan"
+   },
+   {
+    "instr": "2. Write an email to the club manager. Express your feelings and what you think the club should do in this situation. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Nathan Cole, and I am a member of the club. I am writing to express my suggestions regarding the notice that I received from our club recently.\nAccording to the announcement, the club intends to redesign our website in order to attract more members.\nA sensible starting point would be to rebuild the site so that it works properly on phones, because most visitors now browse on a mobile and they leave within seconds if the menus will not load. It would also help to publish a short weekly tutorial with screenshots, since complete beginners rarely join a computer club unless they can see that we explain things patiently.\nI would gladly help test the new pages before launch, and I look forward to hearing from you.\nYours faithfully,\nNathan Cole"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0027",
+  "source": "real",
+  "status": "ready",
+  "club": "Debate Club",
+  "variant": "",
+  "context": "You are a member of the Debate Club. You have received this email from the club: We want to encourage many young people to join the club, unfortunately, young people usually think that debating is not for them. What do you think is the benefit of debating and speaking in public? Please two benefits that you think are the most important and why?",
+  "tasks": [
+   {
+    "instr": "1. Write an email to your friend who is also a member of the club. Write about how you feel and what you think the club should do. Write about 50 words. Recommended time: 10 minutes.",
+    "model_answer": "Hi Sarah,\nHow are you keeping? Did you see the club's email about persuading more young people to join us?\nI do understand why they hesitate, as debating sounds rather formal. If you ask me, we should stress how it builds confidence and helps with job interviews.\nCould you mention it to your students?\nTalk soon,\nIsabel"
+   },
+   {
+    "instr": "2. Write an email to the manager of the club. Write about 120 - 150 words. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Isabel Ruiz, and I am a member of the club. I am writing to express my opinions regarding the notice that I received from our club recently.\nAccording to the announcement, many young people assume that debating is not for them, and you have asked which benefits we should highlight.\nI would strongly encourage the club to emphasise confidence in public speaking first, because most teenagers dread giving presentations at school and would join us once they realise we can cure that fear. My second point is that debating sharpens critical thinking, since arguing a case you disagree with forces you to weigh evidence carefully, a skill employers value highly.\nI would happily visit local schools to explain this, and I look forward to hearing from you.\nYours faithfully,\nIsabel Ruiz"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0028",
+  "source": "real",
+  "status": "ready",
+  "club": "Film Club",
+  "variant": "Phiên bản 1",
+  "context": "You are a member of the Film Club. You have received this email from the club: Dear members, Our club is going to have a meeting for all members to attend. In this meeting, we will invite a famous film critic to present. Please give some suggestions about whom we should invite and what topics we should discuss.",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Tell your friend who you think the club should invite and what topics should be discussed. Recommended time: 10 minutes.",
+    "model_answer": "Hi Jane,\nHow are things with you?\nThe club has just asked us who we'd like to invite to the meeting. I'm genuinely excited, as I love hearing critics argue about films.\nI reckon they should invite David Chen, and maybe get him talking about how streaming changed cinema. Who would you pick?\nTalk soon,\nClaire"
+   },
+   {
+    "instr": "2. Write an email to the manager of the club (about 120-150 words). Suggest whom the club should invite as a film critic and what topics should be discussed, and explain why. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Claire Bennett, and I am a member of the club. I am writing to express my suggestions regarding the notice that I received from our club recently.\nAccording to the announcement, the club plans to hold a meeting for all members with a well-known film critic as our guest speaker.\nThe club would do well to invite David Chen, a critic who reviews films for the national press, because he is known for explaining complicated ideas in plain language that newer members can follow easily.\nFurthermore, I would suggest that the discussion focus on how streaming platforms have changed the way films are made and watched. This topic is something all of us experience every week, so it should encourage participation rather than leave people listening in silence.\nI look forward to hearing from you.\nYours faithfully,\nClaire Bennett"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0029",
+  "source": "real",
+  "status": "ready",
+  "club": "Film Club",
+  "variant": "Phiên bản 2",
+  "context": "You are a member of the Film Club. You have received this email from the club: We are writing to tell you that the guest actor, James McAvoy, will unfortunately not be able to give a talk at our next club meeting due to personal reasons. He has requested we reschedule the talk for next year in either January or March. Please contact the club secretary if you have a preference for one of the two months. Our meeting will take place as usual with a discussion on the advantages and disadvantages of learning on the Internet.",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Write about how you feel and which month you would prefer. Recommended time: 10 minutes.",
+    "model_answer": "Hi Jane,\nHow's it going? Have you heard that James McAvoy can't give his talk next meeting? Honestly, I was quite disappointed when I found out because I had booked the day off. Still, I'd rather he came in January than March. What do you think?\nTalk soon,\nMary"
+   },
+   {
+    "instr": "2. Write an email to the manager of the club (about 120-150 words). Write about your feelings, which month you would prefer and what the club could do instead. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Mary Connor, and I am a member of the club. I am writing to express my concerns regarding the notice that I received from our club recently.\nAccording to the announcement, James McAvoy is unable to give his talk and has asked us to move it to either January or March.\nTo be candid, I find this rather disappointing, as many members had already arranged their schedules around the original date. Nevertheless, I would like to suggest that the club choose January, since attendance always drops once the spring term begins. It would also help if a short film screening were added to this month's meeting.\nI would be grateful if you could take my suggestions into consideration. I look forward to hearing from you soon.\nYours faithfully,\nMary Connor"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0030",
+  "source": "real",
+  "status": "ready",
+  "club": "Language Club",
+  "variant": "",
+  "context": "You are a member of the Language Club. You have received this email from the club: Dear members, The club will have a lecture soon. The club needs a guest speaker and a theme of learning a language.",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Tell your friend what suggestions you will make and why. Recommended time: 10 minutes.",
+    "model_answer": "Hi Linh,\nHow's everything going?\nThe club is putting on a lecture soon and needs a guest speaker on language learning. I'm quite pleased, as I could really use some proper advice.\nPersonally, I'd ask Ms Tran, our old teacher, to speak about learning through daily habits. Who would you suggest?\nTalk soon,\nHa"
+   },
+   {
+    "instr": "2. Write an email to the president of the club (about 120-150 words). Suggest a guest speaker and a theme for the lecture, and explain why. Recommended time: 20 minutes.",
+    "model_answer": "Dear Club President,\nMy name is Pham Thu Ha, and I am a member of the club. I am writing to express my suggestions regarding the notice that I received from our club recently.\nAccording to the announcement, the club is arranging a lecture and is still looking for a guest speaker and a theme connected with language learning.\nThe club might consider inviting Ms Tran Bich Ngoc, a teacher who speaks four languages fluently, because members are far more likely to trust practical advice from someone who has learned languages herself as an adult.\nOn top of that, I would propose \"Ten Minutes a Day\" as the theme of the talk. Many of us give up because we imagine we need hours of study, so a realistic routine would encourage participation from busy members.\nI look forward to hearing from you.\nYours faithfully,\nPham Thu Ha"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0031",
+  "source": "real",
+  "status": "ready",
+  "club": "Language Club",
+  "variant": "Phiên bản 2",
+  "context": "CẦN RÀ SOÁT: yêu cầu Task 2 không khớp ngữ cảnh và email mẫu; giữ nguyên nguồn.",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Write about your feelings and recommend the course to her/him. Recommended time: 10 minutes.",
+    "model_answer": "Hi Mai,\nHow are you doing?\nI've been at the American Dream Center for two months now, and honestly I'm delighted with it. My speaking has improved more in eight weeks than in a whole year at school.\nYou should definitely join me for the next term. Shall I send you the timetable?\nTalk soon,\nDaniel"
+   },
+   {
+    "instr": "2. Write an email to the president of the club (about 120-150 words). You have registered for an English course at A Level Speaking Center but in the end you can't arrange the time to attend the course. Write about your feelings, the reason why you can't attend and what you would like to do. Recommended time: 20 minutes.",
+    "model_answer": "Dear Club President,\nMy name is Daniel Foster, and I am a member of the club. I am writing to express my enthusiasm regarding the English course that I have been attending at the American Dream Center.\nHaving studied there for two months, I have found the lessons genuinely effective, and I thought the club might benefit from what has worked so well.\nWhat has impressed me most is that every lesson ends with twenty minutes of free conversation. I would love the club to copy this, since members rarely get the chance to speak without being corrected constantly.\nBeyond that, our teachers set a short weekly task by email. A similar reminder would keep our members practising between meetings instead of forgetting everything in seven days.\nI look forward to hearing from you.\nYours faithfully,\nDaniel Foster"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0032",
+  "source": "real",
+  "status": "ready",
+  "club": "Reading Club",
+  "variant": "Phiên bản 1",
+  "context": "(Lưu ý: Ảnh 2 và 3 có nội dung giống hệt nhau)",
+  "tasks": [
+   {
+    "instr": "1. Write a letter to your friend, express your thoughts and what you want to do. Recommended time: 10 minutes.",
+    "model_answer": "Hi Dao,\nHow have you been lately? Our club has just emailed everyone about building a new library, and I'm genuinely excited, since our reading corner is far too cramped. If you ask me, they should split it into a lively kids' zone and a quiet area for older readers. What would you add?\nTalk soon,\nMinh Khoa"
+   },
+   {
+    "instr": "2. Write an email to the club manager. Express your feelings and what you think the club should do in this situation. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Minh Khoa, and I am a member of the club. I am writing to express my ideas regarding the notice that I received from our club recently.\nAccording to the announcement, the club intends to build a new library that appeals to members of all ages. The news came as a very pleasant surprise.\nI firmly believe that the club should divide the building into two distinct zones, as younger readers like discussing books aloud while older members need somewhere peaceful to concentrate. Furthermore, I would suggest stocking large-print books and audiobooks beside a small computer area, because this lets retired members read in comfort and gives teenagers the technology they expect.\nI do hope these ideas prove useful, and I look forward to hearing from you.\nYours faithfully,\nMinh Khoa"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0033",
+  "source": "real",
+  "status": "ready",
+  "club": "Business Club",
+  "variant": "",
+  "context": "You are a member of the Business Club. You have received this email from the club: Currently our club is planning to support local individuals who want to start up a small business. The club has 2 proposals: First, create a call center where customers can call to ask questions and request help. Second, create free courses to support local universities nearby. Let us know which option you would use and why.",
+  "tasks": [
+   {
+    "instr": "1. Write a letter to your friend, express your thoughts and what you want to do. Recommended time: 10 minutes.",
+    "model_answer": "Hi Uyen,\nHow have you been? Did you see the message from our business club? They want to help local people start small businesses, and I'm genuinely excited about it.\nPersonally, I'm leaning towards the free courses at the universities rather than the call centre, because training sticks with you far longer. What would you pick?\nTalk soon,\nMinh Anh"
+   },
+   {
+    "instr": "2. Write an email to the club manager. Express your feelings and what you think the club should do in this situation. Recommended time: 20 minutes.",
+    "model_answer": "Dear Club Manager,\nMy name is Minh Anh, and I am a member of the club. I am writing to express my enthusiasm regarding the notice that I received from our club recently.\nAccording to the announcement, the club intends to help local people set up small businesses, either through a call centre or through free courses at nearby universities.\nOf the two proposals, I would strongly recommend the free courses. Firstly, a structured course reaches dozens of people at once, whereas a phone line only helps one caller at a time. Secondly, the universities could provide rooms and student volunteers, so the running costs would stay low. Although the call centre also has its merits, I believe it would be hard to staff reliably throughout the working day.\nI look forward to hearing your thoughts on this.\nYours faithfully,\nMinh Anh"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0034",
+  "source": "real",
+  "status": "ready",
+  "club": "Cooking Club",
+  "variant": "Phiên bản 2",
+  "context": "(Lưu ý: Ảnh 4 và 5 có nội dung giống hệt nhau)",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Write about how you feel and what you think the club should do. Recommended time: 10 minutes.",
+    "model_answer": "Hi Bao,\nHow have you been? Did you get the club's message? Next week's cooking classes are all cancelled because the instructor is going on holiday, and there's no refund either. It is a great shame — I'd already bought the ingredients. Hopefully they'll add the missing lessons later. Are you as annoyed as I am?\nTalk soon,\nTrang"
+   },
+   {
+    "instr": "2. Write an email to the president of the club (about 120-150 words). Write about your feelings and what you think the club should do in this situation. Recommended time: 20 minutes.",
+    "model_answer": "Dear Club President,\nMy name is Trang, and I am a member of the club. I am writing to express my disappointment regarding the notice that I received from our club recently.\nAccording to the announcement, all classes next week have been cancelled because the instructor is on holiday, and fees will not be refunded. It is a great shame that we were told at such short notice, particularly as the fees are non-refundable. Many members arrange their working week around these evenings, so an unexplained gap is a considerable inconvenience. I would therefore recommend that the missed lessons be rescheduled at the end of the course rather than dropped altogether. As a temporary arrangement, the club could also invite a guest cook to run a single practice session next week.\nI look forward to your reply.\nYours faithfully,\nTrang"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0035",
+  "source": "real",
+  "status": "ready",
+  "club": "Garden Club",
+  "variant": "Phiên bản 1",
+  "context": "You are a member of the Garden Club. You have received this email from the club: Dear member, The City Council wants to encourage people to take up gardening. The City Council has two proposals. The first is to plant 50 new trees and some species of flowers at the local park. The second is to organize gardening workshops at a local college. As a member of the gardening club, please email which proposal you would like to propose",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Tell your friend which proposal you would support and why. Recommended time: 10 minutes.",
+    "model_answer": "Hi Jane,\nHow have you been keeping? Did you hear that the City Council wants to get more people gardening? I was delighted, especially after our last club meeting.\nPersonally, I'm leaning towards the gardening workshops at the college rather than planting fifty trees, because people would learn skills they can use at home. What do you think?\nTalk soon,\nEmma"
+   },
+   {
+    "instr": "2. Write an email to the manager of the club (about 120-150 words). Tell the manager which of the two proposals you would like to propose and explain your reasons. Recommended time: 20 minutes.",
+    "model_answer": "Dear Club Manager,\nMy name is Emma Walsh, and I am a member of the club. I am writing to express my enthusiasm regarding the notice that I received from our club recently.\nAccording to the announcement, the City Council will either plant fifty new trees and flowers in the local park or run gardening workshops at the college nearby.\nHaving weighed up both plans, I would strongly support the workshops. Firstly, they teach practical skills such as pruning and composting, which people can then use in their own gardens and balconies. Secondly, our experienced members could lead the sessions, so the Council would spend very little. Although the new trees also have their merits, I believe the park would need constant watering and care that nobody has offered to provide.\nI look forward to hearing what the committee decides.\nYours faithfully,\nEmma Walsh"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0036",
+  "source": "real",
+  "status": "ready",
+  "club": "Garden Club",
+  "variant": "Phiên bản 2",
+  "context": "You are a member of the Garden Club. You have received this email from the club: Dear members, we are writing to tell you that the talk and slide show on The Gardens of Japan by Mr.Seiko has been canceled because the speaker has been taken ill. Mr.Jones has kindly agreed to give his talk on The Gardens of England again. I know that many of you have already heard Mr. Jones before but I hope you will be happy to hear him once again. Please give your suggestions.",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Recommended time: 10 minutes.",
+    "model_answer": "Hi Thu,\nHow are you keeping? Did you read the club newsletter? Mr Seiko's talk on Japanese gardens is off because he has fallen ill, and Mr Jones will repeat his English gardens talk instead. It's a shame, as I'd been looking forward to Japan for months. Hopefully they'll rebook Mr Seiko once he recovers. Will you still go?\nTalk soon,\nHanh"
+   },
+   {
+    "instr": "2. Write an email to the president of the club (about 120-150 words). Recommended time: 20 minutes.",
+    "model_answer": "Dear Club President,\nMy name is Hanh Le, and I am a member of the club. I am writing to express my views regarding the notice that I received from our club recently.\nAccording to the announcement, Mr Seiko's talk on Japanese gardens has been cancelled owing to illness, and Mr Jones will repeat his talk on English gardens. I was sorry to hear that Mr Seiko is unwell, though it is a shame for those of us who joined to learn about Japanese design. Members who heard Mr Jones last season may stay at home, leaving the hall half empty. I would therefore recommend that Mr Seiko's talk be rescheduled for the autumn programme once he has recovered. It would also help if Mr Jones could cover a fresh topic, such as planting small town gardens.\nI look forward to your reply.\nYours faithfully,\nHanh Le"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0037",
+  "source": "real",
+  "status": "ready",
+  "club": "Home Living Club",
+  "variant": "Phiên bản 1",
+  "context": "You are a member of the Home Living Club. You have received this email from the club: Currently, there are many young families who want to buy a house or an apartment. The club wants the members to make suggestions to help them find homes.",
+  "tasks": [
+   {
+    "instr": "1. Write to a friend (50 words). Recommended time: 10 minutes.",
+    "model_answer": "Hi Emma,\nHow have you been?\nOur club is collecting ideas to help young families buy their first home. It matters to me, since we both know how confusing the paperwork can be.\nThey could always invite a mortgage adviser to run a free evening session. Would you come along?\nTalk soon,\nSarah"
+   },
+   {
+    "instr": "2. Write an email to the club manager (120 - 150 words). Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Sarah Whitfield, and I am a member of the club. I am writing to express my suggestions regarding the notice that I received from our club recently.\nAccording to the announcement, the club would like members to propose ways of helping young families find a house or an apartment.\nIt would be worth inviting a mortgage adviser and a solicitor to hold a free evening session for members, as most first-time buyers are defeated by deposits, interest rates and contracts long before they find a property they like.\nAnother idea would be to set up a shared online noticeboard where members post trustworthy landlords, agents and listings they have used themselves. Personal recommendations save families weeks of searching and protect them from the misleading advertisements that fill property websites.\nI look forward to hearing from you.\nYours faithfully,\nSarah Whitfield"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0038",
+  "source": "real",
+  "status": "ready",
+  "club": "Museum Club",
+  "variant": "Phiên bản 1",
+  "context": "You are a member of the Museum Club. You have received this email from the club: You are a member of a museum club. You received this email from the club. Currently, the museum club is considering that members must pay a fee to visit the museum. Please give your opinions.",
+  "tasks": [
+   {
+    "instr": "1. Write an email to your friend. Write about 50 words. Recommended time: 10 minutes.",
+    "model_answer": "Hi Trang,\nHow are things?\nDid you hear the museum club is thinking of charging members an entry fee? I'm honestly disappointed, because free visits were the main reason I joined in the first place.\nIf you ask me, they ought to raise the money through sponsors instead. What's your view?\nTalk soon,\nNam"
+   },
+   {
+    "instr": "2. Write an email to the manager of the club. Write about 120-150 words. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Le Hoang Nam, and I am a member of the club. I am writing to express my concerns regarding the notice that I received from our club recently.\nAccording to the announcement, the club is considering asking members to pay a fee before they visit the museum. I am afraid I cannot support this proposal.\nI would urge the committee to keep entry free, as many of our members are students and pensioners who would simply stop coming, and empty galleries would damage the club far more than a small shortfall in income.\nAlongside this, I would recommend raising funds through local sponsorship and a voluntary donation box at the door. People give willingly when they are not forced to, which protects both our budget and our reputation.\nI look forward to hearing from you.\nYours faithfully,\nLe Hoang Nam"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0039",
+  "source": "real",
+  "status": "ready",
+  "club": "Fitness Club",
+  "variant": "Phiên bản 1",
+  "context": "You are a member of the Fitness Club. You have received this email from the club: You are a member of a fitness club. You received this email from the club. Dear members, Some equipment in the club is old and needs to be replaced. Our club is planning to hold a sponsorship event to raise money for the upgrade of sports equipment. On the other hand, there are also some opinions that the club should increase the membership fee to 50%. Please give your opinions.",
+  "tasks": [
+   {
+    "instr": "1. Write a letter to your friend, express your thoughts and what you want to do. Recommended time: 10 minutes.",
+    "model_answer": "Hi Mai,\nHow's everything going? Did you get the email from the fitness club about the old equipment? I was a bit shocked, because they might put the membership fee up by fifty per cent.\nPersonally, I'm leaning towards the sponsorship event rather than a fee rise, since not everyone can afford that much. What would you pick?\nTalk soon,\nBao"
+   },
+   {
+    "instr": "2. Write an email to the club manager. Express your feelings and what you think the club should do in this situation. Recommended time: 20 minutes.",
+    "model_answer": "Dear Club Manager,\nMy name is Tran Quoc Bao, and I am a member of the club. I am writing to express my concern regarding the notice that I received from our club recently.\nAccording to the announcement, the club plans to hold a sponsorship event to pay for new equipment, while some members would prefer to raise the membership fee by fifty per cent.\nHaving considered both, I would choose the sponsorship event. Firstly, local sports shops and cafés would gain useful publicity, so sponsors are likely to come forward. Secondly, a fifty per cent rise would push many students and retired members out of the club altogether. Although a modest fee increase also has its merits, I believe such a sharp jump would do more harm than good.\nI look forward to your reply.\nYours faithfully,\nTran Quoc Bao"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0040",
+  "source": "real",
+  "status": "ready",
+  "club": "Fitness Club",
+  "variant": "Phiên bản 2",
+  "context": "You are a member of the Fitness Club. You have received this email from the club: You received an email about cutting costs. The club is reducing some equipment offered to members. Some members suggest closing the fitness shop or cafe. Write a letter to your friend and an email to the manager, giving your opinions, suggestions, and reasons for them.",
+  "tasks": [
+   {
+    "instr": "1. Write a letter to your friend, express your thoughts and what you want to do. Recommended time: 10 minutes.",
+    "model_answer": "Hi Maya,\nHow are you doing? Have you seen the club's cost-cutting email? They're thinking of closing either the fitness shop or the café, which honestly made me a bit sad.\nIf they must pick one, I'd close the shop rather than the café, because we can buy kit online anyway. What would you pick?\nTalk soon,\nLeo"
+   },
+   {
+    "instr": "2. Write an email to the club manager. Express your feelings and what you think the club should do in this situation. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Leo Parker, and I am a member of the club. I am writing to express my disappointment regarding the notice that I received from our club recently.\nAccording to the announcement, the club must cut costs, and members have suggested closing either the fitness shop or the café.\nIf one of them has to go, I would rather lose the shop than the café. The main reason is that members can order clothing and supplements online for less, so the shop adds very little. In addition, the café is where people chat after training, and that social side is what keeps many of us coming back. Although closing the café would save more money, I believe it would quietly empty the club.\nI would welcome the chance to discuss this further.\nYours faithfully,\nLeo Parker"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0041",
+  "source": "real",
+  "status": "ready",
+  "club": "Photography Club",
+  "variant": "Phiên bản 1",
+  "context": "You are a member of the Photography Club. You have received this email from the club: You are a member of a photography club. You received this email from the club. Our club is organizing an exhibition to show people's best photos. We will have a talk. Please give some suggestions to attract all ages to join.",
+  "tasks": [
+   {
+    "instr": "1. Write an email to your friend. Write about 50 words. Recommended time: 10 minutes.",
+    "model_answer": "Hi Sam,\nHow are you keeping?\nOur photography club is putting on an exhibition with a talk, and they want ideas for attracting every age group. I'm quite excited, though I doubt teenagers will queue up for it.\nWhat I'd suggest is a phone photography corner beside the prints. Any thoughts?\nTalk soon,\nMartin"
+   },
+   {
+    "instr": "2. Write an email to the manager of the club. Write about 120-150 words. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Martin Ellis, and I am a member of the club. I am writing to express my suggestions regarding the notice that I received from our club recently.\nAccording to the announcement, the club is staging an exhibition of members' best photographs together with a talk, and hopes to attract visitors of every age.\nIt seems to me that the club would do well to display the pictures in themed pairs, one taken on film decades ago and one taken on a phone today. Older visitors enjoy the nostalgia while younger ones recognise their own habits.\nEqually important, the talk should be followed by a free half-hour editing workshop on mobile phones, since teenagers rarely sit still for lectures but will happily stay for something they can try themselves.\nI look forward to hearing from you.\nYours faithfully,\nMartin Ellis"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0042",
+  "source": "real",
+  "status": "ready",
+  "club": "Cinema Club",
+  "variant": "Phiên bản 1",
+  "context": "You are a member of the Cinema Club. You have received this email from the club: Dear member, As you know our weekly film shows are very popular. However, we have had a number of complaints about people using their mobile phones during the film. We have started asking people to turn off their phones before the film starts but this hasn't solved the problem. We are thinking of banning mobile phones from our cinema in the future and would be interested to hear your view on this. Do you have any other suggestions?",
+  "tasks": [
+   {
+    "instr": "1. Write an email to your friend who is also a member of the club. Tell your friend what suggestions you will make and why? Write about 50 words. Recommended time: 10 minutes.",
+    "model_answer": "Hi Chloe,\nHow are you? Did you see the club's email about banning mobile phones during the films?\nI'm not keen on a total ban, honestly, as some of us need our phones for emergencies. They could always seat phone users at the back instead.\nWhat do you reckon?\nTalk soon,\nRosie"
+   },
+   {
+    "instr": "2. Write an email to the manager of the club. Write about your ideas and what you think about the situation. Write 120 - 150 words. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Rosie Bennett, and I am a member of the club. I am writing to express my opinions regarding the notice that I received from our club recently.\nAccording to the announcement, the club is thinking of banning mobile phones altogether because reminders before the film have not stopped the complaints.\nIt would be worth trying a designated back row for anyone who must stay contactable, since parents and carers cannot switch their phones off completely and a full ban would drive them away. Secondly, staff could check the auditorium quietly halfway through, because a polite word from an usher stops the problem immediately without disturbing everyone else.\nI do hope a complete ban can be avoided, and I would appreciate your thoughts on this.\nYours faithfully,\nRosie Bennett"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0043",
+  "source": "real",
+  "status": "ready",
+  "club": "College Club",
+  "variant": "Phiên bản 1",
+  "context": "You are a member of the College Club. You have received this email from the club: You are a college student. You received an email from the college administrator informing you that the end-of-course exams will now take place two weeks earlier than originally planned, on the 7th instead of the 21st of next month.",
+  "tasks": [
+   {
+    "instr": "1. Write an email to your friend. Write about 50 words. Recommended time: 10 minutes.",
+    "model_answer": "Hi Leo,\nHow's everything with you? Have you seen the email from the college? Our end-of-course exams have been moved to the 7th, a fortnight earlier than planned. This news came as a real blow, honestly — I'd built my whole revision timetable around the 21st. Hopefully they'll give us extra revision classes. How are you coping?\nTalk soon,\nDuc"
+   },
+   {
+    "instr": "2. Write an email to the college administrator. Write about your feelings and what you think the college should do about the situation. Write about 120 - 150 words. Recommended time: 20 minutes.",
+    "model_answer": "Dear College Administrator,\nMy name is Duc Nguyen, and I am a final-year student at the college. I am writing to express my concern regarding the notice that I received from the college recently.\nAccording to the announcement, the end-of-course examinations have been brought forward to the 7th of next month instead of the 21st. This news came as a real blow, as most of us had planned our revision timetables around the original date. Losing a fortnight of preparation at such short notice will inevitably affect our results, particularly for students who also work part-time. I would therefore recommend that the exams be moved to the 14th as a compromise. It would also help if the college arranged extra revision classes during the coming fortnight.\nI would be very grateful for your reply.\nYours faithfully,\nDuc Nguyen"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0044",
+  "source": "real",
+  "status": "ready",
+  "club": "Health Club",
+  "variant": "Phiên bản 1",
+  "context": "You are a member of the Health Club. You have received this email from the club: A manager of Health club has an announcement for the club's members: 'Dear members, Because of personal reason, the instructor will be away for the next two weeks. We will use our facilities by self without assistant of instructor. I am so sorry about this situation and hope you doing well in the next two weeks.'",
+  "tasks": [
+   {
+    "instr": "1. Write email for your friend. (50 words) Recommended time: 10 minutes.",
+    "model_answer": "Hi Liam,\nHow's training going? Did you see the notice at the club? Our instructor is away for the next fortnight, so we have to use the equipment on our own. While I understand it's a personal matter, I'm a bit worried about training unsupervised. Hopefully they'll bring in a cover trainer. Fancy going together instead?\nTalk soon,\nNam"
+   },
+   {
+    "instr": "2. Write email for manager. (120 - 150 words) Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Nam Tran, and I am a member of the club. I am writing to express my concern regarding the notice that I received from the club recently.\nAccording to the announcement, the instructor will be absent for two weeks and members are expected to use the facilities without supervision. While I do understand the reasons behind this decision, I am concerned that training without guidance carries a genuine risk of injury. Newer members in particular rely on the instructor to correct their technique with the heavier weights. I would therefore recommend that a temporary instructor be brought in, even if only for a few hours each evening. As a temporary arrangement, the club could also display clear instructions on each machine and keep a first-aid trained member on duty.\nI would be grateful for your reply.\nYours faithfully,\nNam Tran"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0045",
+  "source": "real",
+  "status": "ready",
+  "club": "Movie Club",
+  "variant": "Phiên bản 1",
+  "context": "You are a member of the Movie Club. You have received this email from the club: Our club is planning to upgrade our facilities because they are old and we need money for this. We wonder whether the club can increase the membership fee or not? Do you agree with raising the fee? If not, do you have any suggestions to raise funds for this club?",
+  "tasks": [
+   {
+    "instr": "1. Write a letter to your friend, express your thoughts and what you want to do. Recommended time: 10 minutes.",
+    "model_answer": "Hi John,\nHow's life treating you? Have you read the club's email about upgrading the old cinema equipment? I'm all for the upgrade, though the money side worries me.\nI'd rather we ran a charity film night than pay a higher membership fee, because a lot of us are students. What do you think?\nTalk soon,\nDaniel"
+   },
+   {
+    "instr": "2. Write an email to the club manager. Express your feelings and what you think the club should do in this situation. Recommended time: 20 minutes.",
+    "model_answer": "Dear Club Manager,\nMy name is Daniel Reyes, and I am a member of the club. I am writing to express my views regarding the notice that I received from our club recently.\nAccording to the announcement, our facilities are outdated and the club is asking whether members would accept a higher membership fee to pay for the upgrade.\nHaving considered the question carefully, I would not support raising the fee. Firstly, a good number of our members are students who already find the current rate a stretch, and we could lose them. Secondly, I would suggest a charity screening weekend, since local businesses would happily sponsor tickets for the publicity. Although a fee increase also has its merits as a steady source of income, I believe fundraising would be a more practical solution.\nI look forward to your response.\nYours faithfully,\nDaniel Reyes"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0046",
+  "source": "real",
+  "status": "ready",
+  "club": "Movie Club",
+  "variant": "Phiên bản 2",
+  "context": "You are a member of the Movie Club. You have received this email from the club: Dear member, The club will be repaired. Please suggest an alternative meeting or activity.",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Write about how you feel and what activity you would suggest instead. Recommended time: 10 minutes.",
+    "model_answer": "Hi Ha,\nHow's everything? Have you seen the club email? Our clubhouse is closing for repairs, so there'll be no screenings there for a while. It's a shame, though the place did need fixing — I'll miss our Friday films. I've suggested we hire the library hall instead. What would you rather do?\nTalk soon,\nQuan"
+   },
+   {
+    "instr": "2. Write an email to the president of the club (about 120-150 words). Write about your feelings and suggest an alternative meeting or activity, explaining why. Recommended time: 20 minutes.",
+    "model_answer": "Dear Club President,\nMy name is Quan, and I am a member of the club. I am writing to express my thoughts regarding the notice that I received from our club recently.\nAccording to the announcement, the clubhouse will be closed for repair work, and members have been asked to suggest an alternative activity. Losing our screening room is a real blow, even though the building clearly needs the work. Without a regular venue, I fear some members will simply drift away before we reopen. I would therefore recommend that we hire the hall at the public library for our Friday screenings, as it already has a projector. As a temporary arrangement, the club could also run outdoor screenings in the park during the summer.\nI look forward to hearing your thoughts.\nYours faithfully,\nQuan"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0047",
+  "source": "real",
+  "status": "ready",
+  "club": "Nature Club",
+  "variant": "Phiên bản 1",
+  "context": "You are a member of the Nature Club. You have received this email from the club: Dear Member, This year, we are planning a campaign to encourage young children to think more about nature and the natural world. Unfortunately, a lot of children prefer staying indoors and playing computer games. How can we get them to spend more time outdoors and explore? Please send us your ideas for encouraging young people to become more engaged with nature. Also, what do you think is the best way for us to communicate our messages to them?",
+  "tasks": [
+   {
+    "instr": "1. Write a short email to your friend (about 50 words). Tell your friend what suggestions you will make and why. Recommended time: 10 minutes.",
+    "model_answer": "Hi Phuong,\nHow have you been keeping?\nOur club is planning a campaign to get children away from their screens and out into nature. I think it's badly needed, since my nephew hasn't climbed a tree in his life.\nThey could always run weekend treasure hunts in the woods. Would your kids come?\nTalk soon,\nBinh"
+   },
+   {
+    "instr": "2. Write an email to the manager of the club (about 120-150 words). Give your ideas for encouraging young people to engage with nature and say how the club should communicate its message. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,\nMy name is Vu Thanh Binh, and I am a member of the club. I am writing to express my suggestions regarding the notice that I received from our club recently.\nAccording to the announcement, the club is preparing a campaign to draw children away from computer games and into the natural world.\nOne idea worth trying is a series of outdoor treasure hunts, where children are given a list of leaves, insects and birds to find. Turning a walk into a game appeals to exactly the competitive instinct that keeps them glued to a screen.\nAs for spreading the message, I would rely on short videos on social media rather than posters or leaflets, because that is where young people already spend their time and a clip is easily shared among friends.\nI look forward to hearing from you.\nYours faithfully,\nVu Thanh Binh"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0048",
+  "source": "real",
+  "status": "ready",
+  "club": "Outdoor Club",
+  "variant": "Phiên bản 1",
+  "context": "You are a member of the Outdoor Club. You have received this email from the club: Dear member, The club organizes travel in the summer. Do you want to go to the mountains or the coast? Please give a suggestion for both young and old people.",
+  "tasks": [
+   {
+    "instr": "1. Write a letter to your friend, express your thoughts and what you want to do. Recommended time: 10 minutes.",
+    "model_answer": "Hi Liam,\nHow are things? Our outdoor club is planning the summer trip and wants to know whether we prefer the mountains or the coast. I'm really looking forward to it.\nI'd go for the coast rather than the mountains, because the flat paths suit older members as well as us. What would you pick?\nTalk soon,\nHa"
+   },
+   {
+    "instr": "2. Write an email to the club manager. Express your feelings and what you think the club should do in this situation. Recommended time: 20 minutes.",
+    "model_answer": "Dear Club Manager,\nMy name is Pham Thu Ha, and I am a member of the club. I am writing to express my excitement regarding the notice that I received from our club recently.\nAccording to the announcement, the club is arranging a summer trip and would like to know whether members prefer the mountains or the coast.\nOn balance, I would opt for the coast. Firstly, the seaside paths are flat and shaded, so our older members could join the walks instead of waiting at the hotel. Secondly, younger members would still have plenty to do, such as kayaking and evening beach games. Although the mountains also have their merits, I believe the steep trails and cooler nights would exclude a fair number of us.\nI would be delighted to help with the planning.\nYours faithfully,\nPham Thu Ha"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0049",
+  "source": "real",
+  "status": "ready",
+  "club": "Television Club",
+  "variant": "V1 (ảnh)",
+  "context": "You are a member of the Television Club. You have received this email from the club: The club has a plan to set up an event and choose a place so that foreigners can attend. Your feelings and suggestions.",
+  "tasks": [
+   {
+    "instr": "Task 1. Write a letter to your friend, express your thoughts and what you want to do. Recommended time: 10 minutes.",
+    "model_answer": "Hi Peter,How are you doing these days? Our club is planning an event that foreigners can attend, and I'm thrilled, because I've wanted to practise my English for ages. If you ask me, they should screen a Vietnamese drama with subtitles somewhere central. Would you come along with me?Talk soon,Bao Chau"
+   },
+   {
+    "instr": "Task 2. Write an email to the club manager. Express your feelings and what you think the club should do in this situation. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,My name is Bao Chau, and I am a member of the club. I am writing to express my excitement regarding the notice that I received from our club recently.According to the announcement, the club intends to organise an event and find a venue where foreign guests can join us.I strongly feel that the club ought to screen a popular Vietnamese series with English subtitles and hold a short discussion afterwards, as visitors could then follow the story and share their own impressions. Beyond that, the city cultural centre in the old quarter would be the right venue, because it lies on two bus routes and most foreigners are staying nearby.Please let me know what you think, as I would gladly help prepare the subtitles.Yours faithfully,Bao Chau"
+   }
+  ]
+ },
+ {
+  "id": "wc4_0050",
+  "source": "real",
+  "status": "ready",
+  "club": "Writing Club",
+  "variant": "V1 (ảnh)",
+  "context": "You are a member of the Writing Club. You have received this email from the club: The club received complaints that the website is unprofessional and difficult to use. Members are asked to send in their suggestions.",
+  "tasks": [
+   {
+    "instr": "Task 1. Write a letter to your friend. Write about 50 words. Recommended time: 10 minutes.",
+    "model_answer": "Hi Sarah,How have you been? Have you seen the complaints about our club website? I must admit I agree with them, because I spent ten minutes hunting for the meeting dates last week. If you ask me, they should simplify the menu and refresh that dated design. Do you find it awkward?Talk soon,Daniel"
+   },
+   {
+    "instr": "Task 2. Write an email to the manager of the club. Write about 120 - 150 words. Recommended time: 20 minutes.",
+    "model_answer": "Dear Manager,My name is Daniel Pham, and I am a member of the club. I am writing to express my concern regarding the notice that I received from our club recently.According to the announcement, several members have complained that our website looks unprofessional and is difficult to use. I am afraid the criticism is entirely fair, as I struggle to find basic information myself.What I would suggest first is a simpler menu with clear headings such as Events, Membership and Contact, because visitors currently click through four pages before reaching anything useful. Secondly, the site needs a modern, mobile-friendly design, since most of us read it on our phones and a tidy appearance impresses newcomers.I would happily test any new version, and I would appreciate a reply in due course.Yours faithfully,Daniel Pham"
+   }
+  ]
+ }
+]

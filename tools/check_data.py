@@ -106,6 +106,35 @@ def main():
             if sub.get("audio"):
                 assert (DATA / sub["audio"]).exists(), f"{item['id']}[{j}]: thiếu audio {sub['audio']}"
 
+    wc1 = load("writing_club_p1.json")
+    for idx, item in enumerate(wc1):
+        check_meta(item, f"wc1[{idx}]")
+        assert item.get("club") and item.get("context"), f"{item['id']}: thiếu club/context"
+        assert isinstance(item.get("tasks"), list) and item["tasks"], f"{item['id']}: thiếu tasks"
+        for j, sub in enumerate(item["tasks"]):
+            assert sub.get("q") and sub.get("hint"), f"{item['id']}[{j}]: thiếu q/hint"
+
+    wc2 = load("writing_club_p2.json")
+    for idx, item in enumerate(wc2):
+        check_meta(item, f"wc2[{idx}]")
+        assert item.get("club") and item.get("question"), f"{item['id']}: thiếu club/question"
+
+    wc3 = load("writing_club_p3.json")
+    for idx, item in enumerate(wc3):
+        check_meta(item, f"wc3[{idx}]")
+        assert item.get("club") and item.get("instruction"), f"{item['id']}: thiếu club/instruction"
+        assert isinstance(item.get("tasks"), list) and item["tasks"], f"{item['id']}: thiếu tasks"
+        for j, sub in enumerate(item["tasks"]):
+            assert sub.get("raw_q"), f"{item['id']}[{j}]: thiếu raw_q"
+
+    wc4 = load("writing_club_p4.json")
+    for idx, item in enumerate(wc4):
+        check_meta(item, f"wc4[{idx}]")
+        assert item.get("club") and item.get("context"), f"{item['id']}: thiếu club/context"
+        assert isinstance(item.get("tasks"), list) and len(item["tasks"]) == 2, f"{item['id']}: cần 2 task email"
+        for j, sub in enumerate(item["tasks"]):
+            assert sub.get("instr") and sub.get("model_answer"), f"{item['id']}[{j}]: thiếu instr/model_answer"
+
     ex = load("exams_writing_speaking.json")
     for idx, e in enumerate(ex):
         check_meta(e, f"exams[{idx}]")
@@ -125,7 +154,8 @@ def main():
         f"g={len(g)}, r1={len(r1)}, r2={len(r2)}, r3={len(r3)}, "
         f"l1={len(l1)}, l2={len(l2)}, l3={len(l3)}, l4={len(l4)}, "
         f"v1={len(vocab['v1'])}, v2={len(vocab['v2'])}, v3={len(vocab['v3'])}, v4={len(vocab['v4'])}, "
-        f"s5={len(s5)}, ex={len(ex)}"
+        f"s5={len(s5)}, ex={len(ex)}, "
+        f"wc1={len(wc1)}, wc2={len(wc2)}, wc3={len(wc3)}, wc4={len(wc4)}"
     )
 
 

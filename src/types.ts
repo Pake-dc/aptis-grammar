@@ -21,7 +21,11 @@ export type PartCode =
   | 's2'
   | 's3'
   | 's4'
-  | 's5';
+  | 's5'
+  | 'wc1'
+  | 'wc2'
+  | 'wc3'
+  | 'wc4';
 
 export interface BaseMeta {
   id: string;
@@ -150,6 +154,57 @@ export interface SpeakingTopicItem extends BaseMeta {
   q: SpeakingTopicSub[];
 }
 
+export interface WritingClubP1Task {
+  q: string;
+  hint: string;
+}
+
+export interface WritingClubP1Item extends BaseMeta {
+  t: 'wc1';
+  club: string;
+  context: string;
+  tasks: WritingClubP1Task[];
+}
+
+export interface WritingClubP2Item extends BaseMeta {
+  t: 'wc2';
+  club: string;
+  version: string;
+  question: string;
+  opening_hint: string;
+  model_answer: string;
+  key_ideas: string;
+  note?: string;
+}
+
+export interface WritingClubP3Task {
+  raw_q: string;
+  opening_hint: string;
+  model_answer: string;
+  note?: string;
+}
+
+export interface WritingClubP3Item extends BaseMeta {
+  t: 'wc3';
+  club: string;
+  note?: string | null;
+  instruction: string;
+  tasks: WritingClubP3Task[];
+}
+
+export interface WritingClubP4Task {
+  instr: string;
+  model_answer: string;
+}
+
+export interface WritingClubP4Item extends BaseMeta {
+  t: 'wc4';
+  club: string;
+  variant: string;
+  context: string;
+  tasks: WritingClubP4Task[];
+}
+
 export interface WritingSpeakingTask extends BaseMeta {
   n: number;
   x: string[];
@@ -174,7 +229,11 @@ export type AnyItemData =
   | ListeningP4Item
   | VocabItem
   | SpeakingTopicItem
-  | WritingSpeakingTask;
+  | WritingSpeakingTask
+  | WritingClubP1Item
+  | WritingClubP2Item
+  | WritingClubP3Item
+  | WritingClubP4Item;
 
 export interface HotTopics {
   r2: string[];

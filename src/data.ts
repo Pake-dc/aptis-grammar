@@ -58,6 +58,10 @@ export const PART_META: Record<PartCode, PartMeta> = {
   s3: { k: 's', n: 'Part 3 · Mô tả, so sánh', def: 1, min: 3, hasReal: true },
   s4: { k: 's', n: 'Part 4 · Thảo luận kinh nghiệm', def: 1, min: 4, hasReal: true },
   s5: { k: 's', n: 'Luyện theo chủ đề · Tả ảnh & nêu ý kiến', def: 1, min: 6, hasOwn: true },
+  wc1: { k: 'w', n: 'Thư viện Club · Part 1 viết cấp độ từ', def: 1, min: 2, hasReal: true },
+  wc2: { k: 'w', n: 'Thư viện Club · Part 2 viết văn bản ngắn', def: 1, min: 3, hasReal: true },
+  wc3: { k: 'w', n: 'Thư viện Club · Part 3 ba phần văn bản', def: 1, min: 4, hasReal: true },
+  wc4: { k: 'w', n: 'Thư viện Club · Part 4 viết email', def: 1, min: 5, hasReal: true },
 };
 
 export interface MockConfig {
@@ -143,7 +147,7 @@ const W5_PLACEHOLDERS: WritingSpeakingTask[] = [1, 2, 3].map((n) => ({
   x: ['Nhìn hình và viết câu trả lời của bạn.'],
 }));
 
-const PART_FILE: Partial<Record<PartCode, string>> = {
+export const PART_FILE: Partial<Record<PartCode, string>> = {
   g: 'grammar.json',
   r1: 'reading_p1.json',
   r2: 'reading_p2.json',
@@ -157,6 +161,10 @@ const PART_FILE: Partial<Record<PartCode, string>> = {
   v3: 'vocab_v3.json',
   v4: 'vocab_v4.json',
   s5: 'speaking_p2_topics.json',
+  wc1: 'writing_club_p1.json',
+  wc2: 'writing_club_p2.json',
+  wc3: 'writing_club_p3.json',
+  wc4: 'writing_club_p4.json',
 };
 
 export async function loadExams(): Promise<ExamBundle[]> {
@@ -257,6 +265,12 @@ export function titleOf(t: PartCode, d: AnyItemData, exams: ExamBundle[] = []): 
     return `Bài ${(d as { n: number }).n}`;
   }
   if (t === 's5') return (d as { topic: string }).topic;
+  if (t === 'wc1' || t === 'wc3') return (d as { club: string }).club;
+  if (t === 'wc2' || t === 'wc4') {
+    const x = d as { club: string; version?: string; variant?: string };
+    const v = x.version || x.variant;
+    return v ? `${x.club} ${v}`.trim() : x.club;
+  }
   if (t === 'w5') return `Bài hình ${(d as WritingSpeakingTask).n}`;
   const ws = d as WritingSpeakingTask;
   if (PART_META[t].k === 'w') {

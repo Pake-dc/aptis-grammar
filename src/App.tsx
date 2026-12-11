@@ -11,6 +11,7 @@ import {
   loadPartCounts,
   loadPartData,
   MOCK_CONFIGS,
+  PART_FILE,
   PART_META,
   pickFromPool,
   shuf,
@@ -174,7 +175,10 @@ export const App: React.FC = () => {
     }
     const pend = [
       ...new Set(
-        allItems.map((i) => PART_META[i.t].k).filter((k): k is SkillCode => k === 'w' || k === 's')
+        allItems
+          .filter((i) => PART_FILE[i.t] === undefined)
+          .map((i) => PART_META[i.t].k)
+          .filter((k): k is SkillCode => k === 'w' || k === 's')
       ),
     ];
     const h: HistoryEntry = {

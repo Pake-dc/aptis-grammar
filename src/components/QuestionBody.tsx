@@ -14,8 +14,18 @@ import type {
   RunItem,
   SpeakingTopicItem,
   VocabItem,
+  WritingClubP1Item,
+  WritingClubP2Item,
+  WritingClubP3Item,
+  WritingClubP4Item,
   WritingSpeakingTask,
 } from '../types';
+import {
+  WritingClubP1Practice,
+  WritingClubP2Practice,
+  WritingClubP3Practice,
+  WritingClubP4Practice,
+} from './WritingClubPractice';
 
 const AudioPlayer: React.FC<{
   playerKey: string;
@@ -671,6 +681,11 @@ export const QuestionBody: React.FC<{
     const d = it.d as SpeakingTopicItem;
     return <SpeakingTopicPractice key={d.id} data={d} />;
   }
+
+  if (t === 'wc1') return <WritingClubP1Practice key={it.d.id} data={it.d as WritingClubP1Item} />;
+  if (t === 'wc2') return <WritingClubP2Practice key={it.d.id} data={it.d as WritingClubP2Item} />;
+  if (t === 'wc3') return <WritingClubP3Practice key={it.d.id} data={it.d as WritingClubP3Item} />;
+  if (t === 'wc4') return <WritingClubP4Practice key={it.d.id} data={it.d as WritingClubP4Item} />;
 
   const ws = it.d as WritingSpeakingTask;
   const partLabel = PART_META[t].n;
