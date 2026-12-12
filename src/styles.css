@@ -76,6 +76,17 @@ body {
   position: relative;
 }
 
+/* iPad (Air/mini/Pro...): màn rộng hơn iPhone nên nới cột nội dung ra, tránh
+   2 bên trống quá nhiều; không đổi gì ở cỡ điện thoại (iPhone 15 Pro Max vẫn
+   430px như cũ). */
+@media (min-width: 620px) {
+  #app {
+    max-width: 680px;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
 button, input, textarea, select {
   font: inherit;
   color: inherit;

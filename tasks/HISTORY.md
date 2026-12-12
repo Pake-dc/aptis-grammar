@@ -92,3 +92,8 @@ thêm dòng mới ở trên cùng.
   `.timer` thiếu `color` khiến đồng hồ tổng trắng-trên-trắng không đọc được. (8) Thêm popup hướng
   dẫn gửi ảnh cho ChatGPT/Claude/Gemini. tsc+build+check_data PASS (1608 id, r4=49), test chức
   năng bằng Chrome headless (CDP tự dựng, không có Playwright trong môi trường này) PASS toàn bộ.
+- **2026-12-12** — Task 12: người dùng dùng thêm iPad Air 4, giao diện cố định 430px (khổ iPhone)
+  bị trống nhiều 2 bên trên màn rộng. Thêm `@media (min-width: 620px)` nới `#app` lên 680px, chỉ
+  áp dụng từ khổ tablet trở lên, không đổi gì ở khổ điện thoại. Xác nhận bằng ảnh chụp thật qua
+  Chrome headless (`Emulation.setDeviceMetricsOverride`) ở cả khổ iPhone 15 Pro Max (không đổi) và
+  iPad Air 4 portrait (cột nội dung rộng hơn, đọc đoạn văn Đọc Part 4 vẫn thoải mái).

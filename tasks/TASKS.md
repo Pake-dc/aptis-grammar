@@ -23,6 +23,8 @@ Lịch sử giao task/lỗi/kiểm tra web xem ở [HISTORY.md](HISTORY.md).
 
 | 11 | Thêm Đọc Part 4 (49 đề Matching Headings), gọn khung Viết/Nói cho vừa 1 ảnh chụp, ô vàng viết lại thành prompt gửi AI, thêm ô nhập điểm AI cho lượt làm thiếu điểm, Đọc/Viết +2 phút âm thầm, sửa đồng hồ tổng trắng-trên-trắng, popup hướng dẫn gửi AI | [dot11-doc-p4-gui-ai-cham-diem.md](dot11-doc-p4-gui-ai-cham-diem.md) | Chờ chủ dự án thử cảm nhận thật trên điện thoại | QC | 2026-12-12 | Claude code trực tiếp (Codex đang bận). Phát hiện+sửa bug nghiêm trọng: toàn bộ 49 đề r4 lúc đầu quy đổi sai thành đáp án toàn số 0, đã viết lại script quy đổi và xác nhận lại trước khi deploy. tsc+build+check_data PASS, test chức năng bằng Chrome headless (CDP) PASS. |
 
+| 12 | Tùy biến giao diện cho màn hình iPad Air 4 bên cạnh iPhone 15 Pro Max | [dot12-tuy-bien-man-hinh-ipad.md](dot12-tuy-bien-man-hinh-ipad.md) | Chờ chủ dự án thử cảm nhận thật trên iPad | QC | 2026-12-12 | Claude code trực tiếp (Codex đang bận). Thêm 1 media query nới `#app` lên 680px từ 620px CSS trở lên, không đổi gì ở khổ điện thoại. tsc+build+check_data PASS, chụp màn hình giả lập qua Chrome headless ở cả 2 khổ máy đều ổn. |
+
 ## Quy ước file task
 - Tên file: `dotN-ten-ngan.md`, nội dung tự quyết theo loại việc (đặc tả BA/AC, báo lỗi QC, hay cả hai
   gộp 1 file) — không bắt buộc tách `SPEC.md`/`QC.md` riêng như 2 task cũ nữa.
