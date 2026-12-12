@@ -97,3 +97,13 @@ thêm dòng mới ở trên cùng.
   áp dụng từ khổ tablet trở lên, không đổi gì ở khổ điện thoại. Xác nhận bằng ảnh chụp thật qua
   Chrome headless (`Emulation.setDeviceMetricsOverride`) ở cả khổ iPhone 15 Pro Max (không đổi) và
   iPad Air 4 portrait (cột nội dung rộng hơn, đọc đoạn văn Đọc Part 4 vẫn thoải mái).
+- **2026-12-12** — Task 13: người dùng báo "Ngữ pháp xong nhảy thẳng qua Nghe, mất phần Đọc" +
+  điểm đề Nhanh/Vừa/Dài chấm /200 không hợp lý + muốn bỏ ô nhập text ở đề Viết thật. Soát code +
+  test Chrome headless xác nhận KHÔNG có lỗi skip phần (thứ tự g→r→l→w→s luôn đúng) — nghi vấn
+  đề "Nhanh" chỉ có 1 câu Đọc nên dễ lướt qua nhanh khi bấm liên tục qua hộp thoại xác nhận. Thêm
+  `mockId` xuyên suốt để phân biệt "Thi thử" đầy đủ với 3 đề luyện ngắn: đề ngắn không còn hiện
+  CEFR/thang A0-C/quy đổi 0-50-200 giả (dễ sai lệch với mẫu 1-2 câu), thay bằng số câu đúng thật;
+  "Thi thử" đầy đủ giữ nguyên không đổi (xác nhận bằng Chrome headless). Bỏ ô nhập text/textarea ở
+  đề Viết thật (Part 1-4), chỉ còn câu hỏi + gợi ý "viết câu trả lời trực tiếp khi chat với AI,
+  không nhập ở đây" — không đụng Thư viện Club (wc1-4, tính năng tự luyện riêng). tsc+build+
+  check_data PASS.

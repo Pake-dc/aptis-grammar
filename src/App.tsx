@@ -120,7 +120,7 @@ export const App: React.FC = () => {
   const startSession = (
     name: string,
     secs: RunSection[],
-    opts: { mock?: boolean; key?: string } = {}
+    opts: { mock?: boolean; key?: string; mockId?: MockConfig['id'] } = {}
   ) => {
     const firstSec = secs[0];
     const now = Date.now();
@@ -156,6 +156,7 @@ export const App: React.FC = () => {
       done: false,
       mock: Boolean(opts.mock),
       key: opts.key,
+      mockId: opts.mockId,
       pend: [],
       sum: {},
     };
@@ -211,6 +212,7 @@ export const App: React.FC = () => {
       sc,
       sum,
       pend,
+      mockId: current.mockId,
       items: allItems.map((x) => ({
         t: x.t,
         id: x.d.id,
@@ -310,7 +312,10 @@ export const App: React.FC = () => {
         }
         secs.push({ k, min, items });
       }
-      startSession(m.id === 'full' ? 'Thi thử' : `${m.n} · ${m.label}`, secs, { mock: true });
+      startSession(m.id === 'full' ? 'Thi thử' : `${m.n} · ${m.label}`, secs, {
+        mock: true,
+        mockId: m.id,
+      });
     } catch (e) {
       setErrMsg(e instanceof Error ? e.message : 'Lỗi tải đề thi');
     } finally {
@@ -338,6 +343,7 @@ export const App: React.FC = () => {
         t0: 0,
         done: true,
         mock: false,
+        mockId: h.mockId,
         h,
         pend: h.pend || [],
         sum: h.sum || {},
@@ -546,7 +552,9 @@ export const App: React.FC = () => {
       );
     }
 
-    const lastRanked = state.hist.find((h) => rank(h));
+    // Bài luyện nhanh/vừa/dài không đủ câu để coi là bậc CEFR đáng tin — chỉ lấy bậc
+    // gần nhất từ "Thi thử" đầy đủ hoặc các lượt làm không phải thi thử rút gọn.
+    const lastRanked = state.hist.find((h) => (!h.mockId || h.mockId === 'full') && rank(h));
     return (
       <>
         <div className="row" style={{ alignItems: 'flex-end', justifyContent: 'space-between' }}>
@@ -638,7 +646,7 @@ export const App: React.FC = () => {
   };
 
   const renderResults = () => {
-    const last = state.hist.find((h) => rank(h));
+    const last = state.hist.find((h) => (!h.mockId || h.mockId === 'full') && rank(h));
     const lastRank = last ? rank(last) : null;
     return (
       <>
@@ -684,8 +692,20 @@ export const App: React.FC = () => {
         <br />
         {state.hist.length ? (
           state.hist.map((h, idx) => {
+            const isQuick = Boolean(h.mockId) && h.mockId !== 'full';
             const t = total(h);
             const r = rank(h);
+            const rawAuto = (['g', 'r', 'l'] as SkillCode[]).reduce(
+              (acc, k) => {
+                const m = h.sum[k];
+                if (m) {
+                  acc[0] += m[0];
+                  acc[1] += m[1];
+                }
+                return acc;
+              },
+              [0, 0] as [number, number]
+            );
             return (
               <button
                 key={idx}
@@ -697,11 +717,20 @@ export const App: React.FC = () => {
                   <b>{h.n}</b>
                   <div className="m">{h.at || h.d}</div>
                 </span>
-                {!onlyG(h) ? <span className="lv">{r || 'Chờ điểm'}</span> : null}
+                {!onlyG(h) && !isQuick ? <span className="lv">{r || 'Chờ điểm'}</span> : null}
                 <span style={{ textAlign: 'right' }}>
-                  <b style={{ fontSize: 22 }}>{t.v ?? '–'}</b>
-                  <span className="m">/{t.max}</span>
-                  {t.wait ? <div className="m">tạm tính</div> : null}
+                  {isQuick ? (
+                    <>
+                      <b style={{ fontSize: 22 }}>{rawAuto[1] ? rawAuto[0] : '–'}</b>
+                      <span className="m">/{rawAuto[1]}</span>
+                    </>
+                  ) : (
+                    <>
+                      <b style={{ fontSize: 22 }}>{t.v ?? '–'}</b>
+                      <span className="m">/{t.max}</span>
+                      {t.wait ? <div className="m">tạm tính</div> : null}
+                    </>
+                  )}
                 </span>
               </button>
             );

@@ -1,7 +1,7 @@
 import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { audioCtrl, estimateSecs, getLines, mmss } from '../audio';
 import { PART_META } from '../data';
-import { fields, words } from '../scoring';
+import { fields } from '../scoring';
 import type {
   GrammarItem,
   ListeningP1Item,
@@ -834,31 +834,12 @@ export const QuestionBody: React.FC<{
             {line}
           </p>
         ))}
-        {flds.map(([label, hint, oneLine], i) => {
-          const val = String(it.a[i] || '');
-          return (
-            <React.Fragment key={i}>
-              <p style={{ marginTop: 6, fontWeight: 600 }}>{label}</p>
-              {oneLine ? (
-                <input
-                  type="text"
-                  disabled={rev}
-                  value={val}
-                  onChange={(e) => onAnswer(String(i), e.target.value)}
-                />
-              ) : (
-                <textarea
-                  disabled={rev}
-                  value={val}
-                  onChange={(e) => onAnswer(String(i), e.target.value)}
-                />
-              )}
-              <div className="m">
-                {hint} · {words(val)} từ
-              </div>
-            </React.Fragment>
-          );
-        })}
+        {flds.map(([label, hint], i) => (
+          <React.Fragment key={i}>
+            <p style={{ marginTop: 6, fontWeight: 600 }}>{label}</p>
+            <div className="m">{hint} · viết câu trả lời trực tiếp khi chat với AI, không nhập ở đây</div>
+          </React.Fragment>
+        ))}
         <div className="why" style={{ marginTop: 6 }}>
           {aiHint}
         </div>

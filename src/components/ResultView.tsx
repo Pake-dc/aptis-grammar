@@ -16,6 +16,22 @@ export const ResultView: React.FC<{
 
   const h = run.h!;
   const allItems = run.secs.flatMap((s) => s.items);
+  // Bài luyện nhanh/vừa/dài chỉ có vài câu mỗi kỹ năng (không như "Thi thử" đầy đủ
+  // 162 phút) nên không đủ độ tin cậy để quy đổi ra điểm/50 hay bậc CEFR như thật.
+  const isQuickMock = Boolean(h.mockId) && h.mockId !== 'full';
+  // Thay vì quy ra thang 0-50/kỹ năng rồi cộng thành /200 (sai lệch nhiều khi mỗi
+  // kỹ năng chỉ có 1-2 câu), bài luyện nhanh hiển thị thẳng số câu làm đúng thật.
+  const rawAuto = (['g', 'r', 'l'] as SkillCode[]).reduce(
+    (acc, k) => {
+      const m = run.sum[k];
+      if (m) {
+        acc[0] += m[0];
+        acc[1] += m[1];
+      }
+      return acc;
+    },
+    [0, 0] as [number, number]
+  );
   const r = rank(h);
   const t = total(h);
   const prev = hist.filter((item) => item !== h && item.n === run.name);
@@ -31,24 +47,43 @@ export const ResultView: React.FC<{
       <p className="m">{h.at || h.d}</p>
 
       <div className="hero row">
-        {!onlyG(h) ? <span className="rank">{r || '?'}</span> : null}
+        {!onlyG(h) && !isQuickMock ? <span className="rank">{r || '?'}</span> : null}
         <span className="grow">
           <b>
             {onlyG(h)
               ? 'Ngữ pháp không xếp bậc'
-              : r
-                ? 'Xếp hạng CEFR (ước tính)'
-                : 'Chờ đủ điểm để xếp hạng'}
+              : isQuickMock
+                ? 'Số câu làm đúng (Ngữ pháp + Đọc + Nghe)'
+                : r
+                  ? 'Xếp hạng CEFR (ước tính)'
+                  : 'Chờ đủ điểm để xếp hạng'}
           </b>
         </span>
         <span style={{ textAlign: 'right' }}>
-          <b style={{ fontSize: 22 }}>{t.v ?? '–'}</b>
-          <span>/{t.max}</span>
-          {t.wait ? <div>tạm tính</div> : null}
+          {isQuickMock ? (
+            <>
+              <b style={{ fontSize: 22 }}>{rawAuto[1] ? rawAuto[0] : '–'}</b>
+              <span>/{rawAuto[1]}</span>
+            </>
+          ) : (
+            <>
+              <b style={{ fontSize: 22 }}>{t.v ?? '–'}</b>
+              <span>/{t.max}</span>
+              {t.wait ? <div>tạm tính</div> : null}
+            </>
+          )}
         </span>
       </div>
 
-      {!onlyG(h) ? (
+      {isQuickMock && !onlyG(h) ? (
+        <div className="why" style={{ marginBottom: 10 }}>
+          Bài luyện nhanh chỉ có vài câu mỗi kỹ năng nên chưa đủ căn cứ để quy ra điểm/50 hay bậc
+          CEFR như "Thi thử" đầy đủ (162 phút) — ở đây chỉ đếm số câu Ngữ pháp/Đọc/Nghe làm đúng.
+          Điểm Viết/Nói vẫn do AI chấm riêng từng bài như bình thường.
+        </div>
+      ) : null}
+
+      {!onlyG(h) && !isQuickMock ? (
         <div className="ladder">
           {LV.map((l) => (
             <span key={l} className={l === r ? 'sel' : ''}>
@@ -72,10 +107,21 @@ export const ResultView: React.FC<{
                 </div>
               </div>
               <div>
-                <b style={{ fontSize: 22 }}>{v ?? '–'}</b>
-                <span className="m">/50</span>
+                {isQuickMock && m ? (
+                  <>
+                    <b style={{ fontSize: 22 }}>{m[0]}</b>
+                    <span className="m">/{m[1]}</span>
+                  </>
+                ) : (
+                  <>
+                    <b style={{ fontSize: 22 }}>{v ?? '–'}</b>
+                    <span className="m">/50</span>
+                  </>
+                )}
               </div>
-              {k !== 'g' ? <span className="lv">{v == null ? 'Chờ' : lvl(k, v)}</span> : null}
+              {k !== 'g' && !isQuickMock ? (
+                <span className="lv">{v == null ? 'Chờ' : lvl(k, v)}</span>
+              ) : null}
               {v == null && (k === 'w' || k === 's') ? (
                 <label className="row" style={{ width: '100%', marginTop: 8 }}>
                   <b className="grow m">Nhập điểm AI chấm (0–50)</b>

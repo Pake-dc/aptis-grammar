@@ -25,6 +25,8 @@ Lịch sử giao task/lỗi/kiểm tra web xem ở [HISTORY.md](HISTORY.md).
 
 | 12 | Tùy biến giao diện cho màn hình iPad Air 4 bên cạnh iPhone 15 Pro Max | [dot12-tuy-bien-man-hinh-ipad.md](dot12-tuy-bien-man-hinh-ipad.md) | Chờ chủ dự án thử cảm nhận thật trên iPad | QC | 2026-12-12 | Claude code trực tiếp (Codex đang bận). Thêm 1 media query nới `#app` lên 680px từ 620px CSS trở lên, không đổi gì ở khổ điện thoại. tsc+build+check_data PASS, chụp màn hình giả lập qua Chrome headless ở cả 2 khổ máy đều ổn. |
 
+| 13 | Điều tra "mất phần Đọc" (không phải lỗi code), quy chuẩn điểm đề Nhanh/Vừa/Dài (bỏ quy 0-50/200 + CEFR không đáng tin với mẫu nhỏ), bỏ ô nhập text ở đề Viết thật (trả lời trực tiếp trong khung chat AI) | [dot13-quy-chuan-diem-thi-nhanh-bo-nhap-text.md](dot13-quy-chuan-diem-thi-nhanh-bo-nhap-text.md) | Chờ chủ dự án xác nhận có đang dùng đề Nhanh khi gặp hiện tượng "mất phần Đọc" | QC | 2026-12-12 | Claude code trực tiếp (Codex đang bận). tsc+build+check_data PASS, test bằng Chrome headless (CDP): đề Nhanh hiện số câu đúng thay vì CEFR giả, Thi thử đầy đủ không bị ảnh hưởng, đề Viết hết ô nhập text. |
+
 ## Quy ước file task
 - Tên file: `dotN-ten-ngan.md`, nội dung tự quyết theo loại việc (đặc tả BA/AC, báo lỗi QC, hay cả hai
   gộp 1 file) — không bắt buộc tách `SPEC.md`/`QC.md` riêng như 2 task cũ nữa.
