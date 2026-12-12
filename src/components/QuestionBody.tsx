@@ -360,8 +360,13 @@ export const QuestionBody: React.FC<{
   onPlaceR2?: (origIdx: number) => void;
   onRemoveR2?: (pos: number) => void;
   onPlayCount?: () => void;
-}> = ({ it, rev, mock, playerKey, onAnswer, onPlaceR2, onRemoveR2, onPlayCount }) => {
+  /** Chỉ xem lại câu đã làm (quay lại từ "Câu trước" sau khi đã bấm Tiếp theo) —
+   * khoá mọi thao tác chỉnh sửa như rev, nhưng KHÔNG hiện đáp án đúng/giải thích
+   * (khác với rev thật, vốn dùng khi đã "Kiểm tra đáp án"/nộp bài). */
+  locked?: boolean;
+}> = ({ it, rev, mock, playerKey, onAnswer, onPlaceR2, onRemoveR2, onPlayCount, locked }) => {
   const t = it.t;
+  const effRev = rev || Boolean(locked);
 
   if (t === 'g' || t === 'l1') {
     const d = it.d as GrammarItem | ListeningP1Item;
@@ -375,7 +380,7 @@ export const QuestionBody: React.FC<{
           <AudioPlayer
             playerKey={playerKey}
             it={it}
-            rev={rev}
+            rev={effRev}
             mock={mock}
             onPlayCount={onPlayCount}
           />
@@ -395,7 +400,7 @@ export const QuestionBody: React.FC<{
               key={origIdx}
               type="button"
               className={`opt ${cls}`}
-              disabled={rev}
+              disabled={effRev}
               onClick={() => onAnswer('0', origIdx)}
             >
               <span className="ltr">{'ABCD'[pos]}</span>
@@ -429,7 +434,7 @@ export const QuestionBody: React.FC<{
               </p>
               <select
                 className={cls}
-                disabled={rev}
+                disabled={effRev}
                 value={val === undefined ? '' : String(val)}
                 onChange={(e) =>
                   onAnswer(String(i), e.target.value === '' ? undefined : Number(e.target.value))
@@ -486,16 +491,20 @@ export const QuestionBody: React.FC<{
               type="button"
               className={`card ord ${cls}`}
               key={i}
-              disabled={rev}
+              disabled={effRev}
               onClick={() => onRemoveR2?.(i)}
             >
               <span className="n">{i + 1}</span>
               <span className="grow">{d.s[v]}</span>
-              {rev ? <span className="st">{v === i ? '✓' : '✕'}</span> : <span className="handle">⠿</span>}
+              {rev ? (
+                <span className="st">{v === i ? '✓' : '✕'}</span>
+              ) : effRev ? null : (
+                <span className="handle">⠿</span>
+              )}
             </button>
           );
         })}
-        {!rev && pool.length ? (
+        {!effRev && pool.length ? (
           <div className="card">
             <p className="m" style={{ marginBottom: 8 }}>
               Chạm câu đúng thứ tự để xếp vào ô trống bên trên:
@@ -556,7 +565,7 @@ export const QuestionBody: React.FC<{
               </p>
               <select
                 className={cls}
-                disabled={rev}
+                disabled={effRev}
                 value={val === undefined ? '' : String(val)}
                 onChange={(e) =>
                   onAnswer(String(i), e.target.value === '' ? undefined : Number(e.target.value))
@@ -598,7 +607,7 @@ export const QuestionBody: React.FC<{
               </p>
               <select
                 className={cls}
-                disabled={rev}
+                disabled={effRev}
                 value={val === undefined ? '' : String(val)}
                 onChange={(e) =>
                   onAnswer(String(i), e.target.value === '' ? undefined : Number(e.target.value))
@@ -634,7 +643,7 @@ export const QuestionBody: React.FC<{
         <AudioPlayer
           playerKey={playerKey}
           it={it}
-          rev={rev}
+          rev={effRev}
           mock={mock}
           onPlayCount={onPlayCount}
         />
@@ -648,7 +657,7 @@ export const QuestionBody: React.FC<{
               </p>
               <select
                 className={cls}
-                disabled={rev}
+                disabled={effRev}
                 value={val === undefined ? '' : String(val)}
                 onChange={(e) =>
                   onAnswer(String(i), e.target.value === '' ? undefined : Number(e.target.value))
@@ -693,7 +702,7 @@ export const QuestionBody: React.FC<{
           const select = (
             <select
               className={cls}
-              disabled={rev}
+              disabled={effRev}
               value={val === undefined ? '' : String(val)}
               onChange={(e) =>
                 onAnswer(String(i), e.target.value === '' ? undefined : Number(e.target.value))
@@ -750,7 +759,7 @@ export const QuestionBody: React.FC<{
         <AudioPlayer
           playerKey={playerKey}
           it={it}
-          rev={rev}
+          rev={effRev}
           mock={mock}
           onPlayCount={onPlayCount}
         />
@@ -765,7 +774,7 @@ export const QuestionBody: React.FC<{
               </p>
               <select
                 className={cls}
-                disabled={rev}
+                disabled={effRev}
                 value={val === undefined ? '' : String(val)}
                 onChange={(e) =>
                   onAnswer(String(i), e.target.value === '' ? undefined : Number(e.target.value))
@@ -843,8 +852,8 @@ export const QuestionBody: React.FC<{
         <div className="why" style={{ marginTop: 6 }}>
           {aiHint}
         </div>
-        {rev ? null : <AiSendHelp />}
-        <ScoreInput rev={rev} value={it.a.score} onAnswer={onAnswer} />
+        {effRev ? null : <AiSendHelp />}
+        <ScoreInput rev={effRev} value={it.a.score} onAnswer={onAnswer} />
       </div>
     );
   }
@@ -880,8 +889,8 @@ export const QuestionBody: React.FC<{
         <div className="why" style={{ marginTop: 6 }}>
           {aiHint}
         </div>
-        {rev ? null : <AiSendHelp />}
-        <ScoreInput rev={rev} value={it.a.score} onAnswer={onAnswer} />
+        {effRev ? null : <AiSendHelp />}
+        <ScoreInput rev={effRev} value={it.a.score} onAnswer={onAnswer} />
       </div>
       <SpeakingTimer prep={prep} speak={speak} />
     </>

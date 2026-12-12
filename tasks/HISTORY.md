@@ -107,3 +107,13 @@ thêm dòng mới ở trên cùng.
   đề Viết thật (Part 1-4), chỉ còn câu hỏi + gợi ý "viết câu trả lời trực tiếp khi chat với AI,
   không nhập ở đây" — không đụng Thư viện Club (wc1-4, tính năng tự luyện riêng). tsc+build+
   check_data PASS.
+- **2026-12-12** — Task 14: người dùng muốn 1 nút xem lại câu đã làm (chỉ xem, không sửa) thay
+  cho "Câu trước" cũ (cho sửa lại đáp án). Thêm prop `locked` vào `QuestionBody.tsx` tách biệt với
+  `rev`: `effRev = rev || locked` dùng để tắt tương tác, còn khối hiện đáp án đúng/giải thích vẫn
+  chỉ bật theo `rev` gốc — xem lại giữa bài không lộ đáp án. `Runner.tsx` thêm state `reviewIdx`,
+  nút mới "Xem lại câu đã làm" mở màn chỉ-xem (có "Câu trước"/"Câu sau" lướt các câu đã làm, nút
+  "Quay lại làm tiếp" để về đúng câu đang làm, không đổi `run.i`). Test bằng Chrome headless (CDP)
+  2 kịch bản: MCQ (đáp án đã chọn vẫn hiện `opt sel`, các nút đều `disabled`, bấm thử đáp án khác
+  không có tác dụng) và Đọc Part 2 chạm-xếp câu (khu câu nguồn pool bị ẩn, icon kéo-thả `⠿` không
+  còn) — cả 2 đều PASS, quay lại đúng vị trí đang làm. tsc+build+check_data PASS (1608 id, không
+  đổi dữ liệu).
