@@ -11,6 +11,7 @@ import type {
   ReadingP1Item,
   ReadingP2Item,
   ReadingP3Item,
+  ReadingP4Item,
   RunItem,
   SpeakingTopicItem,
   VocabItem,
@@ -292,6 +293,36 @@ const SpeakingTopicPractice: React.FC<{ data: SpeakingTopicItem }> = ({ data }) 
   );
 };
 
+const AiSendHelp: React.FC = () => {
+  const [open, setOpen] = useState(false);
+  return (
+    <div style={{ marginTop: 6 }}>
+      <button type="button" className="btn alt" onClick={() => setOpen((v) => !v)}>
+        {open ? 'Ẩn hướng dẫn' : '❓ Cách gửi ảnh này cho AI chấm'}
+      </button>
+      {open ? (
+        <div className="why" style={{ marginTop: 6, display: 'block' }}>
+          <p>
+            <b>ChatGPT (ứng dụng/web):</b> mở đoạn chat, bấm icon 📎 (hoặc + ) → Ảnh/Photos → chọn
+            ảnh chụp khung này → gửi.
+          </p>
+          <p>
+            <b>Claude:</b> bấm icon 📎 ở ô nhập, chọn ảnh vừa chụp → gửi.
+          </p>
+          <p>
+            <b>Gemini:</b> bấm icon ảnh ở ô nhập (hoặc + → Thư viện ảnh) → chọn ảnh → gửi.
+          </p>
+          <p>
+            Nội dung chữ vàng trong khung đã là lời nhắc sẵn cho AI, nên không cần nhập gì thêm —
+            chỉ gửi ảnh và đợi AI trả về điểm theo dạng "Điểm: XX/50", rồi nhập số đó vào ô bên
+            dưới.
+          </p>
+        </div>
+      ) : null}
+    </div>
+  );
+};
+
 const ScoreInput: React.FC<{
   rev: boolean;
   value: number | string | undefined;
@@ -551,6 +582,50 @@ export const QuestionBody: React.FC<{
     );
   }
 
+  if (t === 'r4') {
+    const d = it.d as ReadingP4Item;
+    return (
+      <>
+        <h2>{d.title}</h2>
+        <div className="card m">{d.instr}</div>
+        {d.p.map((p, i) => {
+          const val = it.a[i];
+          const cls = rev ? (val === d.a[i] ? 'ok' : 'no') : '';
+          return (
+            <div className="card" key={i}>
+              <p style={{ marginBottom: 8 }}>
+                <b>Đoạn {i + 1}.</b> {p}
+              </p>
+              <select
+                className={cls}
+                disabled={rev}
+                value={val === undefined ? '' : String(val)}
+                onChange={(e) =>
+                  onAnswer(String(i), e.target.value === '' ? undefined : Number(e.target.value))
+                }
+              >
+                <option value="">Chọn tiêu đề…</option>
+                {d.headings.map((h, j) => (
+                  <option key={j} value={j}>
+                    {'ABCDEFGH'[j]}. {h}
+                  </option>
+                ))}
+              </select>
+              {rev && val !== d.a[i] ? (
+                <div className="why">
+                  Đáp án: <b>
+                    {'ABCDEFGH'[d.a[i]]}. {d.headings[d.a[i]]}
+                  </b>
+                </div>
+              ) : null}
+              {rev && d.e?.[i] ? <div className="m">{d.e[i]}</div> : null}
+            </div>
+          );
+        })}
+      </>
+    );
+  }
+
   if (t === 'l4') {
     const d = it.d as ListeningP4Item;
     return (
@@ -730,8 +805,8 @@ export const QuestionBody: React.FC<{
   const partLabel = PART_META[t].n;
   const aiHint =
     PART_META[t].k === 'w'
-      ? `Chụp màn hình khung này (đề + bài làm của bạn), gửi cho AI chat bất kỳ (ChatGPT, Gemini…), xin chấm theo thang điểm Aptis ${partLabel} (0–50 điểm). Nhập điểm AI trả về vào bài kiểm tra sau khi nộp bài.`
-      : `Chụp màn hình khung đề này, nói câu trả lời của bạn trước AI chat bất kỳ (ChatGPT, Gemini…), xin chấm theo thang điểm Aptis ${partLabel} (0–50 điểm). Nhập điểm AI trả về vào bài kiểm tra sau khi nộp bài.`;
+      ? `Bạn là giám khảo Aptis ESOL. Trong ảnh này là một đề thi Viết Aptis (${partLabel}) và bài làm của một thí sinh. Hãy chấm bài làm theo đúng tiêu chí Aptis, chỉ ra ngắn gọn 2-3 lỗi chính (nếu có) và chấm điểm theo thang 0–50. Trả lời cuối cùng theo đúng định dạng: "Điểm: XX/50".`
+      : `Bạn là giám khảo Aptis ESOL. Trong ảnh này là một đề thi Nói Aptis (${partLabel}). Tôi sẽ trả lời bằng lời nói ngay sau khi bạn đọc đề. Hãy nghe câu trả lời của tôi, chấm theo đúng tiêu chí Aptis, chỉ ra ngắn gọn 2-3 lỗi chính (nếu có) và chấm điểm theo thang 0–50. Trả lời cuối cùng theo đúng định dạng: "Điểm: XX/50".`;
 
   if (PART_META[t].k === 'w') {
     const flds = fields(it);
@@ -740,7 +815,7 @@ export const QuestionBody: React.FC<{
     const fieldLabels = new Set(flds.map(([label]) => label));
     const introLines = ws.x.filter((line) => !fieldLabels.has(line));
     return (
-      <div className="card">
+      <div className="card examcard">
         <span className="tag">
           Đề {ws.n} · {partLabel}
         </span>
@@ -755,7 +830,7 @@ export const QuestionBody: React.FC<{
           <img key={idx} className="pic" src={`./data/${src}`} alt="Ảnh đề bài" />
         ))}
         {introLines.map((line, idx) => (
-          <p key={idx} style={{ marginTop: 6 }}>
+          <p key={idx} style={{ marginTop: 4 }}>
             {line}
           </p>
         ))}
@@ -763,7 +838,7 @@ export const QuestionBody: React.FC<{
           const val = String(it.a[i] || '');
           return (
             <React.Fragment key={i}>
-              <p style={{ marginTop: 12, fontWeight: 600 }}>{label}</p>
+              <p style={{ marginTop: 6, fontWeight: 600 }}>{label}</p>
               {oneLine ? (
                 <input
                   type="text"
@@ -784,9 +859,10 @@ export const QuestionBody: React.FC<{
             </React.Fragment>
           );
         })}
-        <div className="why" style={{ marginTop: 12 }}>
+        <div className="why" style={{ marginTop: 6 }}>
           {aiHint}
         </div>
+        {rev ? null : <AiSendHelp />}
         <ScoreInput rev={rev} value={it.a.score} onAnswer={onAnswer} />
       </div>
     );
@@ -801,7 +877,7 @@ export const QuestionBody: React.FC<{
   const [prep, speak] = secMap[t] || [0, 45];
   return (
     <>
-      <div className="card">
+      <div className="card examcard">
         <span className="tag">
           Đề {ws.n} · {partLabel}
         </span>
@@ -816,13 +892,14 @@ export const QuestionBody: React.FC<{
           <img key={idx} className="pic" src={`./data/${src}`} alt="Ảnh đề bài" />
         ))}
         {ws.x.map((line, idx) => (
-          <p key={idx} style={{ marginTop: 6 }}>
+          <p key={idx} style={{ marginTop: 4 }}>
             {line}
           </p>
         ))}
-        <div className="why" style={{ marginTop: 12 }}>
+        <div className="why" style={{ marginTop: 6 }}>
           {aiHint}
         </div>
+        {rev ? null : <AiSendHelp />}
         <ScoreInput rev={rev} value={it.a.score} onAnswer={onAnswer} />
       </div>
       <SpeakingTimer prep={prep} speak={speak} />

@@ -7,6 +7,7 @@ import type {
   ListeningP3Item,
   ReadingP1Item,
   ReadingP3Item,
+  ReadingP4Item,
   RunItem,
   SkillCode,
   WritingSpeakingTask,
@@ -41,6 +42,10 @@ export function grade(it: RunItem): [number, number] | null {
   if (t === 'r1') {
     const d = it.d as ReadingP1Item;
     return [d.i.filter((q, i) => it.a[i] === q.a).length, d.i.length];
+  }
+  if (t === 'r4') {
+    const d = it.d as ReadingP4Item;
+    return [d.a.filter((a, i) => it.a[i] === a).length, d.a.length];
   }
   const d = it.d as ReadingP3Item | ListeningP2Item | ListeningP3Item;
   return [d.q.filter((q, i) => it.a[i] === q.a).length, d.q.length];

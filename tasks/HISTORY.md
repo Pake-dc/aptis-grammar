@@ -81,3 +81,14 @@ thêm dòng mới ở trên cùng.
   1 `<div className="card">` trong `QuestionBody.tsx`, nêu rõ tên Part + thang điểm 0–50 ngay trong
   khung. Đồng hồ luyện nhịp nói để riêng (không cần trong ảnh chụp). tsc+build PASS, chưa test trực
   quan trên thiết bị thật.
+- **2026-12-12** — Task 11: 8 điểm từ ảnh chụp người dùng gửi. (1) Thêm Đọc Part 4 từ
+  `Reading - van ban dai.docx` (49/51 đề dùng được, 2 đề thiếu nguyên văn nguồn tự ghi chú nên bỏ
+  qua, không bịa) — phát hiện bug nghiêm trọng khi test bằng Chrome headless: bước quy đổi JSON
+  cuối làm toàn bộ 49 đề có đáp án sai thành số 0 hết, đã viết lại và xác nhận lại trước khi báo
+  xong. (2) Gọn khung đề Viết/Nói (`.examcard`) cho vừa 1 ảnh chụp. (3)(4) Viết lại ô vàng gợi ý
+  thành prompt gửi thẳng AI (định dạng trả điểm "Điểm: XX/50"). (5) Thêm lại ô nhập điểm AI ngay
+  trong "Kết quả" cho kỹ năng Viết/Nói còn thiếu điểm (`pend`) — bù lại chỗ Đợt 10 đã bỏ trang
+  riêng. (6) Đọc/Viết âm thầm +2 phút vào deadline thật, đồng hồ hiển thị không đổi. (7) Sửa
+  `.timer` thiếu `color` khiến đồng hồ tổng trắng-trên-trắng không đọc được. (8) Thêm popup hướng
+  dẫn gửi ảnh cho ChatGPT/Claude/Gemini. tsc+build+check_data PASS (1608 id, r4=49), test chức
+  năng bằng Chrome headless (CDP tự dựng, không có Playwright trong môi trường này) PASS toàn bộ.

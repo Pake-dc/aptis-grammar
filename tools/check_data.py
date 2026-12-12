@@ -50,6 +50,22 @@ def main():
         for j, sub in enumerate(item["q"]):
             assert sub.get("q") and sub.get("a") in (0, 1, 2, 3), f"{item['id']}[{j}]: đáp án không hợp lệ"
 
+    r4 = load("reading_p4.json")
+    for idx, item in enumerate(r4):
+        check_meta(item, f"reading_p4[{idx}]")
+        assert item.get("title") and item.get("instr"), f"{item['id']}: thiếu title hoặc instr"
+        headings = item.get("headings")
+        p = item.get("p")
+        a = item.get("a")
+        assert isinstance(headings, list) and len(headings) >= 7, f"{item['id']}: cần >=7 heading"
+        assert isinstance(p, list) and len(p) == 7, f"{item['id']}: cần 7 đoạn văn"
+        assert isinstance(a, list) and len(a) == 7, f"{item['id']}: cần 7 đáp án"
+        for j, v in enumerate(a):
+            assert isinstance(v, int) and 0 <= v < len(headings), f"{item['id']}[{j}]: đáp án không hợp lệ"
+        e = item.get("e")
+        if e is not None:
+            assert isinstance(e, list) and len(e) == 7, f"{item['id']}: e phải có 7 mục nếu có"
+
     l1 = load("listening_p1.json")
     for idx, q in enumerate(l1):
         check_meta(q, f"listening_p1[{idx}]")
@@ -151,7 +167,7 @@ def main():
     assert len(all_ids) == len(set(all_ids)), "Phát hiện trùng id!"
     print(
         f"OK: {len(all_ids)} id duy nhất | "
-        f"g={len(g)}, r1={len(r1)}, r2={len(r2)}, r3={len(r3)}, "
+        f"g={len(g)}, r1={len(r1)}, r2={len(r2)}, r3={len(r3)}, r4={len(r4)}, "
         f"l1={len(l1)}, l2={len(l2)}, l3={len(l3)}, l4={len(l4)}, "
         f"v1={len(vocab['v1'])}, v2={len(vocab['v2'])}, v3={len(vocab['v3'])}, v4={len(vocab['v4'])}, "
         f"s5={len(s5)}, ex={len(ex)}, "

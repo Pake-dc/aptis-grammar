@@ -9,8 +9,10 @@ export const ResultView: React.FC<{
   hist: HistoryEntry[];
   onOpenHistory: (h: HistoryEntry) => void;
   onGoResults: () => void;
-}> = ({ run, hist, onOpenHistory, onGoResults }) => {
+  onUpdateScore: (k: SkillCode, score: number) => void;
+}> = ({ run, hist, onOpenHistory, onGoResults, onUpdateScore }) => {
   const [reviewIdx, setReviewIdx] = useState<number | null>(null);
+  const [draftScore, setDraftScore] = useState<Partial<Record<SkillCode, string>>>({});
 
   const h = run.h!;
   const allItems = run.secs.flatMap((s) => s.items);
@@ -62,7 +64,7 @@ export const ResultView: React.FC<{
           const v = h.sc[k];
           const m = run.sum[k];
           return (
-            <div className="card row" key={k}>
+            <div className="card row" style={{ flexWrap: 'wrap' }} key={k}>
               <div className="grow">
                 <b>{SKILL_NAMES[k]}</b>
                 <div className="m">
@@ -74,6 +76,33 @@ export const ResultView: React.FC<{
                 <span className="m">/50</span>
               </div>
               {k !== 'g' ? <span className="lv">{v == null ? 'Chờ' : lvl(k, v)}</span> : null}
+              {v == null && (k === 'w' || k === 's') ? (
+                <label className="row" style={{ width: '100%', marginTop: 8 }}>
+                  <b className="grow m">Nhập điểm AI chấm (0–50)</b>
+                  <input
+                    type="number"
+                    inputMode="numeric"
+                    min={0}
+                    max={50}
+                    style={{ width: 80 }}
+                    placeholder="0–50"
+                    value={draftScore[k] ?? ''}
+                    onChange={(e) => setDraftScore((p) => ({ ...p, [k]: e.target.value }))}
+                  />
+                  <button
+                    type="button"
+                    className="btn alt"
+                    style={{ width: 'auto', padding: '0.5rem 0.9rem' }}
+                    disabled={draftScore[k] === undefined || draftScore[k] === ''}
+                    onClick={() => {
+                      const n = Math.min(50, Math.max(0, Math.round(Number(draftScore[k]))));
+                      onUpdateScore(k, n);
+                    }}
+                  >
+                    Lưu
+                  </button>
+                </label>
+              ) : null}
             </div>
           );
         })}

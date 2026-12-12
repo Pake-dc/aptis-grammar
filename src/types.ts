@@ -4,6 +4,7 @@ export type PartCode =
   | 'r1'
   | 'r2'
   | 'r3'
+  | 'r4'
   | 'l1'
   | 'l2'
   | 'l3'
@@ -72,6 +73,15 @@ export interface ReadingP3Item extends BaseMeta {
   t: string;
   p: string[];
   q: ReadingP3Sub[];
+}
+
+export interface ReadingP4Item extends BaseMeta {
+  title: string;
+  instr: string;
+  headings: string[];
+  p: string[];
+  a: number[];
+  e?: string[];
 }
 
 export interface ListeningP1Item extends BaseMeta {
@@ -223,6 +233,7 @@ export type AnyItemData =
   | ReadingP1Item
   | ReadingP2Item
   | ReadingP3Item
+  | ReadingP4Item
   | ListeningP1Item
   | ListeningP2Item
   | ListeningP3Item

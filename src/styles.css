@@ -383,6 +383,7 @@ nav.bottom-nav button[aria-current="true"] b {
   padding: 0.5rem 0.8rem;
   border-radius: 99px;
   background: var(--card);
+  color: var(--ink);
   box-shadow: var(--sh);
 }
 
@@ -727,6 +728,29 @@ img.pic {
   font-size: 0.8rem;
   font-weight: 800;
   flex: none;
+}
+
+.examcard select, .examcard input[type="text"], .examcard input[type="number"], .examcard textarea {
+  padding: 0.5rem 0.65rem;
+  font-size: 0.9rem;
+}
+
+.examcard textarea {
+  min-height: 3.6rem;
+}
+
+.examcard .why {
+  padding: 0.6rem 0.7rem;
+  font-size: 0.8125rem;
+}
+
+.examcard .m {
+  font-size: 0.75rem;
+  margin-top: 2px;
+}
+
+.examcard .pic {
+  margin: 0.4rem 0;
 }
 
 .frame {

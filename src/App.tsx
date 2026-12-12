@@ -44,6 +44,14 @@ import type {
 
 type Tab = 'home' | 'mock' | 'res';
 
+// Đọc/Viết: âm thầm cộng thêm 2 phút vào deadline thật, bù thời gian chụp màn
+// hình/gửi AI chấm; đồng hồ hiển thị (Runner.tsx) tự trừ lại đúng 2 phút đó.
+const sectionEndTime = (sec: { k: SkillCode; min: number }, now: number): number => {
+  if (!sec.min) return 0;
+  const buf = sec.k === 'r' || sec.k === 'w' ? 2 : 0;
+  return now + (sec.min + buf) * 60000;
+};
+
 const PageHeader: React.FC<{ title: string; onBack: () => void }> = ({ title, onBack }) => (
   <div className="top row">
     <button type="button" aria-label="Quay lại" onClick={onBack}>
@@ -142,7 +150,7 @@ export const App: React.FC = () => {
       secs: preparedSecs,
       s: 0,
       i: 0,
-      end: firstSec.min ? now + firstSec.min * 60000 : 0,
+      end: sectionEndTime(firstSec, now),
       t0: now,
       tAll: now,
       done: false,
@@ -239,7 +247,7 @@ export const App: React.FC = () => {
         ...run,
         s: nextS,
         i: 0,
-        end: nextSec.min ? now + nextSec.min * 60000 : 0,
+        end: sectionEndTime(nextSec, now),
         t0: now,
       };
       saveActiveSession(nextRun);
@@ -338,6 +346,21 @@ export const App: React.FC = () => {
     } finally {
       setLoading(false);
     }
+  };
+
+  const onUpdateScore = (k: SkillCode, score: number) => {
+    if (!run || !run.h) return;
+    const prevH = run.h;
+    const nextH: HistoryEntry = {
+      ...prevH,
+      sc: { ...prevH.sc, [k]: score },
+      pend: (prevH.pend || []).filter((x) => x !== k),
+    };
+    updateState((prev) => ({
+      ...prev,
+      hist: prev.hist.map((item) => (item === prevH ? nextH : item)),
+    }));
+    setRun({ ...run, h: nextH, pend: nextH.pend });
   };
 
   const goTab = (next: Tab) => {
@@ -519,9 +542,6 @@ export const App: React.FC = () => {
               <span className="m">›</span>
             </button>
           ))}
-          {sk === 'r' ? (
-            <div className="card sk m">Phần 4: Đọc hiểu văn bản dài · đang cập nhật</div>
-          ) : null}
         </>
       );
     }
@@ -706,6 +726,7 @@ export const App: React.FC = () => {
               hist={state.hist}
               onOpenHistory={openHistory}
               onGoResults={() => goTab('res')}
+              onUpdateScore={onUpdateScore}
             />
           ) : (
             <Runner

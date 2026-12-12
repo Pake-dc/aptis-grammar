@@ -15,10 +15,15 @@ export const Runner: React.FC<{
   const it = sec.items[run.i];
   const last = run.i === sec.items.length - 1;
 
-  const calcLeft = () =>
+  // Đọc/Viết: âm thầm cộng thêm 2 phút vào deadline thật (run.end) để bù thời gian
+  // chụp màn hình/gửi AI chấm, nhưng đồng hồ hiển thị vẫn trừ bớt đúng 2 phút đó
+  // nên người dùng luôn thấy đúng thời lượng gốc như trước.
+  const bufferSec = sec.k === 'r' || sec.k === 'w' ? 120 : 0;
+  const calcRealLeft = () =>
     run.end
       ? Math.max(0, Math.ceil((run.end - Date.now()) / 1000))
       : Math.floor((Date.now() - run.t0) / 1000);
+  const calcLeft = () => (run.end ? Math.max(0, calcRealLeft() - bufferSec) : calcRealLeft());
 
   const totalMin = run.mock ? run.secs.reduce((a, s) => a + (s.min || 0), 0) : 0;
   const totalEnd = run.tAll && totalMin ? run.tAll + totalMin * 60000 : 0;
@@ -34,10 +39,9 @@ export const Runner: React.FC<{
     setLeftSec(calcLeft());
     setTotalLeftSec(calcTotalLeft());
     const id = window.setInterval(() => {
-      const v = calcLeft();
-      setLeftSec(v);
+      setLeftSec(calcLeft());
       setTotalLeftSec(calcTotalLeft());
-      if (run.end && v <= 0) {
+      if (run.end && calcRealLeft() <= 0) {
         window.clearInterval(id);
         audioCtrl.stop();
         onNextSection();
@@ -45,10 +49,9 @@ export const Runner: React.FC<{
     }, 500);
     const onVis = () => {
       if (document.visibilityState === 'visible') {
-        const v = calcLeft();
-        setLeftSec(v);
+        setLeftSec(calcLeft());
         setTotalLeftSec(calcTotalLeft());
-        if (run.end && v <= 0) {
+        if (run.end && calcRealLeft() <= 0) {
           audioCtrl.stop();
           onNextSection();
         }

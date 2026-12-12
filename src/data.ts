@@ -40,6 +40,7 @@ export const PART_META: Record<PartCode, PartMeta> = {
   r1: { k: 'r', n: 'Part 1 · Hoàn thành câu', def: 2, min: 2, hasOwn: true },
   r2: { k: 'r', n: 'Part 2 · Tính liên kết văn bản', def: 2, min: 3, hasOwn: true },
   r3: { k: 'r', n: 'Part 3 · Ghép ý kiến', def: 1, min: 7, hasOwn: true },
+  r4: { k: 'r', n: 'Part 4 · Đọc hiểu văn bản dài', def: 1, min: 8, hasReal: true },
   l1: { k: 'l', n: 'Part 1 · Nhận biết thông tin', def: 8, min: 1, hasOwn: true },
   l2: { k: 'l', n: 'Part 2 · Ghép thông tin', def: 2, min: 3, hasOwn: true },
   l3: { k: 'l', n: 'Part 3 · Ghép ý kiến', def: 1, min: 4, hasOwn: true },
@@ -152,6 +153,7 @@ export const PART_FILE: Partial<Record<PartCode, string>> = {
   r1: 'reading_p1.json',
   r2: 'reading_p2.json',
   r3: 'reading_p3.json',
+  r4: 'reading_p4.json',
   l1: 'listening_p1.json',
   l2: 'listening_p2.json',
   l3: 'listening_p3.json',
@@ -254,6 +256,7 @@ export function titleOf(t: PartCode, d: AnyItemData, exams: ExamBundle[] = []): 
       .toLowerCase()
       .replace(/(^|[\s-])\p{L}/gu, (c) => c.toUpperCase());
   }
+  if (t === 'r4') return (d as { title: string }).title.replace(/\s*[–-]\s*Version\s*\d+$/i, '');
   if (t === 'l2' || t === 'l3' || t === 'l4') {
     return (d as { t: string }).t
       .replace(/^Topic:\s*/i, '')
