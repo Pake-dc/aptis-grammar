@@ -150,7 +150,9 @@ export const App: React.FC = () => {
       secs: preparedSecs,
       s: 0,
       i: 0,
-      end: sectionEndTime(firstSec, now),
+      // Chỉ đếm giờ ở "Thi thử" (mock); các bài luyện nhỏ trong phần kỹ năng
+      // không giới hạn thời gian, không hiện đồng hồ, không tự chuyển phần.
+      end: opts.mock ? sectionEndTime(firstSec, now) : 0,
       t0: now,
       tAll: now,
       done: false,

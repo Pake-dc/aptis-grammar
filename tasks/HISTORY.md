@@ -117,3 +117,10 @@ thêm dòng mới ở trên cùng.
   không có tác dụng) và Đọc Part 2 chạm-xếp câu (khu câu nguồn pool bị ẩn, icon kéo-thả `⠿` không
   còn) — cả 2 đều PASS, quay lại đúng vị trí đang làm. tsc+build+check_data PASS (1608 id, không
   đổi dữ liệu).
+- **2026-12-12** — Task 15: người dùng muốn bỏ đếm giờ ở các bài luyện tập nhỏ trong phần Kỹ
+  năng, chỉ "Thi thử" mới đếm giờ. Phát hiện `startSession` trước đó luôn tạo deadline
+  (`sectionEndTime`) cho mọi phiên kể cả luyện tập nhỏ — không chỉ hiện đồng hồ mà còn có thể tự
+  chuyển phần/kết thúc âm thầm khi hết giờ. Sửa thành chỉ tạo deadline khi `opts.mock` true, và ẩn
+  khối hiển thị đồng hồ trong `Runner.tsx` khi `!run.mock`. tsc+build+check_data PASS, test Chrome
+  headless: luyện tập nhỏ không còn phần tử `.timer` nào, "Thi thử" Nhanh vẫn đếm đúng `01:00` +
+  `Tổng 05:00` như cũ. Đã commit và deploy.

@@ -155,16 +155,18 @@ export const Runner: React.FC<{
               )}
             </div>
           </div>
-          <span style={{ display: 'grid', gap: 4, justifyItems: 'end' }}>
-            <span className={`timer ${run.end && leftSec < 60 ? 'low' : ''}`}>
-              {mmss(leftSec)}
-            </span>
-            {totalEnd ? (
-              <span className={`timer ${totalLeftSec < 60 ? 'low' : ''}`} style={{ fontSize: 12, padding: '0.3rem 0.6rem' }}>
-                Tổng {mmss(totalLeftSec)}
+          {run.mock ? (
+            <span style={{ display: 'grid', gap: 4, justifyItems: 'end' }}>
+              <span className={`timer ${run.end && leftSec < 60 ? 'low' : ''}`}>
+                {mmss(leftSec)}
               </span>
-            ) : null}
-          </span>
+              {totalEnd ? (
+                <span className={`timer ${totalLeftSec < 60 ? 'low' : ''}`} style={{ fontSize: 12, padding: '0.3rem 0.6rem' }}>
+                  Tổng {mmss(totalLeftSec)}
+                </span>
+              ) : null}
+            </span>
+          ) : null}
         </div>
         <div className="bar">
           <i style={{ width: `${((run.i + 1) / sec.items.length) * 100}%` }} />
